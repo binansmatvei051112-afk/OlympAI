@@ -1,3 +1,1 @@
-from . import run_judge
-from . import tasks
-from . import test_redis
+from . import run_judge, tasks, test_redis

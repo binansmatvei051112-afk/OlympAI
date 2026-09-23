@@ -9,19 +9,19 @@ JUDGE_DIR = os.path.join(PROJECT_ROOT, "olympai_judge")
 if JUDGE_DIR not in sys.path:
     sys.path.insert(0, JUDGE_DIR)
 
-import subprocess
+from contextlib import asynccontextmanager
+
+import psycopg2
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, status
 from fastapi.concurrency import run_in_threadpool
+from openai import OpenAI
 from pydantic import BaseModel, field_validator
-import psycopg2
 from redis import Redis
 from rq import Queue
 
-from openai import OpenAI
-
-from contextlib import asynccontextmanager
 from init_db import init_db
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -77,17 +77,16 @@ def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
 def _db_submit_solution(data: SubmitRequest):
-    with get_db_connection() as conn:
-        with conn.cursor() as cursor:
-            cursor.execute(
-                """
-                INSERT INTO submissions (user_id, problem_id, language, source_code, status, verdict)
-                VALUES (%s, %s, %s, %s, 'queued', 'PD')
-                RETURNING id;
-                """,
-                (data.user_id, data.problem_id, data.language, data.code)
-            )
-            return cursor.fetchone()[0]
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            """
+            INSERT INTO submissions (user_id, problem_id, language, source_code, status, verdict)
+            VALUES (%s, %s, %s, %s, 'queued', 'PD')
+            RETURNING id;
+            """,
+            (data.user_id, data.problem_id, data.language, data.code)
+        )
+    return cursor.fetchone()[0]
 
 
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
@@ -125,17 +124,16 @@ async def submit_solution(data: SubmitRequest):
         raise HTTPException(status_code=500, detail=str(e))
 
 def _db_get_hint_data(submission_id: int):
-    with get_db_connection() as conn:
-        with conn.cursor() as cursor:
-            cursor.execute(
-                """
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            """
                 SELECT source_code, verdict, compile_error, language, problem_id 
                 FROM submissions 
                 WHERE id = %s;
                 """,
-                (submission_id,)
-            )
-            return cursor.fetchone()
+            (submission_id,)
+        )
+        return cursor.fetchone()
 
 
 @app.post("/submission/{id}/hint")
@@ -214,18 +212,17 @@ async def get_ai_hint(id: int):
 
 
 def _db_get_submission(submission_id: int):
-    with get_db_connection() as conn:
-        with conn.cursor() as cursor:
-            cursor.execute(
-                """
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            """
                 SELECT id, user_id, problem_id, language, status, verdict, 
                        failed_test, max_time, max_memory_kb, compile_error 
                 FROM submissions 
                 WHERE id = %s;
                 """,
-                (submission_id,)
-            )
-            return cursor.fetchone()
+            (submission_id,)
+        )
+        return cursor.fetchone()
 
 
 @app.get("/submission/{id}")

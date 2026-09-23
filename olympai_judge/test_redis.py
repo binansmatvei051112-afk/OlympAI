@@ -1,8 +1,8 @@
+import time
+
 from redis import Redis
 from rq import Queue
-from rq.job import Job
 from tasks import *
-import time
 
 redis_conn = Redis(host="localhost", port=6379)
 q = Queue(connection=redis_conn)

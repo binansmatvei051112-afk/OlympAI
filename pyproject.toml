@@ -1,0 +1,17 @@
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+ignore = [
+    "BLE001",   # catch blind exception — нам нужно ловить всё от юзерского кода
+    "TRY201",   # raise без имени — в async-обработчиках это ок
+    "PLW1508",  # env default int — переделаем вручную ниже
+    "ASYNC230", # блокирующий open в async — в MVP допустимо
+    "PLW1510",  # subprocess.run без check — у нас своя логика по кодам
+]
+
+[tool.ruff.lint.per-file-ignores]
+"olympai_judge/test_redis.py" = ["F403", "F405"]  # from tasks import *
+"olympai_judge/__init__.py" = ["F401"]           # re-exports
+"olympai_judge/fetch_job.py" = ["F401"]          # отладочный скрипт

@@ -1,10 +1,11 @@
-import tempfile
-import os
-import subprocess
-import shutil
 import json
-from pathlib import Path
+import os
+import shutil
+import subprocess
+import tempfile
 import traceback
+from pathlib import Path
+
 
 def make_tmp_dir(prefix="run_n_", dir="/tmp/Isolate_run/"):
     
@@ -59,8 +60,7 @@ def run_single_test(
         shutil.copy(box_output, os.path.join(run_dir, "output.txt"))
     else:
         print(f"[WARNING] output.txt не найден по пути {box_output}!")
-        with open(os.path.join(run_dir, "output.txt"), "w") as f:
-            pass
+        Path(run_dir, "output.txt").touch()
 
     subprocess.run(["isolate", "-b", f"{box_id}", "--cg", "--cleanup"],
                     stdout=subprocess.DEVNULL,

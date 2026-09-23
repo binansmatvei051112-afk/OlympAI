@@ -1,29 +1,28 @@
-# Официальный образ Docker-в-Докере для сборки контейнеров на серверах GitLab
+# Официальный образ Docker-in-Docker для сборки контейнеров
 image: docker:24.0.5
 
 services:
   - docker:24.0.5-dind
 
 stages:
-  - lint   # Стадия проверки качества кода
-  - build  # Стадия сборки Docker образов
+  - lint   # Проверка качества Python-кода
+  - build  # Сборка Docker-образов
 
 variables:
   DOCKER_HOST: tcp://docker:2375
   DOCKER_TLS_CERTDIR: ""
+  DOCKER_DRIVER: overlay2
 
-# 1. Проверяем синтаксис Python-кода
+# 1. Проверка Python-кода линтером Ruff
 lint_code:
   stage: lint
   image: python:3.13-slim
-  before_script:
-    - pip install uv
   script:
-    - uv pip install ruff
-    - uv run ruff check .
+    - pip install --quiet ruff
+    - ruff check .
 
-# 2. Проверяем, что Docker Compose собирается без ошибок
+# 2. Проверка, что Docker Compose собирается
 build_images:
   stage: build
   script:
-    - docker compose build --no-cache
+    - docker compose build

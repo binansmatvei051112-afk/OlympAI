@@ -1,4 +1,5 @@
 import os
+
 import psycopg2
 from dotenv import load_dotenv
 
@@ -32,9 +33,8 @@ def init_db():
     print("[INIT DB] Подключение к PostgreSQL и создание таблиц...")
     try:
         conn = psycopg2.connect(DB_CONFIG)
-        with conn:
-            with conn.cursor() as cursor:
-                cursor.execute(CREATE_TABLES_SQL)
+        with conn, conn.cursor() as cursor:
+            cursor.execute(CREATE_TABLES_SQL)
         conn.close()
         print("[INIT DB] Таблицы успешно созданы/проверены!")
     except Exception as e:

@@ -5,14 +5,13 @@ CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
     sys.path.insert(0, CURRENT_DIR)
 
-from run_judge import compile_source, judge_submission, make_tmp_dir
-
-import shutil
-import tempfile
-import traceback
-import psycopg2
 import glob
+import shutil
+import traceback
+
+import psycopg2
 from dotenv import load_dotenv
+from run_judge import compile_source, judge_submission, make_tmp_dir
 
 load_dotenv()
 
@@ -22,10 +21,9 @@ def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
 def update_submission_status(submission_id: int, query: str, params: tuple):
-    with get_db_connection() as conn:
-        with conn.cursor() as cursor:
-            cursor.execute(query, params)
-            conn.commit()
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(query, params)
+        conn.commit()
 
 def judge_task(submission_id: int, source_code: str, problem_id: int, language: str = "cpp"):
     if isinstance(submission_id, (tuple, list)):
@@ -104,7 +102,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
             "max_memory_kb": res.get('max_memory_kb')
         }
 
-    except Exception as e:
+    except Exception:
         traceback.print_exc()
         try:
             update_submission_status(
