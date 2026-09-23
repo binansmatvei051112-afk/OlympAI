@@ -1,0 +1,47 @@
+services:
+  # 1. СУБД PostgreSQL (Оставляем в докере, пробрасываем порт)
+  db:
+    image: postgres:15-alpine
+    container_name: olympai_db
+    restart: always
+    environment:
+      POSTGRES_USER: olympai
+      POSTGRES_PASSWORD: matvei_051112
+      POSTGRES_DB: olympai_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # 2. Redis для очереди задач (Тоже выводим порт наружу на ПК)
+  redis:
+    image: redis:7-alpine
+    container_name: olympai_redis
+    restart: always
+    ports:
+      - "6380:6379"
+
+  # 3. FastAPI Бэкенд
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      network: host
+    container_name: olympai_backend
+    restart: always
+    # 🟢 ИСПРАВЛЕНО: Бэкенд получает прямую сеть твоего ПК! Файрвол больше ничего не заблокирует!
+    network_mode: "host"
+    env_file:
+      - .env
+    environment:
+      # 🟢 ИСПРАВЛЕНО: Так как сеть общая с ПК, бэкенд видит всё через 127.0.0.1
+      - DB_CONFIG=dbname=olympai_db user=olympai password=matvei_051112 host=127.0.0.1 port=5432
+      - REDIS_HOST=127.0.0.1
+      - REDIS_PORT=6380
+    volumes:
+      - ./olympai_judge/Problem:/app/olympai_judge/Problem:ro
+    # При network_mode: host блоки ports и depends_on докер просит убрать из конфига
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --app-dir olympai-bekend
+
+volumes:
+  postgres_data:

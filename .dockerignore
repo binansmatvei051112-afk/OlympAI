@@ -1,0 +1,118 @@
+# ═══════════════════════════════════════════════════════════
+# OlympAI — .dockerignore
+# Уменьшает размер контекста сборки и ускоряет docker build
+# ═══════════════════════════════════════════════════════════
+
+# ─── Git и метаданные ──────────────────────────────────────
+.git
+.gitignore
+.gitattributes
+.gitlab-ci.yml
+.github/
+
+# ─── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# ─── Виртуальные окружения ─────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Секреты (ВАЖНО! Не пихать в образ) ─────────────────────
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# ─── Тесты и линтеры ───────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+
+# ─── Документация и README ─────────────────────────────────
+README.md
+*.md
+!README.md
+docs/
+LICENSE
+CONTRIBUTING.md
+
+# ─── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Судейское ядро и песочница (контейнер бэкенда это не юзает) ──
+judge/
+worker/
+problems/
+sandbox/
+runs/
+submissions/
+/tmp/Isolate_run/
+meta.txt
+output.txt
+*.in
+*.out
+
+# ─── Фронтенд (собирается отдельно) ────────────────────────
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+node_modules/
+
+# ─── Логи и данные ─────────────────────────────────────────
+*.log
+logs/
+bot.log
+worker.log
+judge.log
+postgres-data/
+pgdata/
+redis-data/
+*.db
+*.sqlite
+dump.rdb
+appendonly.aof
+
+# ─── Локальные LLM (будущее RTX 5060 Ti) ───────────────────
+models/
+ollama/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+lora-weights/
+
+# ─── Прочее ────────────────────────────────────────────────
+.cache/
+tmp/
+temp/
+*.bak
+*.backup
+*.orig

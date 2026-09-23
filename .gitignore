@@ -1,0 +1,185 @@
+# ═══════════════════════════════════════════════════════════
+# OlympAI — .gitignore
+# ═══════════════════════════════════════════════════════════
+
+# ─── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ─── Виртуальные окружения ─────────────────────────────────
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# ─── Тестирование / линтеры / типы ─────────────────────────
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ─── Секреты и окружение ───────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env.local
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# ─── Docker ────────────────────────────────────────────────
+*.log
+docker-compose.override.yml
+.docker/
+
+# ─── Судейское ядро: isolate, временные файлы ──────────────
+# Рантайм-артефакты песочницы
+/tmp/Isolate_run/
+/tmp/olympai_runs/
+meta.txt
+output.txt
+*.exe
+*.out
+box/
+isolate/
+
+# Решения пользователей и скомпилированные бинарники
+/sandbox/
+/submissions/
+/runs/
+*.cpp.o
+a.out
+solution
+test
+test2
+
+# ─── Тесты задач (in/out) — исключаем из git ───────────────
+# Включай только если НЕ хочешь хранить тесты в репо.
+# Раскомментируй если тесты слишком тяжёлые:
+# problems/*/tests/*.in
+# problems/*/tests/*.out
+
+# Служебные файлы рядом с тестами
+problems/*/tests/tmp/
+problems/*/tests/*.tmp
+
+# ─── База данных ───────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+alerts.db
+postgres-data/
+pgdata/
+redis-data/
+
+# ─── Логи ──────────────────────────────────────────────────
+*.log
+logs/
+log/
+bot.log
+worker.log
+judge.log
+celery.log
+
+# ─── RQ / Redis dump ───────────────────────────────────────
+dump.rdb
+appendonly.aof
+
+# ─── Frontend (React) ──────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/out/
+.npm/
+.yarn/
+.pnp.*
+*.tsbuildinfo
+.eslintcache
+
+# ─── IDE / редакторы ───────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.vim/
+*.vim
+
+# ─── OS ────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── Ollama / локальные LLM (когда купишь RTX) ─────────────
+ollama/
+models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+runs/
+
+# Адаптер LoRA (не пушим веса, только конфиг)
+*.adapter
+lora-weights/
+final_adapter/
+
+# ─── Прочее ────────────────────────────────────────────────
+*.bak
+*.backup
+*.orig
+*.rej
+tmp/
+temp/
+.cache/
+
+# ─── Исключения (что НЕ игнорировать) ──────────────────────
+!.gitkeep
+!.gitlab-ci.yml
+!requirements.txt
+!README.md
+!LICENSE

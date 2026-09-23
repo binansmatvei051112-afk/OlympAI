@@ -1,0 +1,121 @@
+import os
+import sys
+
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+if CURRENT_DIR not in sys.path:
+    sys.path.insert(0, CURRENT_DIR)
+
+from run_judge import compile_source, judge_submission, make_tmp_dir
+
+import shutil
+import tempfile
+import traceback
+import psycopg2
+import glob
+from dotenv import load_dotenv
+
+load_dotenv()
+
+DB_CONFIG = os.getenv("DB_CONFIG")
+
+def get_db_connection():
+    return psycopg2.connect(DB_CONFIG)
+
+def update_submission_status(submission_id: int, query: str, params: tuple):
+    with get_db_connection() as conn:
+        with conn.cursor() as cursor:
+            cursor.execute(query, params)
+            conn.commit()
+
+def judge_task(submission_id: int, source_code: str, problem_id: int, language: str = "cpp"):
+    if isinstance(submission_id, (tuple, list)):
+        submission_id = submission_id[0]
+    submission_id = int(submission_id)
+    
+    if "BOX_ID" not in os.environ:
+        raise KeyError("CRITICAL: Environment variable BOX_ID is missing!")
+    
+    BOX_ID = int(os.environ["BOX_ID"])
+    
+    update_submission_status(
+        submission_id,
+        "UPDATE submissions SET status = 'running' WHERE id = %s;",
+        (submission_id,)
+    )
+
+    run_dir = make_tmp_dir(prefix=f"sub_{submission_id}_")
+
+    try:
+        ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
+        src_path = os.path.join(run_dir, f"solution{ext}")
+        
+        with open(src_path, "w", encoding="utf-8") as f:
+            f.write(source_code)
+
+        binary_path = src_path
+
+        if language.lower() in ("cpp", "c++"):
+            ok, compile_res = compile_source(BOX_ID, src_path, language, run_dir)
+            if not ok:
+                update_submission_status(
+                    submission_id,
+                    "UPDATE submissions SET status = 'done', verdict = 'CE', compile_error = %s WHERE id = %s;",
+                    (compile_res, submission_id)
+                )
+                return {"status": "done", "verdict": "CE", "compile_error": compile_res}
+
+            binary_path = compile_res
+
+        problem_dir = f"/home/matvei051112/Project/OlympAI/olympai_judge/Problem/problem_{problem_id:03d}"
+        count_tests = len(glob.glob(os.path.join(problem_dir, "tests", "*.in")))
+
+        res = judge_submission(
+            binary_path=binary_path,
+            problem_dir=problem_dir,
+            box_id=BOX_ID,
+            count_tests=count_tests
+        )
+        
+        update_submission_status(
+            submission_id,
+            """
+            UPDATE submissions 
+            SET status = 'done',
+                verdict = %s,
+                failed_test = %s,
+                max_time = %s,
+                max_memory_kb = %s
+            WHERE id = %s;
+            """,
+            (
+                res["verdict"],
+                res.get("failed_test"),
+                res.get("max_time"),
+                res.get("max_memory_kb"),
+                submission_id,
+            )
+        )
+        
+        return {
+            'status': 'done',
+            "verdict": res.get("verdict"),
+            "failed_test": res.get('failed_test'),
+            "max_time": res.get('max_time'),
+            "max_memory_kb": res.get('max_memory_kb')
+        }
+
+    except Exception as e:
+        traceback.print_exc()
+        try:
+            update_submission_status(
+                submission_id,
+                "UPDATE submissions SET status = 'done', verdict = 'SE' WHERE id = %s;",
+                (submission_id,)
+            )
+        except Exception:
+            traceback.print_exc()
+            
+        return {"status": "done", "verdict": "SE"}
+
+    finally:
+        shutil.rmtree(run_dir, ignore_errors=True)
