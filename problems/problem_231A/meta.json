@@ -1,0 +1,21 @@
+{
+  "cf_id": "231A",
+  "slug": "team",
+  "name_en": "Team",
+  "name_ru": "Команда",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/231/A",
+  "solved_count": 456691,
+  "has_official_ru": true
+}

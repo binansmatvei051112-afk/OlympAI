@@ -48,7 +48,6 @@ REDIS_PORT = int(os.getenv("REDIS_PORT", 6379))
 redis_conn = Redis(host=REDIS_HOST, port=REDIS_PORT, socket_timeout=1.0)
 queue = Queue("default", connection=redis_conn)
 
-
 class SubmitRequest(BaseModel):
     user_id: int
     problem_id: int
@@ -72,7 +71,6 @@ class SubmitRequest(BaseModel):
             raise ValueError("Размер исходного кода превышает лимит 256 КБ.")
         return v
 
-
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
@@ -88,12 +86,11 @@ def _db_submit_solution(data: SubmitRequest):
         )
     return cursor.fetchone()[0]
 
-
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(data: SubmitRequest):
     problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id:03d}")
     limits_path = os.path.join(problem_path, "limits.json")
-    
+
     if not os.path.exists(limits_path):
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
@@ -104,7 +101,7 @@ async def submit_solution(data: SubmitRequest):
         submission_id = await run_in_threadpool(_db_submit_solution, data)
 
         from olympai_judge.tasks import judge_task
-        
+
         queue.enqueue(
             judge_task,
             submission_id=submission_id,
@@ -118,23 +115,22 @@ async def submit_solution(data: SubmitRequest):
         return {"submission_id": submission_id}
 
     except Exception as e:
-        # Добавляем импорт traceback в начало функции, если его нет
+
         import traceback
-        traceback.print_exc()  # 🟢 ЭТО ПРИНУДИТЕЛЬНО ВЫВЕДЕТ ПОЛНЫЙ ТРЕЙСБЕК В КОНСОЛЬ ДОКЕРА!
+        traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
 
 def _db_get_hint_data(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
             """
-                SELECT source_code, verdict, compile_error, language, problem_id 
-                FROM submissions 
+                SELECT source_code, verdict, compile_error, language, problem_id
+                FROM submissions
                 WHERE id = %s;
                 """,
             (submission_id,)
         )
         return cursor.fetchone()
-
 
 @app.post("/submission/{id}/hint")
 async def get_ai_hint(id: int):
@@ -148,7 +144,7 @@ async def get_ai_hint(id: int):
 
         if verdict in ("PD", "queued", "running") or not verdict:
             return {"status": "waiting", "message": "Посылка еще тестируется. Пожалуйста, подождите."}
-        
+
         if verdict == "OK":
             return {
                 "submission_id": id,
@@ -158,7 +154,7 @@ async def get_ai_hint(id: int):
 
         problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id:03d}")
         statement_path = os.path.join(problem_path, "statement.md")
-        
+
         problem_statement = "Описание задачи отсутствует."
         if os.path.exists(statement_path):
             with open(statement_path, "r", encoding="utf-8") as f:
@@ -167,7 +163,7 @@ async def get_ai_hint(id: int):
         system_prompt = """
         Ты — опытный, поддерживающий и дружелюбный ИИ-наставник по олимпиадному программированию в проекте OlympAI.
         Твоя цель — помочь ученику (12-17 лет) самостоятельно найти и осознать ошибку в его коде, сопоставив его решение с условием задачи.
-        
+
         СТРОГИЕ ПРАВИЛА:
         1. КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО писать готовый или исправленный код/строчки кода на C++ или Python.
         2. Описывай логику решения и алгоритмические баги только человеческим языком.
@@ -195,7 +191,7 @@ async def get_ai_hint(id: int):
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_content}
             ],
-            
+
         )
 
         return {
@@ -205,25 +201,23 @@ async def get_ai_hint(id: int):
         }
 
     except Exception as e:
-        # Добавляем импорт traceback в начало функции, если его нет
-        import traceback
-        traceback.print_exc()  # 🟢 ЭТО ПРИНУДИТЕЛЬНО ВЫВЕДЕТ ПОЛНЫЙ ТРЕЙСБЕК В КОНСОЛЬ ДОКЕРА!
-        raise HTTPException(status_code=500, detail=str(e))
 
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(e))
 
 def _db_get_submission(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
             """
-                SELECT id, user_id, problem_id, language, status, verdict, 
-                       failed_test, max_time, max_memory_kb, compile_error 
-                FROM submissions 
+                SELECT id, user_id, problem_id, language, status, verdict,
+                       failed_test, max_time, max_memory_kb, compile_error
+                FROM submissions
                 WHERE id = %s;
                 """,
             (submission_id,)
         )
         return cursor.fetchone()
-
 
 @app.get("/submission/{id}")
 async def get_submission(id: int):

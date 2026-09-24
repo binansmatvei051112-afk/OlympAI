@@ -1,0 +1,19 @@
+{
+  "cf_id": "71A",
+  "slug": "way-too-long-words",
+  "name_en": "Way Too Long Words",
+  "name_ru": "Слишком длинные слова",
+  "rating": 800,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/71/A",
+  "solved_count": 533068,
+  "has_official_ru": true
+}

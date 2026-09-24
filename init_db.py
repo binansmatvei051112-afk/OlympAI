@@ -8,10 +8,6 @@ load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 
 DB_CONFIG = os.getenv("DB_CONFIG")
 
-# ═══════════════════════════════════════════════════════════
-# Схема БД OlympAI
-# ═══════════════════════════════════════════════════════════
-
 CREATE_SUBMISSIONS_SQL = """
 CREATE TABLE IF NOT EXISTS submissions (
     id SERIAL PRIMARY KEY,
@@ -67,7 +63,6 @@ CREATE INDEX IF NOT EXISTS idx_problems_tags_ru
     ON problems USING GIN(tags_ru);
 """
 
-
 def init_db():
     if not DB_CONFIG:
         print("[INIT DB] Ошибка: DB_CONFIG не найден в .env")
@@ -84,7 +79,6 @@ def init_db():
         print("[INIT DB] Создано: submissions, problems (+индексы)")
     except Exception as e:
         print(f"[INIT DB ERROR] Не удалось инициализировать БД: {e}")
-
 
 if __name__ == "__main__":
     init_db()

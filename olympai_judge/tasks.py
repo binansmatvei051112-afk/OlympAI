@@ -29,12 +29,12 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
     if isinstance(submission_id, (tuple, list)):
         submission_id = submission_id[0]
     submission_id = int(submission_id)
-    
+
     if "BOX_ID" not in os.environ:
         raise KeyError("CRITICAL: Environment variable BOX_ID is missing!")
-    
+
     BOX_ID = int(os.environ["BOX_ID"])
-    
+
     update_submission_status(
         submission_id,
         "UPDATE submissions SET status = 'running' WHERE id = %s;",
@@ -46,7 +46,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
     try:
         ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
         src_path = os.path.join(run_dir, f"solution{ext}")
-        
+
         with open(src_path, "w", encoding="utf-8") as f:
             f.write(source_code)
 
@@ -73,11 +73,11 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
             box_id=BOX_ID,
             count_tests=count_tests
         )
-        
+
         update_submission_status(
             submission_id,
             """
-            UPDATE submissions 
+            UPDATE submissions
             SET status = 'done',
                 verdict = %s,
                 failed_test = %s,
@@ -93,7 +93,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
                 submission_id,
             )
         )
-        
+
         return {
             'status': 'done',
             "verdict": res.get("verdict"),
@@ -112,7 +112,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
             )
         except Exception:
             traceback.print_exc()
-            
+
         return {"status": "done", "verdict": "SE"}
 
     finally:
