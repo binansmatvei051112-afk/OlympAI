@@ -8,7 +8,11 @@ load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 
 DB_CONFIG = os.getenv("DB_CONFIG")
 
-CREATE_TABLES_SQL = """
+# ═══════════════════════════════════════════════════════════
+# Схема БД OlympAI
+# ═══════════════════════════════════════════════════════════
+
+CREATE_SUBMISSIONS_SQL = """
 CREATE TABLE IF NOT EXISTS submissions (
     id SERIAL PRIMARY KEY,
     user_id INT NOT NULL,
@@ -23,7 +27,46 @@ CREATE TABLE IF NOT EXISTS submissions (
     compile_error TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+CREATE INDEX IF NOT EXISTS idx_submissions_status
+    ON submissions(status);
+CREATE INDEX IF NOT EXISTS idx_submissions_user
+    ON submissions(user_id);
+CREATE INDEX IF NOT EXISTS idx_submissions_problem
+    ON submissions(problem_id);
 """
+
+CREATE_PROBLEMS_SQL = """
+CREATE TABLE IF NOT EXISTS problems (
+    id SERIAL PRIMARY KEY,
+    cf_id VARCHAR(20) UNIQUE,
+    slug VARCHAR(100) UNIQUE NOT NULL,
+    name_en VARCHAR(255) NOT NULL,
+    name_ru VARCHAR(255),
+    rating INT,
+    tags_en TEXT[] DEFAULT '{}',
+    tags_ru TEXT[] DEFAULT '{}',
+    time_limit_ms INT NOT NULL DEFAULT 1000,
+    memory_limit_mb INT NOT NULL DEFAULT 256,
+    source VARCHAR(50) NOT NULL DEFAULT 'codeforces',
+    statement_en_path TEXT,
+    statement_ru_path TEXT,
+    tests_count INT DEFAULT 0,
+    is_public BOOLEAN DEFAULT TRUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_problems_rating
+    ON problems(rating);
+CREATE INDEX IF NOT EXISTS idx_problems_source
+    ON problems(source);
+CREATE INDEX IF NOT EXISTS idx_problems_tags_en
+    ON problems USING GIN(tags_en);
+CREATE INDEX IF NOT EXISTS idx_problems_tags_ru
+    ON problems USING GIN(tags_ru);
+"""
+
 
 def init_db():
     if not DB_CONFIG:
@@ -34,11 +77,14 @@ def init_db():
     try:
         conn = psycopg2.connect(DB_CONFIG)
         with conn, conn.cursor() as cursor:
-            cursor.execute(CREATE_TABLES_SQL)
+            cursor.execute(CREATE_SUBMISSIONS_SQL)
+            cursor.execute(CREATE_PROBLEMS_SQL)
         conn.close()
         print("[INIT DB] Таблицы успешно созданы/проверены!")
+        print("[INIT DB] Создано: submissions, problems (+индексы)")
     except Exception as e:
         print(f"[INIT DB ERROR] Не удалось инициализировать БД: {e}")
+
 
 if __name__ == "__main__":
     init_db()
