@@ -22,6 +22,7 @@ from rq import Queue
 
 from init_db import init_db
 
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await run_in_threadpool(init_db)
