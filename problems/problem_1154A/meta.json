@@ -1,0 +1,19 @@
+{
+  "cf_id": "1154A",
+  "slug": "restoring-three-numbers",
+  "name_en": "Restoring Three Numbers",
+  "name_ru": "Восстановление трех чисел",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1154/A",
+  "solved_count": 90894,
+  "has_official_ru": true
+}

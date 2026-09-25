@@ -1,0 +1,21 @@
+{
+  "cf_id": "1999A",
+  "slug": "a-b-again",
+  "name_en": "A+B Again?",
+  "name_ru": "Снова A+B?",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1999/A",
+  "solved_count": 88874,
+  "has_official_ru": true
+}

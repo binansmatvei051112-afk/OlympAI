@@ -183,3 +183,5 @@ temp/
 !requirements.txt
 !README.md
 !LICENSE
+# Тесты задач — не публикуем (защита от if-else решений)
+problems/*/tests/

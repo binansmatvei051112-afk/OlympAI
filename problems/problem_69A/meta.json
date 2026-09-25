@@ -1,0 +1,21 @@
+{
+  "cf_id": "69A",
+  "slug": "young-physicist",
+  "name_en": "Young Physicist",
+  "name_ru": "Юный физик",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/69/A",
+  "solved_count": 210368,
+  "has_official_ru": true
+}

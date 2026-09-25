@@ -1,0 +1,19 @@
+{
+  "cf_id": "80A",
+  "slug": "panoramix-s-prediction",
+  "name_en": "Panoramix's Prediction",
+  "name_ru": "Предсказание Панорамикса",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/80/A",
+  "solved_count": 69077,
+  "has_official_ru": true
+}

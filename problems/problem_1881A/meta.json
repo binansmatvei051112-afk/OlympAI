@@ -1,0 +1,21 @@
+{
+  "cf_id": "1881A",
+  "slug": "don-t-try-to-count",
+  "name_en": "Don't Try to Count",
+  "name_ru": "Не пытайтесь посчитать",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1881/A",
+  "solved_count": 67586,
+  "has_official_ru": true
+}

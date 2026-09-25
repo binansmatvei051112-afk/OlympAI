@@ -1,19 +1,17 @@
-# Официальный образ Docker-in-Docker для сборки контейнеров
 image: docker:24.0.5
 
 services:
   - docker:24.0.5-dind
 
 stages:
-  - lint   # Проверка качества Python-кода
-  - build  # Сборка Docker-образов
+  - lint
+  - build
 
 variables:
   DOCKER_HOST: tcp://docker:2375
   DOCKER_TLS_CERTDIR: ""
   DOCKER_DRIVER: overlay2
 
-# 1. Проверка Python-кода линтером Ruff
 lint_code:
   stage: lint
   image: python:3.13-slim
@@ -21,8 +19,14 @@ lint_code:
     - pip install --quiet ruff
     - ruff check .
 
-# 2. Проверка, что Docker Compose собирается
 build_images:
   stage: build
   script:
-    - docker compose build
+    - |
+      cat > .env <<EOF
+      DB_CONFIG="dbname=${DB_NAME} user=${DB_USER} password=${DB_PASSWORD} host=${DB_HOST} port=${DB_PORT}"
+      OPENROUTER_API_KEY="${OPENROUTER_API_KEY}"
+      EOF
+    - test -f .env && echo "✅ .env создан"
+
+    - docker compose -f docker-compose.yml -f docker-compose.ci.yml build

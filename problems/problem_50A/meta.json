@@ -1,0 +1,21 @@
+{
+  "cf_id": "50A",
+  "slug": "domino-piling",
+  "name_en": "Domino piling",
+  "name_ru": "Укладка доминошками",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/50/A",
+  "solved_count": 337170,
+  "has_official_ru": true
+}

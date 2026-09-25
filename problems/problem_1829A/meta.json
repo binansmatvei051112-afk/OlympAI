@@ -1,0 +1,21 @@
+{
+  "cf_id": "1829A",
+  "slug": "love-story",
+  "name_en": "Love Story",
+  "name_ru": "История любви",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/A",
+  "solved_count": 74012,
+  "has_official_ru": true
+}

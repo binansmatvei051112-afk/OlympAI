@@ -1,0 +1,19 @@
+{
+  "cf_id": "133A",
+  "slug": "hq9",
+  "name_en": "HQ9+",
+  "name_ru": "HQ9+",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/133/A",
+  "solved_count": 129521,
+  "has_official_ru": true
+}

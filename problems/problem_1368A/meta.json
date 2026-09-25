@@ -1,0 +1,25 @@
+{
+  "cf_id": "1368A",
+  "slug": "c",
+  "name_en": "C+=",
+  "name_ru": "C+=",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1368/A",
+  "solved_count": 47597,
+  "has_official_ru": true
+}

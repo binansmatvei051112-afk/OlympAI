@@ -1,0 +1,25 @@
+{
+  "cf_id": "750A",
+  "slug": "new-year-and-hurry",
+  "name_en": "New Year and Hurry",
+  "name_ru": "Новый год и спешка",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/750/A",
+  "solved_count": 96527,
+  "has_official_ru": true
+}

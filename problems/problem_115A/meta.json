@@ -1,0 +1,23 @@
+{
+  "cf_id": "115A",
+  "slug": "party",
+  "name_en": "Party",
+  "name_ru": "Праздник",
+  "rating": 900,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/115/A",
+  "solved_count": 46639,
+  "has_official_ru": true
+}

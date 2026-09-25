@@ -1,0 +1,19 @@
+{
+  "cf_id": "61A",
+  "slug": "ultra-fast-mathematician",
+  "name_en": "Ultra-Fast Mathematician",
+  "name_ru": "Быстрый математик",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/61/A",
+  "solved_count": 142160,
+  "has_official_ru": true
+}

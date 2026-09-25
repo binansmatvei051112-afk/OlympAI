@@ -1,0 +1,21 @@
+{
+  "cf_id": "1971B",
+  "slug": "different-string",
+  "name_en": "Different String",
+  "name_ru": "Различные строки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/B",
+  "solved_count": 45943,
+  "has_official_ru": true
+}

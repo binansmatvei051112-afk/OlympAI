@@ -1,0 +1,21 @@
+{
+  "cf_id": "1766A",
+  "slug": "extremely-round",
+  "name_en": "Extremely Round",
+  "name_ru": "Суперкруглые числа",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1766/A",
+  "solved_count": 52154,
+  "has_official_ru": true
+}

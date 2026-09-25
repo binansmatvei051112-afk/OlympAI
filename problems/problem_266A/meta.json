@@ -1,0 +1,19 @@
+{
+  "cf_id": "266A",
+  "slug": "stones-on-the-table",
+  "name_en": "Stones on the Table",
+  "name_ru": "Камни на столе",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/266/A",
+  "solved_count": 257428,
+  "has_official_ru": true
+}

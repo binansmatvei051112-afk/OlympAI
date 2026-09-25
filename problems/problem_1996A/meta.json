@@ -1,0 +1,23 @@
+{
+  "cf_id": "1996A",
+  "slug": "legs",
+  "name_en": "Legs",
+  "name_ru": "Ноги",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "math",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1996/A",
+  "solved_count": 59865,
+  "has_official_ru": true
+}

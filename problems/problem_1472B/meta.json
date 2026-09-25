@@ -1,0 +1,23 @@
+{
+  "cf_id": "1472B",
+  "slug": "fair-division",
+  "name_en": "Fair Division",
+  "name_ru": "Честное разделение",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1472/B",
+  "solved_count": 61606,
+  "has_official_ru": true
+}

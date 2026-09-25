@@ -1,0 +1,23 @@
+{
+  "cf_id": "1791D",
+  "slug": "distinct-split",
+  "name_en": "Distinct Split",
+  "name_ru": "Непересекающееся разделение",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1791/D",
+  "solved_count": 54630,
+  "has_official_ru": true
+}

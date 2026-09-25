@@ -1,0 +1,19 @@
+{
+  "cf_id": "1866A",
+  "slug": "ambitious-kid",
+  "name_en": "Ambitious Kid",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1866/A",
+  "solved_count": 59255,
+  "has_official_ru": false
+}

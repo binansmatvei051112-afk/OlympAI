@@ -1,0 +1,19 @@
+{
+  "cf_id": "1374B",
+  "slug": "multiply-by-2-divide-by-6",
+  "name_en": "Multiply by 2, divide by 6",
+  "name_ru": "Умножай на 2, дели на 6",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1374/B",
+  "solved_count": 77662,
+  "has_official_ru": true
+}

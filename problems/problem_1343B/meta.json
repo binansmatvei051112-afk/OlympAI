@@ -1,0 +1,21 @@
+{
+  "cf_id": "1343B",
+  "slug": "balanced-array",
+  "name_en": "Balanced Array",
+  "name_ru": "Сбалансированный массив",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1343/B",
+  "solved_count": 67238,
+  "has_official_ru": true
+}

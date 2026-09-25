@@ -10,6 +10,7 @@
 [![Linux](https://img.shields.io/badge/Linux-CachyOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://cachyos.org)
 [![GitLab](https://img.shields.io/badge/GitLab-olympai--group-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/olympai-group/olympai)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![Pipeline Status](https://gitlab.com/olympai-group/olympai/badges/main/pipeline.svg)](https://gitlab.com/olympai-group/olympai/-/pipelines)
 
 > **OlympAI** — экосистема (сайт + Telegram-бот) с единым аккаунтом, где начинающие олимпиадные программисты решают задачи и получают **персонализированную помощь от ИИ-наставника**, который **не решает задачи за пользователя**, а направляет его к решению.
 
@@ -430,6 +431,34 @@ curl http://localhost:8000/result/1
 Этот проект распространяется под лицензией **MIT**. См. [LICENSE](LICENSE).
 
 ---
+
+## 🔒 Безопасность тестов
+
+Тесты задач (`problems/*/tests/`) **не публикуются** в этом репозитории. 
+Это защита от нечестных решений: если школьник видит входные и выходные 
+данные, он может написать `if (n == 8) print("YES")` вместо реального 
+алгоритма — и получить вердикт OK.
+
+Условия задач (`statement_en.md`, `statement_ru.md`) и метаданные 
+(`meta.json`) **открыты** — их можно читать и использовать. 
+Закрыты только тестовые данные.
+
+Если вы хотите развернуть OlympAI локально, тесты нужно сгенерировать 
+или запросить у автора проекта.
+
+---
+
+## ⚙️ CI/CD
+
+Проект использует GitLab CI/CD для автоматической проверки:
+
+- **lint** — `ruff check .` (проверка стиля Python-кода)
+- **build** — `docker compose build` (проверка сборки образов)
+
+Секреты хранятся в **CI/CD Variables** (`Settings → CI/CD → Variables`):
+`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `OPENROUTER_API_KEY`.
+
+Для локального запуска см. `.env.example`.
 
 ## 🙏 Contribution
 

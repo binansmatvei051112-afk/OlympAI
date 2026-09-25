@@ -1,0 +1,21 @@
+{
+  "cf_id": "977B",
+  "slug": "two-gram",
+  "name_en": "Two-gram",
+  "name_ru": "Двуграмма",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/977/B",
+  "solved_count": 52049,
+  "has_official_ru": true
+}

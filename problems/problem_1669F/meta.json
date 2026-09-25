@@ -1,0 +1,25 @@
+{
+  "cf_id": "1669F",
+  "slug": "eating-candies",
+  "name_en": "Eating Candies",
+  "name_ru": "Съедая конфеты",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1669/F",
+  "solved_count": 43870,
+  "has_official_ru": true
+}

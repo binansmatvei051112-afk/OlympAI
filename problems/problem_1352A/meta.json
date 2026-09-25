@@ -1,0 +1,21 @@
+{
+  "cf_id": "1352A",
+  "slug": "sum-of-round-numbers",
+  "name_en": "Sum of Round Numbers",
+  "name_ru": "Сумма круглых чисел",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1352/A",
+  "solved_count": 110100,
+  "has_official_ru": true
+}

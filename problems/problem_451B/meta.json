@@ -1,0 +1,21 @@
+{
+  "cf_id": "451B",
+  "slug": "sort-the-array",
+  "name_en": "Sort the Array",
+  "name_ru": "Сортируем массив",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/451/B",
+  "solved_count": 54855,
+  "has_official_ru": true
+}

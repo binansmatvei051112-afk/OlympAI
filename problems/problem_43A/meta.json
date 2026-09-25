@@ -1,0 +1,19 @@
+{
+  "cf_id": "43A",
+  "slug": "football",
+  "name_en": "Football",
+  "name_ru": "Футбол",
+  "rating": 1000,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/43/A",
+  "solved_count": 72701,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2193A",
+  "slug": "dbmb-and-the-array",
+  "name_en": "DBMB and the Array",
+  "name_ru": "DBMB и массив",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2193/A",
+  "solved_count": 45149,
+  "has_official_ru": true
+}

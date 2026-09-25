@@ -1,0 +1,21 @@
+{
+  "cf_id": "151A",
+  "slug": "soft-drinking",
+  "name_en": "Soft Drinking",
+  "name_ru": "Газировкопитие",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/151/A",
+  "solved_count": 99516,
+  "has_official_ru": true
+}

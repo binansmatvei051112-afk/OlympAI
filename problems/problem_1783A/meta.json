@@ -1,0 +1,23 @@
+{
+  "cf_id": "1783A",
+  "slug": "make-it-beautiful",
+  "name_en": "Make it Beautiful",
+  "name_ru": "Сделай массив красивым",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1783/A",
+  "solved_count": 54734,
+  "has_official_ru": true
+}

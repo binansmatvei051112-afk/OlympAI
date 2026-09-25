@@ -1,0 +1,23 @@
+{
+  "cf_id": "500A",
+  "slug": "new-year-transportation",
+  "name_en": "New Year Transportation",
+  "name_ru": "Транспорт на Новый год",
+  "rating": 1000,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/500/A",
+  "solved_count": 65454,
+  "has_official_ru": true
+}

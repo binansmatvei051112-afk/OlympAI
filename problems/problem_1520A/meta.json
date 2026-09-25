@@ -1,0 +1,21 @@
+{
+  "cf_id": "1520A",
+  "slug": "do-not-be-distracted",
+  "name_en": "Do Not Be Distracted!",
+  "name_ru": "Не отвлекайся!",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1520/A",
+  "solved_count": 59805,
+  "has_official_ru": true
+}

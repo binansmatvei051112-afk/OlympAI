@@ -1,0 +1,21 @@
+{
+  "cf_id": "32B",
+  "slug": "borze",
+  "name_en": "Borze",
+  "name_ru": "Азбука Борзе",
+  "rating": 800,
+  "tags_en": [
+    "expression parsing",
+    "implementation"
+  ],
+  "tags_ru": [
+    "парсинг выражений",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/32/B",
+  "solved_count": 83192,
+  "has_official_ru": true
+}

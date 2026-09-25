@@ -1,0 +1,23 @@
+{
+  "cf_id": "459B",
+  "slug": "pashmak-and-flowers",
+  "name_en": "Pashmak and Flowers",
+  "name_ru": "Пашмак и цветы",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/459/B",
+  "solved_count": 49278,
+  "has_official_ru": true
+}

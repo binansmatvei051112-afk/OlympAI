@@ -1,0 +1,21 @@
+{
+  "cf_id": "363B",
+  "slug": "fence",
+  "name_en": "Fence",
+  "name_ru": "Забор",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/363/B",
+  "solved_count": 71909,
+  "has_official_ru": true
+}

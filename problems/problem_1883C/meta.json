@@ -1,0 +1,21 @@
+{
+  "cf_id": "1883C",
+  "slug": "raspberries",
+  "name_en": "Raspberries",
+  "name_ru": "Малинки",
+  "rating": 1000,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/C",
+  "solved_count": 56492,
+  "has_official_ru": true
+}

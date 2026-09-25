@@ -1,0 +1,19 @@
+{
+  "cf_id": "1896A",
+  "slug": "jagged-swaps",
+  "name_en": "Jagged Swaps",
+  "name_ru": "Пиковые обмены",
+  "rating": 800,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1896/A",
+  "solved_count": 66728,
+  "has_official_ru": true
+}

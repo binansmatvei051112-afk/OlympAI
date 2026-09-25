@@ -1,0 +1,21 @@
+{
+  "cf_id": "474B",
+  "slug": "worms",
+  "name_en": "Worms",
+  "name_ru": "Черви",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/474/B",
+  "solved_count": 67463,
+  "has_official_ru": true
+}

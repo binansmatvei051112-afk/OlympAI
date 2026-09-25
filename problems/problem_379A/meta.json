@@ -1,0 +1,19 @@
+{
+  "cf_id": "379A",
+  "slug": "new-year-candles",
+  "name_en": "New Year Candles",
+  "name_ru": "Новогодние свечки",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/379/A",
+  "solved_count": 54734,
+  "has_official_ru": true
+}

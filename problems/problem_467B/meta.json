@@ -1,0 +1,25 @@
+{
+  "cf_id": "467B",
+  "slug": "fedor-and-new-game",
+  "name_en": "Fedor and New Game",
+  "name_ru": "Федя и новая игра",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/467/B",
+  "solved_count": 44155,
+  "has_official_ru": true
+}

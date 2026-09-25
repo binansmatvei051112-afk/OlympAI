@@ -1,0 +1,25 @@
+{
+  "cf_id": "1850D",
+  "slug": "balanced-round",
+  "name_en": "Balanced Round",
+  "name_ru": "Сбалансированный раунд",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1850/D",
+  "solved_count": 67362,
+  "has_official_ru": true
+}

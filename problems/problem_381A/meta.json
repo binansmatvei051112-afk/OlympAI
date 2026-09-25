@@ -1,0 +1,23 @@
+{
+  "cf_id": "381A",
+  "slug": "sereja-and-dima",
+  "name_en": "Sereja and Dima",
+  "name_ru": "Сережа и Дима",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/381/A",
+  "solved_count": 96016,
+  "has_official_ru": true
+}

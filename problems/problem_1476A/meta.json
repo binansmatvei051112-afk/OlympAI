@@ -1,0 +1,25 @@
+{
+  "cf_id": "1476A",
+  "slug": "k-divisible-sum",
+  "name_en": "K-divisible Sum",
+  "name_ru": "Сумма, кратная K",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1476/A",
+  "solved_count": 46233,
+  "has_official_ru": true
+}

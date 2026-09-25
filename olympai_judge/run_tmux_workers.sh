@@ -1,4 +1,4 @@
-#!/bin/bash
+
 
 SESSION_NAME="olympai_workers"
 

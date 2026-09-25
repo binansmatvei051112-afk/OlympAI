@@ -1,0 +1,21 @@
+{
+  "cf_id": "2185A",
+  "slug": "perfect-root",
+  "name_en": "Perfect Root",
+  "name_ru": "Совершенный корень",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2185/A",
+  "solved_count": 47117,
+  "has_official_ru": true
+}

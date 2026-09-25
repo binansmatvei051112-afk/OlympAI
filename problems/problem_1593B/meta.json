@@ -1,0 +1,25 @@
+{
+  "cf_id": "1593B",
+  "slug": "make-it-divisible-by-25",
+  "name_en": "Make it Divisible by 25",
+  "name_ru": "Делись на 25!",
+  "rating": 900,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1593/B",
+  "solved_count": 44612,
+  "has_official_ru": true
+}

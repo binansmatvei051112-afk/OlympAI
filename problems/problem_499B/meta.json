@@ -1,0 +1,21 @@
+{
+  "cf_id": "499B",
+  "slug": "lecture",
+  "name_en": "Lecture",
+  "name_ru": "Лекция",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/499/B",
+  "solved_count": 46009,
+  "has_official_ru": true
+}

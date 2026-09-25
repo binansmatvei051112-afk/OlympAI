@@ -1,0 +1,19 @@
+{
+  "cf_id": "977C",
+  "slug": "less-or-equal",
+  "name_en": "Less or Equal",
+  "name_ru": "Меньшие или равные",
+  "rating": 1200,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/977/C",
+  "solved_count": 45756,
+  "has_official_ru": true
+}

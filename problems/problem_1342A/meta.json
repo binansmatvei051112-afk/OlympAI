@@ -1,0 +1,21 @@
+{
+  "cf_id": "1342A",
+  "slug": "road-to-zero",
+  "name_en": "Road To Zero",
+  "name_ru": "Получи два нуля",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1342/A",
+  "solved_count": 47527,
+  "has_official_ru": true
+}

@@ -166,5 +166,5 @@ if __name__ == "__main__":
         print(f"  EN: {en['title']}  |  RU: {ru['title']}")
         print(f"  Официальный перевод RU: {'✅ есть' if data['has_official_ru'] else '❌ нет'}")
         print(f"  Примеров: {len(en['samples'])}")
-        print(f"  Первые 150 символов RU: {ru['statement'][:150]!r}")
+        print(f"  Первые 150 символов RU: {ru['statement']!r}")
         print(f"{'='*70}")

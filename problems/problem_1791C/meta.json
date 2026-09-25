@@ -1,0 +1,21 @@
+{
+  "cf_id": "1791C",
+  "slug": "prepend-and-append",
+  "name_en": "Prepend and Append",
+  "name_ru": "Приписать и дописать",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1791/C",
+  "solved_count": 82189,
+  "has_official_ru": true
+}

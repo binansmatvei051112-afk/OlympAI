@@ -1,0 +1,23 @@
+{
+  "cf_id": "141A",
+  "slug": "amusing-joke",
+  "name_en": "Amusing Joke",
+  "name_ru": "Веселая шутка",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/141/A",
+  "solved_count": 105763,
+  "has_official_ru": true
+}

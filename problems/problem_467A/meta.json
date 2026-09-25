@@ -1,0 +1,19 @@
+{
+  "cf_id": "467A",
+  "slug": "george-and-accommodation",
+  "name_en": "George and Accommodation",
+  "name_ru": "Юра и заселение",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/467/A",
+  "solved_count": 163608,
+  "has_official_ru": true
+}

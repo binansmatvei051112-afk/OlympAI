@@ -1,0 +1,19 @@
+{
+  "cf_id": "1971C",
+  "slug": "clock-and-strings",
+  "name_en": "Clock and Strings",
+  "name_ru": "Часы и строки",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/C",
+  "solved_count": 42906,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "148A",
+  "slug": "insomnia-cure",
+  "name_en": "Insomnia cure",
+  "name_ru": "Средство от бессонницы",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/148/A",
+  "solved_count": 116795,
+  "has_official_ru": true
+}

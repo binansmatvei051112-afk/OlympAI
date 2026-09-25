@@ -1,0 +1,19 @@
+{
+  "cf_id": "1807A",
+  "slug": "plus-or-minus",
+  "name_en": "Plus or Minus",
+  "name_ru": "Плюс или минус",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1807/A",
+  "solved_count": 89523,
+  "has_official_ru": true
+}

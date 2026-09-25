@@ -1,0 +1,19 @@
+{
+  "cf_id": "1950A",
+  "slug": "stair-peak-or-neither",
+  "name_en": "Stair, Peak, or Neither?",
+  "name_ru": "Лестница, Пик или Ничего?",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1950/A",
+  "solved_count": 72378,
+  "has_official_ru": true
+}

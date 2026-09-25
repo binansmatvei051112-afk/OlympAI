@@ -1,0 +1,29 @@
+{
+  "cf_id": "520B",
+  "slug": "two-buttons",
+  "name_en": "Two Buttons",
+  "name_ru": "Две кнопки",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "greedy",
+    "implementation",
+    "math",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/520/B",
+  "solved_count": 66270,
+  "has_official_ru": true
+}

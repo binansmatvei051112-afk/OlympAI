@@ -1,0 +1,21 @@
+{
+  "cf_id": "313B",
+  "slug": "ilya-and-queries",
+  "name_en": "Ilya and Queries",
+  "name_ru": "Илья и запросы",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/313/B",
+  "solved_count": 57930,
+  "has_official_ru": true
+}

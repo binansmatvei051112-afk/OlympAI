@@ -1,0 +1,23 @@
+{
+  "cf_id": "433B",
+  "slug": "kuriyama-mirai-s-stones",
+  "name_en": "Kuriyama Mirai's Stones",
+  "name_ru": "Камни Курияма Мираи",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/433/B",
+  "solved_count": 57915,
+  "has_official_ru": true
+}

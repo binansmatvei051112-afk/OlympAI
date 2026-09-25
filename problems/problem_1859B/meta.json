@@ -1,0 +1,25 @@
+{
+  "cf_id": "1859B",
+  "slug": "olya-and-game-with-arrays",
+  "name_en": "Olya and Game with Arrays",
+  "name_ru": "Оля и игра с массивами",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1859/B",
+  "solved_count": 48658,
+  "has_official_ru": true
+}

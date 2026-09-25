@@ -1,0 +1,23 @@
+{
+  "cf_id": "1742E",
+  "slug": "scuza",
+  "name_en": "Scuza",
+  "name_ru": "Scuza",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1742/E",
+  "solved_count": 42620,
+  "has_official_ru": true
+}

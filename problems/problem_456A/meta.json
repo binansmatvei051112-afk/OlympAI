@@ -1,0 +1,19 @@
+{
+  "cf_id": "456A",
+  "slug": "laptops",
+  "name_en": "Laptops",
+  "name_ru": "Ноутбуки",
+  "rating": 1100,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/456/A",
+  "solved_count": 59109,
+  "has_official_ru": true
+}

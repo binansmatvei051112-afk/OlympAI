@@ -1,0 +1,23 @@
+{
+  "cf_id": "519B",
+  "slug": "a-and-b-and-compilation-errors",
+  "name_en": "A and B and Compilation Errors",
+  "name_ru": "A и B и ошибки компиляции",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/519/B",
+  "solved_count": 44652,
+  "has_official_ru": true
+}

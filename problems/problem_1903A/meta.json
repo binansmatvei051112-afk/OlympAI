@@ -1,0 +1,23 @@
+{
+  "cf_id": "1903A",
+  "slug": "halloumi-boxes",
+  "name_en": "Halloumi Boxes",
+  "name_ru": "Коробки халлуми",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1903/A",
+  "solved_count": 92438,
+  "has_official_ru": true
+}

@@ -1,0 +1,9 @@
+
+
+services:
+  backend:
+    network_mode: bridge
+  db:
+    network_mode: bridge
+  redis:
+    network_mode: bridge

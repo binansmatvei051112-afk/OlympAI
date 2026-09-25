@@ -1,0 +1,23 @@
+{
+  "cf_id": "1791E",
+  "slug": "negatives-and-positives",
+  "name_en": "Negatives and Positives",
+  "name_ru": "Отрицательные и положительные",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1791/E",
+  "solved_count": 44745,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1915C",
+  "slug": "can-i-square",
+  "name_en": "Can I Square?",
+  "name_ru": "Можно ли построить квадрат?",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/C",
+  "solved_count": 56610,
+  "has_official_ru": true
+}

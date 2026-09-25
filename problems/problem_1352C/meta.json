@@ -1,0 +1,21 @@
+{
+  "cf_id": "1352C",
+  "slug": "k-th-not-divisible-by-n",
+  "name_en": "K-th Not Divisible by n",
+  "name_ru": "K-е неделящееся на n",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1352/C",
+  "solved_count": 74769,
+  "has_official_ru": true
+}

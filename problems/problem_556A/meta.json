@@ -1,0 +1,19 @@
+{
+  "cf_id": "556A",
+  "slug": "case-of-the-zeros-and-ones",
+  "name_en": "Case of the Zeros and Ones",
+  "name_ru": "Дело о нулях и единицах",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/556/A",
+  "solved_count": 47937,
+  "has_official_ru": true
+}

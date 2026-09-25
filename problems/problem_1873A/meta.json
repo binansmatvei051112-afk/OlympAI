@@ -1,0 +1,21 @@
+{
+  "cf_id": "1873A",
+  "slug": "short-sort",
+  "name_en": "Short Sort",
+  "name_ru": "Короткая сортировка",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1873/A",
+  "solved_count": 74578,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1915A",
+  "slug": "odd-one-out",
+  "name_en": "Odd One Out",
+  "name_ru": "Выброс",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/A",
+  "solved_count": 83954,
+  "has_official_ru": true
+}

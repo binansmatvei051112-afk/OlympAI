@@ -1,0 +1,23 @@
+{
+  "cf_id": "2114A",
+  "slug": "square-year",
+  "name_en": "Square Year",
+  "name_ru": "Квадратный год",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2114/A",
+  "solved_count": 44746,
+  "has_official_ru": true
+}

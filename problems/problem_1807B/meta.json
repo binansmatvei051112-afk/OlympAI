@@ -1,0 +1,19 @@
+{
+  "cf_id": "1807B",
+  "slug": "grab-the-candies",
+  "name_en": "Grab the Candies",
+  "name_ru": "Хватайте конфеты",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1807/B",
+  "solved_count": 50653,
+  "has_official_ru": true
+}

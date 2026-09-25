@@ -1,0 +1,23 @@
+{
+  "cf_id": "1343C",
+  "slug": "alternating-subsequence",
+  "name_en": "Alternating Subsequence",
+  "name_ru": "Чередующаяся подпоследовательность",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1343/C",
+  "solved_count": 45652,
+  "has_official_ru": true
+}

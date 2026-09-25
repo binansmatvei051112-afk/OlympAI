@@ -1,0 +1,25 @@
+{
+  "cf_id": "492B",
+  "slug": "vanya-and-lanterns",
+  "name_en": "Vanya and Lanterns",
+  "name_ru": "Ваня и фонари",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/492/B",
+  "solved_count": 94301,
+  "has_official_ru": true
+}

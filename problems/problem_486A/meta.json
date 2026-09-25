@@ -1,0 +1,21 @@
+{
+  "cf_id": "486A",
+  "slug": "calculating-function",
+  "name_en": "Calculating Function",
+  "name_ru": "Подсчёт функции",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/486/A",
+  "solved_count": 162648,
+  "has_official_ru": true
+}

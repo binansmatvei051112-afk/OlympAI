@@ -1,0 +1,21 @@
+{
+  "cf_id": "2167B",
+  "slug": "your-name",
+  "name_en": "Your Name",
+  "name_ru": "Твоё имя",
+  "rating": 800,
+  "tags_en": [
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2167/B",
+  "solved_count": 55617,
+  "has_official_ru": true
+}

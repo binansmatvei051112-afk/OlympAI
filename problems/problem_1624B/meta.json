@@ -1,0 +1,21 @@
+{
+  "cf_id": "1624B",
+  "slug": "make-ap",
+  "name_en": "Make AP",
+  "name_ru": "Сделай АП",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1624/B",
+  "solved_count": 57476,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "131A",
+  "slug": "caps-lock",
+  "name_en": "cAPS lOCK",
+  "name_ru": "cAPS lOCK",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/131/A",
+  "solved_count": 104777,
+  "has_official_ru": true
+}

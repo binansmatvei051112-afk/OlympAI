@@ -1,0 +1,21 @@
+{
+  "cf_id": "1535A",
+  "slug": "fair-playoff",
+  "name_en": "Fair Playoff",
+  "name_ru": "Честный плей-офф",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1535/A",
+  "solved_count": 58684,
+  "has_official_ru": true
+}

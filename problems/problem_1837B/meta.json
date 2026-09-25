@@ -1,0 +1,19 @@
+{
+  "cf_id": "1837B",
+  "slug": "comparison-string",
+  "name_en": "Comparison String",
+  "name_ru": "Строка сравнений",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1837/B",
+  "solved_count": 55819,
+  "has_official_ru": true
+}

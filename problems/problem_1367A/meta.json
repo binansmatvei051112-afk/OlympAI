@@ -1,0 +1,21 @@
+{
+  "cf_id": "1367A",
+  "slug": "short-substrings",
+  "name_en": "Short Substrings",
+  "name_ru": "Короткие подстроки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1367/A",
+  "solved_count": 69666,
+  "has_official_ru": true
+}

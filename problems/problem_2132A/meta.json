@@ -1,0 +1,23 @@
+{
+  "cf_id": "2132A",
+  "slug": "homework",
+  "name_en": "Homework",
+  "name_ru": "Домашнее задание",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/A",
+  "solved_count": 45717,
+  "has_official_ru": true
+}

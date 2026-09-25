@@ -1,0 +1,23 @@
+{
+  "cf_id": "1873B",
+  "slug": "good-kid",
+  "name_en": "Good Kid",
+  "name_ru": "Хороший ребенок",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1873/B",
+  "solved_count": 65147,
+  "has_official_ru": true
+}

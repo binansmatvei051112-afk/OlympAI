@@ -1,0 +1,23 @@
+{
+  "cf_id": "1475B",
+  "slug": "new-year-s-number",
+  "name_en": "New Year's Number",
+  "name_ru": "Новогоднее число",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1475/B",
+  "solved_count": 59157,
+  "has_official_ru": true
+}

@@ -6,7 +6,6 @@ import tempfile
 import traceback
 from pathlib import Path
 
-
 def make_tmp_dir(prefix="run_n_", dir="/tmp/Isolate_run/"):
 
     os.makedirs(dir, exist_ok=True)

@@ -1,0 +1,19 @@
+{
+  "cf_id": "466A",
+  "slug": "cheap-travel",
+  "name_en": "Cheap Travel",
+  "name_ru": "Выгодный проезд",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/466/A",
+  "solved_count": 80130,
+  "has_official_ru": true
+}

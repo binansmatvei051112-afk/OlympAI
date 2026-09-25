@@ -1,0 +1,19 @@
+{
+  "cf_id": "263A",
+  "slug": "beautiful-matrix",
+  "name_en": "Beautiful Matrix",
+  "name_ru": "Красивая матрица",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/263/A",
+  "solved_count": 336053,
+  "has_official_ru": true
+}

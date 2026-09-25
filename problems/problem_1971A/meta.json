@@ -1,0 +1,21 @@
+{
+  "cf_id": "1971A",
+  "slug": "my-first-sorting-problem",
+  "name_en": "My First Sorting Problem",
+  "name_ru": "Моя первая задача на сортировку",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/A",
+  "solved_count": 61727,
+  "has_official_ru": true
+}

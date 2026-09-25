@@ -1,0 +1,19 @@
+{
+  "cf_id": "25A",
+  "slug": "iq-test",
+  "name_en": "IQ test",
+  "name_ru": "IQ тест",
+  "rating": 1300,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/25/A",
+  "solved_count": 107658,
+  "has_official_ru": true
+}

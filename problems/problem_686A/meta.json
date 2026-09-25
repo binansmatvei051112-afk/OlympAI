@@ -1,0 +1,21 @@
+{
+  "cf_id": "686A",
+  "slug": "free-ice-cream",
+  "name_en": "Free Ice Cream",
+  "name_ru": "Раздача мороженого",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/686/A",
+  "solved_count": 44720,
+  "has_official_ru": true
+}

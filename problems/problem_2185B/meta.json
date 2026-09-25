@@ -1,0 +1,19 @@
+{
+  "cf_id": "2185B",
+  "slug": "prefix-max",
+  "name_en": "Prefix Max",
+  "name_ru": "Префиксный максимум",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2185/B",
+  "solved_count": 44385,
+  "has_official_ru": true
+}

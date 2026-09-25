@@ -1,0 +1,23 @@
+{
+  "cf_id": "1933A",
+  "slug": "turtle-puzzle-rearrange-and-negate",
+  "name_en": "Turtle Puzzle: Rearrange and Negate",
+  "name_ru": "Переставь и измени знак",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1933/A",
+  "solved_count": 42742,
+  "has_official_ru": true
+}

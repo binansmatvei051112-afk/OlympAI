@@ -1,0 +1,19 @@
+{
+  "cf_id": "1926A",
+  "slug": "vlad-and-the-best-of-five",
+  "name_en": "Vlad and the Best of Five",
+  "name_ru": "Влад и лучший из пяти",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1926/A",
+  "solved_count": 64501,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1343A",
+  "slug": "candies",
+  "name_en": "Candies",
+  "name_ru": "Конфеты",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1343/A",
+  "solved_count": 54544,
+  "has_official_ru": true
+}

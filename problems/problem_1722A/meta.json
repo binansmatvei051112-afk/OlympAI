@@ -1,0 +1,19 @@
+{
+  "cf_id": "1722A",
+  "slug": "spell-check",
+  "name_en": "Spell Check",
+  "name_ru": "Проверка правописания",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1722/A",
+  "solved_count": 68581,
+  "has_official_ru": true
+}

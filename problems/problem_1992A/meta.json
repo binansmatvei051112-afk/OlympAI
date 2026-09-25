@@ -1,0 +1,27 @@
+{
+  "cf_id": "1992A",
+  "slug": "only-pluses",
+  "name_en": "Only Pluses",
+  "name_ru": "Одни плюсы",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1992/A",
+  "solved_count": 50444,
+  "has_official_ru": true
+}

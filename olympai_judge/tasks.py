@@ -64,7 +64,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: int, language: 
 
             binary_path = compile_res
 
-        problem_dir = f"/home/matvei051112/Project/OlympAI/olympai_judge/Problem/problem_{problem_id:03d}"
+        problem_dir = f"/home/matvei051112/Project/OlympAI/problems/problem_{problem_id:03d}"
         count_tests = len(glob.glob(os.path.join(problem_dir, "tests", "*.in")))
 
         res = judge_submission(

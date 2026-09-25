@@ -1,0 +1,29 @@
+{
+  "cf_id": "489B",
+  "slug": "bersu-ball",
+  "name_en": "BerSU Ball",
+  "name_ru": "Бал в БерлГУ",
+  "rating": 1200,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graph matchings",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "паросочетания",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/489/B",
+  "solved_count": 59712,
+  "has_official_ru": true
+}

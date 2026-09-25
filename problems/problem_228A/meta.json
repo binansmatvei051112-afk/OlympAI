@@ -1,0 +1,19 @@
+{
+  "cf_id": "228A",
+  "slug": "is-your-horseshoe-on-the-other-hoof",
+  "name_en": "Is your horseshoe on the other hoof?",
+  "name_ru": "Не смешите мои подковы",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/228/A",
+  "solved_count": 147073,
+  "has_official_ru": true
+}

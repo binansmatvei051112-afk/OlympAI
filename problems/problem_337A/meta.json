@@ -1,0 +1,19 @@
+{
+  "cf_id": "337A",
+  "slug": "puzzles",
+  "name_en": "Puzzles",
+  "name_ru": "Пазлы",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/337/A",
+  "solved_count": 98837,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "208A",
+  "slug": "dubstep",
+  "name_en": "Dubstep",
+  "name_ru": "Дабстеп",
+  "rating": 900,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/208/A",
+  "solved_count": 108642,
+  "has_official_ru": true
+}

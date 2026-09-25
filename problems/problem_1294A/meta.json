@@ -1,0 +1,19 @@
+{
+  "cf_id": "1294A",
+  "slug": "collecting-coins",
+  "name_en": "Collecting Coins",
+  "name_ru": "Коллекционирование монет",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1294/A",
+  "solved_count": 55006,
+  "has_official_ru": true
+}

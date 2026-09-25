@@ -1,0 +1,21 @@
+{
+  "cf_id": "368B",
+  "slug": "sereja-and-suffixes",
+  "name_en": "Sereja and Suffixes",
+  "name_ru": "Сережа и суффиксы",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/368/B",
+  "solved_count": 51866,
+  "has_official_ru": true
+}

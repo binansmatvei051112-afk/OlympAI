@@ -1,0 +1,21 @@
+{
+  "cf_id": "1360B",
+  "slug": "honest-coach",
+  "name_en": "Honest Coach",
+  "name_ru": "Честный тренер",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1360/B",
+  "solved_count": 55016,
+  "has_official_ru": true
+}

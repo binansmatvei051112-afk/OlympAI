@@ -1,0 +1,23 @@
+{
+  "cf_id": "723A",
+  "slug": "the-new-year-meeting-friends",
+  "name_en": "The New Year: Meeting Friends",
+  "name_ru": "Новый год: встреча друзей",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/723/A",
+  "solved_count": 105668,
+  "has_official_ru": true
+}

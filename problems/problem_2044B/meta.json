@@ -1,0 +1,21 @@
+{
+  "cf_id": "2044B",
+  "slug": "normal-problem",
+  "name_en": "Normal Problem",
+  "name_ru": "Обычная задача",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2044/B",
+  "solved_count": 54006,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "520A",
+  "slug": "pangram",
+  "name_en": "Pangram",
+  "name_ru": "Панграмма",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/520/A",
+  "solved_count": 134228,
+  "has_official_ru": true
+}

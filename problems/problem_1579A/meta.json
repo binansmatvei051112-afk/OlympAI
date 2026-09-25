@@ -1,0 +1,21 @@
+{
+  "cf_id": "1579A",
+  "slug": "casimir-s-string-solitaire",
+  "name_en": "Casimir's String Solitaire",
+  "name_ru": "Строковый пасьянс Казимира",
+  "rating": 800,
+  "tags_en": [
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1579/A",
+  "solved_count": 42717,
+  "has_official_ru": true
+}

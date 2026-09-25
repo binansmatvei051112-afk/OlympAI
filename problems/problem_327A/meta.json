@@ -1,0 +1,23 @@
+{
+  "cf_id": "327A",
+  "slug": "flipping-game",
+  "name_en": "Flipping Game",
+  "name_ru": "Игра с переворачиванием",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/327/A",
+  "solved_count": 52290,
+  "has_official_ru": true
+}

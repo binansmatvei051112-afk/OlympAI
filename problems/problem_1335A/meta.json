@@ -1,0 +1,19 @@
+{
+  "cf_id": "1335A",
+  "slug": "candies-and-two-sisters",
+  "name_en": "Candies and Two Sisters",
+  "name_ru": "Конфеты и две сестры",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1335/A",
+  "solved_count": 109407,
+  "has_official_ru": true
+}

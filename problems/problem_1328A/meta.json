@@ -1,0 +1,19 @@
+{
+  "cf_id": "1328A",
+  "slug": "divisibility-problem",
+  "name_en": "Divisibility Problem",
+  "name_ru": "Задача о делимости",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1328/A",
+  "solved_count": 139028,
+  "has_official_ru": true
+}

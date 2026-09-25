@@ -1,0 +1,21 @@
+{
+  "cf_id": "1873E",
+  "slug": "building-an-aquarium",
+  "name_en": "Building an Aquarium",
+  "name_ru": "Построение аквариума",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1873/E",
+  "solved_count": 48363,
+  "has_official_ru": true
+}

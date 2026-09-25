@@ -1,0 +1,19 @@
+{
+  "cf_id": "155A",
+  "slug": "i-love-username",
+  "name_en": "I_love_%username%",
+  "name_ru": "I_love_%username%",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/155/A",
+  "solved_count": 97476,
+  "has_official_ru": true
+}

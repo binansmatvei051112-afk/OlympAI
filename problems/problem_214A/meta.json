@@ -1,0 +1,19 @@
+{
+  "cf_id": "214A",
+  "slug": "system-of-equations",
+  "name_en": "System of Equations",
+  "name_ru": "Система уравнений",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/214/A",
+  "solved_count": 44369,
+  "has_official_ru": true
+}

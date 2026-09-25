@@ -1,0 +1,19 @@
+{
+  "cf_id": "268A",
+  "slug": "games",
+  "name_en": "Games",
+  "name_ru": "Матчи",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/268/A",
+  "solved_count": 108214,
+  "has_official_ru": true
+}

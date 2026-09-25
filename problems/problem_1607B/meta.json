@@ -1,0 +1,19 @@
+{
+  "cf_id": "1607B",
+  "slug": "odd-grasshopper",
+  "name_en": "Odd Grasshopper",
+  "name_ru": "Математический кузнечик",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1607/B",
+  "solved_count": 43478,
+  "has_official_ru": true
+}

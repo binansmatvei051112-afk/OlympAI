@@ -1,0 +1,19 @@
+{
+  "cf_id": "1913B",
+  "slug": "swap-and-delete",
+  "name_en": "Swap and Delete",
+  "name_ru": "Обмен и удаление",
+  "rating": 1000,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1913/B",
+  "solved_count": 58093,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "339B",
+  "slug": "xenia-and-ringroad",
+  "name_en": "Xenia and Ringroad",
+  "name_ru": "Ксюша и кольцевая дорога",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/339/B",
+  "solved_count": 84311,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1950C",
+  "slug": "clock-conversion",
+  "name_en": "Clock Conversion",
+  "name_ru": "Преобразование времени",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1950/C",
+  "solved_count": 47892,
+  "has_official_ru": true
+}

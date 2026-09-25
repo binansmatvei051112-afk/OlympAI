@@ -1,0 +1,25 @@
+{
+  "cf_id": "266B",
+  "slug": "queue-at-the-school",
+  "name_en": "Queue at the School",
+  "name_ru": "Очередь в школе",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "graph matchings",
+    "implementation",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "паросочетания",
+    "реализация",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/266/B",
+  "solved_count": 173870,
+  "has_official_ru": true
+}

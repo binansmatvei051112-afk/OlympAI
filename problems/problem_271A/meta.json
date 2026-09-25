@@ -1,0 +1,19 @@
+{
+  "cf_id": "271A",
+  "slug": "beautiful-year",
+  "name_en": "Beautiful Year",
+  "name_ru": "Красивый год",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/271/A",
+  "solved_count": 187281,
+  "has_official_ru": true
+}

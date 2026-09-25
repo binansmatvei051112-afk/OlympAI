@@ -1,0 +1,23 @@
+{
+  "cf_id": "1872A",
+  "slug": "two-vessels",
+  "name_en": "Two Vessels",
+  "name_ru": "Два сосуда",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1872/A",
+  "solved_count": 43899,
+  "has_official_ru": true
+}

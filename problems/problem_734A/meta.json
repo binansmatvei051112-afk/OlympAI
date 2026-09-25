@@ -1,0 +1,21 @@
+{
+  "cf_id": "734A",
+  "slug": "anton-and-danik",
+  "name_en": "Anton and Danik",
+  "name_ru": "Антон и Даник",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/734/A",
+  "solved_count": 205779,
+  "has_official_ru": true
+}

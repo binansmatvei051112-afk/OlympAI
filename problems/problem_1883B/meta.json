@@ -1,0 +1,19 @@
+{
+  "cf_id": "1883B",
+  "slug": "chemistry",
+  "name_en": "Chemistry",
+  "name_ru": "Химия",
+  "rating": 900,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/B",
+  "solved_count": 66983,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "200B",
+  "slug": "drinks",
+  "name_en": "Drinks",
+  "name_ru": "Напитки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/200/B",
+  "solved_count": 155933,
+  "has_official_ru": true
+}

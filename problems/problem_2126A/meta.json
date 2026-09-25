@@ -1,0 +1,23 @@
+{
+  "cf_id": "2126A",
+  "slug": "only-one-digit",
+  "name_en": "Only One Digit",
+  "name_ru": "Всего одна цифра",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2126/A",
+  "solved_count": 54436,
+  "has_official_ru": true
+}

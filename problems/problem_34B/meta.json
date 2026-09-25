@@ -1,0 +1,21 @@
+{
+  "cf_id": "34B",
+  "slug": "sale",
+  "name_en": "Sale",
+  "name_ru": "Распродажа",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/34/B",
+  "solved_count": 69205,
+  "has_official_ru": true
+}

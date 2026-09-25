@@ -1,0 +1,21 @@
+{
+  "cf_id": "1760A",
+  "slug": "medium-number",
+  "name_en": "Medium Number",
+  "name_ru": "По середине",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1760/A",
+  "solved_count": 83924,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "320A",
+  "slug": "magic-numbers",
+  "name_en": "Magic Numbers",
+  "name_ru": "Волшебные числа",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/320/A",
+  "solved_count": 46678,
+  "has_official_ru": true
+}

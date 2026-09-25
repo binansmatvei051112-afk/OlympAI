@@ -1,0 +1,23 @@
+{
+  "cf_id": "1788A",
+  "slug": "one-and-two",
+  "name_en": "One and Two",
+  "name_ru": "Единицы и двойки",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1788/A",
+  "solved_count": 59616,
+  "has_official_ru": true
+}

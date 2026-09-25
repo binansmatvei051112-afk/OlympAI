@@ -1,0 +1,23 @@
+{
+  "cf_id": "706B",
+  "slug": "interesting-drink",
+  "name_en": "Interesting drink",
+  "name_ru": "Интересный напиток",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/706/B",
+  "solved_count": 91309,
+  "has_official_ru": true
+}

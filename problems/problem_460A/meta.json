@@ -1,0 +1,23 @@
+{
+  "cf_id": "460A",
+  "slug": "vasya-and-socks",
+  "name_en": "Vasya and Socks",
+  "name_ru": "Вася и носки",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/460/A",
+  "solved_count": 53375,
+  "has_official_ru": true
+}

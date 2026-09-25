@@ -1,0 +1,23 @@
+{
+  "cf_id": "1873D",
+  "slug": "1d-eraser",
+  "name_en": "1D Eraser",
+  "name_ru": "1D Ластик",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1873/D",
+  "solved_count": 44747,
+  "has_official_ru": true
+}

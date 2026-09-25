@@ -1,0 +1,19 @@
+{
+  "cf_id": "1955A",
+  "slug": "yogurt-sale",
+  "name_en": "Yogurt Sale",
+  "name_ru": "Акция на йогурты",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1955/A",
+  "solved_count": 54152,
+  "has_official_ru": true
+}

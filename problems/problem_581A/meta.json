@@ -1,0 +1,21 @@
+{
+  "cf_id": "581A",
+  "slug": "vasya-the-hipster",
+  "name_en": "Vasya the Hipster",
+  "name_ru": "Хипстер Вася",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/581/A",
+  "solved_count": 87794,
+  "has_official_ru": true
+}

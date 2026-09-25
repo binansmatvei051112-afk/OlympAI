@@ -1,0 +1,21 @@
+{
+  "cf_id": "118A",
+  "slug": "string-task",
+  "name_en": "String Task",
+  "name_ru": "Упражнение на строки",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/118/A",
+  "solved_count": 240715,
+  "has_official_ru": true
+}

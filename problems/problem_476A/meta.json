@@ -1,0 +1,21 @@
+{
+  "cf_id": "476A",
+  "slug": "dreamoon-and-stairs",
+  "name_en": "Dreamoon and Stairs",
+  "name_ru": "Dreamoon и ступеньки",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/476/A",
+  "solved_count": 53251,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "265A",
+  "slug": "colorful-stones-simplified-edition",
+  "name_en": "Colorful Stones (Simplified Edition)",
+  "name_ru": "Цветные камешки (упрощ. редакция)",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/265/A",
+  "solved_count": 43874,
+  "has_official_ru": true
+}

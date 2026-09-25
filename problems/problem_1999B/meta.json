@@ -1,0 +1,23 @@
+{
+  "cf_id": "1999B",
+  "slug": "card-game",
+  "name_en": "Card Game",
+  "name_ru": "Карточная игра",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1999/B",
+  "solved_count": 43036,
+  "has_official_ru": true
+}

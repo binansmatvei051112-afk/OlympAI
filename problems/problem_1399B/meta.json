@@ -1,0 +1,19 @@
+{
+  "cf_id": "1399B",
+  "slug": "gifts-fixing",
+  "name_en": "Gifts Fixing",
+  "name_ru": "Уравнивание подарков",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1399/B",
+  "solved_count": 47732,
+  "has_official_ru": true
+}

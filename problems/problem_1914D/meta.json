@@ -1,0 +1,27 @@
+{
+  "cf_id": "1914D",
+  "slug": "three-activities",
+  "name_en": "Three Activities",
+  "name_ru": "Три активности",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1914/D",
+  "solved_count": 42535,
+  "has_official_ru": true
+}
