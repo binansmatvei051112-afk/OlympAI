@@ -16,7 +16,7 @@ lint_code:
   stage: lint
   image: python:3.13-slim
   script:
-    - pip install --quiet "ruff=0.16.9"
+    - pip install --quiet "ruff==0.16.9"
     - ruff check .
 
 build_images:
