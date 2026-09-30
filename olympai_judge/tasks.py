@@ -25,7 +25,7 @@ def update_submission_status(submission_id: int, query: str, params: tuple):
         cursor.execute(query, params)
         conn.commit()
 
-def judge_task(submission_id: int, source_code: str, problem_id: int, language: str = "cpp"):
+def judge_task(submission_id: int, source_code: str, problem_id: str, language: str = "cpp"):
     if isinstance(submission_id, (tuple, list)):
         submission_id = submission_id[0]
     submission_id = int(submission_id)
