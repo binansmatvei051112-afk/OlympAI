@@ -16,7 +16,7 @@ def save_problem(bilingual: dict, meta: dict) -> Path:
     has_official_ru = bilingual["has_official_ru"]
 
     cf_id = meta["cf_id"]
-    slug = slugify(en["title"])
+    slug = f"{slugify(en['title'])}-{cf_id.lower()}"
 
     problem_dir = PROBLEMS_DIR / f"problem_{cf_id}"
     problem_dir.mkdir(parents=True, exist_ok=True)
