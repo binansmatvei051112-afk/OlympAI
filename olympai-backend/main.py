@@ -94,7 +94,7 @@ async def submit_solution(data: SubmitRequest):
     if not os.path.exists(limits_path):
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
-            detail=f"Задача #{data.problem_id} не найдена или не имеет limits.json"
+            detail=f"Задача #{data.problem_id} не найдена или не имеет meta.json"
         )
 
     try:
@@ -153,7 +153,7 @@ async def get_ai_hint(id: int):
             }
 
         problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id}")
-        statement_path = os.path.join(problem_path, "statement.md")
+        statement_path = os.path.join(problem_path, "statement_ru.md")
 
         problem_statement = "Описание задачи отсутствует."
         if os.path.exists(statement_path):

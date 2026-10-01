@@ -18,7 +18,6 @@ def run_single_test(
     binary_path: str,
     input_file: str,
     time_limit: float,
-    astronomic_time_limit: float,
     memory_limit_kb: int,
     run_dir: str,
     count_prosess=3,
@@ -45,7 +44,6 @@ def run_single_test(
 
     subprocess.run([
         "isolate", "-b", f"{box_id}",
-        "-w", f"{astronomic_time_limit}",
         "-t", f"{time_limit}",
         "-i", f"{input_name}",
         "--cg", "--cg-mem", f"{memory_limit_kb}",
@@ -210,7 +208,7 @@ def judge_submission(
         return {"verdict": "CE", "compile_error": compile_error}
     try:
 
-        limits_path = f"{problem_dir}/limits.json"
+        limits_path = f"{problem_dir}/meta.json"
         with open(limits_path, mode="r", encoding="utf-8") as f:
             limits = json.load(f)
 
@@ -229,8 +227,8 @@ def judge_submission(
 
                 meta, stdout_path = run_single_test(
                     box_id, binary_path, input_path,
-                    limits["time_limit"], limits["astronomic_time_limit"],
-                    limits["memory_limit"], tmp_dir
+                    limits["time_limit_ms"],
+                    limits["memory_limit_mb"] * 1024, tmp_dir
                 )
 
                 output_matches = compare_output(stdout_path, expected_output_path)
