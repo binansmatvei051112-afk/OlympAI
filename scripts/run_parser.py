@@ -85,7 +85,14 @@ def main():
         rating_max=args.rating_max,
     )
 
+    PROBLEMS_DIR = Path(__file__).parent.parent / "problems"
+    filtered = [
+        p for p in filtered
+        if not (PROBLEMS_DIR / f"problem_{p['cf_id']}" / "meta.json").exists()
+    ]
     to_process = filtered[: args.limit]
+    print(f"⏭️  Пропущено уже существующих: {len(filtered) - len(to_process) + len(to_process) - len(to_process)}")
+    
     print(f"\n🚀 К обработке: {len(to_process)} задач (из {len(filtered)} подходящих)")
 
     if args.dry_run:
