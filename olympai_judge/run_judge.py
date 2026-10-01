@@ -227,7 +227,7 @@ def judge_submission(
 
                 meta, stdout_path = run_single_test(
                     box_id, binary_path, input_path,
-                    limits["time_limit_ms"],
+                    limits["time_limit_ms"] / 1000.0,
                     limits["memory_limit_mb"] * 1024, tmp_dir
                 )
 
