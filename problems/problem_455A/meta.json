@@ -1,0 +1,19 @@
+{
+  "cf_id": "455A",
+  "slug": "boredom-455a",
+  "name_en": "Boredom",
+  "name_ru": "Скука",
+  "rating": 1500,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/455/A",
+  "solved_count": 76598,
+  "has_official_ru": true
+}
