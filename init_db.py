@@ -12,7 +12,7 @@ CREATE_SUBMISSIONS_SQL = """
 CREATE TABLE IF NOT EXISTS submissions (
     id SERIAL PRIMARY KEY,
     user_id INT NOT NULL,
-    problem_id INT NOT NULL,
+    problem_id VARCHAR(20) NOT NULL,
     language VARCHAR(20) NOT NULL,
     source_code TEXT NOT NULL,
     status VARCHAR(20) NOT NULL DEFAULT 'queued',
