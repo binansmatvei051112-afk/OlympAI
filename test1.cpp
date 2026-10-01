@@ -6,7 +6,7 @@ int main() {
 	int n, m;
 	cin >> n >> m;
 	int result;
-	
+
 	if ( n * m == 1) {
 		return 0;
 	} else {

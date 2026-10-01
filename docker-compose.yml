@@ -12,14 +12,6 @@ services:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
-      
-  #redis:
-  #  image: redis:7-alpine
-  #  container_name: olympai_redis
-  #  restart: always
-  #  command: redis-server --bind 0.0.0.0 --protected-mode no --save "" --appendonly no
-  #  ports:
-  #    - "6380:6379"
 
   backend:
     build:

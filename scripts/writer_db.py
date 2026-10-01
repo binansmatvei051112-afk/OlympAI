@@ -2,9 +2,9 @@
 Заливка задач из problems/*/meta.json в PostgreSQL.
 
 Использование:
-    python scripts/db_writer.py --stats      # только статистика
-    python scripts/db_writer.py --dry-run    # показать, не писать
-    python scripts/db_writer.py              # реальная заливка
+    python scripts/db_writer.py --stats
+    python scripts/db_writer.py --dry-run
+    python scripts/db_writer.py
 """
 
 import argparse
@@ -22,7 +22,6 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 DB_CONFIG = os.getenv("DB_CONFIG")
 PROBLEMS_DIR = PROJECT_ROOT / "problems"
-
 
 def load_all_meta() -> list[dict]:
     """Читает все meta.json из problems/*/."""
@@ -54,12 +53,10 @@ def load_all_meta() -> list[dict]:
 
     return metas
 
-
 def get_connection():
     if not DB_CONFIG:
         raise RuntimeError("DB_CONFIG не найден в .env")
     return psycopg2.connect(DB_CONFIG)
-
 
 def upsert_problems(metas: list[dict], dry_run: bool = False) -> tuple[int, int]:
     if not metas:
@@ -126,7 +123,6 @@ def upsert_problems(metas: list[dict], dry_run: bool = False) -> tuple[int, int]
     finally:
         conn.close()
 
-
 def print_stats(metas: list[dict]):
     total = len(metas)
     with_ru = sum(1 for m in metas if m.get("has_official_ru"))
@@ -143,7 +139,6 @@ def print_stats(metas: list[dict]):
         print(f"Диапазон сложности:     {min(ratings)}–{max(ratings)}")
         print(f"Средняя сложность:      {sum(ratings) // len(ratings)}")
     print(f"{'═' * 60}")
-
 
 def main():
     parser = argparse.ArgumentParser(description="Заливка задач в PostgreSQL")
@@ -175,7 +170,6 @@ def main():
         print(f"🆕 Вставлено новых:     {inserted}")
         print(f"🔄 Обновлено:           {updated}")
         print(f"{'═' * 60}")
-
 
 if __name__ == "__main__":
     main()
