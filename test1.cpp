@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-	cin.tie(0)
+	cin.tie(0);
 	int n, m;
 	cin >> n >> m;
 	int result;

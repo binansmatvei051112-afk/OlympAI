@@ -28,7 +28,7 @@ async def lifespan(app: FastAPI):
     await run_in_threadpool(init_db)
     yield
 
-PROBLEMS_DIR = "/app/olympai_judge/Problem"
+PROBLEMS_DIR = "/app/problems"
 ALLOWED_LANGUAGES = {"cpp", "c++", "python", "py"}
 MAX_CODE_SIZE_BYTES = 256 * 1024
 
@@ -50,7 +50,7 @@ queue = Queue("default", connection=redis_conn)
 
 class SubmitRequest(BaseModel):
     user_id: int
-    problem_id: int
+    problem_id: str
     language: str
     code: str
 
@@ -84,12 +84,12 @@ def _db_submit_solution(data: SubmitRequest):
             """,
             (data.user_id, data.problem_id, data.language, data.code)
         )
-    return cursor.fetchone()[0]
+        return cursor.fetchone()[0]
 
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(data: SubmitRequest):
-    problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id:03d}")
-    limits_path = os.path.join(problem_path, "limits.json")
+    problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id}")
+    limits_path = os.path.join(problem_path, "meta.json")
 
     if not os.path.exists(limits_path):
         raise HTTPException(
@@ -152,7 +152,7 @@ async def get_ai_hint(id: int):
                 "hint": "🏆 Твой код полностью верный и успешно прошёл все тесты задачи! Ты отличный программист. Помощь ИИ-наставника здесь не требуется — смело переходи к следующей задаче!"
             }
 
-        problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id:03d}")
+        problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id}")
         statement_path = os.path.join(problem_path, "statement.md")
 
         problem_statement = "Описание задачи отсутствует."
