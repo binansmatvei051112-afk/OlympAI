@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.13+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
-[![Redis](https://img.shields.io/badge/Redis-6380-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+[![Valkey](https://img.shields.io/badge/Valkey-6379-1E90FF?style=for-the-badge)](https://valkey.io)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Linux](https://img.shields.io/badge/Linux-CachyOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://cachyos.org)
 [![GitLab](https://img.shields.io/badge/GitLab-olympai--group-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/olympai-group/olympai)
@@ -67,7 +67,7 @@
 
 | Фича | Описание |
 |------|----------|
-| 📚 **База задач** | 1000–3000 задач с Codeforces, разбитых по темам (сортировки, графы, ДП, бинарный поиск...) |
+| 📚 **База задач** | 3500 задач с Codeforces (рейтинг 800–2400), разбитых по темам — сортировки, графы, ДП, бинарный поиск, жадные алгоритмы и другие |
 | 🎓 **Два режима** | «Обучение по темам» и «Случайная задача подходящей сложности» |
 | ⚙️ **Изолированная компиляция** | Код пользователя запускается в песочнице `isolate` с лимитами CPU/памяти/PIDs |
 | 🤖 **AI-анализ ошибок** | LLM анализирует вердикт и даёт подсказку, не раскрывая решение |
@@ -119,6 +119,19 @@ graph TD
 | 🖥️ **Хост CachyOS** | RQ Workers, Isolate, Judge | Прямой доступ к `cgroups v2` — **честный замер CPU time** без накладных расходов Docker-in-Docker |
 
 ---
+
+### 🔌 REST API
+
+| Метод | Endpoint | Описание |
+|-------|----------|----------|
+| `POST` | `/submit` | Отправка кода на проверку |
+| `GET` | `/submission/{id}` | Статус и вердикт посылки |
+| `POST` | `/submission/{id}/hint` | AI-подсказка по ошибке (не выдаёт решение) |
+| `GET` | `/problems` | Список задач с фильтрами (rating, теги, пагинация) |
+| `GET` | `/problems/random` | Случайная задача |
+| `GET` | `/problems/{cf_id}` | Задача с условием (EN + RU) |
+
+Интерактивная документация: `http://localhost:8000/docs` (Swagger UI)
 
 ## 🛠️ Технологический стек
 
@@ -304,17 +317,19 @@ pip install -r requirements.txt
 
 ```bash
 # Терминал 1
-BOX_ID=1 rq worker olympai --url redis://localhost:6380
+env PYTHONPATH=olympai_judge BOX_ID=1 rq worker --url redis://localhost:6379
 
 # Терминал 2
-BOX_ID=2 rq worker olympai --url redis://localhost:6380
+env PYTHONPATH=olympai_judge BOX_ID=2 rq worker --url redis://localhost:6379
 
 # Терминал 3
-BOX_ID=3 rq worker olympai --url redis://localhost:6380
+env PYTHONPATH=olympai_judge BOX_ID=3 rq worker --url redis://localhost:6379
 
 # Терминал 4
-BOX_ID=4 rq worker olympai --url redis://localhost:6380
+env PYTHONPATH=olympai_judge BOX_ID=4 rq worker --url redis://localhost:6379
 ```
+
+> **Про Redis/Valkey:** проект использует Valkey (современный форк Redis) на порту `6379`. Если у тебя на хосте уже работает Redis/Valkey — просто убедись, что порт совпадает с `.env`.
 
 ### 6. Запуск FastAPI
 
