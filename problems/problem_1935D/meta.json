@@ -1,0 +1,25 @@
+{
+  "cf_id": "1935D",
+  "slug": "exam-in-mac-1935d",
+  "name_en": "Exam in MAC",
+  "name_ru": "Экзамен в ЦПМ",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1935/D",
+  "solved_count": 11311,
+  "has_official_ru": true
+}

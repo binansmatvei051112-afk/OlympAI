@@ -1,0 +1,25 @@
+{
+  "cf_id": "1526C1",
+  "slug": "potions-easy-version-1526c1",
+  "name_en": "Potions (Easy Version)",
+  "name_ru": "Настойки (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1526/C1",
+  "solved_count": 28535,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1253A",
+  "slug": "single-push-1253a",
+  "name_en": "Single Push",
+  "name_ru": "Один подъем",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1253/A",
+  "solved_count": 19601,
+  "has_official_ru": true
+}

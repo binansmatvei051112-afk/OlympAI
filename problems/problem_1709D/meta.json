@@ -1,0 +1,25 @@
+{
+  "cf_id": "1709D",
+  "slug": "rorororobot-1709d",
+  "name_en": "Rorororobot",
+  "name_ru": "Роророробот",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1709/D",
+  "solved_count": 10823,
+  "has_official_ru": true
+}

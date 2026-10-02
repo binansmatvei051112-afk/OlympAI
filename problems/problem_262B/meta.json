@@ -1,0 +1,19 @@
+{
+  "cf_id": "262B",
+  "slug": "roma-and-changing-signs-262b",
+  "name_en": "Roma and Changing Signs",
+  "name_ru": "Рома и замена знаков",
+  "rating": 1200,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/262/B",
+  "solved_count": 12527,
+  "has_official_ru": true
+}

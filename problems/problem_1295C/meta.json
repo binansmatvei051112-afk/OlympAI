@@ -1,0 +1,23 @@
+{
+  "cf_id": "1295C",
+  "slug": "obtain-the-string-1295c",
+  "name_en": "Obtain The String",
+  "name_ru": "Получи строку",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1295/C",
+  "solved_count": 14102,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1650A",
+  "slug": "deletions-of-two-adjacent-letters-1650a",
+  "name_en": "Deletions of Two Adjacent Letters",
+  "name_ru": "Удаления двух соседних букв",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1650/A",
+  "solved_count": 37676,
+  "has_official_ru": true
+}

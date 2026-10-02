@@ -1,0 +1,23 @@
+{
+  "cf_id": "982B",
+  "slug": "bus-of-characters-982b",
+  "name_en": "Bus of Characters",
+  "name_ru": "Автобус характеров",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/982/B",
+  "solved_count": 9091,
+  "has_official_ru": true
+}

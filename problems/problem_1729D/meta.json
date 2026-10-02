@@ -1,0 +1,23 @@
+{
+  "cf_id": "1729D",
+  "slug": "friends-and-the-restaurant-1729d",
+  "name_en": "Friends and the Restaurant",
+  "name_ru": "Друзья и ресторан",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1729/D",
+  "solved_count": 33674,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "854B",
+  "slug": "maxim-buys-an-apartment-854b",
+  "name_en": "Maxim Buys an Apartment",
+  "name_ru": "Максим покупает квартиру",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/854/B",
+  "solved_count": 8635,
+  "has_official_ru": true
+}

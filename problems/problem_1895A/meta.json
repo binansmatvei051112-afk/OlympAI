@@ -1,0 +1,19 @@
+{
+  "cf_id": "1895A",
+  "slug": "treasure-chest-1895a",
+  "name_en": "Treasure Chest",
+  "name_ru": "Сундук с сокровищами",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1895/A",
+  "solved_count": 26204,
+  "has_official_ru": true
+}

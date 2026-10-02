@@ -1,0 +1,23 @@
+{
+  "cf_id": "2155C",
+  "slug": "the-ancient-wizards-capes-2155c",
+  "name_en": "The Ancient Wizards' Capes",
+  "name_ru": "Плащи древних волшебников",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2155/C",
+  "solved_count": 11151,
+  "has_official_ru": true
+}

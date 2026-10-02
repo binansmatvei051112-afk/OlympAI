@@ -1,0 +1,25 @@
+{
+  "cf_id": "1761C",
+  "slug": "set-construction-1761c",
+  "name_en": "Set Construction",
+  "name_ru": "Построение множеств",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1761/C",
+  "solved_count": 10865,
+  "has_official_ru": true
+}

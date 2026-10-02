@@ -1,0 +1,21 @@
+{
+  "cf_id": "1810A",
+  "slug": "beautiful-sequence-1810a",
+  "name_en": "Beautiful Sequence",
+  "name_ru": "Красивая последовательность",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1810/A",
+  "solved_count": 22099,
+  "has_official_ru": true
+}

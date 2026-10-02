@@ -1,0 +1,27 @@
+{
+  "cf_id": "1519D",
+  "slug": "maximum-sum-of-products-1519d",
+  "name_en": "Maximum Sum of Products",
+  "name_ru": "Максимальная сумма произведений",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1519/D",
+  "solved_count": 18115,
+  "has_official_ru": true
+}

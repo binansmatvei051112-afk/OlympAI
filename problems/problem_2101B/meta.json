@@ -1,0 +1,27 @@
+{
+  "cf_id": "2101B",
+  "slug": "quartet-swapping-2101b",
+  "name_en": "Quartet Swapping",
+  "name_ru": "Перестановка квартетов",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "divide and conquer",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2101/B",
+  "solved_count": 9176,
+  "has_official_ru": true
+}

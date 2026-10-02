@@ -1,0 +1,23 @@
+{
+  "cf_id": "2208C",
+  "slug": "stamina-and-tasks-2208c",
+  "name_en": "Stamina and Tasks",
+  "name_ru": "Выносливость и задачи",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2208/C",
+  "solved_count": 13127,
+  "has_official_ru": true
+}

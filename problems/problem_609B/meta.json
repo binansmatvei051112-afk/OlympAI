@@ -1,0 +1,21 @@
+{
+  "cf_id": "609B",
+  "slug": "the-best-gift-609b",
+  "name_en": "The Best Gift",
+  "name_ru": "Книга - лучший подарок",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/609/B",
+  "solved_count": 10282,
+  "has_official_ru": true
+}

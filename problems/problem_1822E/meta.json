@@ -1,0 +1,23 @@
+{
+  "cf_id": "1822E",
+  "slug": "making-anti-palindromes-1822e",
+  "name_en": "Making Anti-Palindromes",
+  "name_ru": "Делаем антипалиндромы",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1822/E",
+  "solved_count": 12690,
+  "has_official_ru": true
+}

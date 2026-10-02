@@ -1,0 +1,27 @@
+{
+  "cf_id": "732C",
+  "slug": "sanatorium-732c",
+  "name_en": "Sanatorium",
+  "name_ru": "Санаторий",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/732/C",
+  "solved_count": 10262,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1613A",
+  "slug": "long-comparison-1613a",
+  "name_en": "Long Comparison",
+  "name_ru": "Длинное сравнение",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1613/A",
+  "solved_count": 26971,
+  "has_official_ru": true
+}

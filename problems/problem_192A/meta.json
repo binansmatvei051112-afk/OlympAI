@@ -1,0 +1,23 @@
+{
+  "cf_id": "192A",
+  "slug": "funky-numbers-192a",
+  "name_en": "Funky Numbers",
+  "name_ru": "Модные числа",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/192/A",
+  "solved_count": 11744,
+  "has_official_ru": true
+}

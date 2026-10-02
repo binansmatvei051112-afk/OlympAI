@@ -1,0 +1,25 @@
+{
+  "cf_id": "217A",
+  "slug": "ice-skating-217a",
+  "name_en": "Ice Skating",
+  "name_ru": "Катание на Коньках",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/217/A",
+  "solved_count": 25815,
+  "has_official_ru": true
+}

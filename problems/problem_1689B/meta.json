@@ -1,0 +1,21 @@
+{
+  "cf_id": "1689B",
+  "slug": "mystic-permutation-1689b",
+  "name_en": "Mystic Permutation",
+  "name_ru": "Странная перестановка",
+  "rating": 900,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1689/B",
+  "solved_count": 19430,
+  "has_official_ru": true
+}

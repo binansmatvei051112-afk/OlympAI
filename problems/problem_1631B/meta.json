@@ -1,0 +1,21 @@
+{
+  "cf_id": "1631B",
+  "slug": "fun-with-even-subarrays-1631b",
+  "name_en": "Fun with Even Subarrays",
+  "name_ru": "Веселье с четными подмассивами",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1631/B",
+  "solved_count": 28918,
+  "has_official_ru": true
+}

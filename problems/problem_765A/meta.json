@@ -1,0 +1,21 @@
+{
+  "cf_id": "765A",
+  "slug": "neverending-competitions-765a",
+  "name_en": "Neverending competitions",
+  "name_ru": "Слишком много контестов",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/765/A",
+  "solved_count": 9651,
+  "has_official_ru": true
+}

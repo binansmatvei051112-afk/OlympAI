@@ -1,0 +1,27 @@
+{
+  "cf_id": "1872F",
+  "slug": "selling-a-menagerie-1872f",
+  "name_en": "Selling a Menagerie",
+  "name_ru": "Продажа зверинца",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1872/F",
+  "solved_count": 7769,
+  "has_official_ru": true
+}

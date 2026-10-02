@@ -1,0 +1,19 @@
+{
+  "cf_id": "1263A",
+  "slug": "sweet-problem-1263a",
+  "name_en": "Sweet Problem",
+  "name_ru": "Сладкая задача",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1263/A",
+  "solved_count": 17410,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "2260A",
+  "slug": "monocarp-s-contest-2260a",
+  "name_en": "Monocarp's Contest",
+  "name_ru": "Контест Монокарпа",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2260/A",
+  "solved_count": 20021,
+  "has_official_ru": true
+}

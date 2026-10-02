@@ -1,0 +1,21 @@
+{
+  "cf_id": "1800A",
+  "slug": "is-it-a-cat-1800a",
+  "name_en": "Is It a Cat?",
+  "name_ru": "Это кошка?",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1800/A",
+  "solved_count": 37828,
+  "has_official_ru": true
+}

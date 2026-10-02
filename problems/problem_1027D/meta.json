@@ -1,0 +1,21 @@
+{
+  "cf_id": "1027D",
+  "slug": "mouse-hunt-1027d",
+  "name_en": "Mouse Hunt",
+  "name_ru": "Охота за мышью",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1027/D",
+  "solved_count": 8750,
+  "has_official_ru": true
+}

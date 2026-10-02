@@ -1,0 +1,21 @@
+{
+  "cf_id": "1339B",
+  "slug": "sorted-adjacent-differences-1339b",
+  "name_en": "Sorted Adjacent Differences",
+  "name_ru": "Отсортированные разности соседних",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1339/B",
+  "solved_count": 28695,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "982C",
+  "slug": "cut-em-all-982c",
+  "name_en": "Cut 'em all!",
+  "name_ru": "Удали их всех!",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/982/C",
+  "solved_count": 17198,
+  "has_official_ru": true
+}

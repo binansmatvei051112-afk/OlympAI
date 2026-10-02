@@ -1,0 +1,21 @@
+{
+  "cf_id": "1907D",
+  "slug": "jumping-through-segments-1907d",
+  "name_en": "Jumping Through Segments",
+  "name_ru": "Прыжки по отрезкам",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1907/D",
+  "solved_count": 26218,
+  "has_official_ru": true
+}

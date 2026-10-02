@@ -1,0 +1,23 @@
+{
+  "cf_id": "1011B",
+  "slug": "planning-the-expedition-1011b",
+  "name_en": "Planning The Expedition",
+  "name_ru": "Планировние экспедиции",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1011/B",
+  "solved_count": 11168,
+  "has_official_ru": true
+}

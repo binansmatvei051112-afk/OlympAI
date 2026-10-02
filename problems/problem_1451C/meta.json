@@ -1,0 +1,27 @@
+{
+  "cf_id": "1451C",
+  "slug": "string-equality-1451c",
+  "name_en": "String Equality",
+  "name_ru": "Равенство строк",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "hashing",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "хеширование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1451/C",
+  "solved_count": 17549,
+  "has_official_ru": true
+}

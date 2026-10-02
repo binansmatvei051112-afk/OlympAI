@@ -1,0 +1,21 @@
+{
+  "cf_id": "1214B",
+  "slug": "badges-1214b",
+  "name_en": "Badges",
+  "name_ru": "Бейджи",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1214/B",
+  "solved_count": 11562,
+  "has_official_ru": true
+}

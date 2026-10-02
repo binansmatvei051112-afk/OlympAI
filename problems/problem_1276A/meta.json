@@ -1,0 +1,21 @@
+{
+  "cf_id": "1276A",
+  "slug": "as-simple-as-one-and-two-1276a",
+  "name_en": "As Simple as One and Two",
+  "name_ru": "Просто как one и two",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1276/A",
+  "solved_count": 13068,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1844C",
+  "slug": "particles-1844c",
+  "name_en": "Particles",
+  "name_ru": "Частицы",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1844/C",
+  "solved_count": 18189,
+  "has_official_ru": true
+}

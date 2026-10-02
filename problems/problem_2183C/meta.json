@@ -1,0 +1,25 @@
+{
+  "cf_id": "2183C",
+  "slug": "war-strategy-2183c",
+  "name_en": "War Strategy",
+  "name_ru": "Военная стратегия",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2183/C",
+  "solved_count": 11476,
+  "has_official_ru": true
+}

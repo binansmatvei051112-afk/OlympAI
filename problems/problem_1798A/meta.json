@@ -1,0 +1,23 @@
+{
+  "cf_id": "1798A",
+  "slug": "showstopper-1798a",
+  "name_en": "Showstopper",
+  "name_ru": "Гвоздь программы",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1798/A",
+  "solved_count": 21203,
+  "has_official_ru": true
+}

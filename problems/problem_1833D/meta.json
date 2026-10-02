@@ -1,0 +1,23 @@
+{
+  "cf_id": "1833D",
+  "slug": "flipper-1833d",
+  "name_en": "Flipper",
+  "name_ru": "Перевертыш",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1833/D",
+  "solved_count": 15372,
+  "has_official_ru": true
+}

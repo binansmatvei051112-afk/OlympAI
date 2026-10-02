@@ -1,0 +1,21 @@
+{
+  "cf_id": "792A",
+  "slug": "new-bus-route-792a",
+  "name_en": "New Bus Route",
+  "name_ru": "Новый маршрут",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/792/A",
+  "solved_count": 9916,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "1983D",
+  "slug": "swap-dilemma-1983d",
+  "name_en": "Swap Dilemma",
+  "name_ru": "Дилемма обмена",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "divide and conquer",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1983/D",
+  "solved_count": 11757,
+  "has_official_ru": true
+}

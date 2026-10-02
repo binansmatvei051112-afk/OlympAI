@@ -1,0 +1,25 @@
+{
+  "cf_id": "1878E",
+  "slug": "iva-pav-1878e",
+  "name_en": "Iva & Pav",
+  "name_ru": "Ива и Пав",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1878/E",
+  "solved_count": 23234,
+  "has_official_ru": true
+}

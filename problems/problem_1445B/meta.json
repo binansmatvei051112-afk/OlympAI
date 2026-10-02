@@ -1,0 +1,21 @@
+{
+  "cf_id": "1445B",
+  "slug": "elimination-1445b",
+  "name_en": "Elimination",
+  "name_ru": "Отборочный этап",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1445/B",
+  "solved_count": 16054,
+  "has_official_ru": true
+}

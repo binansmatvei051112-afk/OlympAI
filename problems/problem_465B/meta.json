@@ -1,0 +1,19 @@
+{
+  "cf_id": "465B",
+  "slug": "inbox-100500-465b",
+  "name_en": "Inbox (100500)",
+  "name_ru": "Входящие (100500)",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/465/B",
+  "solved_count": 10958,
+  "has_official_ru": true
+}

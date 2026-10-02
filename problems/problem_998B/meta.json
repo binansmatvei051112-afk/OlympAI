@@ -1,0 +1,23 @@
+{
+  "cf_id": "998B",
+  "slug": "cutting-998b",
+  "name_en": "Cutting",
+  "name_ru": "Распил",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/998/B",
+  "solved_count": 14611,
+  "has_official_ru": true
+}

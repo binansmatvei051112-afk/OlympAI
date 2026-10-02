@@ -1,0 +1,23 @@
+{
+  "cf_id": "1730A",
+  "slug": "planets-1730a",
+  "name_en": "Planets",
+  "name_ru": "Планеты",
+  "rating": 800,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1730/A",
+  "solved_count": 25142,
+  "has_official_ru": true
+}

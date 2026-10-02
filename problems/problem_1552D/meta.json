@@ -1,0 +1,31 @@
+{
+  "cf_id": "1552D",
+  "slug": "array-differentiation-1552d",
+  "name_en": "Array Differentiation",
+  "name_ru": "Массив как разность",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1552/D",
+  "solved_count": 8040,
+  "has_official_ru": true
+}

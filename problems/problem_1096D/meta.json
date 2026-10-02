@@ -1,0 +1,19 @@
+{
+  "cf_id": "1096D",
+  "slug": "easy-problem-1096d",
+  "name_en": "Easy Problem",
+  "name_ru": "Простая задача",
+  "rating": 1800,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1096/D",
+  "solved_count": 9712,
+  "has_official_ru": true
+}

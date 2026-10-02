@@ -1,0 +1,23 @@
+{
+  "cf_id": "1514B",
+  "slug": "and-0-sum-big-1514b",
+  "name_en": "AND 0, Sum Big",
+  "name_ru": "AND 0, большая сумма",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1514/B",
+  "solved_count": 37725,
+  "has_official_ru": true
+}

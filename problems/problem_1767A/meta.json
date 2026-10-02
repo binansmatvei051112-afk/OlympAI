@@ -1,0 +1,19 @@
+{
+  "cf_id": "1767A",
+  "slug": "cut-the-triangle-1767a",
+  "name_en": "Cut the Triangle",
+  "name_ru": "Разрежь треугольник",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1767/A",
+  "solved_count": 21715,
+  "has_official_ru": true
+}

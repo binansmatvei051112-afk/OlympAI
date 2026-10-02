@@ -1,0 +1,27 @@
+{
+  "cf_id": "2033D",
+  "slug": "kousuke-s-assignment-2033d",
+  "name_en": "Kousuke's Assignment",
+  "name_ru": "Задание Косукэ",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "dsu",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2033/D",
+  "solved_count": 18760,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1363E",
+  "slug": "tree-shuffling-1363e",
+  "name_en": "Tree Shuffling",
+  "name_ru": "Перестановка дерева",
+  "rating": 2000,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1363/E",
+  "solved_count": 7664,
+  "has_official_ru": true
+}

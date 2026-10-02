@@ -1,0 +1,27 @@
+{
+  "cf_id": "1359B",
+  "slug": "new-theatre-square-1359b",
+  "name_en": "New Theatre Square",
+  "name_ru": "Новая Театральная площадь",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1359/B",
+  "solved_count": 29677,
+  "has_official_ru": true
+}

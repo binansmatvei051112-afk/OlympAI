@@ -1,0 +1,25 @@
+{
+  "cf_id": "1929A",
+  "slug": "sasha-and-the-beautiful-array-1929a",
+  "name_en": "Sasha and the Beautiful Array",
+  "name_ru": "Саша и красивый массив",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1929/A",
+  "solved_count": 35581,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "681B",
+  "slug": "economy-game-681b",
+  "name_en": "Economy Game",
+  "name_ru": "Экономическая игра",
+  "rating": 1300,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/681/B",
+  "solved_count": 9594,
+  "has_official_ru": true
+}

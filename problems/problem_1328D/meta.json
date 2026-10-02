@@ -1,0 +1,27 @@
+{
+  "cf_id": "1328D",
+  "slug": "carousel-1328d",
+  "name_en": "Carousel",
+  "name_ru": "Карусель, карусель — это радость для нас",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "graphs",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1328/D",
+  "solved_count": 14804,
+  "has_official_ru": true
+}

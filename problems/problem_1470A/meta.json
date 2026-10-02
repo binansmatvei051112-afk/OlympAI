@@ -1,0 +1,27 @@
+{
+  "cf_id": "1470A",
+  "slug": "strange-birthday-party-1470a",
+  "name_en": "Strange Birthday Party",
+  "name_ru": "Странный день рождения",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1470/A",
+  "solved_count": 31557,
+  "has_official_ru": true
+}

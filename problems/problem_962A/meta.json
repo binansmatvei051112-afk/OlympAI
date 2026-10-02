@@ -1,0 +1,19 @@
+{
+  "cf_id": "962A",
+  "slug": "equator-962a",
+  "name_en": "Equator",
+  "name_ru": "Экватор",
+  "rating": 1300,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/962/A",
+  "solved_count": 13515,
+  "has_official_ru": true
+}

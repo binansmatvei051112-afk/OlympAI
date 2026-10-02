@@ -1,0 +1,23 @@
+{
+  "cf_id": "1486D",
+  "slug": "max-median-1486d",
+  "name_en": "Max Median",
+  "name_ru": "Максимальная медиана",
+  "rating": 2100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1486/D",
+  "solved_count": 10583,
+  "has_official_ru": true
+}

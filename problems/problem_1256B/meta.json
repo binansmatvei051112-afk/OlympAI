@@ -1,0 +1,19 @@
+{
+  "cf_id": "1256B",
+  "slug": "minimize-the-permutation-1256b",
+  "name_en": "Minimize the Permutation",
+  "name_ru": "Минимизация перестановки",
+  "rating": 1400,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1256/B",
+  "solved_count": 13841,
+  "has_official_ru": true
+}

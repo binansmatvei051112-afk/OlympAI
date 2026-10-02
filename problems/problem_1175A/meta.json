@@ -1,0 +1,21 @@
+{
+  "cf_id": "1175A",
+  "slug": "from-hero-to-zero-1175a",
+  "name_en": "From Hero to Zero",
+  "name_ru": "Путь к нулю",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1175/A",
+  "solved_count": 20287,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "978C",
+  "slug": "letters-978c",
+  "name_en": "Letters",
+  "name_ru": "Письма",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/978/C",
+  "solved_count": 31153,
+  "has_official_ru": true
+}

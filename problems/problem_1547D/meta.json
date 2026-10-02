@@ -1,0 +1,23 @@
+{
+  "cf_id": "1547D",
+  "slug": "co-growing-sequence-1547d",
+  "name_en": "Co-growing Sequence",
+  "name_ru": "Взаимнорастущая последовательность",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1547/D",
+  "solved_count": 19017,
+  "has_official_ru": true
+}

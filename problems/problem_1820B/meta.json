@@ -1,0 +1,23 @@
+{
+  "cf_id": "1820B",
+  "slug": "jojo-s-incredible-adventures-1820b",
+  "name_en": "JoJo's Incredible Adventures",
+  "name_ru": "Невероятные приключения ДжоДжо",
+  "rating": 1100,
+  "tags_en": [
+    "math",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "математика",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1820/B",
+  "solved_count": 25438,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1517B",
+  "slug": "morning-jogging-1517b",
+  "name_en": "Morning Jogging",
+  "name_ru": "Утренняя пробежка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1517/B",
+  "solved_count": 13931,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "2226C",
+  "slug": "mental-monumental-easy-version-2226c",
+  "name_en": "Mental Monumental (Easy Version)",
+  "name_ru": "Ментально монументально (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2226/C",
+  "solved_count": 8569,
+  "has_official_ru": true
+}

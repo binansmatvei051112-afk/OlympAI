@@ -1,0 +1,19 @@
+{
+  "cf_id": "1157B",
+  "slug": "long-number-1157b",
+  "name_en": "Long Number",
+  "name_ru": "Длинное число",
+  "rating": 1300,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1157/B",
+  "solved_count": 16028,
+  "has_official_ru": true
+}

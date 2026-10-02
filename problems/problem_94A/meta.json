@@ -1,0 +1,21 @@
+{
+  "cf_id": "94A",
+  "slug": "restoring-password-94a",
+  "name_en": "Restoring Password",
+  "name_ru": "Восстановление пароля",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/94/A",
+  "solved_count": 12670,
+  "has_official_ru": true
+}

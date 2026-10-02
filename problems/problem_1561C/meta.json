@@ -1,0 +1,23 @@
+{
+  "cf_id": "1561C",
+  "slug": "deep-down-below-1561c",
+  "name_en": "Deep Down Below",
+  "name_ru": "Самый нижний уровень",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1561/C",
+  "solved_count": 23576,
+  "has_official_ru": true
+}

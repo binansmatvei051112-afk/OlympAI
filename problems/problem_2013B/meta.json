@@ -1,0 +1,23 @@
+{
+  "cf_id": "2013B",
+  "slug": "battle-for-survive-2013b",
+  "name_en": "Battle for Survive",
+  "name_ru": "Бой на выживание",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2013/B",
+  "solved_count": 28946,
+  "has_official_ru": true
+}

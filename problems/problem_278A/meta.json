@@ -1,0 +1,19 @@
+{
+  "cf_id": "278A",
+  "slug": "circle-line-278a",
+  "name_en": "Circle Line",
+  "name_ru": "Кольцевая",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/278/A",
+  "solved_count": 12954,
+  "has_official_ru": true
+}

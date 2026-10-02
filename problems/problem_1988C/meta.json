@@ -1,0 +1,23 @@
+{
+  "cf_id": "1988C",
+  "slug": "increasing-sequence-with-fixed-or-1988c",
+  "name_en": "Increasing Sequence with Fixed OR",
+  "name_ru": "Возрастающая последовательность с фиксированным ИЛИ",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1988/C",
+  "solved_count": 20797,
+  "has_official_ru": true
+}

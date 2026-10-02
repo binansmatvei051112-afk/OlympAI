@@ -1,0 +1,25 @@
+{
+  "cf_id": "1726C",
+  "slug": "jatayu-s-balanced-bracket-sequence-1726c",
+  "name_en": "Jatayu's Balanced Bracket Sequence",
+  "name_ru": "Правильная скобочная последовательность Jatayu",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1726/C",
+  "solved_count": 13537,
+  "has_official_ru": true
+}

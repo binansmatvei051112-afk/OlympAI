@@ -1,0 +1,21 @@
+{
+  "cf_id": "1560C",
+  "slug": "infinity-table-1560c",
+  "name_en": "Infinity Table",
+  "name_ru": "Бесконечная таблица",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1560/C",
+  "solved_count": 28202,
+  "has_official_ru": true
+}

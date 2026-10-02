@@ -1,0 +1,23 @@
+{
+  "cf_id": "1902B",
+  "slug": "getting-points-1902b",
+  "name_en": "Getting Points",
+  "name_ru": "Зарабатывание баллов",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1902/B",
+  "solved_count": 16754,
+  "has_official_ru": true
+}

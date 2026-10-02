@@ -1,0 +1,23 @@
+{
+  "cf_id": "1400B",
+  "slug": "rpg-protagonist-1400b",
+  "name_en": "RPG Protagonist",
+  "name_ru": "Главный герой RPG",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1400/B",
+  "solved_count": 11790,
+  "has_official_ru": true
+}

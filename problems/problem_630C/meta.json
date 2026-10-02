@@ -1,0 +1,21 @@
+{
+  "cf_id": "630C",
+  "slug": "lucky-numbers-630c",
+  "name_en": "Lucky Numbers",
+  "name_ru": "Счастливые номера",
+  "rating": 1100,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/630/C",
+  "solved_count": 28128,
+  "has_official_ru": true
+}

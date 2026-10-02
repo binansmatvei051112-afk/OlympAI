@@ -1,0 +1,23 @@
+{
+  "cf_id": "1611B",
+  "slug": "team-composition-programmers-and-mathematicians-1611b",
+  "name_en": "Team Composition: Programmers and Mathematicians",
+  "name_ru": "Составление команд: программисты и математики",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1611/B",
+  "solved_count": 32407,
+  "has_official_ru": true
+}

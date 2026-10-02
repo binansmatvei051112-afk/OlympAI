@@ -1,0 +1,21 @@
+{
+  "cf_id": "1750C",
+  "slug": "complementary-xor-1750c",
+  "name_en": "Complementary XOR",
+  "name_ru": "Дополненный XOR",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1750/C",
+  "solved_count": 10567,
+  "has_official_ru": true
+}

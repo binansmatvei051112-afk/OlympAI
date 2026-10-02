@@ -1,0 +1,23 @@
+{
+  "cf_id": "1272E",
+  "slug": "nearest-opposite-parity-1272e",
+  "name_en": "Nearest Opposite Parity",
+  "name_ru": "Ближайшая противоположная четность",
+  "rating": 1900,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1272/E",
+  "solved_count": 8559,
+  "has_official_ru": true
+}

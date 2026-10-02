@@ -1,0 +1,25 @@
+{
+  "cf_id": "1650D",
+  "slug": "twist-the-permutation-1650d",
+  "name_en": "Twist the Permutation",
+  "name_ru": "Петя и циклические сдвиги",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1650/D",
+  "solved_count": 15404,
+  "has_official_ru": true
+}

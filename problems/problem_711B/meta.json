@@ -1,0 +1,21 @@
+{
+  "cf_id": "711B",
+  "slug": "chris-and-magic-square-711b",
+  "name_en": "Chris and Magic Square",
+  "name_ru": "Крис и магический квадрат",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/711/B",
+  "solved_count": 8691,
+  "has_official_ru": true
+}

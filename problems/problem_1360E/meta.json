@@ -1,0 +1,25 @@
+{
+  "cf_id": "1360E",
+  "slug": "polygon-1360e",
+  "name_en": "Polygon",
+  "name_ru": "Полигон",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "graphs",
+    "implementation",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "графы",
+    "реализация",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1360/E",
+  "solved_count": 28631,
+  "has_official_ru": true
+}

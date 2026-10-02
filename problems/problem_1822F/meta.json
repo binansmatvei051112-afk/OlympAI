@@ -1,0 +1,27 @@
+{
+  "cf_id": "1822F",
+  "slug": "gardening-friends-1822f",
+  "name_en": "Gardening Friends",
+  "name_ru": "Подружки-садоводы",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1822/F",
+  "solved_count": 7964,
+  "has_official_ru": true
+}

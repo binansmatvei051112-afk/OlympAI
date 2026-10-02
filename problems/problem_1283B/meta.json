@@ -1,0 +1,19 @@
+{
+  "cf_id": "1283B",
+  "slug": "candies-division-1283b",
+  "name_en": "Candies Division",
+  "name_ru": "Разделение конфет",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1283/B",
+  "solved_count": 23287,
+  "has_official_ru": true
+}

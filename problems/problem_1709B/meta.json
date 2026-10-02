@@ -1,0 +1,23 @@
+{
+  "cf_id": "1709B",
+  "slug": "also-try-minecraft-1709b",
+  "name_en": "Also Try Minecraft",
+  "name_ru": "Also Try Minecraft",
+  "rating": 900,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1709/B",
+  "solved_count": 26627,
+  "has_official_ru": true
+}

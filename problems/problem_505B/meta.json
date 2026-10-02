@@ -1,0 +1,25 @@
+{
+  "cf_id": "505B",
+  "slug": "mr-kitayuta-s-colorful-graph-505b",
+  "name_en": "Mr. Kitayuta's Colorful Graph",
+  "name_ru": "Цветной граф мистера Китаюта",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/505/B",
+  "solved_count": 15510,
+  "has_official_ru": true
+}

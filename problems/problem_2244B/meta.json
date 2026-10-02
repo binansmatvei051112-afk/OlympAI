@@ -1,0 +1,23 @@
+{
+  "cf_id": "2244B",
+  "slug": "nikita-and-books-2244b",
+  "name_en": "Nikita and Books",
+  "name_ru": "Никита и книги",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2244/B",
+  "solved_count": 25364,
+  "has_official_ru": true
+}

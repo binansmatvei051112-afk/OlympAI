@@ -1,0 +1,19 @@
+{
+  "cf_id": "1362A",
+  "slug": "johnny-and-ancient-computer-1362a",
+  "name_en": "Johnny and Ancient Computer",
+  "name_ru": "Джонни и древний компьютер",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1362/A",
+  "solved_count": 37296,
+  "has_official_ru": true
+}

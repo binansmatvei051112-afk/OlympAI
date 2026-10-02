@@ -1,0 +1,21 @@
+{
+  "cf_id": "1288C",
+  "slug": "two-arrays-1288c",
+  "name_en": "Two Arrays",
+  "name_ru": "Два массива",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "dp"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1288/C",
+  "solved_count": 16048,
+  "has_official_ru": true
+}

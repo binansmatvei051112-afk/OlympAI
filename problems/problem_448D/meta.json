@@ -1,0 +1,21 @@
+{
+  "cf_id": "448D",
+  "slug": "multiplication-table-448d",
+  "name_en": "Multiplication Table",
+  "name_ru": "Про таблицу умножения",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/448/D",
+  "solved_count": 17468,
+  "has_official_ru": true
+}

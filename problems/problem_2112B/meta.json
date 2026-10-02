@@ -1,0 +1,21 @@
+{
+  "cf_id": "2112B",
+  "slug": "shrinking-array-2112b",
+  "name_en": "Shrinking Array",
+  "name_ru": "Сжимающийся массив",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2112/B",
+  "solved_count": 21769,
+  "has_official_ru": true
+}

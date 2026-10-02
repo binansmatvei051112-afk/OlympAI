@@ -1,0 +1,19 @@
+{
+  "cf_id": "1776A",
+  "slug": "walking-boy-1776a",
+  "name_en": "Walking Boy",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1776/A",
+  "solved_count": 8137,
+  "has_official_ru": false
+}

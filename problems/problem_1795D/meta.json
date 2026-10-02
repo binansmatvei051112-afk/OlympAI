@@ -1,0 +1,21 @@
+{
+  "cf_id": "1795D",
+  "slug": "triangle-coloring-1795d",
+  "name_en": "Triangle Coloring",
+  "name_ru": "Раскраска треугольников",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1795/D",
+  "solved_count": 14180,
+  "has_official_ru": true
+}

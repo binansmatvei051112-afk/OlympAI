@@ -1,0 +1,27 @@
+{
+  "cf_id": "1007A",
+  "slug": "reorder-the-array-1007a",
+  "name_en": "Reorder the Array",
+  "name_ru": "Перестановка массива",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "data structures",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "структуры данных",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1007/A",
+  "solved_count": 13277,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1462C",
+  "slug": "unique-number-1462c",
+  "name_en": "Unique Number",
+  "name_ru": "Уникальное число",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1462/C",
+  "solved_count": 37358,
+  "has_official_ru": true
+}

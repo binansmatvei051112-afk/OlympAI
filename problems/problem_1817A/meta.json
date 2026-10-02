@@ -1,0 +1,23 @@
+{
+  "cf_id": "1817A",
+  "slug": "almost-increasing-subsequence-1817a",
+  "name_en": "Almost Increasing Subsequence",
+  "name_ru": "Почти возрастающая подпоследовательность",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1817/A",
+  "solved_count": 13001,
+  "has_official_ru": true
+}

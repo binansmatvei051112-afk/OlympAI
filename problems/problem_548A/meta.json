@@ -1,0 +1,23 @@
+{
+  "cf_id": "548A",
+  "slug": "mike-and-fax-548a",
+  "name_en": "Mike and Fax",
+  "name_ru": "Майк и факс",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/548/A",
+  "solved_count": 10418,
+  "has_official_ru": true
+}

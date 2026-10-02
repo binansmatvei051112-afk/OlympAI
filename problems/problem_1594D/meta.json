@@ -1,0 +1,27 @@
+{
+  "cf_id": "1594D",
+  "slug": "the-number-of-imposters-1594d",
+  "name_en": "The Number of Imposters",
+  "name_ru": "Количество предателей",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1594/D",
+  "solved_count": 10066,
+  "has_official_ru": true
+}

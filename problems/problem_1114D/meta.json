@@ -1,0 +1,19 @@
+{
+  "cf_id": "1114D",
+  "slug": "flood-fill-1114d",
+  "name_en": "Flood Fill",
+  "name_ru": "Игра-заливка",
+  "rating": 1900,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1114/D",
+  "solved_count": 8491,
+  "has_official_ru": true
+}

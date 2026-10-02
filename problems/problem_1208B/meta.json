@@ -1,0 +1,25 @@
+{
+  "cf_id": "1208B",
+  "slug": "uniqueness-1208b",
+  "name_en": "Uniqueness",
+  "name_ru": "Уникальность",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1208/B",
+  "solved_count": 11950,
+  "has_official_ru": true
+}

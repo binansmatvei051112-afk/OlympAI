@@ -1,0 +1,21 @@
+{
+  "cf_id": "1696A",
+  "slug": "nit-orz-1696a",
+  "name_en": "NIT orz!",
+  "name_ru": "НИТ делает orz",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1696/A",
+  "solved_count": 20522,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "276A",
+  "slug": "lunch-rush-276a",
+  "name_en": "Lunch Rush",
+  "name_ru": "Проблемные обеды",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/276/A",
+  "solved_count": 30616,
+  "has_official_ru": true
+}

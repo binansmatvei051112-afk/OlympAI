@@ -1,0 +1,19 @@
+{
+  "cf_id": "903C",
+  "slug": "boxes-packing-903c",
+  "name_en": "Boxes Packing",
+  "name_ru": "Упаковка коробок",
+  "rating": 1200,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/903/C",
+  "solved_count": 23810,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2237B",
+  "slug": "annoying-the-ghost-2237b",
+  "name_en": "Annoying the Ghost",
+  "name_ru": "Раздражительный призрак",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2237/B",
+  "solved_count": 15401,
+  "has_official_ru": true
+}

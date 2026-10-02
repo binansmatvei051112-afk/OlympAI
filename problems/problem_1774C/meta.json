@@ -1,0 +1,23 @@
+{
+  "cf_id": "1774C",
+  "slug": "ice-and-fire-1774c",
+  "name_en": "Ice and Fire",
+  "name_ru": "Лед и пламень",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1774/C",
+  "solved_count": 13440,
+  "has_official_ru": true
+}

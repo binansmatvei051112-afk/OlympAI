@@ -1,0 +1,23 @@
+{
+  "cf_id": "501B",
+  "slug": "misha-and-changing-handles-501b",
+  "name_en": "Misha and Changing Handles",
+  "name_ru": "Миша и смена хэндлов",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "dsu",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "СНМ (система непересекающихся множеств)",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/501/B",
+  "solved_count": 20143,
+  "has_official_ru": true
+}

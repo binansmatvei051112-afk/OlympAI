@@ -1,0 +1,23 @@
+{
+  "cf_id": "1359A",
+  "slug": "berland-poker-1359a",
+  "name_en": "Berland Poker",
+  "name_ru": "Берляндский покер",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1359/A",
+  "solved_count": 32123,
+  "has_official_ru": true
+}

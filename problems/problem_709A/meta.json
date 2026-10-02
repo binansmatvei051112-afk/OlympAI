@@ -1,0 +1,19 @@
+{
+  "cf_id": "709A",
+  "slug": "juicer-709a",
+  "name_en": "Juicer",
+  "name_ru": "Соковыжималка",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/709/A",
+  "solved_count": 39081,
+  "has_official_ru": true
+}

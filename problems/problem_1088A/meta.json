@@ -1,0 +1,21 @@
+{
+  "cf_id": "1088A",
+  "slug": "ehab-and-another-construction-problem-1088a",
+  "name_en": "Ehab and another construction problem",
+  "name_ru": "Ехаб и очередной конструктив",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1088/A",
+  "solved_count": 17753,
+  "has_official_ru": true
+}

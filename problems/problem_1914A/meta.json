@@ -1,0 +1,21 @@
+{
+  "cf_id": "1914A",
+  "slug": "problemsolving-log-1914a",
+  "name_en": "Problemsolving Log",
+  "name_ru": "Журнал решения задач",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1914/A",
+  "solved_count": 35871,
+  "has_official_ru": true
+}

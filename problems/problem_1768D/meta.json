@@ -1,0 +1,25 @@
+{
+  "cf_id": "1768D",
+  "slug": "lucky-permutation-1768d",
+  "name_en": "Lucky Permutation",
+  "name_ru": "Удачная перестановка",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1768/D",
+  "solved_count": 9453,
+  "has_official_ru": true
+}

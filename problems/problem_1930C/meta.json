@@ -1,0 +1,27 @@
+{
+  "cf_id": "1930C",
+  "slug": "lexicographically-largest-1930c",
+  "name_en": "Lexicographically Largest",
+  "name_ru": "Лексикографически наибольший",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1930/C",
+  "solved_count": 8326,
+  "has_official_ru": true
+}

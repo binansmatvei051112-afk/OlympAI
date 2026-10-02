@@ -1,0 +1,23 @@
+{
+  "cf_id": "1795A",
+  "slug": "two-towers-1795a",
+  "name_en": "Two Towers",
+  "name_ru": "Две башни",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1795/A",
+  "solved_count": 24850,
+  "has_official_ru": true
+}

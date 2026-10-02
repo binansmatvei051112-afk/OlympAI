@@ -1,0 +1,23 @@
+{
+  "cf_id": "1915E",
+  "slug": "romantic-glasses-1915e",
+  "name_en": "Romantic Glasses",
+  "name_ru": "Романтические стаканы",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/E",
+  "solved_count": 38230,
+  "has_official_ru": true
+}

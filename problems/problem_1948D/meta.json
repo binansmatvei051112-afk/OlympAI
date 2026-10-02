@@ -1,0 +1,23 @@
+{
+  "cf_id": "1948D",
+  "slug": "tandem-repeats-1948d",
+  "name_en": "Tandem Repeats?",
+  "name_ru": "Тандемные повторы?",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1948/D",
+  "solved_count": 13052,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "2245B",
+  "slug": "delete-and-concatenate-2245b",
+  "name_en": "Delete and Concatenate",
+  "name_ru": "Удалить и сконкатенировать",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2245/B",
+  "solved_count": 11203,
+  "has_official_ru": true
+}

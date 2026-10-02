@@ -1,0 +1,23 @@
+{
+  "cf_id": "1398D",
+  "slug": "colored-rectangles-1398d",
+  "name_en": "Colored Rectangles",
+  "name_ru": "Цветные прямоугольники",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1398/D",
+  "solved_count": 12856,
+  "has_official_ru": true
+}

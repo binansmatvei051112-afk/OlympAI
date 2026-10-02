@@ -1,0 +1,21 @@
+{
+  "cf_id": "1102D",
+  "slug": "balanced-ternary-string-1102d",
+  "name_en": "Balanced Ternary String",
+  "name_ru": "Сбалансированная троичная строка",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1102/D",
+  "solved_count": 8652,
+  "has_official_ru": true
+}

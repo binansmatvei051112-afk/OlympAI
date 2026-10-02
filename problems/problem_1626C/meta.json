@@ -1,0 +1,31 @@
+{
+  "cf_id": "1626C",
+  "slug": "monsters-and-spells-1626c",
+  "name_en": "Monsters And Spells",
+  "name_ru": "Монстры и заклинания",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1626/C",
+  "solved_count": 12072,
+  "has_official_ru": true
+}

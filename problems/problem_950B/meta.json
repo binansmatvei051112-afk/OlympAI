@@ -1,0 +1,21 @@
+{
+  "cf_id": "950B",
+  "slug": "intercepted-message-950b",
+  "name_en": "Intercepted Message",
+  "name_ru": "Перехваченное сообщение",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/950/B",
+  "solved_count": 8071,
+  "has_official_ru": true
+}

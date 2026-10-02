@@ -1,0 +1,23 @@
+{
+  "cf_id": "369C",
+  "slug": "valera-and-elections-369c",
+  "name_en": "Valera and Elections",
+  "name_ru": "Валера и выборы",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/369/C",
+  "solved_count": 12396,
+  "has_official_ru": true
+}

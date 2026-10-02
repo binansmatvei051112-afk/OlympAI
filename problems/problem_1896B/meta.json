@@ -1,0 +1,23 @@
+{
+  "cf_id": "1896B",
+  "slug": "ab-flipping-1896b",
+  "name_en": "AB Flipping",
+  "name_ru": "AB-обмен",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1896/B",
+  "solved_count": 19060,
+  "has_official_ru": true
+}

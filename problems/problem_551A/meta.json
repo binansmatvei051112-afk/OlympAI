@@ -1,0 +1,23 @@
+{
+  "cf_id": "551A",
+  "slug": "gukiz-and-contest-551a",
+  "name_en": "GukiZ and Contest",
+  "name_ru": "GukiZ и контест",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/551/A",
+  "solved_count": 18033,
+  "has_official_ru": true
+}

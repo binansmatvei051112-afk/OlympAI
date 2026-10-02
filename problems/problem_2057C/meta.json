@@ -1,0 +1,25 @@
+{
+  "cf_id": "2057C",
+  "slug": "trip-to-the-olympiad-2057c",
+  "name_en": "Trip to the Olympiad",
+  "name_ru": "Поездка на олимпиаду",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2057/C",
+  "solved_count": 14279,
+  "has_official_ru": true
+}

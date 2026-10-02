@@ -1,0 +1,21 @@
+{
+  "cf_id": "78B",
+  "slug": "easter-eggs-78b",
+  "name_en": "Easter Eggs",
+  "name_ru": "Пасхальные яйца",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/78/B",
+  "solved_count": 15629,
+  "has_official_ru": true
+}

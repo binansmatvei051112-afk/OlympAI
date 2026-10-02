@@ -1,0 +1,21 @@
+{
+  "cf_id": "862A",
+  "slug": "mahmoud-and-ehab-and-the-mex-862a",
+  "name_en": "Mahmoud and Ehab and the MEX",
+  "name_ru": "Махмуд, Ехаб и MEX",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/862/A",
+  "solved_count": 10823,
+  "has_official_ru": true
+}

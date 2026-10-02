@@ -1,0 +1,23 @@
+{
+  "cf_id": "865D",
+  "slug": "buy-low-sell-high-865d",
+  "name_en": "Buy Low Sell High",
+  "name_ru": "Купи дешево, продай дорого",
+  "rating": 2400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/865/D",
+  "solved_count": 8961,
+  "has_official_ru": true
+}

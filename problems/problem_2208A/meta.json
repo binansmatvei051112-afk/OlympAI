@@ -1,0 +1,21 @@
+{
+  "cf_id": "2208A",
+  "slug": "bingo-candies-2208a",
+  "name_en": "Bingo Candies",
+  "name_ru": "Конфетное бинго",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2208/A",
+  "solved_count": 22499,
+  "has_official_ru": true
+}

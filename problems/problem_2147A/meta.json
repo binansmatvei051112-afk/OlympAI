@@ -1,0 +1,21 @@
+{
+  "cf_id": "2147A",
+  "slug": "shortest-increasing-path-2147a",
+  "name_en": "Shortest Increasing Path",
+  "name_ru": "Кратчайший возрастающий путь",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2147/A",
+  "solved_count": 21396,
+  "has_official_ru": true
+}

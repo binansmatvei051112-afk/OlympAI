@@ -1,0 +1,25 @@
+{
+  "cf_id": "574B",
+  "slug": "bear-and-three-musketeers-574b",
+  "name_en": "Bear and Three Musketeers",
+  "name_ru": "Мишка и три мушкетера",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "hashing"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "хеширование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/574/B",
+  "solved_count": 8466,
+  "has_official_ru": true
+}

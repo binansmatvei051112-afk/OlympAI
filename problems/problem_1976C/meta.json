@@ -1,0 +1,27 @@
+{
+  "cf_id": "1976C",
+  "slug": "job-interview-1976c",
+  "name_en": "Job Interview",
+  "name_ru": "Собеседование на работу",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1976/C",
+  "solved_count": 12788,
+  "has_official_ru": true
+}

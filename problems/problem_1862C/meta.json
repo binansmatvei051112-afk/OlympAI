@@ -1,0 +1,25 @@
+{
+  "cf_id": "1862C",
+  "slug": "flower-city-fence-1862c",
+  "name_en": "Flower City Fence",
+  "name_ru": "Забор в цветочном городе",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1862/C",
+  "solved_count": 23463,
+  "has_official_ru": true
+}

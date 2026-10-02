@@ -1,0 +1,23 @@
+{
+  "cf_id": "1857F",
+  "slug": "sum-and-product-1857f",
+  "name_en": "Sum and Product",
+  "name_ru": "Сумма и произведение",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "математика"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1857/F",
+  "solved_count": 14788,
+  "has_official_ru": true
+}

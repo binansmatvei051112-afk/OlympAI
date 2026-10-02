@@ -1,0 +1,21 @@
+{
+  "cf_id": "2146C",
+  "slug": "wrong-binary-search-2146c",
+  "name_en": "Wrong Binary Search",
+  "name_ru": "Неправильный бинарный поиск",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2146/C",
+  "solved_count": 14215,
+  "has_official_ru": true
+}

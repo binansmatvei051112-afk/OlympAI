@@ -1,0 +1,21 @@
+{
+  "cf_id": "898A",
+  "slug": "rounding-898a",
+  "name_en": "Rounding",
+  "name_ru": "Округление",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/898/A",
+  "solved_count": 17802,
+  "has_official_ru": true
+}

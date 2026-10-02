@@ -1,0 +1,21 @@
+{
+  "cf_id": "2075B",
+  "slug": "array-recoloring-2075b",
+  "name_en": "Array Recoloring",
+  "name_ru": "Перекрашивание массива",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2075/B",
+  "solved_count": 19510,
+  "has_official_ru": true
+}

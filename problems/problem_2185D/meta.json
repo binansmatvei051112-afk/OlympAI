@@ -1,0 +1,25 @@
+{
+  "cf_id": "2185D",
+  "slug": "outofmemoryerror-2185d",
+  "name_en": "OutOfMemoryError",
+  "name_ru": "OutOfMemoryError",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2185/D",
+  "solved_count": 22494,
+  "has_official_ru": true
+}

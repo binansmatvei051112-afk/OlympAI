@@ -1,0 +1,25 @@
+{
+  "cf_id": "1794C",
+  "slug": "scoring-subsequences-1794c",
+  "name_en": "Scoring Subsequences",
+  "name_ru": "Оценка подпоследовательностей",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1794/C",
+  "solved_count": 24246,
+  "has_official_ru": true
+}

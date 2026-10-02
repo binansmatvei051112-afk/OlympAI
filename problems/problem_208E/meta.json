@@ -1,0 +1,25 @@
+{
+  "cf_id": "208E",
+  "slug": "blood-cousins-208e",
+  "name_en": "Blood Cousins",
+  "name_ru": "Братья по крови",
+  "rating": 2100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/208/E",
+  "solved_count": 9909,
+  "has_official_ru": true
+}

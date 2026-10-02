@@ -1,0 +1,25 @@
+{
+  "cf_id": "1872E",
+  "slug": "data-structures-fan-1872e",
+  "name_en": "Data Structures Fan",
+  "name_ru": "Фанат структур данных",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1872/E",
+  "solved_count": 23277,
+  "has_official_ru": true
+}

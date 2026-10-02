@@ -1,0 +1,21 @@
+{
+  "cf_id": "746B",
+  "slug": "decoding-746b",
+  "name_en": "Decoding",
+  "name_ru": "Расшифровка",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/746/B",
+  "solved_count": 32564,
+  "has_official_ru": true
+}

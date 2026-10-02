@@ -1,0 +1,23 @@
+{
+  "cf_id": "1738A",
+  "slug": "glory-addicts-1738a",
+  "name_en": "Glory Addicts",
+  "name_ru": "Упоротая слава",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1738/A",
+  "solved_count": 14264,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1682B",
+  "slug": "and-sorting-1682b",
+  "name_en": "AND Sorting",
+  "name_ru": "Сортировка с И",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1682/B",
+  "solved_count": 28840,
+  "has_official_ru": true
+}

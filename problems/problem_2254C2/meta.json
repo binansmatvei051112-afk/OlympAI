@@ -1,0 +1,21 @@
+{
+  "cf_id": "2254C2",
+  "slug": "marenol-hard-version-2254c2",
+  "name_en": "Marenol (hard version)",
+  "name_ru": "Marenol (сложная версия)",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2254/C2",
+  "solved_count": 14499,
+  "has_official_ru": true
+}

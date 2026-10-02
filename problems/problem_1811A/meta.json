@@ -1,0 +1,23 @@
+{
+  "cf_id": "1811A",
+  "slug": "insert-digit-1811a",
+  "name_en": "Insert Digit",
+  "name_ru": "Вставь цифру",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1811/A",
+  "solved_count": 35183,
+  "has_official_ru": true
+}

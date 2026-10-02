@@ -1,0 +1,25 @@
+{
+  "cf_id": "1391C",
+  "slug": "cyclic-permutations-1391c",
+  "name_en": "Cyclic Permutations",
+  "name_ru": "Циклические перестановки",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1391/C",
+  "solved_count": 16239,
+  "has_official_ru": true
+}

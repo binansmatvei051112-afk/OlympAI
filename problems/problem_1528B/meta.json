@@ -1,0 +1,23 @@
+{
+  "cf_id": "1528B",
+  "slug": "kavi-on-pairing-duty-1528b",
+  "name_en": "Kavi on Pairing Duty",
+  "name_ru": "Kavi разбивает на пары",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1528/B",
+  "solved_count": 11129,
+  "has_official_ru": true
+}

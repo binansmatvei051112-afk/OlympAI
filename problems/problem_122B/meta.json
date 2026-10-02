@@ -1,0 +1,21 @@
+{
+  "cf_id": "122B",
+  "slug": "lucky-substring-122b",
+  "name_en": "Lucky Substring",
+  "name_ru": "Счастливая подстрока",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/122/B",
+  "solved_count": 13425,
+  "has_official_ru": true
+}

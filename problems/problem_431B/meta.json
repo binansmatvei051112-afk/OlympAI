@@ -1,0 +1,21 @@
+{
+  "cf_id": "431B",
+  "slug": "shower-line-431b",
+  "name_en": "Shower Line",
+  "name_ru": "Очередь в душ",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/431/B",
+  "solved_count": 11908,
+  "has_official_ru": true
+}

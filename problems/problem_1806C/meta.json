@@ -1,0 +1,23 @@
+{
+  "cf_id": "1806C",
+  "slug": "sequence-master-1806c",
+  "name_en": "Sequence Master",
+  "name_ru": "Мастер последовательностей",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1806/C",
+  "solved_count": 8840,
+  "has_official_ru": true
+}

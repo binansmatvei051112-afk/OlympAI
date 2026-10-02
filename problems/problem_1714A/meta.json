@@ -1,0 +1,21 @@
+{
+  "cf_id": "1714A",
+  "slug": "everyone-loves-to-sleep-1714a",
+  "name_en": "Everyone Loves to Sleep",
+  "name_ru": "Все любят спать",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1714/A",
+  "solved_count": 33742,
+  "has_official_ru": true
+}

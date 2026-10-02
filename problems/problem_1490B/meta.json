@@ -1,0 +1,23 @@
+{
+  "cf_id": "1490B",
+  "slug": "balanced-remainders-1490b",
+  "name_en": "Balanced Remainders",
+  "name_ru": "Сбалансированные остатки",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1490/B",
+  "solved_count": 28236,
+  "has_official_ru": true
+}

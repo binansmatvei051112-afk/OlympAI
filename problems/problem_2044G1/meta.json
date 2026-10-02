@@ -1,0 +1,27 @@
+{
+  "cf_id": "2044G1",
+  "slug": "medium-demon-problem-easy-version-2044g1",
+  "name_en": "Medium Demon Problem (easy version)",
+  "name_ru": "Средняя демоническая задача (легкая версия)",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graph matchings",
+    "graphs",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "паросочетания",
+    "графы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2044/G1",
+  "solved_count": 7765,
+  "has_official_ru": true
+}

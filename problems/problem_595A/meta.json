@@ -1,0 +1,21 @@
+{
+  "cf_id": "595A",
+  "slug": "vitaly-and-night-595a",
+  "name_en": "Vitaly and Night",
+  "name_ru": "Виталий и ночь",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/595/A",
+  "solved_count": 15631,
+  "has_official_ru": true
+}

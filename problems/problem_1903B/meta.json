@@ -1,0 +1,25 @@
+{
+  "cf_id": "1903B",
+  "slug": "storage-room-1903b",
+  "name_en": "StORage room",
+  "name_ru": "ХранИЛИще",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1903/B",
+  "solved_count": 15195,
+  "has_official_ru": true
+}

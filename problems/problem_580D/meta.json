@@ -1,0 +1,21 @@
+{
+  "cf_id": "580D",
+  "slug": "kefa-and-dishes-580d",
+  "name_en": "Kefa and Dishes",
+  "name_ru": "Кефа и блюда",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "dp"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/580/D",
+  "solved_count": 12879,
+  "has_official_ru": true
+}

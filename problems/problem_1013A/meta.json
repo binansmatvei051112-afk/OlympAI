@@ -1,0 +1,19 @@
+{
+  "cf_id": "1013A",
+  "slug": "piles-with-stones-1013a",
+  "name_en": "Piles With Stones",
+  "name_ru": "Кучки с камнями",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1013/A",
+  "solved_count": 11850,
+  "has_official_ru": true
+}

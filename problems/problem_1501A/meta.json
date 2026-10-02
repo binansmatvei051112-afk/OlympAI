@@ -1,0 +1,19 @@
+{
+  "cf_id": "1501A",
+  "slug": "alexey-and-train-1501a",
+  "name_en": "Alexey and Train",
+  "name_ru": "Леша и поезд",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1501/A",
+  "solved_count": 12485,
+  "has_official_ru": true
+}

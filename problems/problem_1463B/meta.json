@@ -1,0 +1,23 @@
+{
+  "cf_id": "1463B",
+  "slug": "find-the-array-1463b",
+  "name_en": "Find The Array",
+  "name_ru": "Найти массив",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1463/B",
+  "solved_count": 21503,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1990D",
+  "slug": "grid-puzzle-1990d",
+  "name_en": "Grid Puzzle",
+  "name_ru": "Задачка на сетке",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1990/D",
+  "solved_count": 8015,
+  "has_official_ru": true
+}

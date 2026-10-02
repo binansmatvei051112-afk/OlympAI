@@ -1,0 +1,23 @@
+{
+  "cf_id": "1217C",
+  "slug": "the-number-of-good-substrings-1217c",
+  "name_en": "The Number Of Good Substrings",
+  "name_ru": "Количество хороших подстрок",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1217/C",
+  "solved_count": 7936,
+  "has_official_ru": true
+}

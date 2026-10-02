@@ -1,0 +1,21 @@
+{
+  "cf_id": "1085A",
+  "slug": "right-left-cipher-1085a",
+  "name_en": "Right-Left Cipher",
+  "name_ru": "Право-левое шифрование",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1085/A",
+  "solved_count": 12785,
+  "has_official_ru": true
+}

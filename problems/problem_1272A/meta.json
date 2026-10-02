@@ -1,0 +1,25 @@
+{
+  "cf_id": "1272A",
+  "slug": "three-friends-1272a",
+  "name_en": "Three Friends",
+  "name_ru": "Три друга",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1272/A",
+  "solved_count": 22318,
+  "has_official_ru": true
+}

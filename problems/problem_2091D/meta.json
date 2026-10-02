@@ -1,0 +1,23 @@
+{
+  "cf_id": "2091D",
+  "slug": "place-of-the-olympiad-2091d",
+  "name_en": "Place of the Olympiad",
+  "name_ru": "Место олимпиады",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2091/D",
+  "solved_count": 24333,
+  "has_official_ru": true
+}

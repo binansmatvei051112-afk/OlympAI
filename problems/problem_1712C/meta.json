@@ -1,0 +1,21 @@
+{
+  "cf_id": "1712C",
+  "slug": "sort-zero-1712c",
+  "name_en": "Sort Zero",
+  "name_ru": "Нуль-сортировка",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1712/C",
+  "solved_count": 21470,
+  "has_official_ru": true
+}

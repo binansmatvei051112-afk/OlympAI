@@ -1,0 +1,23 @@
+{
+  "cf_id": "1003C",
+  "slug": "intense-heat-1003c",
+  "name_en": "Intense Heat",
+  "name_ru": "Сильная жара",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1003/C",
+  "solved_count": 11712,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1845C",
+  "slug": "strong-password-1845c",
+  "name_en": "Strong Password",
+  "name_ru": "Сильный пароль",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1845/C",
+  "solved_count": 17327,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "812C",
+  "slug": "sagheer-and-nubian-market-812c",
+  "name_en": "Sagheer and Nubian Market",
+  "name_ru": "Сахир и нубийский рынок",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/812/C",
+  "solved_count": 18774,
+  "has_official_ru": true
+}

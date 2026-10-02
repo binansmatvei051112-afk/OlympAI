@@ -1,0 +1,25 @@
+{
+  "cf_id": "1451B",
+  "slug": "non-substring-subsequence-1451b",
+  "name_en": "Non-Substring Subsequence",
+  "name_ru": "Неподстрочные подпоследовательности",
+  "rating": 900,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1451/B",
+  "solved_count": 20578,
+  "has_official_ru": true
+}

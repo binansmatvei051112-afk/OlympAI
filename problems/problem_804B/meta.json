@@ -1,0 +1,25 @@
+{
+  "cf_id": "804B",
+  "slug": "minimum-number-of-steps-804b",
+  "name_en": "Minimum number of steps",
+  "name_ru": "Минимальное число шагов",
+  "rating": 1400,
+  "tags_en": [
+    "combinatorics",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/804/B",
+  "solved_count": 10330,
+  "has_official_ru": true
+}

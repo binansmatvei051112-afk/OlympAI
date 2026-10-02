@@ -1,0 +1,21 @@
+{
+  "cf_id": "677B",
+  "slug": "vanya-and-food-processor-677b",
+  "name_en": "Vanya and Food Processor",
+  "name_ru": "Ваня и кухонный комбайн",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/677/B",
+  "solved_count": 8004,
+  "has_official_ru": true
+}

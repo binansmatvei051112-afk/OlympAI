@@ -1,0 +1,23 @@
+{
+  "cf_id": "932B",
+  "slug": "recursive-queries-932b",
+  "name_en": "Recursive Queries",
+  "name_ru": "Рекурсивные запросы",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/932/B",
+  "solved_count": 9535,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1535D",
+  "slug": "playoff-tournament-1535d",
+  "name_en": "Playoff Tournament",
+  "name_ru": "Плей-офф турнир",
+  "rating": 1800,
+  "tags_en": [
+    "data structures",
+    "dfs and similar",
+    "dp",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "DFS и подобные",
+    "динамическое программирование",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1535/D",
+  "solved_count": 8635,
+  "has_official_ru": true
+}

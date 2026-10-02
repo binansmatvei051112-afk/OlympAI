@@ -1,0 +1,25 @@
+{
+  "cf_id": "2227E",
+  "slug": "it-all-went-sideways-2227e",
+  "name_en": "It All Went Sideways",
+  "name_ru": "Всё съехало",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2227/E",
+  "solved_count": 10409,
+  "has_official_ru": true
+}

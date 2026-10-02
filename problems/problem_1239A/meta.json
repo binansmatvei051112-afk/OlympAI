@@ -1,0 +1,23 @@
+{
+  "cf_id": "1239A",
+  "slug": "ivan-the-fool-and-the-probability-theory-1239a",
+  "name_en": "Ivan the Fool and the Probability Theory",
+  "name_ru": "Иванушка-дурачок и теория вероятностей",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1239/A",
+  "solved_count": 7925,
+  "has_official_ru": true
+}

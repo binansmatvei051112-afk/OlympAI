@@ -1,0 +1,19 @@
+{
+  "cf_id": "408B",
+  "slug": "garland-408b",
+  "name_en": "Garland",
+  "name_ru": "Гирлянда",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/408/B",
+  "solved_count": 10514,
+  "has_official_ru": true
+}

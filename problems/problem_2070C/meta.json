@@ -1,0 +1,21 @@
+{
+  "cf_id": "2070C",
+  "slug": "limited-repainting-2070c",
+  "name_en": "Limited Repainting",
+  "name_ru": "Ограниченное перекрашивание",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2070/C",
+  "solved_count": 14437,
+  "has_official_ru": true
+}

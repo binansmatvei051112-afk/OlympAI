@@ -1,0 +1,23 @@
+{
+  "cf_id": "1353E",
+  "slug": "k-periodic-garland-1353e",
+  "name_en": "K-periodic Garland",
+  "name_ru": "К-периодичная гирлянда",
+  "rating": 1900,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1353/E",
+  "solved_count": 8022,
+  "has_official_ru": true
+}

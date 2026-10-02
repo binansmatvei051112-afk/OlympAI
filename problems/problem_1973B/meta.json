@@ -1,0 +1,29 @@
+{
+  "cf_id": "1973B",
+  "slug": "cat-fox-and-the-lonely-array-1973b",
+  "name_en": "Cat, Fox and the Lonely Array",
+  "name_ru": "Кот, Лиса и одинокий массив",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1973/B",
+  "solved_count": 17253,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1739B",
+  "slug": "array-recovery-1739b",
+  "name_en": "Array Recovery",
+  "name_ru": "Восстановление массива",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1739/B",
+  "solved_count": 24764,
+  "has_official_ru": true
+}

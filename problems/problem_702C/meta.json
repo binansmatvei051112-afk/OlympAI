@@ -1,0 +1,23 @@
+{
+  "cf_id": "702C",
+  "slug": "cellular-network-702c",
+  "name_en": "Cellular Network",
+  "name_ru": "Сотовая связь",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/702/C",
+  "solved_count": 25074,
+  "has_official_ru": true
+}

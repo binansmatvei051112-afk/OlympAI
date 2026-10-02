@@ -1,0 +1,21 @@
+{
+  "cf_id": "1923C",
+  "slug": "find-b-1923c",
+  "name_en": "Find B",
+  "name_ru": "Найти B",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1923/C",
+  "solved_count": 19066,
+  "has_official_ru": true
+}

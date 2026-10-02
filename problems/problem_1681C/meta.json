@@ -1,0 +1,21 @@
+{
+  "cf_id": "1681C",
+  "slug": "double-sort-1681c",
+  "name_en": "Double Sort",
+  "name_ru": "Двойная сортировка",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1681/C",
+  "solved_count": 18999,
+  "has_official_ru": true
+}

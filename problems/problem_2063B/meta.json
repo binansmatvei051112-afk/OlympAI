@@ -1,0 +1,25 @@
+{
+  "cf_id": "2063B",
+  "slug": "subsequence-update-2063b",
+  "name_en": "Subsequence Update",
+  "name_ru": "Обновление подпоследовательности",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2063/B",
+  "solved_count": 23810,
+  "has_official_ru": true
+}

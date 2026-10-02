@@ -1,0 +1,21 @@
+{
+  "cf_id": "1526A",
+  "slug": "mean-inequality-1526a",
+  "name_en": "Mean Inequality",
+  "name_ru": "Среднее неравенство...",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1526/A",
+  "solved_count": 25165,
+  "has_official_ru": true
+}

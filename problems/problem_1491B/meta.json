@@ -1,0 +1,21 @@
+{
+  "cf_id": "1491B",
+  "slug": "minimal-cost-1491b",
+  "name_en": "Minimal Cost",
+  "name_ru": "Минимальная стоимость",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1491/B",
+  "solved_count": 14339,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "63A",
+  "slug": "sinking-ship-63a",
+  "name_en": "Sinking Ship",
+  "name_ru": "Кораблекрушение",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/63/A",
+  "solved_count": 13813,
+  "has_official_ru": true
+}

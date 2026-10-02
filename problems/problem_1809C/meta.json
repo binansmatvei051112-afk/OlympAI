@@ -1,0 +1,23 @@
+{
+  "cf_id": "1809C",
+  "slug": "sum-on-subarrays-1809c",
+  "name_en": "Sum on Subarrays",
+  "name_ru": "Суммы на подмассивах",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1809/C",
+  "solved_count": 15600,
+  "has_official_ru": true
+}

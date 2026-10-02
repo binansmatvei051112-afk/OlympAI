@@ -1,0 +1,19 @@
+{
+  "cf_id": "1208A",
+  "slug": "xorinacci-1208a",
+  "name_en": "XORinacci",
+  "name_ru": "XORиначчи",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1208/A",
+  "solved_count": 18416,
+  "has_official_ru": true
+}

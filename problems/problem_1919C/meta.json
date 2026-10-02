@@ -1,0 +1,23 @@
+{
+  "cf_id": "1919C",
+  "slug": "grouping-increases-1919c",
+  "name_en": "Grouping Increases",
+  "name_ru": "Увеличения в группах",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1919/C",
+  "solved_count": 31300,
+  "has_official_ru": true
+}

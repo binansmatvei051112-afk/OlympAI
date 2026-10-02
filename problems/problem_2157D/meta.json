@@ -1,0 +1,29 @@
+{
+  "cf_id": "2157D",
+  "slug": "billion-players-game-2157d",
+  "name_en": "Billion Players Game",
+  "name_ru": "Игра с миллиардом игроков",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings",
+    "ternary search",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки",
+    "тернарный поиск",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2157/D",
+  "solved_count": 8467,
+  "has_official_ru": true
+}

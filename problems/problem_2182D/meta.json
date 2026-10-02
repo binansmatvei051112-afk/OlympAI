@@ -1,0 +1,25 @@
+{
+  "cf_id": "2182D",
+  "slug": "christmas-tree-decoration-2182d",
+  "name_en": "Christmas Tree Decoration",
+  "name_ru": "Украшение новогодней елки",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2182/D",
+  "solved_count": 9714,
+  "has_official_ru": true
+}

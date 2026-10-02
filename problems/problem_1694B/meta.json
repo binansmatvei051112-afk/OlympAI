@@ -1,0 +1,21 @@
+{
+  "cf_id": "1694B",
+  "slug": "paranoid-string-1694b",
+  "name_en": "Paranoid String",
+  "name_ru": "Параноидальная строка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1694/B",
+  "solved_count": 20890,
+  "has_official_ru": true
+}

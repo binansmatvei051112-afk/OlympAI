@@ -1,0 +1,29 @@
+{
+  "cf_id": "1695C",
+  "slug": "zero-path-1695c",
+  "name_en": "Zero Path",
+  "name_ru": "Нулевой путь",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1695/C",
+  "solved_count": 14838,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1743C",
+  "slug": "save-the-magazines-1743c",
+  "name_en": "Save the Magazines",
+  "name_ru": "Журналы Монокарпа",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1743/C",
+  "solved_count": 20923,
+  "has_official_ru": true
+}

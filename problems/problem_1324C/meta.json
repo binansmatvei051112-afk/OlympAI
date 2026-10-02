@@ -1,0 +1,27 @@
+{
+  "cf_id": "1324C",
+  "slug": "frog-jumps-1324c",
+  "name_en": "Frog Jumps",
+  "name_ru": "Прыгающая лягушка",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1324/C",
+  "solved_count": 31088,
+  "has_official_ru": true
+}

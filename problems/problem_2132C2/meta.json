@@ -1,0 +1,23 @@
+{
+  "cf_id": "2132C2",
+  "slug": "the-cunning-seller-hard-version-2132c2",
+  "name_en": "The Cunning Seller (hard version)",
+  "name_ru": "Хитрый продавец (сложная версия)",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/C2",
+  "solved_count": 14005,
+  "has_official_ru": true
+}

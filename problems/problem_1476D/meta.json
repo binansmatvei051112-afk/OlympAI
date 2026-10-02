@@ -1,0 +1,25 @@
+{
+  "cf_id": "1476D",
+  "slug": "journey-1476d",
+  "name_en": "Journey",
+  "name_ru": "Путешествие",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1476/D",
+  "solved_count": 9370,
+  "has_official_ru": true
+}

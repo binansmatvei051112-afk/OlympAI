@@ -1,0 +1,23 @@
+{
+  "cf_id": "2238A",
+  "slug": "another-puzzle-from-papyrus-2238a",
+  "name_en": "Another Puzzle from Papyrus",
+  "name_ru": "Очередная головоломка от Папируса",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2238/A",
+  "solved_count": 20390,
+  "has_official_ru": true
+}

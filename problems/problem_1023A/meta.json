@@ -1,0 +1,23 @@
+{
+  "cf_id": "1023A",
+  "slug": "single-wildcard-pattern-matching-1023a",
+  "name_en": "Single Wildcard Pattern Matching",
+  "name_ru": "Соответствие шаблону с одним джокером",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1023/A",
+  "solved_count": 9416,
+  "has_official_ru": true
+}

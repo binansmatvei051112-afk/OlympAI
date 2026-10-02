@@ -1,0 +1,25 @@
+{
+  "cf_id": "2014D",
+  "slug": "robert-hood-and-mrs-hood-2014d",
+  "name_en": "Robert Hood and Mrs Hood",
+  "name_ru": "Роберт Гуд и миссис Гуд",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2014/D",
+  "solved_count": 16489,
+  "has_official_ru": true
+}

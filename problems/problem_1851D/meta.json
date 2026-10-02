@@ -1,0 +1,21 @@
+{
+  "cf_id": "1851D",
+  "slug": "prefix-permutation-sums-1851d",
+  "name_en": "Prefix Permutation Sums",
+  "name_ru": "Префиксные суммы перестановки",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1851/D",
+  "solved_count": 17658,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1675C",
+  "slug": "detective-task-1675c",
+  "name_en": "Detective Task",
+  "name_ru": "Детективная задача",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1675/C",
+  "solved_count": 19536,
+  "has_official_ru": true
+}

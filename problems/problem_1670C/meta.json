@@ -1,0 +1,29 @@
+{
+  "cf_id": "1670C",
+  "slug": "where-is-the-pizza-1670c",
+  "name_en": "Where is the Pizza?",
+  "name_ru": "Где пицца?",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1670/C",
+  "solved_count": 11248,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "379B",
+  "slug": "new-year-present-379b",
+  "name_en": "New Year Present",
+  "name_ru": "Новогодний подарок",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/379/B",
+  "solved_count": 7649,
+  "has_official_ru": true
+}

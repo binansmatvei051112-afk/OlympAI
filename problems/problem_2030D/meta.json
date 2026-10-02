@@ -1,0 +1,23 @@
+{
+  "cf_id": "2030D",
+  "slug": "qed-s-favorite-permutation-2030d",
+  "name_en": "QED's Favorite Permutation",
+  "name_ru": "Любимая перестановка ЧТД",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2030/D",
+  "solved_count": 8991,
+  "has_official_ru": true
+}

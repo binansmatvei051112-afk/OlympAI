@@ -1,0 +1,21 @@
+{
+  "cf_id": "1269B",
+  "slug": "modulo-equality-1269b",
+  "name_en": "Modulo Equality",
+  "name_ru": "Равенство по модулю",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1269/B",
+  "solved_count": 9787,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1623C",
+  "slug": "balanced-stone-heaps-1623c",
+  "name_en": "Balanced Stone Heaps",
+  "name_ru": "Сбалансированные кучки камней",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1623/C",
+  "solved_count": 14786,
+  "has_official_ru": true
+}

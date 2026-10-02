@@ -1,0 +1,29 @@
+{
+  "cf_id": "2110D",
+  "slug": "fewer-batteries-2110d",
+  "name_en": "Fewer Batteries",
+  "name_ru": "Меньше батареек",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy",
+    "hashing"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "хеширование"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2110/D",
+  "solved_count": 8979,
+  "has_official_ru": true
+}

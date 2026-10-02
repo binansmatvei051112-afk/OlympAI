@@ -1,0 +1,25 @@
+{
+  "cf_id": "1934B",
+  "slug": "yet-another-coin-problem-1934b",
+  "name_en": "Yet Another Coin Problem",
+  "name_ru": "Еще одна задача о монетах",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1934/B",
+  "solved_count": 22567,
+  "has_official_ru": true
+}

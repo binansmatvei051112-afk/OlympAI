@@ -1,0 +1,21 @@
+{
+  "cf_id": "1237A",
+  "slug": "balanced-rating-changes-1237a",
+  "name_en": "Balanced Rating Changes",
+  "name_ru": "Сбалансированные изменения рейтинга",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1237/A",
+  "solved_count": 22664,
+  "has_official_ru": true
+}

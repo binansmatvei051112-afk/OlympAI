@@ -1,0 +1,21 @@
+{
+  "cf_id": "1766C",
+  "slug": "hamiltonian-wall-1766c",
+  "name_en": "Hamiltonian Wall",
+  "name_ru": "Гамильтонова стена",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1766/C",
+  "solved_count": 15211,
+  "has_official_ru": true
+}

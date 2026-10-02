@@ -1,0 +1,25 @@
+{
+  "cf_id": "1829E",
+  "slug": "the-lakes-1829e",
+  "name_en": "The Lakes",
+  "name_ru": "Озера",
+  "rating": 1100,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/E",
+  "solved_count": 28274,
+  "has_official_ru": true
+}

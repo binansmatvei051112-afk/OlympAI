@@ -1,0 +1,21 @@
+{
+  "cf_id": "591B",
+  "slug": "rebranding-591b",
+  "name_en": "Rebranding",
+  "name_ru": "Ребрендинг",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/591/B",
+  "solved_count": 8714,
+  "has_official_ru": true
+}

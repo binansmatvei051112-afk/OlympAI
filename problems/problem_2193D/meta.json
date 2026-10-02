@@ -1,0 +1,23 @@
+{
+  "cf_id": "2193D",
+  "slug": "monster-game-2193d",
+  "name_en": "Monster Game",
+  "name_ru": "Игра с монстрами",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2193/D",
+  "solved_count": 23404,
+  "has_official_ru": true
+}

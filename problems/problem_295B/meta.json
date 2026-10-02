@@ -1,0 +1,23 @@
+{
+  "cf_id": "295B",
+  "slug": "greg-and-graph-295b",
+  "name_en": "Greg and Graph",
+  "name_ru": "Егор и граф",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/295/B",
+  "solved_count": 19006,
+  "has_official_ru": true
+}

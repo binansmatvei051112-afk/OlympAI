@@ -1,0 +1,19 @@
+{
+  "cf_id": "628D",
+  "slug": "magic-numbers-628d",
+  "name_en": "Magic Numbers",
+  "name_ru": "Волшебные числа",
+  "rating": 2200,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/628/D",
+  "solved_count": 9319,
+  "has_official_ru": true
+}

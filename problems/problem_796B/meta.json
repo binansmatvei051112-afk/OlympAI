@@ -1,0 +1,19 @@
+{
+  "cf_id": "796B",
+  "slug": "find-the-bone-796b",
+  "name_en": "Find The Bone",
+  "name_ru": "Найти кость",
+  "rating": 1300,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/796/B",
+  "solved_count": 9796,
+  "has_official_ru": true
+}

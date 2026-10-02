@@ -1,0 +1,27 @@
+{
+  "cf_id": "1923D",
+  "slug": "slimes-1923d",
+  "name_en": "Slimes",
+  "name_ru": "Слизни",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1923/D",
+  "solved_count": 8636,
+  "has_official_ru": true
+}

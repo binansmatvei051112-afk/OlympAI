@@ -1,0 +1,21 @@
+{
+  "cf_id": "1100B",
+  "slug": "build-a-contest-1100b",
+  "name_en": "Build a Contest",
+  "name_ru": "Сборка контеста",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1100/B",
+  "solved_count": 11907,
+  "has_official_ru": true
+}

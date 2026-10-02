@@ -1,0 +1,21 @@
+{
+  "cf_id": "2010C1",
+  "slug": "message-transmission-error-easy-version-2010c1",
+  "name_en": "Message Transmission Error (easy version)",
+  "name_ru": "Ошибка передачи сообщения (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2010/C1",
+  "solved_count": 9557,
+  "has_official_ru": true
+}

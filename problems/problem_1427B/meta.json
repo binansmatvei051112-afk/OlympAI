@@ -1,0 +1,23 @@
+{
+  "cf_id": "1427B",
+  "slug": "chess-cheater-1427b",
+  "name_en": "Chess Cheater",
+  "name_ru": "Шахматный мошенник",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1427/B",
+  "solved_count": 11559,
+  "has_official_ru": true
+}

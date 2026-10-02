@@ -1,0 +1,25 @@
+{
+  "cf_id": "253B",
+  "slug": "physics-practical-253b",
+  "name_en": "Physics Practical",
+  "name_ru": "Физпрактикум",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/253/B",
+  "solved_count": 12586,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1957B",
+  "slug": "a-bit-of-a-construction-1957b",
+  "name_en": "A BIT of a Construction",
+  "name_ru": "Битовая конструкция",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1957/B",
+  "solved_count": 20889,
+  "has_official_ru": true
+}

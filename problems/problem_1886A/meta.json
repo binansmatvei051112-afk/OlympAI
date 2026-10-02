@@ -1,0 +1,23 @@
+{
+  "cf_id": "1886A",
+  "slug": "sum-of-three-1886a",
+  "name_en": "Sum of Three",
+  "name_ru": "Сумма трех",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1886/A",
+  "solved_count": 27972,
+  "has_official_ru": true
+}

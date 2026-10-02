@@ -1,0 +1,19 @@
+{
+  "cf_id": "820A",
+  "slug": "mister-b-and-book-reading-820a",
+  "name_en": "Mister B and Book Reading",
+  "name_ru": "Мистер Б и чтение книги",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/820/A",
+  "solved_count": 8781,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1805D",
+  "slug": "a-wide-wide-graph-1805d",
+  "name_en": "A Wide, Wide Graph",
+  "name_ru": "Широкий-преширокий граф",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1805/D",
+  "solved_count": 9940,
+  "has_official_ru": true
+}

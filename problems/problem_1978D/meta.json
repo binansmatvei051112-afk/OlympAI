@@ -1,0 +1,25 @@
+{
+  "cf_id": "1978D",
+  "slug": "elections-1978d",
+  "name_en": "Elections",
+  "name_ru": "Выборы",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1978/D",
+  "solved_count": 14009,
+  "has_official_ru": true
+}

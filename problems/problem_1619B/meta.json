@@ -1,0 +1,21 @@
+{
+  "cf_id": "1619B",
+  "slug": "squares-and-cubes-1619b",
+  "name_en": "Squares and Cubes",
+  "name_ru": "Квадраты и кубы",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1619/B",
+  "solved_count": 33550,
+  "has_official_ru": true
+}

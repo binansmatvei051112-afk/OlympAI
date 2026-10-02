@@ -1,0 +1,27 @@
+{
+  "cf_id": "1918B",
+  "slug": "minimize-inversions-1918b",
+  "name_en": "Minimize Inversions",
+  "name_ru": "Минимизируйте инверсии",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1918/B",
+  "solved_count": 27701,
+  "has_official_ru": true
+}

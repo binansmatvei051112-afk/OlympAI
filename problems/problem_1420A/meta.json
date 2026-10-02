@@ -1,0 +1,21 @@
+{
+  "cf_id": "1420A",
+  "slug": "cubes-sorting-1420a",
+  "name_en": "Cubes Sorting",
+  "name_ru": "Сортировка кубов",
+  "rating": 900,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1420/A",
+  "solved_count": 25519,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2187A",
+  "slug": "restricted-sorting-2187a",
+  "name_en": "Restricted Sorting",
+  "name_ru": "Ограниченная сортировка",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2187/A",
+  "solved_count": 17109,
+  "has_official_ru": true
+}

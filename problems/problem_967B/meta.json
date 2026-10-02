@@ -1,0 +1,21 @@
+{
+  "cf_id": "967B",
+  "slug": "watering-system-967b",
+  "name_en": "Watering System",
+  "name_ru": "Поливальная система",
+  "rating": 1000,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/967/B",
+  "solved_count": 8016,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2026B",
+  "slug": "black-cells-2026b",
+  "name_en": "Black Cells",
+  "name_ru": "Черные клетки",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2026/B",
+  "solved_count": 16969,
+  "has_official_ru": true
+}

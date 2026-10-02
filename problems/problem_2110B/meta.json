@@ -1,0 +1,19 @@
+{
+  "cf_id": "2110B",
+  "slug": "down-with-brackets-2110b",
+  "name_en": "Down with Brackets",
+  "name_ru": "Долой скобки",
+  "rating": 900,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2110/B",
+  "solved_count": 28523,
+  "has_official_ru": true
+}

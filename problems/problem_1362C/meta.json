@@ -1,0 +1,23 @@
+{
+  "cf_id": "1362C",
+  "slug": "johnny-and-another-rating-drop-1362c",
+  "name_en": "Johnny and Another Rating Drop",
+  "name_ru": "Джонни и ещё одно падение рейтинга",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1362/C",
+  "solved_count": 25368,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1945E",
+  "slug": "binary-search-1945e",
+  "name_en": "Binary Search",
+  "name_ru": "Бинарный поиск",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1945/E",
+  "solved_count": 9997,
+  "has_official_ru": true
+}

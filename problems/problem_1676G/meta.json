@@ -1,0 +1,25 @@
+{
+  "cf_id": "1676G",
+  "slug": "white-black-balanced-subtrees-1676g",
+  "name_en": "White-Black Balanced Subtrees",
+  "name_ru": "Чёрно-белые сбалансированные поддеревья",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/G",
+  "solved_count": 26825,
+  "has_official_ru": true
+}

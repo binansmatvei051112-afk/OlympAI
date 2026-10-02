@@ -1,0 +1,25 @@
+{
+  "cf_id": "1437D",
+  "slug": "minimal-height-tree-1437d",
+  "name_en": "Minimal Height Tree",
+  "name_ru": "Дерево минимальной высоты",
+  "rating": 1600,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1437/D",
+  "solved_count": 14715,
+  "has_official_ru": true
+}

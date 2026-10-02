@@ -1,0 +1,21 @@
+{
+  "cf_id": "1594B",
+  "slug": "special-numbers-1594b",
+  "name_en": "Special Numbers",
+  "name_ru": "Особые числа",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1594/B",
+  "solved_count": 22667,
+  "has_official_ru": true
+}

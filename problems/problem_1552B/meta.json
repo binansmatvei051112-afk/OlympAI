@@ -1,0 +1,25 @@
+{
+  "cf_id": "1552B",
+  "slug": "running-for-gold-1552b",
+  "name_en": "Running for Gold",
+  "name_ru": "Забег за золотом",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "graphs",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1552/B",
+  "solved_count": 17251,
+  "has_official_ru": true
+}

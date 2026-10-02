@@ -1,0 +1,19 @@
+{
+  "cf_id": "137B",
+  "slug": "permutation-137b",
+  "name_en": "Permutation",
+  "name_ru": "Перестановка",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/137/B",
+  "solved_count": 15450,
+  "has_official_ru": true
+}

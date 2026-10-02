@@ -1,0 +1,19 @@
+{
+  "cf_id": "976A",
+  "slug": "minimum-binary-number-976a",
+  "name_en": "Minimum Binary Number",
+  "name_ru": "Минимальное двоичное число",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/976/A",
+  "solved_count": 11063,
+  "has_official_ru": true
+}

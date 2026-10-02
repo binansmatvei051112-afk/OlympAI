@@ -1,0 +1,25 @@
+{
+  "cf_id": "1882B",
+  "slug": "sets-and-union-1882b",
+  "name_en": "Sets and Union",
+  "name_ru": "Объединение множеств",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1882/B",
+  "solved_count": 17719,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2034C",
+  "slug": "trapped-in-the-witch-s-labyrinth-2034c",
+  "name_en": "Trapped in the Witch's Labyrinth",
+  "name_ru": "Заперт в лабиринте ведьмы",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2034/C",
+  "solved_count": 9485,
+  "has_official_ru": true
+}

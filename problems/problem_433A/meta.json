@@ -1,0 +1,21 @@
+{
+  "cf_id": "433A",
+  "slug": "kitahara-haruki-s-gift-433a",
+  "name_en": "Kitahara Haruki's Gift",
+  "name_ru": "Подарок Китахара Харуки",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/433/A",
+  "solved_count": 18223,
+  "has_official_ru": true
+}

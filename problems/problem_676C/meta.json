@@ -1,0 +1,25 @@
+{
+  "cf_id": "676C",
+  "slug": "vasya-and-string-676c",
+  "name_en": "Vasya and String",
+  "name_ru": "Вася и строка",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/676/C",
+  "solved_count": 23962,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1082A",
+  "slug": "vasya-and-book-1082a",
+  "name_en": "Vasya and Book",
+  "name_ru": "Вася и книга",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1082/A",
+  "solved_count": 9486,
+  "has_official_ru": true
+}

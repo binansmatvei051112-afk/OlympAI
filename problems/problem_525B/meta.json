@@ -1,0 +1,25 @@
+{
+  "cf_id": "525B",
+  "slug": "pasha-and-string-525b",
+  "name_en": "Pasha and String",
+  "name_ru": "Паша и строка",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/525/B",
+  "solved_count": 10375,
+  "has_official_ru": true
+}

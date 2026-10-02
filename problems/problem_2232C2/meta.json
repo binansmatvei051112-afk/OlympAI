@@ -1,0 +1,25 @@
+{
+  "cf_id": "2232C2",
+  "slug": "seating-arrangement-hard-version-2232c2",
+  "name_en": "Seating Arrangement (Hard Version)",
+  "name_ru": "Рассадка за столами (сложная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2232/C2",
+  "solved_count": 9116,
+  "has_official_ru": true
+}

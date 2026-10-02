@@ -1,0 +1,21 @@
+{
+  "cf_id": "499A",
+  "slug": "watching-a-movie-499a",
+  "name_en": "Watching a movie",
+  "name_ru": "Просмотр фильма",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/499/A",
+  "solved_count": 14886,
+  "has_official_ru": true
+}

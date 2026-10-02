@@ -1,0 +1,19 @@
+{
+  "cf_id": "757A",
+  "slug": "gotta-catch-em-all-757a",
+  "name_en": "Gotta Catch Em' All!",
+  "name_ru": "Поймать всех!",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/757/A",
+  "solved_count": 11940,
+  "has_official_ru": true
+}

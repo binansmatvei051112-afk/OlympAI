@@ -1,0 +1,21 @@
+{
+  "cf_id": "2027B",
+  "slug": "stalin-sort-2027b",
+  "name_en": "Stalin Sort",
+  "name_ru": "Сталинская сортировка",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2027/B",
+  "solved_count": 18157,
+  "has_official_ru": true
+}

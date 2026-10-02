@@ -1,0 +1,25 @@
+{
+  "cf_id": "1829G",
+  "slug": "hits-different-1829g",
+  "name_en": "Hits Different",
+  "name_ru": "Пирамида из банок",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/G",
+  "solved_count": 16470,
+  "has_official_ru": true
+}

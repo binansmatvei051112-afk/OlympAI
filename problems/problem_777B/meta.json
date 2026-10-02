@@ -1,0 +1,25 @@
+{
+  "cf_id": "777B",
+  "slug": "game-of-credit-cards-777b",
+  "name_en": "Game of Credit Cards",
+  "name_ru": "Игра: Банковские карты",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/777/B",
+  "solved_count": 10064,
+  "has_official_ru": true
+}

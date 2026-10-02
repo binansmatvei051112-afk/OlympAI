@@ -1,0 +1,27 @@
+{
+  "cf_id": "1861C",
+  "slug": "queries-for-the-array-1861c",
+  "name_en": "Queries for the Array",
+  "name_ru": "Запросы к массиву",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "dfs and similar",
+    "implementation",
+    "strings",
+    "trees"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "DFS и подобные",
+    "реализация",
+    "строки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1861/C",
+  "solved_count": 12597,
+  "has_official_ru": true
+}

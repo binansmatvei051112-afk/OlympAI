@@ -1,0 +1,23 @@
+{
+  "cf_id": "1842B",
+  "slug": "tenzing-and-books-1842b",
+  "name_en": "Tenzing and Books",
+  "name_ru": "Тенцинг и книги",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1842/B",
+  "solved_count": 28363,
+  "has_official_ru": true
+}

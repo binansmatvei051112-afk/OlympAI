@@ -1,0 +1,29 @@
+{
+  "cf_id": "500B",
+  "slug": "new-year-permutation-500b",
+  "name_en": "New Year Permutation",
+  "name_ru": "Новогодняя перестановка",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/500/B",
+  "solved_count": 9776,
+  "has_official_ru": true
+}

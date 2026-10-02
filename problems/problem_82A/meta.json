@@ -1,0 +1,21 @@
+{
+  "cf_id": "82A",
+  "slug": "double-cola-82a",
+  "name_en": "Double Cola",
+  "name_ru": "Double Cola",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/82/A",
+  "solved_count": 32729,
+  "has_official_ru": true
+}

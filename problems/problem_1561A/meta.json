@@ -1,0 +1,23 @@
+{
+  "cf_id": "1561A",
+  "slug": "simply-strange-sort-1561a",
+  "name_en": "Simply Strange Sort",
+  "name_ru": "Простая странная сортировка",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1561/A",
+  "solved_count": 17279,
+  "has_official_ru": true
+}

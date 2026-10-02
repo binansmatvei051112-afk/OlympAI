@@ -1,0 +1,29 @@
+{
+  "cf_id": "165C",
+  "slug": "another-problem-on-strings-165c",
+  "name_en": "Another Problem on Strings",
+  "name_ru": "Еще одна строковая задача",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "dp",
+    "math",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "динамическое программирование",
+    "математика",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/165/C",
+  "solved_count": 14191,
+  "has_official_ru": true
+}

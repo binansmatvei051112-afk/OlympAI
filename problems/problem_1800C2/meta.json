@@ -1,0 +1,21 @@
+{
+  "cf_id": "1800C2",
+  "slug": "powering-the-hero-hard-version-1800c2",
+  "name_en": "Powering the Hero (hard version)",
+  "name_ru": "Усиление героев (сложная версия)",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1800/C2",
+  "solved_count": 28203,
+  "has_official_ru": true
+}

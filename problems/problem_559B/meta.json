@@ -1,0 +1,25 @@
+{
+  "cf_id": "559B",
+  "slug": "equivalent-strings-559b",
+  "name_en": "Equivalent Strings",
+  "name_ru": "Эквивалентные строки",
+  "rating": 1700,
+  "tags_en": [
+    "divide and conquer",
+    "hashing",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "разделяй и властвуй",
+    "хеширование",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/559/B",
+  "solved_count": 11942,
+  "has_official_ru": true
+}

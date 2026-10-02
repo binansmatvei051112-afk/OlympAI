@@ -1,0 +1,23 @@
+{
+  "cf_id": "2070B",
+  "slug": "robot-program-2070b",
+  "name_en": "Robot Program",
+  "name_ru": "Программа робота",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2070/B",
+  "solved_count": 20175,
+  "has_official_ru": true
+}

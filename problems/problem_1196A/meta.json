@@ -1,0 +1,23 @@
+{
+  "cf_id": "1196A",
+  "slug": "three-piles-of-candies-1196a",
+  "name_en": "Three Piles of Candies",
+  "name_ru": "Три кучки с конфетами",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1196/A",
+  "solved_count": 29382,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1359D",
+  "slug": "yet-another-yet-another-task-1359d",
+  "name_en": "Yet Another Yet Another Task",
+  "name_ru": "Очередная очередная задача",
+  "rating": 2000,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1359/D",
+  "solved_count": 11061,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1893B",
+  "slug": "neutral-tonality-1893b",
+  "name_en": "Neutral Tonality",
+  "name_ru": "Нейтральная тональность",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1893/B",
+  "solved_count": 12049,
+  "has_official_ru": true
+}

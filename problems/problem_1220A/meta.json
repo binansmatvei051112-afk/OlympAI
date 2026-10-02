@@ -1,0 +1,23 @@
+{
+  "cf_id": "1220A",
+  "slug": "cards-1220a",
+  "name_en": "Cards",
+  "name_ru": "Карточки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1220/A",
+  "solved_count": 33252,
+  "has_official_ru": true
+}

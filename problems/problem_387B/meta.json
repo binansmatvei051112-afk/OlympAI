@@ -1,0 +1,23 @@
+{
+  "cf_id": "387B",
+  "slug": "george-and-round-387b",
+  "name_en": "George and Round",
+  "name_ru": "Георгий и раунд",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/387/B",
+  "solved_count": 13159,
+  "has_official_ru": true
+}

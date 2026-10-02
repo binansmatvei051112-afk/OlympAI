@@ -1,0 +1,21 @@
+{
+  "cf_id": "864A",
+  "slug": "fair-game-864a",
+  "name_en": "Fair Game",
+  "name_ru": "Честная игра",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/864/A",
+  "solved_count": 12379,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1861D",
+  "slug": "sorting-by-multiplication-1861d",
+  "name_en": "Sorting By Multiplication",
+  "name_ru": "Сортировка умножением",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1861/D",
+  "solved_count": 8191,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2121E",
+  "slug": "sponsor-of-your-problems-2121e",
+  "name_en": "Sponsor of Your Problems",
+  "name_ru": "Спонсор твоих проблем",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2121/E",
+  "solved_count": 15407,
+  "has_official_ru": true
+}

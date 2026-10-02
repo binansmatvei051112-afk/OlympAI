@@ -1,0 +1,23 @@
+{
+  "cf_id": "1737B",
+  "slug": "ela-s-fitness-and-the-luxury-number-1737b",
+  "name_en": "Ela's Fitness and the Luxury Number",
+  "name_ru": "Фитнес Элы и роскошные числа",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1737/B",
+  "solved_count": 10292,
+  "has_official_ru": true
+}

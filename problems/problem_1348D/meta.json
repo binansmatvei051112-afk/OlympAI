@@ -1,0 +1,27 @@
+{
+  "cf_id": "1348D",
+  "slug": "phoenix-and-science-1348d",
+  "name_en": "Phoenix and Science",
+  "name_ru": "Феникс и наука",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1348/D",
+  "solved_count": 9440,
+  "has_official_ru": true
+}

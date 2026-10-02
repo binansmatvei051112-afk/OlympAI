@@ -1,0 +1,21 @@
+{
+  "cf_id": "1635C",
+  "slug": "differential-sorting-1635c",
+  "name_en": "Differential Sorting",
+  "name_ru": "Дифференциальная сортировка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1635/C",
+  "solved_count": 27443,
+  "has_official_ru": true
+}

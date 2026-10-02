@@ -1,0 +1,19 @@
+{
+  "cf_id": "1633A",
+  "slug": "div-7-1633a",
+  "name_en": "Div. 7",
+  "name_ru": "Div. 7",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1633/A",
+  "solved_count": 36555,
+  "has_official_ru": true
+}

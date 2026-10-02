@@ -1,0 +1,21 @@
+{
+  "cf_id": "259B",
+  "slug": "little-elephant-and-magic-square-259b",
+  "name_en": "Little Elephant and Magic Square",
+  "name_ru": "Маленький Слоник и магический квадрат",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/259/B",
+  "solved_count": 14800,
+  "has_official_ru": true
+}

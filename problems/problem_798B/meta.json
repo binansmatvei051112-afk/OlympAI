@@ -1,0 +1,23 @@
+{
+  "cf_id": "798B",
+  "slug": "mike-and-strings-798b",
+  "name_en": "Mike and strings",
+  "name_ru": "Майк и строки",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/798/B",
+  "solved_count": 9415,
+  "has_official_ru": true
+}

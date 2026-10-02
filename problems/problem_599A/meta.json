@@ -1,0 +1,19 @@
+{
+  "cf_id": "599A",
+  "slug": "patrick-and-shopping-599a",
+  "name_en": "Patrick and Shopping",
+  "name_ru": "Патрик и поход в магазин",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/599/A",
+  "solved_count": 31987,
+  "has_official_ru": true
+}

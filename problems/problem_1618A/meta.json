@@ -1,0 +1,21 @@
+{
+  "cf_id": "1618A",
+  "slug": "polycarp-and-sums-of-subsequences-1618a",
+  "name_en": "Polycarp and Sums of Subsequences",
+  "name_ru": "Поликарп и суммы подпоследовательностей",
+  "rating": 800,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1618/A",
+  "solved_count": 34912,
+  "has_official_ru": true
+}

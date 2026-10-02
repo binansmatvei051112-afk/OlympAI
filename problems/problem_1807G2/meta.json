@@ -1,0 +1,27 @@
+{
+  "cf_id": "1807G2",
+  "slug": "subsequence-addition-hard-version-1807g2",
+  "name_en": "Subsequence Addition (Hard Version)",
+  "name_ru": "Последовательное сложение (сложная версия)",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1807/G2",
+  "solved_count": 30323,
+  "has_official_ru": true
+}

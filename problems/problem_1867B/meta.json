@@ -1,0 +1,23 @@
+{
+  "cf_id": "1867B",
+  "slug": "xor-palindromes-1867b",
+  "name_en": "XOR Palindromes",
+  "name_ru": "Палиндромный XOR",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1867/B",
+  "solved_count": 18878,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "242B",
+  "slug": "big-segment-242b",
+  "name_en": "Big Segment",
+  "name_ru": "Большой отрезок",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/242/B",
+  "solved_count": 17596,
+  "has_official_ru": true
+}

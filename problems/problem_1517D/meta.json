@@ -1,0 +1,23 @@
+{
+  "cf_id": "1517D",
+  "slug": "explorer-space-1517d",
+  "name_en": "Explorer Space",
+  "name_ru": "Исследовательская выставка",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1517/D",
+  "solved_count": 9613,
+  "has_official_ru": true
+}

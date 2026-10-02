@@ -1,0 +1,19 @@
+{
+  "cf_id": "1281A",
+  "slug": "suffix-three-1281a",
+  "name_en": "Suffix Three",
+  "name_ru": "Suffix Three",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1281/A",
+  "solved_count": 19034,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1335E2",
+  "slug": "three-blocks-palindrome-hard-version-1335e2",
+  "name_en": "Three Blocks Palindrome (hard version)",
+  "name_ru": "Палиндром из трех блоков (сложная версия)",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1335/E2",
+  "solved_count": 9647,
+  "has_official_ru": true
+}

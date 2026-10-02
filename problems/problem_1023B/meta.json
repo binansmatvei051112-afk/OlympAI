@@ -1,0 +1,19 @@
+{
+  "cf_id": "1023B",
+  "slug": "pair-of-toys-1023b",
+  "name_en": "Pair of Toys",
+  "name_ru": "Пара игрушек",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1023/B",
+  "solved_count": 11889,
+  "has_official_ru": true
+}

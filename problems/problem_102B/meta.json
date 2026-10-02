@@ -1,0 +1,19 @@
+{
+  "cf_id": "102B",
+  "slug": "sum-of-digits-102b",
+  "name_en": "Sum of Digits",
+  "name_ru": "Сумма цифр",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 265,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/102/B",
+  "solved_count": 33017,
+  "has_official_ru": true
+}

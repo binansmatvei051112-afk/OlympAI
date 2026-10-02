@@ -1,0 +1,21 @@
+{
+  "cf_id": "1846A",
+  "slug": "rudolph-and-cut-the-rope-1846a",
+  "name_en": "Rudolph and Cut the Rope",
+  "name_ru": "Рудольф и перерезание верёвки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1846/A",
+  "solved_count": 35125,
+  "has_official_ru": true
+}

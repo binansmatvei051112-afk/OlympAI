@@ -1,0 +1,27 @@
+{
+  "cf_id": "1714D",
+  "slug": "color-with-occurrences-1714d",
+  "name_en": "Color with Occurrences",
+  "name_ru": "Покрась вхождениями",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1714/D",
+  "solved_count": 10565,
+  "has_official_ru": true
+}

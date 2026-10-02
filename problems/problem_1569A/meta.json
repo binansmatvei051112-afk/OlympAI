@@ -1,0 +1,19 @@
+{
+  "cf_id": "1569A",
+  "slug": "balanced-substring-1569a",
+  "name_en": "Balanced Substring",
+  "name_ru": "Сбалансированная подстрока",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1569/A",
+  "solved_count": 26739,
+  "has_official_ru": true
+}

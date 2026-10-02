@@ -1,0 +1,25 @@
+{
+  "cf_id": "1393B",
+  "slug": "applejack-and-storages-1393b",
+  "name_en": "Applejack and Storages",
+  "name_ru": "Эпплджек и хранилища",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1393/B",
+  "solved_count": 17521,
+  "has_official_ru": true
+}

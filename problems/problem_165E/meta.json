@@ -1,0 +1,25 @@
+{
+  "cf_id": "165E",
+  "slug": "compatible-numbers-165e",
+  "name_en": "Compatible Numbers",
+  "name_ru": "Совместимые числа",
+  "rating": 2200,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dfs and similar",
+    "dp"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/165/E",
+  "solved_count": 10363,
+  "has_official_ru": true
+}

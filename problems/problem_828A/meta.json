@@ -1,0 +1,19 @@
+{
+  "cf_id": "828A",
+  "slug": "restaurant-tables-828a",
+  "name_en": "Restaurant Tables",
+  "name_ru": "Столы в ресторане",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/828/A",
+  "solved_count": 8526,
+  "has_official_ru": true
+}

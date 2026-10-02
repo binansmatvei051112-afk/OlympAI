@@ -1,0 +1,21 @@
+{
+  "cf_id": "919C",
+  "slug": "seat-arrangements-919c",
+  "name_en": "Seat Arrangements",
+  "name_ru": "Рассадка",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/919/C",
+  "solved_count": 9512,
+  "has_official_ru": true
+}

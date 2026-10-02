@@ -1,0 +1,23 @@
+{
+  "cf_id": "1675D",
+  "slug": "vertical-paths-1675d",
+  "name_en": "Vertical Paths",
+  "name_ru": "Вертикальные пути",
+  "rating": 1300,
+  "tags_en": [
+    "graphs",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "графы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1675/D",
+  "solved_count": 15178,
+  "has_official_ru": true
+}

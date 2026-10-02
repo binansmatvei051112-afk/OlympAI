@@ -1,0 +1,19 @@
+{
+  "cf_id": "1739A",
+  "slug": "immobile-knight-1739a",
+  "name_en": "Immobile Knight",
+  "name_ru": "Неподвижный конь",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1739/A",
+  "solved_count": 24017,
+  "has_official_ru": true
+}

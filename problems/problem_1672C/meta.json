@@ -1,0 +1,23 @@
+{
+  "cf_id": "1672C",
+  "slug": "unequal-array-1672c",
+  "name_en": "Unequal Array",
+  "name_ru": "Неравный массив",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1672/C",
+  "solved_count": 14158,
+  "has_official_ru": true
+}

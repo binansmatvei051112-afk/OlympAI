@@ -1,0 +1,19 @@
+{
+  "cf_id": "2094C",
+  "slug": "brr-brrr-patapim-2094c",
+  "name_en": "Brr Brrr Patapim",
+  "name_ru": "Брр Бррр Патапим",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2094/C",
+  "solved_count": 31607,
+  "has_official_ru": true
+}

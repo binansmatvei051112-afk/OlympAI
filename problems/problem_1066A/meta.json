@@ -1,0 +1,19 @@
+{
+  "cf_id": "1066A",
+  "slug": "vova-and-train-1066a",
+  "name_en": "Vova and Train",
+  "name_ru": "Вова и поезд",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1066/A",
+  "solved_count": 15686,
+  "has_official_ru": true
+}

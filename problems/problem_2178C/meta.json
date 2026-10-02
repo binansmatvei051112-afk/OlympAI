@@ -1,0 +1,23 @@
+{
+  "cf_id": "2178C",
+  "slug": "first-or-second-2178c",
+  "name_en": "First or Second",
+  "name_ru": "Первый или второй",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2178/C",
+  "solved_count": 17122,
+  "has_official_ru": true
+}

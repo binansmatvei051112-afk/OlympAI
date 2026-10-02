@@ -1,0 +1,21 @@
+{
+  "cf_id": "1204B",
+  "slug": "mislove-has-lost-an-array-1204b",
+  "name_en": "Mislove Has Lost an Array",
+  "name_ru": "Мислав потерял массив",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1204/B",
+  "solved_count": 18516,
+  "has_official_ru": true
+}

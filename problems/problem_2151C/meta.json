@@ -1,0 +1,23 @@
+{
+  "cf_id": "2151C",
+  "slug": "incremental-stay-2151c",
+  "name_en": "Incremental Stay",
+  "name_ru": "Инкрементальное пребывание",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2151/C",
+  "solved_count": 11216,
+  "has_official_ru": true
+}

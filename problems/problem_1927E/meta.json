@@ -1,0 +1,23 @@
+{
+  "cf_id": "1927E",
+  "slug": "klever-permutation-1927e",
+  "name_en": "Klever Permutation",
+  "name_ru": "Каровная перестановка",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1927/E",
+  "solved_count": 17495,
+  "has_official_ru": true
+}

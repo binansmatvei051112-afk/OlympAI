@@ -1,0 +1,23 @@
+{
+  "cf_id": "446A",
+  "slug": "dzy-loves-sequences-446a",
+  "name_en": "DZY Loves Sequences",
+  "name_ru": "DZY любит последовательности",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/446/A",
+  "solved_count": 13797,
+  "has_official_ru": true
+}

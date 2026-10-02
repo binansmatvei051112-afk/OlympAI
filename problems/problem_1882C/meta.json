@@ -1,0 +1,21 @@
+{
+  "cf_id": "1882C",
+  "slug": "card-game-1882c",
+  "name_en": "Card Game",
+  "name_ru": "Карточная игра",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1882/C",
+  "solved_count": 14702,
+  "has_official_ru": true
+}

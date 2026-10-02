@@ -1,0 +1,23 @@
+{
+  "cf_id": "1426C",
+  "slug": "increase-and-copy-1426c",
+  "name_en": "Increase and Copy",
+  "name_ru": "Увеличение и копирование",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1426/C",
+  "solved_count": 20840,
+  "has_official_ru": true
+}

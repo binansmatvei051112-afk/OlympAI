@@ -1,0 +1,23 @@
+{
+  "cf_id": "1715A",
+  "slug": "crossmarket-1715a",
+  "name_en": "Crossmarket",
+  "name_ru": "Хмурогруз",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1715/A",
+  "solved_count": 24531,
+  "has_official_ru": true
+}

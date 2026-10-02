@@ -1,0 +1,25 @@
+{
+  "cf_id": "1827A",
+  "slug": "counting-orders-1827a",
+  "name_en": "Counting Orders",
+  "name_ru": "Подсчет порядка",
+  "rating": 1100,
+  "tags_en": [
+    "combinatorics",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1827/A",
+  "solved_count": 31774,
+  "has_official_ru": true
+}

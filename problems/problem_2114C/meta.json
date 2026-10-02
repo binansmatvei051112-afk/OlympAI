@@ -1,0 +1,21 @@
+{
+  "cf_id": "2114C",
+  "slug": "need-more-arrays-2114c",
+  "name_en": "Need More Arrays",
+  "name_ru": "Нужно больше массивов",
+  "rating": 1000,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2114/C",
+  "solved_count": 31986,
+  "has_official_ru": true
+}

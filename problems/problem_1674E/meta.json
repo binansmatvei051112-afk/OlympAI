@@ -1,0 +1,27 @@
+{
+  "cf_id": "1674E",
+  "slug": "breaking-the-wall-1674e",
+  "name_en": "Breaking the Wall",
+  "name_ru": "Уничтожение стены",
+  "rating": 2000,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1674/E",
+  "solved_count": 7897,
+  "has_official_ru": true
+}

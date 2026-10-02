@@ -1,0 +1,21 @@
+{
+  "cf_id": "2193F",
+  "slug": "pizza-delivery-2193f",
+  "name_en": "Pizza Delivery",
+  "name_ru": "Доставка пиццы",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2193/F",
+  "solved_count": 9631,
+  "has_official_ru": true
+}

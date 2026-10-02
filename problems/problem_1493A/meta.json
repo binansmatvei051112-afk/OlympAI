@@ -1,0 +1,21 @@
+{
+  "cf_id": "1493A",
+  "slug": "anti-knapsack-1493a",
+  "name_en": "Anti-knapsack",
+  "name_ru": "Антирюкзак",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1493/A",
+  "solved_count": 19861,
+  "has_official_ru": true
+}

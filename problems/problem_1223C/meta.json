@@ -1,0 +1,21 @@
+{
+  "cf_id": "1223C",
+  "slug": "save-the-nature-1223c",
+  "name_en": "Save the Nature",
+  "name_ru": "Спаси природу",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1223/C",
+  "solved_count": 10008,
+  "has_official_ru": true
+}

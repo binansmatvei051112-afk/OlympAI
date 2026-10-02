@@ -1,0 +1,21 @@
+{
+  "cf_id": "1806B",
+  "slug": "mex-master-1806b",
+  "name_en": "Mex Master",
+  "name_ru": "Мастер Mex-ов",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1806/B",
+  "solved_count": 20062,
+  "has_official_ru": true
+}

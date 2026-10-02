@@ -1,0 +1,29 @@
+{
+  "cf_id": "1781C",
+  "slug": "equal-frequencies-1781c",
+  "name_en": "Equal Frequencies",
+  "name_ru": "Равные частоты",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1781/C",
+  "solved_count": 11330,
+  "has_official_ru": true
+}

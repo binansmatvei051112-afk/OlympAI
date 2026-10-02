@@ -1,0 +1,23 @@
+{
+  "cf_id": "1862E",
+  "slug": "kolya-and-movie-theatre-1862e",
+  "name_en": "Kolya and Movie Theatre",
+  "name_ru": "Коля и кинотеатр",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1862/E",
+  "solved_count": 13109,
+  "has_official_ru": true
+}

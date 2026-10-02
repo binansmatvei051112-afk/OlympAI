@@ -1,0 +1,19 @@
+{
+  "cf_id": "5A",
+  "slug": "chat-server-s-outgoing-traffic-5a",
+  "name_en": "Chat Server's Outgoing Traffic",
+  "name_ru": "Исходящий трафик чата",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/5/A",
+  "solved_count": 11525,
+  "has_official_ru": true
+}

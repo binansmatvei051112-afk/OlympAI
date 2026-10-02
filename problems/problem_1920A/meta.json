@@ -1,0 +1,23 @@
+{
+  "cf_id": "1920A",
+  "slug": "satisfying-constraints-1920a",
+  "name_en": "Satisfying Constraints",
+  "name_ru": "Выполнение условий",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1920/A",
+  "solved_count": 29961,
+  "has_official_ru": true
+}

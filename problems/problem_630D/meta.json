@@ -1,0 +1,19 @@
+{
+  "cf_id": "630D",
+  "slug": "hexagons-630d",
+  "name_en": "Hexagons!",
+  "name_ru": "Шестиугольники!",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/630/D",
+  "solved_count": 12941,
+  "has_official_ru": true
+}

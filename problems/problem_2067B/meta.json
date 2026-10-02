@@ -1,0 +1,25 @@
+{
+  "cf_id": "2067B",
+  "slug": "two-large-bags-2067b",
+  "name_en": "Two Large Bags",
+  "name_ru": "Два больших мешка",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2067/B",
+  "solved_count": 19639,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "835C",
+  "slug": "star-sky-835c",
+  "name_en": "Star sky",
+  "name_ru": "Звёздное небо",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/835/C",
+  "solved_count": 9607,
+  "has_official_ru": true
+}

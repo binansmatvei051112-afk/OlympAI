@@ -1,0 +1,27 @@
+{
+  "cf_id": "2123E",
+  "slug": "mex-count-2123e",
+  "name_en": "MEX Count",
+  "name_ru": "Подсчет MEX",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2123/E",
+  "solved_count": 15581,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1530A",
+  "slug": "binary-decimal-1530a",
+  "name_en": "Binary Decimal",
+  "name_ru": "Двоично-десятичные",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1530/A",
+  "solved_count": 22084,
+  "has_official_ru": true
+}

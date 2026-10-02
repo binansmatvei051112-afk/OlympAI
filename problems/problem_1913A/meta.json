@@ -1,0 +1,19 @@
+{
+  "cf_id": "1913A",
+  "slug": "rating-increase-1913a",
+  "name_en": "Rating Increase",
+  "name_ru": "Увеличение рейтинга",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1913/A",
+  "solved_count": 27648,
+  "has_official_ru": true
+}

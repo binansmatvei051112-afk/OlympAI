@@ -1,0 +1,31 @@
+{
+  "cf_id": "2004D",
+  "slug": "colored-portals-2004d",
+  "name_en": "Colored Portals",
+  "name_ru": "Цветные порталы",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "graphs",
+    "greedy",
+    "implementation",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2004/D",
+  "solved_count": 13667,
+  "has_official_ru": true
+}

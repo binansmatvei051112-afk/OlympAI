@@ -1,0 +1,19 @@
+{
+  "cf_id": "2060D",
+  "slug": "subtract-min-sort-2060d",
+  "name_en": "Subtract Min Sort",
+  "name_ru": "Сортировка вычитанием минимума",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2060/D",
+  "solved_count": 26945,
+  "has_official_ru": true
+}

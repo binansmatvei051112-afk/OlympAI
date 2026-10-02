@@ -1,0 +1,23 @@
+{
+  "cf_id": "1790C",
+  "slug": "premutation-1790c",
+  "name_en": "Premutation",
+  "name_ru": "Престановка",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1790/C",
+  "solved_count": 27330,
+  "has_official_ru": true
+}

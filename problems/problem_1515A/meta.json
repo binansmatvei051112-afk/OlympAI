@@ -1,0 +1,23 @@
+{
+  "cf_id": "1515A",
+  "slug": "phoenix-and-gold-1515a",
+  "name_en": "Phoenix and Gold",
+  "name_ru": "Феникс и золото",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1515/A",
+  "solved_count": 21555,
+  "has_official_ru": true
+}

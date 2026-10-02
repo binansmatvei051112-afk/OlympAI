@@ -1,0 +1,21 @@
+{
+  "cf_id": "1180B",
+  "slug": "nick-and-array-1180b",
+  "name_en": "Nick and Array",
+  "name_ru": "Коля и массив",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1180/B",
+  "solved_count": 10188,
+  "has_official_ru": true
+}

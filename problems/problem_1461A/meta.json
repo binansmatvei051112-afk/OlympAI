@@ -1,0 +1,21 @@
+{
+  "cf_id": "1461A",
+  "slug": "string-generation-1461a",
+  "name_en": "String Generation",
+  "name_ru": "Генерация строки",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1461/A",
+  "solved_count": 19057,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1611F",
+  "slug": "atm-and-students-1611f",
+  "name_en": "ATM and Students",
+  "name_ru": "Поликарп и банкомат",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1611/F",
+  "solved_count": 7686,
+  "has_official_ru": true
+}

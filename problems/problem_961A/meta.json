@@ -1,0 +1,19 @@
+{
+  "cf_id": "961A",
+  "slug": "tetris-961a",
+  "name_en": "Tetris",
+  "name_ru": "Тетрис",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/961/A",
+  "solved_count": 10972,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "475B",
+  "slug": "strongly-connected-city-475b",
+  "name_en": "Strongly Connected City",
+  "name_ru": "Сильно связный город",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/475/B",
+  "solved_count": 9455,
+  "has_official_ru": true
+}

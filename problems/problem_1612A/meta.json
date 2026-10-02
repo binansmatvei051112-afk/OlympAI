@@ -1,0 +1,21 @@
+{
+  "cf_id": "1612A",
+  "slug": "distance-1612a",
+  "name_en": "Distance",
+  "name_ru": "Расстояние",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1612/A",
+  "solved_count": 18351,
+  "has_official_ru": true
+}

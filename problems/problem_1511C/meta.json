@@ -1,0 +1,25 @@
+{
+  "cf_id": "1511C",
+  "slug": "yet-another-card-deck-1511c",
+  "name_en": "Yet Another Card Deck",
+  "name_ru": "Очередная задача про колоду карт",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1511/C",
+  "solved_count": 35416,
+  "has_official_ru": true
+}

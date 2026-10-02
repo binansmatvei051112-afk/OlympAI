@@ -1,0 +1,23 @@
+{
+  "cf_id": "2162E",
+  "slug": "beautiful-palindromes-2162e",
+  "name_en": "Beautiful Palindromes",
+  "name_ru": "Красивые палиндромы",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "schedules"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "расписания"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2162/E",
+  "solved_count": 10034,
+  "has_official_ru": true
+}

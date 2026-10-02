@@ -1,0 +1,25 @@
+{
+  "cf_id": "2163A",
+  "slug": "souvlaki-vs-kalamaki-2163a",
+  "name_en": "Souvlaki VS. Kalamaki",
+  "name_ru": "Сувлаки против Каламаки",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2163/A",
+  "solved_count": 20384,
+  "has_official_ru": true
+}

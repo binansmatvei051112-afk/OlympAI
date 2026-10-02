@@ -1,0 +1,23 @@
+{
+  "cf_id": "1753A2",
+  "slug": "make-nonzero-sum-hard-version-1753a2",
+  "name_en": "Make Nonzero Sum (hard version)",
+  "name_ru": "Нулевая сумма (сложная версия)",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1753/A2",
+  "solved_count": 11832,
+  "has_official_ru": true
+}

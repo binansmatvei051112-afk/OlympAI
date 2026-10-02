@@ -1,0 +1,23 @@
+{
+  "cf_id": "1551C",
+  "slug": "interesting-story-1551c",
+  "name_en": "Interesting Story",
+  "name_ru": "Интересный рассказ",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1551/C",
+  "solved_count": 14772,
+  "has_official_ru": true
+}

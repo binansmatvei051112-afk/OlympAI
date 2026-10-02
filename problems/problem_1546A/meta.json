@@ -1,0 +1,21 @@
+{
+  "cf_id": "1546A",
+  "slug": "aquamoon-and-two-arrays-1546a",
+  "name_en": "AquaMoon and Two Arrays",
+  "name_ru": "AquaMoon и два массива",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1546/A",
+  "solved_count": 18665,
+  "has_official_ru": true
+}

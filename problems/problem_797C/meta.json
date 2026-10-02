@@ -1,0 +1,23 @@
+{
+  "cf_id": "797C",
+  "slug": "minimal-string-797c",
+  "name_en": "Minimal string",
+  "name_ru": "Минимальная строка",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/797/C",
+  "solved_count": 10365,
+  "has_official_ru": true
+}

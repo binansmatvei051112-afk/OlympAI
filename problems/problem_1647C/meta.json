@@ -1,0 +1,21 @@
+{
+  "cf_id": "1647C",
+  "slug": "madoka-and-childish-pranks-1647c",
+  "name_en": "Madoka and Childish Pranks",
+  "name_ru": "Мадока и детские шалости",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1647/C",
+  "solved_count": 13450,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "365A",
+  "slug": "good-number-365a",
+  "name_en": "Good Number",
+  "name_ru": "Хорошее число",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/365/A",
+  "solved_count": 23626,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1988A",
+  "slug": "split-the-multiset-1988a",
+  "name_en": "Split the Multiset",
+  "name_ru": "Разделите мультимножество",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1988/A",
+  "solved_count": 27560,
+  "has_official_ru": true
+}

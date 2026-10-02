@@ -1,0 +1,23 @@
+{
+  "cf_id": "675B",
+  "slug": "restoring-painting-675b",
+  "name_en": "Restoring Painting",
+  "name_ru": "Восстановление картины",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/675/B",
+  "solved_count": 7813,
+  "has_official_ru": true
+}

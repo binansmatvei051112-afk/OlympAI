@@ -1,0 +1,25 @@
+{
+  "cf_id": "2059B",
+  "slug": "cost-of-the-array-2059b",
+  "name_en": "Cost of the Array",
+  "name_ru": "Стоимость массива",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2059/B",
+  "solved_count": 19300,
+  "has_official_ru": true
+}

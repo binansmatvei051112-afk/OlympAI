@@ -1,0 +1,23 @@
+{
+  "cf_id": "1285B",
+  "slug": "just-eat-it-1285b",
+  "name_en": "Just Eat It!",
+  "name_ru": "Вкусные покупки",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1285/B",
+  "solved_count": 33370,
+  "has_official_ru": true
+}

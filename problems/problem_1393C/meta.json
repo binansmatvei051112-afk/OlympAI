@@ -1,0 +1,25 @@
+{
+  "cf_id": "1393C",
+  "slug": "pinkie-pie-eats-patty-cakes-1393c",
+  "name_en": "Pinkie Pie Eats Patty-cakes",
+  "name_ru": "Пинки Пай поедает пирожные",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1393/C",
+  "solved_count": 11129,
+  "has_official_ru": true
+}

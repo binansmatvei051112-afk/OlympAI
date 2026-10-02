@@ -1,0 +1,25 @@
+{
+  "cf_id": "1268A",
+  "slug": "long-beautiful-integer-1268a",
+  "name_en": "Long Beautiful Integer",
+  "name_ru": "Длинное красивое число",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1268/A",
+  "solved_count": 9215,
+  "has_official_ru": true
+}

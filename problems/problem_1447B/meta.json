@@ -1,0 +1,21 @@
+{
+  "cf_id": "1447B",
+  "slug": "numbers-box-1447b",
+  "name_en": "Numbers Box",
+  "name_ru": "Коробка с числами",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1447/B",
+  "solved_count": 29457,
+  "has_official_ru": true
+}

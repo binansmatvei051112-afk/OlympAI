@@ -1,0 +1,27 @@
+{
+  "cf_id": "1891C",
+  "slug": "smilo-and-monsters-1891c",
+  "name_en": "Smilo and Monsters",
+  "name_ru": "Смайло и монстры",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1891/C",
+  "solved_count": 22355,
+  "has_official_ru": true
+}

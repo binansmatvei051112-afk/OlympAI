@@ -1,0 +1,23 @@
+{
+  "cf_id": "2067A",
+  "slug": "adjacent-digit-sums-2067a",
+  "name_en": "Adjacent Digit Sums",
+  "name_ru": "Соседние суммы цифр",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2067/A",
+  "solved_count": 26106,
+  "has_official_ru": true
+}

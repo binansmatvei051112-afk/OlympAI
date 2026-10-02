@@ -1,0 +1,23 @@
+{
+  "cf_id": "1763C",
+  "slug": "another-array-problem-1763c",
+  "name_en": "Another Array Problem",
+  "name_ru": "Очередная задача про массив",
+  "rating": 2000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1763/C",
+  "solved_count": 8055,
+  "has_official_ru": true
+}

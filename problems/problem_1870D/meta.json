@@ -1,0 +1,23 @@
+{
+  "cf_id": "1870D",
+  "slug": "prefix-purchase-1870d",
+  "name_en": "Prefix Purchase",
+  "name_ru": "Покупка префиксов",
+  "rating": 1800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1870/D",
+  "solved_count": 8232,
+  "has_official_ru": true
+}

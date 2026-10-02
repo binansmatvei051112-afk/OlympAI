@@ -1,0 +1,21 @@
+{
+  "cf_id": "1557B",
+  "slug": "moamen-and-k-subarrays-1557b",
+  "name_en": "Moamen and k-subarrays",
+  "name_ru": "Moamen и k-подотрезки",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1557/B",
+  "solved_count": 25006,
+  "has_official_ru": true
+}

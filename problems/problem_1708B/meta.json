@@ -1,0 +1,21 @@
+{
+  "cf_id": "1708B",
+  "slug": "difference-of-gcds-1708b",
+  "name_en": "Difference of GCDs",
+  "name_ru": "Различие НОДов",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1708/B",
+  "solved_count": 30747,
+  "has_official_ru": true
+}

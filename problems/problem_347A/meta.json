@@ -1,0 +1,23 @@
+{
+  "cf_id": "347A",
+  "slug": "difference-row-347a",
+  "name_en": "Difference Row",
+  "name_ru": "Вычитание в ряду",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/347/A",
+  "solved_count": 9919,
+  "has_official_ru": true
+}

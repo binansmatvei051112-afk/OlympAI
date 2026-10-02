@@ -1,0 +1,25 @@
+{
+  "cf_id": "1789B",
+  "slug": "serval-and-inversion-magic-1789b",
+  "name_en": "Serval and Inversion Magic",
+  "name_ru": "Serval и Инверсионная магия",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1789/B",
+  "solved_count": 17786,
+  "has_official_ru": true
+}

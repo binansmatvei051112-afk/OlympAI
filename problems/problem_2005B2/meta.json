@@ -1,0 +1,25 @@
+{
+  "cf_id": "2005B2",
+  "slug": "the-strict-teacher-hard-version-2005b2",
+  "name_en": "The Strict Teacher (Hard Version)",
+  "name_ru": "Строгая учительница (сложная версия)",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2005/B2",
+  "solved_count": 22448,
+  "has_official_ru": true
+}

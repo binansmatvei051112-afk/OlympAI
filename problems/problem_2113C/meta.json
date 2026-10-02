@@ -1,0 +1,23 @@
+{
+  "cf_id": "2113C",
+  "slug": "smilo-and-minecraft-2113c",
+  "name_en": "Smilo and Minecraft",
+  "name_ru": "Смайло и Minecraft",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2113/C",
+  "solved_count": 8366,
+  "has_official_ru": true
+}

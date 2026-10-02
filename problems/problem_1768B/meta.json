@@ -1,0 +1,21 @@
+{
+  "cf_id": "1768B",
+  "slug": "quick-sort-1768b",
+  "name_en": "Quick Sort",
+  "name_ru": "Быстрая сортировка",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1768/B",
+  "solved_count": 26092,
+  "has_official_ru": true
+}

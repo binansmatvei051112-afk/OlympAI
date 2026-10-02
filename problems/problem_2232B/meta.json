@@ -1,0 +1,23 @@
+{
+  "cf_id": "2232B",
+  "slug": "cake-leveling-2232b",
+  "name_en": "Cake Leveling",
+  "name_ru": "Выравнивание тортика",
+  "rating": 900,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2232/B",
+  "solved_count": 21792,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2036B",
+  "slug": "startup-2036b",
+  "name_en": "Startup",
+  "name_ru": "Стартап",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2036/B",
+  "solved_count": 30252,
+  "has_official_ru": true
+}

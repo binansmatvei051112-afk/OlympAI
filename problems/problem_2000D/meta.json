@@ -1,0 +1,23 @@
+{
+  "cf_id": "2000D",
+  "slug": "right-left-wrong-2000d",
+  "name_en": "Right Left Wrong",
+  "name_ru": "Right Left Wrong",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2000/D",
+  "solved_count": 30310,
+  "has_official_ru": true
+}

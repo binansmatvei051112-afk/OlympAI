@@ -1,0 +1,19 @@
+{
+  "cf_id": "1702D",
+  "slug": "not-a-cheap-string-1702d",
+  "name_en": "Not a Cheap String",
+  "name_ru": "Недешёвая строка",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1702/D",
+  "solved_count": 26322,
+  "has_official_ru": true
+}

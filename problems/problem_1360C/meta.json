@@ -1,0 +1,25 @@
+{
+  "cf_id": "1360C",
+  "slug": "similar-pairs-1360c",
+  "name_en": "Similar Pairs",
+  "name_ru": "Похожие пары",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "graph matchings",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "паросочетания",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1360/C",
+  "solved_count": 37665,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2189C1",
+  "slug": "xor-convenience-easy-version-2189c1",
+  "name_en": "XOR Convenience (Easy Version)",
+  "name_ru": "XOR-удобство (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2189/C1",
+  "solved_count": 15059,
+  "has_official_ru": true
+}

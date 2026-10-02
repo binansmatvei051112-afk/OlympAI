@@ -1,0 +1,25 @@
+{
+  "cf_id": "2163B",
+  "slug": "siga-ta-kymata-2163b",
+  "name_en": "Siga ta Kymata",
+  "name_ru": "Сига та Кимата",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2163/B",
+  "solved_count": 9699,
+  "has_official_ru": true
+}

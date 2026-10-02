@@ -1,0 +1,19 @@
+{
+  "cf_id": "558B",
+  "slug": "amr-and-the-large-array-558b",
+  "name_en": "Amr and The Large Array",
+  "name_ru": "Amr и большой массив",
+  "rating": 1300,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/558/B",
+  "solved_count": 8437,
+  "has_official_ru": true
+}

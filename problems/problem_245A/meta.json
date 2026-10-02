@@ -1,0 +1,19 @@
+{
+  "cf_id": "245A",
+  "slug": "system-administrator-245a",
+  "name_en": "System Administrator",
+  "name_ru": "Системный администратор",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/245/A",
+  "solved_count": 9244,
+  "has_official_ru": true
+}

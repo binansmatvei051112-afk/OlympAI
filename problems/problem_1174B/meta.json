@@ -1,0 +1,19 @@
+{
+  "cf_id": "1174B",
+  "slug": "ehab-is-an-odd-person-1174b",
+  "name_en": "Ehab Is an Odd Person",
+  "name_ru": "Ихаб и странный человек",
+  "rating": 1200,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1174/B",
+  "solved_count": 17050,
+  "has_official_ru": true
+}

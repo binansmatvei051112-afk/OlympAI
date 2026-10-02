@@ -1,0 +1,21 @@
+{
+  "cf_id": "612B",
+  "slug": "hdd-is-outdated-technology-612b",
+  "name_en": "HDD is Outdated Technology",
+  "name_ru": "HDD - устаревшая технология",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/612/B",
+  "solved_count": 7714,
+  "has_official_ru": true
+}

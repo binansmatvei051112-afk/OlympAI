@@ -1,0 +1,19 @@
+{
+  "cf_id": "1654B",
+  "slug": "prefix-removals-1654b",
+  "name_en": "Prefix Removals",
+  "name_ru": "Префиксные удаления",
+  "rating": 800,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1654/B",
+  "solved_count": 16963,
+  "has_official_ru": true
+}

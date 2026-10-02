@@ -1,0 +1,25 @@
+{
+  "cf_id": "1004B",
+  "slug": "sonya-and-exhibition-1004b",
+  "name_en": "Sonya and Exhibition",
+  "name_ru": "Соня и выставка",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1004/B",
+  "solved_count": 10109,
+  "has_official_ru": true
+}

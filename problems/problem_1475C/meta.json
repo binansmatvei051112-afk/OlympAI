@@ -1,0 +1,23 @@
+{
+  "cf_id": "1475C",
+  "slug": "ball-in-berland-1475c",
+  "name_en": "Ball in Berland",
+  "name_ru": "Бал в Берляндии",
+  "rating": 1400,
+  "tags_en": [
+    "combinatorics",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1475/C",
+  "solved_count": 28955,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "359B",
+  "slug": "permutation-359b",
+  "name_en": "Permutation",
+  "name_ru": "Перестановка",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/359/B",
+  "solved_count": 8847,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1547B",
+  "slug": "alphabetical-strings-1547b",
+  "name_en": "Alphabetical Strings",
+  "name_ru": "Алфавитные строки",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1547/B",
+  "solved_count": 28220,
+  "has_official_ru": true
+}

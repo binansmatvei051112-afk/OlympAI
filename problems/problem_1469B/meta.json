@@ -1,0 +1,21 @@
+{
+  "cf_id": "1469B",
+  "slug": "red-and-blue-1469b",
+  "name_en": "Red and Blue",
+  "name_ru": "Красные и синие",
+  "rating": 1000,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1469/B",
+  "solved_count": 31688,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1381A1",
+  "slug": "prefix-flip-easy-version-1381a1",
+  "name_en": "Prefix Flip (Easy Version)",
+  "name_ru": "Префиксные перевороты (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1381/A1",
+  "solved_count": 22002,
+  "has_official_ru": true
+}

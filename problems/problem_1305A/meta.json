@@ -1,0 +1,25 @@
+{
+  "cf_id": "1305A",
+  "slug": "kuroni-and-the-gifts-1305a",
+  "name_en": "Kuroni and the Gifts",
+  "name_ru": "Курони и подарки",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1305/A",
+  "solved_count": 14791,
+  "has_official_ru": true
+}

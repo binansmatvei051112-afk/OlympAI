@@ -1,0 +1,23 @@
+{
+  "cf_id": "1481C",
+  "slug": "fence-painting-1481c",
+  "name_en": "Fence Painting",
+  "name_ru": "Покраска забора",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1481/C",
+  "solved_count": 12539,
+  "has_official_ru": true
+}

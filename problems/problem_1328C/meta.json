@@ -1,0 +1,21 @@
+{
+  "cf_id": "1328C",
+  "slug": "ternary-xor-1328c",
+  "name_en": "Ternary XOR",
+  "name_ru": "Троичный XOR",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1328/C",
+  "solved_count": 33574,
+  "has_official_ru": true
+}

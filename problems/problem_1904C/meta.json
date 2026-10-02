@@ -1,0 +1,27 @@
+{
+  "cf_id": "1904C",
+  "slug": "array-game-1904c",
+  "name_en": "Array Game",
+  "name_ru": "Игра с массивом",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1904/C",
+  "solved_count": 26295,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1795C",
+  "slug": "tea-tasting-1795c",
+  "name_en": "Tea Tasting",
+  "name_ru": "Дегустация чая",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1795/C",
+  "solved_count": 19585,
+  "has_official_ru": true
+}

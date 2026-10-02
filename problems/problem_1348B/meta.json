@@ -1,0 +1,25 @@
+{
+  "cf_id": "1348B",
+  "slug": "phoenix-and-beauty-1348b",
+  "name_en": "Phoenix and Beauty",
+  "name_ru": "Феникс и красота",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1348/B",
+  "solved_count": 28083,
+  "has_official_ru": true
+}

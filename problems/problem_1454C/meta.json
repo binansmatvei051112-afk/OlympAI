@@ -1,0 +1,21 @@
+{
+  "cf_id": "1454C",
+  "slug": "sequence-transformation-1454c",
+  "name_en": "Sequence Transformation",
+  "name_ru": "Изменение последовательности",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1454/C",
+  "solved_count": 22744,
+  "has_official_ru": true
+}

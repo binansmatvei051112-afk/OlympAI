@@ -1,0 +1,19 @@
+{
+  "cf_id": "1133F1",
+  "slug": "spanning-tree-with-maximum-degree-1133f1",
+  "name_en": "Spanning Tree with Maximum Degree",
+  "name_ru": "Покрывающее дерево максимальной степени",
+  "rating": 1600,
+  "tags_en": [
+    "graphs"
+  ],
+  "tags_ru": [
+    "графы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1133/F1",
+  "solved_count": 8936,
+  "has_official_ru": true
+}

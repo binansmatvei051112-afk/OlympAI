@@ -1,0 +1,23 @@
+{
+  "cf_id": "1807C",
+  "slug": "find-and-replace-1807c",
+  "name_en": "Find and Replace",
+  "name_ru": "Найти и заменить",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1807/C",
+  "solved_count": 35022,
+  "has_official_ru": true
+}

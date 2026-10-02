@@ -1,0 +1,31 @@
+{
+  "cf_id": "1158A",
+  "slug": "the-party-and-sweets-1158a",
+  "name_en": "The Party and Sweets",
+  "name_ru": "Праздник и конфеты",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1158/A",
+  "solved_count": 8648,
+  "has_official_ru": true
+}

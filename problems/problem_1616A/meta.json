@@ -1,0 +1,19 @@
+{
+  "cf_id": "1616A",
+  "slug": "integer-diversity-1616a",
+  "name_en": "Integer Diversity",
+  "name_ru": "Целочисленное разнообразие",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1616/A",
+  "solved_count": 24113,
+  "has_official_ru": true
+}

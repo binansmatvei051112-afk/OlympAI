@@ -1,0 +1,25 @@
+{
+  "cf_id": "1242B",
+  "slug": "0-1-mst-1242b",
+  "name_en": "0-1 MST",
+  "name_ru": "0-1 MST",
+  "rating": 1900,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "sortings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1242/B",
+  "solved_count": 9895,
+  "has_official_ru": true
+}

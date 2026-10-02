@@ -1,0 +1,23 @@
+{
+  "cf_id": "1462F",
+  "slug": "the-treasure-of-the-segments-1462f",
+  "name_en": "The Treasure of The Segments",
+  "name_ru": "Клад из отрезков",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1462/F",
+  "solved_count": 8951,
+  "has_official_ru": true
+}

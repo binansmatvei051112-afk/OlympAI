@@ -1,0 +1,21 @@
+{
+  "cf_id": "1234B2",
+  "slug": "social-network-hard-version-1234b2",
+  "name_en": "Social Network (hard version)",
+  "name_ru": "Социальная сеть (сложная версия)",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1234/B2",
+  "solved_count": 18787,
+  "has_official_ru": true
+}

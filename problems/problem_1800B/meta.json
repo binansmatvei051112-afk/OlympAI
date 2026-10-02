@@ -1,0 +1,21 @@
+{
+  "cf_id": "1800B",
+  "slug": "count-the-number-of-pairs-1800b",
+  "name_en": "Count the Number of Pairs",
+  "name_ru": "Посчитай количество пар",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1800/B",
+  "solved_count": 29177,
+  "has_official_ru": true
+}

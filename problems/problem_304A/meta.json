@@ -1,0 +1,21 @@
+{
+  "cf_id": "304A",
+  "slug": "pythagorean-theorem-ii-304a",
+  "name_en": "Pythagorean Theorem II",
+  "name_ru": "Теорема Пифагора II",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/304/A",
+  "solved_count": 12295,
+  "has_official_ru": true
+}

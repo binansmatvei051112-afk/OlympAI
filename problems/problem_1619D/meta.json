@@ -1,0 +1,23 @@
+{
+  "cf_id": "1619D",
+  "slug": "new-year-s-problem-1619d",
+  "name_en": "New Year's Problem",
+  "name_ru": "Новогодняя задача",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1619/D",
+  "solved_count": 8825,
+  "has_official_ru": true
+}

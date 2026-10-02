@@ -1,0 +1,27 @@
+{
+  "cf_id": "1566D2",
+  "slug": "seating-arrangements-hard-version-1566d2",
+  "name_en": "Seating Arrangements (hard version)",
+  "name_ru": "Рассадка в кинотеатре (сложная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1566/D2",
+  "solved_count": 8391,
+  "has_official_ru": true
+}

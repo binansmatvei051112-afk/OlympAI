@@ -1,0 +1,23 @@
+{
+  "cf_id": "1006C",
+  "slug": "three-parts-of-the-array-1006c",
+  "name_en": "Three Parts of the Array",
+  "name_ru": "Три части массива",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1006/C",
+  "solved_count": 26854,
+  "has_official_ru": true
+}

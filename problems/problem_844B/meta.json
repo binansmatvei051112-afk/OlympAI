@@ -1,0 +1,21 @@
+{
+  "cf_id": "844B",
+  "slug": "rectangles-844b",
+  "name_en": "Rectangles",
+  "name_ru": "Прямоугольники",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/844/B",
+  "solved_count": 9415,
+  "has_official_ru": true
+}

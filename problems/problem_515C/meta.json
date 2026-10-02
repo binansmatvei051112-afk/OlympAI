@@ -1,0 +1,23 @@
+{
+  "cf_id": "515C",
+  "slug": "drazil-and-factorial-515c",
+  "name_en": "Drazil and Factorial",
+  "name_ru": "Drazil и факториал",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/515/C",
+  "solved_count": 29233,
+  "has_official_ru": true
+}

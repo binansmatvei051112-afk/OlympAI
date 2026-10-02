@@ -1,0 +1,23 @@
+{
+  "cf_id": "660C",
+  "slug": "hard-process-660c",
+  "name_en": "Hard Process",
+  "name_ru": "Сложный процесс",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/660/C",
+  "solved_count": 11190,
+  "has_official_ru": true
+}

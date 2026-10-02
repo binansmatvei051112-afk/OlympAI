@@ -1,0 +1,19 @@
+{
+  "cf_id": "2184A",
+  "slug": "social-experiment-2184a",
+  "name_en": "Social Experiment",
+  "name_ru": "Социальный эксперимент",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2184/A",
+  "solved_count": 40754,
+  "has_official_ru": true
+}

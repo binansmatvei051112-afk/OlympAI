@@ -1,0 +1,23 @@
+{
+  "cf_id": "558A",
+  "slug": "lala-land-and-apple-trees-558a",
+  "name_en": "Lala Land and Apple Trees",
+  "name_ru": "Лалаландия и яблони",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/558/A",
+  "solved_count": 11115,
+  "has_official_ru": true
+}

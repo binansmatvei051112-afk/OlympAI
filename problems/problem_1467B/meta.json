@@ -1,0 +1,21 @@
+{
+  "cf_id": "1467B",
+  "slug": "hills-and-valleys-1467b",
+  "name_en": "Hills And Valleys",
+  "name_ru": "Холмы и долины",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1467/B",
+  "solved_count": 11648,
+  "has_official_ru": true
+}

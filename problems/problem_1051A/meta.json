@@ -1,0 +1,23 @@
+{
+  "cf_id": "1051A",
+  "slug": "vasya-and-password-1051a",
+  "name_en": "Vasya And Password",
+  "name_ru": "Вася и пароль",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1051/A",
+  "solved_count": 8983,
+  "has_official_ru": true
+}

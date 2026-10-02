@@ -1,0 +1,25 @@
+{
+  "cf_id": "1637B",
+  "slug": "mex-and-array-1637b",
+  "name_en": "MEX and Array",
+  "name_ru": "MEX и массив",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1637/B",
+  "solved_count": 15535,
+  "has_official_ru": true
+}

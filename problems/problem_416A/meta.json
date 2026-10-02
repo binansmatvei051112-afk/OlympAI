@@ -1,0 +1,23 @@
+{
+  "cf_id": "416A",
+  "slug": "guess-a-number-416a",
+  "name_en": "Guess a number!",
+  "name_ru": "Угадай число!",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/416/A",
+  "solved_count": 10231,
+  "has_official_ru": true
+}

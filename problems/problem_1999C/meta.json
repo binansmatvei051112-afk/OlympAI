@@ -1,0 +1,21 @@
+{
+  "cf_id": "1999C",
+  "slug": "showering-1999c",
+  "name_en": "Showering",
+  "name_ru": "Душ",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1999/C",
+  "solved_count": 42512,
+  "has_official_ru": true
+}

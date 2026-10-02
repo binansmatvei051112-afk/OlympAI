@@ -1,0 +1,25 @@
+{
+  "cf_id": "2128B",
+  "slug": "deque-process-2128b",
+  "name_en": "Deque Process",
+  "name_ru": "Процесс на Деке",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2128/B",
+  "solved_count": 22375,
+  "has_official_ru": true
+}

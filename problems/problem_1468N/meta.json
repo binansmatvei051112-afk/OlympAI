@@ -1,0 +1,21 @@
+{
+  "cf_id": "1468N",
+  "slug": "waste-sorting-1468n",
+  "name_en": "Waste Sorting",
+  "name_ru": null,
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1468/N",
+  "solved_count": 9305,
+  "has_official_ru": false
+}

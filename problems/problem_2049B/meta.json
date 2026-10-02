@@ -1,0 +1,25 @@
+{
+  "cf_id": "2049B",
+  "slug": "pspspsps-2049b",
+  "name_en": "pspspsps",
+  "name_ru": "Кис-кис-кис",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "graph matchings",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "паросочетания",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2049/B",
+  "solved_count": 19432,
+  "has_official_ru": true
+}

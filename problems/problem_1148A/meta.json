@@ -1,0 +1,19 @@
+{
+  "cf_id": "1148A",
+  "slug": "another-one-bites-the-dust-1148a",
+  "name_en": "Another One Bites The Dust",
+  "name_ru": "Another One Bites The Dust",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1148/A",
+  "solved_count": 15639,
+  "has_official_ru": true
+}

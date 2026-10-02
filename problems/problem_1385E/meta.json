@@ -1,0 +1,23 @@
+{
+  "cf_id": "1385E",
+  "slug": "directing-edges-1385e",
+  "name_en": "Directing Edges",
+  "name_ru": "Ориентация ребер",
+  "rating": 2000,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1385/E",
+  "solved_count": 9832,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "145A",
+  "slug": "lucky-conversion-145a",
+  "name_en": "Lucky Conversion",
+  "name_ru": "Счастливое преобразование",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/145/A",
+  "solved_count": 8067,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1840E",
+  "slug": "character-blocking-1840e",
+  "name_en": "Character Blocking",
+  "name_ru": "Блокировка символов",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "hashing",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "хеширование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1840/E",
+  "solved_count": 9637,
+  "has_official_ru": true
+}

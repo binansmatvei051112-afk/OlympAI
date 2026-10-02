@@ -1,0 +1,23 @@
+{
+  "cf_id": "1840D",
+  "slug": "wooden-toy-festival-1840d",
+  "name_en": "Wooden Toy Festival",
+  "name_ru": "Фестиваль деревянных игрушек",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1840/D",
+  "solved_count": 16823,
+  "has_official_ru": true
+}

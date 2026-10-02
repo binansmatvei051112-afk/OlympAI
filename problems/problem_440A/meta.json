@@ -1,0 +1,19 @@
+{
+  "cf_id": "440A",
+  "slug": "forgotten-episode-440a",
+  "name_en": "Forgotten Episode",
+  "name_ru": "Пропущенная серия",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/440/A",
+  "solved_count": 9156,
+  "has_official_ru": true
+}

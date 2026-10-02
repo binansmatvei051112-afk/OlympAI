@@ -1,0 +1,25 @@
+{
+  "cf_id": "1913C",
+  "slug": "game-with-multiset-1913c",
+  "name_en": "Game with Multiset",
+  "name_ru": "Игра с мультимножеством",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1913/C",
+  "solved_count": 17970,
+  "has_official_ru": true
+}

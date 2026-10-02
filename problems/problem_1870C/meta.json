@@ -1,0 +1,29 @@
+{
+  "cf_id": "1870C",
+  "slug": "colorful-table-1870c",
+  "name_en": "Colorful Table",
+  "name_ru": "Разноцветная таблица",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1870/C",
+  "solved_count": 13432,
+  "has_official_ru": true
+}

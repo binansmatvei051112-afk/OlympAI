@@ -1,0 +1,25 @@
+{
+  "cf_id": "1955B",
+  "slug": "progressive-square-1955b",
+  "name_en": "Progressive Square",
+  "name_ru": "Прогрессивный квадрат",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1955/B",
+  "solved_count": 33004,
+  "has_official_ru": true
+}

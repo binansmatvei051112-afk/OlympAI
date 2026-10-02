@@ -1,0 +1,19 @@
+{
+  "cf_id": "234B",
+  "slug": "reading-234b",
+  "name_en": "Reading",
+  "name_ru": "Чтение",
+  "rating": 1000,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/234/B",
+  "solved_count": 7813,
+  "has_official_ru": true
+}

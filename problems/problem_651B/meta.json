@@ -1,0 +1,21 @@
+{
+  "cf_id": "651B",
+  "slug": "beautiful-paintings-651b",
+  "name_en": "Beautiful Paintings",
+  "name_ru": "Красота картин",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/651/B",
+  "solved_count": 12374,
+  "has_official_ru": true
+}

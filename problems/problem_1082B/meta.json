@@ -1,0 +1,19 @@
+{
+  "cf_id": "1082B",
+  "slug": "vova-and-trophies-1082b",
+  "name_en": "Vova and Trophies",
+  "name_ru": "Вова и кубки",
+  "rating": 1600,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1082/B",
+  "solved_count": 8114,
+  "has_official_ru": true
+}

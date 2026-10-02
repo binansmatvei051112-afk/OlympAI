@@ -1,0 +1,23 @@
+{
+  "cf_id": "1096B",
+  "slug": "substring-removal-1096b",
+  "name_en": "Substring Removal",
+  "name_ru": "Удаление подстроки",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1096/B",
+  "solved_count": 12009,
+  "has_official_ru": true
+}

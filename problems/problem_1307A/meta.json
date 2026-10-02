@@ -1,0 +1,21 @@
+{
+  "cf_id": "1307A",
+  "slug": "cow-and-haybales-1307a",
+  "name_en": "Cow and Haybales",
+  "name_ru": "Корова и стоги сена",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1307/A",
+  "solved_count": 15740,
+  "has_official_ru": true
+}

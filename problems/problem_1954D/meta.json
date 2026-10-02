@@ -1,0 +1,25 @@
+{
+  "cf_id": "1954D",
+  "slug": "colored-balls-1954d",
+  "name_en": "Colored Balls",
+  "name_ru": "Цветные шары",
+  "rating": 1800,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1954/D",
+  "solved_count": 8532,
+  "has_official_ru": true
+}

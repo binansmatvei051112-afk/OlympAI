@@ -1,0 +1,21 @@
+{
+  "cf_id": "254A",
+  "slug": "cards-with-numbers-254a",
+  "name_en": "Cards with Numbers",
+  "name_ru": "Карточки с числами",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/254/A",
+  "solved_count": 7873,
+  "has_official_ru": true
+}

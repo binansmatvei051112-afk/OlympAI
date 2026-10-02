@@ -1,0 +1,23 @@
+{
+  "cf_id": "1754B",
+  "slug": "kevin-and-permutation-1754b",
+  "name_en": "Kevin and Permutation",
+  "name_ru": "Кевин и перестановка",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1754/B",
+  "solved_count": 19822,
+  "has_official_ru": true
+}

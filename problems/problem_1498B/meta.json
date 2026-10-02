@@ -1,0 +1,25 @@
+{
+  "cf_id": "1498B",
+  "slug": "box-fitting-1498b",
+  "name_en": "Box Fitting",
+  "name_ru": "Коробка",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1498/B",
+  "solved_count": 25399,
+  "has_official_ru": true
+}

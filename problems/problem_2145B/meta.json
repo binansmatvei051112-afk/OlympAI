@@ -1,0 +1,21 @@
+{
+  "cf_id": "2145B",
+  "slug": "deck-of-cards-2145b",
+  "name_en": "Deck of Cards",
+  "name_ru": "Колода карт",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2145/B",
+  "solved_count": 22867,
+  "has_official_ru": true
+}

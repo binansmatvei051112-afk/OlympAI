@@ -1,0 +1,25 @@
+{
+  "cf_id": "1354B",
+  "slug": "ternary-string-1354b",
+  "name_en": "Ternary String",
+  "name_ru": "Троичная строка",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1354/B",
+  "solved_count": 36339,
+  "has_official_ru": true
+}

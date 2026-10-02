@@ -1,0 +1,19 @@
+{
+  "cf_id": "570A",
+  "slug": "elections-570a",
+  "name_en": "Elections",
+  "name_ru": "Выборы",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/570/A",
+  "solved_count": 14408,
+  "has_official_ru": true
+}

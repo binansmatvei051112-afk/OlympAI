@@ -1,0 +1,25 @@
+{
+  "cf_id": "1343D",
+  "slug": "constant-palindrome-sum-1343d",
+  "name_en": "Constant Palindrome Sum",
+  "name_ru": "Одинаковая палиндромная сумма",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1343/D",
+  "solved_count": 13686,
+  "has_official_ru": true
+}

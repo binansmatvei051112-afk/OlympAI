@@ -1,0 +1,21 @@
+{
+  "cf_id": "851A",
+  "slug": "arpa-and-a-research-in-mexican-wave-851a",
+  "name_en": "Arpa and a research in Mexican wave",
+  "name_ru": "Арпа и исследования мексиканской волны",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/851/A",
+  "solved_count": 10387,
+  "has_official_ru": true
+}

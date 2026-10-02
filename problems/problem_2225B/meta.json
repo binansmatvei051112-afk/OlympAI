@@ -1,0 +1,21 @@
+{
+  "cf_id": "2225B",
+  "slug": "alternating-string-2225b",
+  "name_en": "Alternating String",
+  "name_ru": "Чередующаяся строка",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2225/B",
+  "solved_count": 18022,
+  "has_official_ru": true
+}

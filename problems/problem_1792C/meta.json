@@ -1,0 +1,27 @@
+{
+  "cf_id": "1792C",
+  "slug": "min-max-sort-1792c",
+  "name_en": "Min Max Sort",
+  "name_ru": "Min Max сортировка",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1792/C",
+  "solved_count": 17285,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2253B",
+  "slug": "hypercarp-and-the-control-panel-2253b",
+  "name_en": "Hypercarp and the Control Panel",
+  "name_ru": "Гиперкарп и панель управления",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2253/B",
+  "solved_count": 12566,
+  "has_official_ru": true
+}

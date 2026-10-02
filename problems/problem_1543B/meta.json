@@ -1,0 +1,23 @@
+{
+  "cf_id": "1543B",
+  "slug": "customising-the-track-1543b",
+  "name_en": "Customising the Track",
+  "name_ru": "Настройка трассы",
+  "rating": 900,
+  "tags_en": [
+    "combinatorics",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1543/B",
+  "solved_count": 24757,
+  "has_official_ru": true
+}

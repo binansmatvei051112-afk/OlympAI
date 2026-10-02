@@ -1,0 +1,23 @@
+{
+  "cf_id": "1186D",
+  "slug": "vus-the-cossack-and-numbers-1186d",
+  "name_en": "Vus the Cossack and Numbers",
+  "name_ru": "Казак Вус и числа",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1186/D",
+  "solved_count": 9413,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1373C",
+  "slug": "pluses-and-minuses-1373c",
+  "name_en": "Pluses and Minuses",
+  "name_ru": "Плюсы и минусы",
+  "rating": 1300,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1373/C",
+  "solved_count": 19590,
+  "has_official_ru": true
+}

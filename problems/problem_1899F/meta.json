@@ -1,0 +1,27 @@
+{
+  "cf_id": "1899F",
+  "slug": "alex-s-whims-1899f",
+  "name_en": "Alex's whims",
+  "name_ru": "Лёшины капризы",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1899/F",
+  "solved_count": 9786,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1006B",
+  "slug": "polycarp-s-practice-1006b",
+  "name_en": "Polycarp's Practice",
+  "name_ru": "Тренировка Поликарпа",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1006/B",
+  "solved_count": 14914,
+  "has_official_ru": true
+}

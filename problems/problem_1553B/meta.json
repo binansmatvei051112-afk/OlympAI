@@ -1,0 +1,27 @@
+{
+  "cf_id": "1553B",
+  "slug": "reverse-string-1553b",
+  "name_en": "Reverse String",
+  "name_ru": "Переворот строки",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "hashing",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "хеширование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1553/B",
+  "solved_count": 15648,
+  "has_official_ru": true
+}

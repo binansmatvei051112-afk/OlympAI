@@ -1,0 +1,25 @@
+{
+  "cf_id": "1719C",
+  "slug": "fighting-tournament-1719c",
+  "name_en": "Fighting Tournament",
+  "name_ru": "Турнир по борьбе",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1719/C",
+  "solved_count": 14519,
+  "has_official_ru": true
+}

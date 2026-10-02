@@ -1,0 +1,23 @@
+{
+  "cf_id": "2173B",
+  "slug": "niko-s-tactical-cards-2173b",
+  "name_en": "Niko's Tactical Cards",
+  "name_ru": "Тактические карты Нико",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2173/B",
+  "solved_count": 19191,
+  "has_official_ru": true
+}

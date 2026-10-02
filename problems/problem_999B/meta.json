@@ -1,0 +1,19 @@
+{
+  "cf_id": "999B",
+  "slug": "reversing-encryption-999b",
+  "name_en": "Reversing Encryption",
+  "name_ru": "Переворотное шифрование",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/999/B",
+  "solved_count": 19717,
+  "has_official_ru": true
+}

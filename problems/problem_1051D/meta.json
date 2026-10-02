@@ -1,0 +1,21 @@
+{
+  "cf_id": "1051D",
+  "slug": "bicolorings-1051d",
+  "name_en": "Bicolorings",
+  "name_ru": "Двураскраски",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "dp"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1051/D",
+  "solved_count": 8342,
+  "has_official_ru": true
+}

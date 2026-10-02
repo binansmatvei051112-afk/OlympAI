@@ -1,0 +1,21 @@
+{
+  "cf_id": "622C",
+  "slug": "not-equal-on-a-segment-622c",
+  "name_en": "Not Equal on a Segment",
+  "name_ru": "Не равный на отрезке",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/622/C",
+  "solved_count": 7677,
+  "has_official_ru": true
+}

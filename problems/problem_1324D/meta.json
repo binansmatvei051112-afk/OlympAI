@@ -1,0 +1,25 @@
+{
+  "cf_id": "1324D",
+  "slug": "pair-of-topics-1324d",
+  "name_en": "Pair of Topics",
+  "name_ru": "Пара тем",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1324/D",
+  "solved_count": 35756,
+  "has_official_ru": true
+}

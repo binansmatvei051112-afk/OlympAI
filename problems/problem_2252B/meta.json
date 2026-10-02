@@ -1,0 +1,25 @@
+{
+  "cf_id": "2252B",
+  "slug": "always-changing-2252b",
+  "name_en": "Always Changing",
+  "name_ru": "Постоянные изменения",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2252/B",
+  "solved_count": 13111,
+  "has_official_ru": true
+}

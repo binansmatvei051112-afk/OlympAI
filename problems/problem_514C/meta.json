@@ -1,0 +1,27 @@
+{
+  "cf_id": "514C",
+  "slug": "watto-and-mechanism-514c",
+  "name_en": "Watto and Mechanism",
+  "name_ru": "Уотто и механизм",
+  "rating": 2000,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "hashing",
+    "string suffix structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "хеширование",
+    "суффиксные структуры",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/514/C",
+  "solved_count": 8647,
+  "has_official_ru": true
+}

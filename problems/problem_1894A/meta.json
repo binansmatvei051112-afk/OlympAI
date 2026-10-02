@@ -1,0 +1,21 @@
+{
+  "cf_id": "1894A",
+  "slug": "secret-sport-1894a",
+  "name_en": "Secret Sport",
+  "name_ru": "Секретный спорт",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1894/A",
+  "solved_count": 20602,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1520E",
+  "slug": "arranging-the-sheep-1520e",
+  "name_en": "Arranging The Sheep",
+  "name_ru": "Упорядочивание овец",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1520/E",
+  "solved_count": 30765,
+  "has_official_ru": true
+}

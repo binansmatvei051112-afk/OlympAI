@@ -1,0 +1,25 @@
+{
+  "cf_id": "1335C",
+  "slug": "two-teams-composing-1335c",
+  "name_en": "Two Teams Composing",
+  "name_ru": "Составление двух команд",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1335/C",
+  "solved_count": 40107,
+  "has_official_ru": true
+}

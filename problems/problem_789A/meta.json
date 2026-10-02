@@ -1,0 +1,21 @@
+{
+  "cf_id": "789A",
+  "slug": "anastasia-and-pebbles-789a",
+  "name_en": "Anastasia and pebbles",
+  "name_ru": "Анастасия и камушки",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/789/A",
+  "solved_count": 9966,
+  "has_official_ru": true
+}

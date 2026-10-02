@@ -1,0 +1,21 @@
+{
+  "cf_id": "221A",
+  "slug": "little-elephant-and-function-221a",
+  "name_en": "Little Elephant and Function",
+  "name_ru": "Маленький Слоник и функция",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/221/A",
+  "solved_count": 17082,
+  "has_official_ru": true
+}

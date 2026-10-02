@@ -1,0 +1,25 @@
+{
+  "cf_id": "1313C1",
+  "slug": "skyscrapers-easy-version-1313c1",
+  "name_en": "Skyscrapers (easy version)",
+  "name_ru": "Небоскрёбы (упрощённая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1313/C1",
+  "solved_count": 11224,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "1864D",
+  "slug": "matrix-cascade-1864d",
+  "name_en": "Matrix Cascade",
+  "name_ru": "Матричный каскад",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "data structures",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1864/D",
+  "solved_count": 7788,
+  "has_official_ru": true
+}

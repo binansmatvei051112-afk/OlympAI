@@ -1,0 +1,29 @@
+{
+  "cf_id": "1593E",
+  "slug": "gardener-and-tree-1593e",
+  "name_en": "Gardener and Tree",
+  "name_ru": "Садовник и дерево",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dfs and similar",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1593/E",
+  "solved_count": 15378,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "699B",
+  "slug": "one-bomb-699b",
+  "name_en": "One Bomb",
+  "name_ru": "Одна бомба",
+  "rating": 1400,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/699/B",
+  "solved_count": 8020,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2043A",
+  "slug": "coin-transformation-2043a",
+  "name_en": "Coin Transformation",
+  "name_ru": "Преобразование монет",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2043/A",
+  "solved_count": 27343,
+  "has_official_ru": true
+}

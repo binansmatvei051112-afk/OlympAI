@@ -1,0 +1,25 @@
+{
+  "cf_id": "2005A",
+  "slug": "simple-palindrome-2005a",
+  "name_en": "Simple Palindrome",
+  "name_ru": "Простой палиндром",
+  "rating": 900,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2005/A",
+  "solved_count": 26959,
+  "has_official_ru": true
+}

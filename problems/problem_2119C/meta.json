@@ -1,0 +1,23 @@
+{
+  "cf_id": "2119C",
+  "slug": "a-good-problem-2119c",
+  "name_en": "A Good Problem",
+  "name_ru": "Хорошая задача",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2119/C",
+  "solved_count": 17030,
+  "has_official_ru": true
+}

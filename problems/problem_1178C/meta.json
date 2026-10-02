@@ -1,0 +1,23 @@
+{
+  "cf_id": "1178C",
+  "slug": "tiles-1178c",
+  "name_en": "Tiles",
+  "name_ru": "Плитки",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1178/C",
+  "solved_count": 13645,
+  "has_official_ru": true
+}

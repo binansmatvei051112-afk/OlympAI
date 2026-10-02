@@ -1,0 +1,25 @@
+{
+  "cf_id": "2064C",
+  "slug": "remove-the-ends-2064c",
+  "name_en": "Remove the Ends",
+  "name_ru": "Удалите концы",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2064/C",
+  "solved_count": 18387,
+  "has_official_ru": true
+}

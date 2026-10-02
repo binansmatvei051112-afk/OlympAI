@@ -1,0 +1,23 @@
+{
+  "cf_id": "2075C",
+  "slug": "two-colors-2075c",
+  "name_en": "Two Colors",
+  "name_ru": "Два цвета",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2075/C",
+  "solved_count": 14976,
+  "has_official_ru": true
+}

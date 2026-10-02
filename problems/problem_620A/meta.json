@@ -1,0 +1,21 @@
+{
+  "cf_id": "620A",
+  "slug": "professor-gukiz-s-robot-620a",
+  "name_en": "Professor GukiZ's Robot",
+  "name_ru": "Робот профессора GukiZ",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/620/A",
+  "solved_count": 14858,
+  "has_official_ru": true
+}

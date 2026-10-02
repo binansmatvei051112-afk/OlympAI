@@ -1,0 +1,27 @@
+{
+  "cf_id": "1381A2",
+  "slug": "prefix-flip-hard-version-1381a2",
+  "name_en": "Prefix Flip (Hard Version)",
+  "name_ru": "Префиксные перевороты (сложная версия)",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "implementation",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "реализация",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1381/A2",
+  "solved_count": 14564,
+  "has_official_ru": true
+}

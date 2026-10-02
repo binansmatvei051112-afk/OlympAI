@@ -1,0 +1,21 @@
+{
+  "cf_id": "1295B",
+  "slug": "infinite-prefixes-1295b",
+  "name_en": "Infinite Prefixes",
+  "name_ru": "Бесконечные префиксы",
+  "rating": 1700,
+  "tags_en": [
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1295/B",
+  "solved_count": 10019,
+  "has_official_ru": true
+}

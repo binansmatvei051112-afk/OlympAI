@@ -1,0 +1,19 @@
+{
+  "cf_id": "711C",
+  "slug": "coloring-trees-711c",
+  "name_en": "Coloring Trees",
+  "name_ru": "Покраска деревьев",
+  "rating": 1700,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/711/C",
+  "solved_count": 9763,
+  "has_official_ru": true
+}

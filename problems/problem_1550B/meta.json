@@ -1,0 +1,21 @@
+{
+  "cf_id": "1550B",
+  "slug": "maximum-cost-deletion-1550b",
+  "name_en": "Maximum Cost Deletion",
+  "name_ru": "Удаление максимальной стоимости",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1550/B",
+  "solved_count": 28901,
+  "has_official_ru": true
+}

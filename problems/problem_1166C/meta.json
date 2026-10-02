@@ -1,0 +1,23 @@
+{
+  "cf_id": "1166C",
+  "slug": "a-tale-of-two-lands-1166c",
+  "name_en": "A Tale of Two Lands",
+  "name_ru": "Легенда о двух королевствах",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1166/C",
+  "solved_count": 11335,
+  "has_official_ru": true
+}

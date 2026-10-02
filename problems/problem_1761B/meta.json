@@ -1,0 +1,23 @@
+{
+  "cf_id": "1761B",
+  "slug": "elimination-of-a-ring-1761b",
+  "name_en": "Elimination of a Ring",
+  "name_ru": "Уничтожение кольца",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1761/B",
+  "solved_count": 14887,
+  "has_official_ru": true
+}

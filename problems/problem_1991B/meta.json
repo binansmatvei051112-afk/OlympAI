@@ -1,0 +1,23 @@
+{
+  "cf_id": "1991B",
+  "slug": "and-reconstruction-1991b",
+  "name_en": "AND Reconstruction",
+  "name_ru": "Восстановление И",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1991/B",
+  "solved_count": 19308,
+  "has_official_ru": true
+}

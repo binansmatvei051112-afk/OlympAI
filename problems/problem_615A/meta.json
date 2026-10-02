@@ -1,0 +1,19 @@
+{
+  "cf_id": "615A",
+  "slug": "bulbs-615a",
+  "name_en": "Bulbs",
+  "name_ru": "Лампочки",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/615/A",
+  "solved_count": 20838,
+  "has_official_ru": true
+}

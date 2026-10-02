@@ -1,0 +1,27 @@
+{
+  "cf_id": "1609D",
+  "slug": "social-network-1609d",
+  "name_en": "Social Network",
+  "name_ru": "Социальная сеть",
+  "rating": 1600,
+  "tags_en": [
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1609/D",
+  "solved_count": 8724,
+  "has_official_ru": true
+}

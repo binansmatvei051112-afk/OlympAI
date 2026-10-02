@@ -1,0 +1,25 @@
+{
+  "cf_id": "731C",
+  "slug": "socks-731c",
+  "name_en": "Socks",
+  "name_ru": "Носки",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/731/C",
+  "solved_count": 8056,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2248C",
+  "slug": "maximize-the-score-2248c",
+  "name_en": "Maximize the Score",
+  "name_ru": "Максимизируйте счёт",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2248/C",
+  "solved_count": 10460,
+  "has_official_ru": true
+}

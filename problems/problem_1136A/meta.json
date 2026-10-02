@@ -1,0 +1,19 @@
+{
+  "cf_id": "1136A",
+  "slug": "nastya-is-reading-a-book-1136a",
+  "name_en": "Nastya Is Reading a Book",
+  "name_ru": "Настя читает книгу",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1136/A",
+  "solved_count": 17349,
+  "has_official_ru": true
+}

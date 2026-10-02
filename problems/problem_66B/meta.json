@@ -1,0 +1,21 @@
+{
+  "cf_id": "66B",
+  "slug": "petya-and-countryside-66b",
+  "name_en": "Petya and Countryside",
+  "name_ru": "Петя и деревня",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/66/B",
+  "solved_count": 23538,
+  "has_official_ru": true
+}

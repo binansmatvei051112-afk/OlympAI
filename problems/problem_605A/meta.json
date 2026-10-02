@@ -1,0 +1,21 @@
+{
+  "cf_id": "605A",
+  "slug": "sorting-railway-cars-605a",
+  "name_en": "Sorting Railway Cars",
+  "name_ru": "Сортировка вагонов",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/605/A",
+  "solved_count": 7679,
+  "has_official_ru": true
+}

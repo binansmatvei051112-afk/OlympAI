@@ -1,0 +1,21 @@
+{
+  "cf_id": "1163B2",
+  "slug": "cat-party-hard-edition-1163b2",
+  "name_en": "Cat Party (Hard Edition)",
+  "name_ru": "Кошачья вечеринка (усложнённая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1163/B2",
+  "solved_count": 7722,
+  "has_official_ru": true
+}

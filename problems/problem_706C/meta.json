@@ -1,0 +1,21 @@
+{
+  "cf_id": "706C",
+  "slug": "hard-problem-706c",
+  "name_en": "Hard problem",
+  "name_ru": "Сложная загадка",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/706/C",
+  "solved_count": 20456,
+  "has_official_ru": true
+}

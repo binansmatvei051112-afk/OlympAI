@@ -1,0 +1,21 @@
+{
+  "cf_id": "1342B",
+  "slug": "binary-period-1342b",
+  "name_en": "Binary Period",
+  "name_ru": "Двоичный период",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1342/B",
+  "solved_count": 24811,
+  "has_official_ru": true
+}

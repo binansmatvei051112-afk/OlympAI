@@ -1,0 +1,19 @@
+{
+  "cf_id": "2132B",
+  "slug": "the-secret-number-2132b",
+  "name_en": "The Secret Number",
+  "name_ru": "Загаданное число",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/B",
+  "solved_count": 34944,
+  "has_official_ru": true
+}

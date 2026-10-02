@@ -1,0 +1,21 @@
+{
+  "cf_id": "544A",
+  "slug": "set-of-strings-544a",
+  "name_en": "Set of Strings",
+  "name_ru": "Набор строк",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/544/A",
+  "solved_count": 8930,
+  "has_official_ru": true
+}

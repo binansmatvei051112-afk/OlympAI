@@ -1,0 +1,21 @@
+{
+  "cf_id": "1649B",
+  "slug": "game-of-ball-passing-1649b",
+  "name_en": "Game of Ball Passing",
+  "name_ru": "Игра в пас",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1649/B",
+  "solved_count": 14081,
+  "has_official_ru": true
+}

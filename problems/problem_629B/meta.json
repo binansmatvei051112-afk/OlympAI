@@ -1,0 +1,19 @@
+{
+  "cf_id": "629B",
+  "slug": "far-relative-s-problem-629b",
+  "name_en": "Far Relative’s Problem",
+  "name_ru": "Дальние-дальние друзья",
+  "rating": 1100,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/629/B",
+  "solved_count": 8395,
+  "has_official_ru": true
+}

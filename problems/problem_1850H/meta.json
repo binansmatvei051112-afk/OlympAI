@@ -1,0 +1,27 @@
+{
+  "cf_id": "1850H",
+  "slug": "the-third-letter-1850h",
+  "name_en": "The Third Letter",
+  "name_ru": "Третья буква",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1850/H",
+  "solved_count": 10348,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1330A",
+  "slug": "dreamoon-and-ranking-collection-1330a",
+  "name_en": "Dreamoon and Ranking Collection",
+  "name_ru": "Dreamoon и сбор мест",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1330/A",
+  "solved_count": 19561,
+  "has_official_ru": true
+}

@@ -1,0 +1,31 @@
+{
+  "cf_id": "2033E",
+  "slug": "sakurako-kosuke-and-the-permutation-2033e",
+  "name_en": "Sakurako, Kosuke, and the Permutation",
+  "name_ru": "Сакурако, Косукэ и перестановка",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2033/E",
+  "solved_count": 14973,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "987B",
+  "slug": "high-school-become-human-987b",
+  "name_en": "High School: Become Human",
+  "name_ru": "High School: Become Human",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/987/B",
+  "solved_count": 12305,
+  "has_official_ru": true
+}

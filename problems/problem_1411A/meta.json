@@ -1,0 +1,19 @@
+{
+  "cf_id": "1411A",
+  "slug": "in-game-chat-1411a",
+  "name_en": "In-game Chat",
+  "name_ru": "Игровой чат",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1411/A",
+  "solved_count": 21898,
+  "has_official_ru": true
+}

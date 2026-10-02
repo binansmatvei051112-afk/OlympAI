@@ -1,0 +1,19 @@
+{
+  "cf_id": "1279A",
+  "slug": "new-year-garland-1279a",
+  "name_en": "New Year Garland",
+  "name_ru": "Новогодняя гирлянда",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1279/A",
+  "solved_count": 18038,
+  "has_official_ru": true
+}

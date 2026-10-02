@@ -1,0 +1,29 @@
+{
+  "cf_id": "2086C",
+  "slug": "disappearing-permutation-2086c",
+  "name_en": "Disappearing Permutation",
+  "name_ru": "Исчезающая перестановка",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2086/C",
+  "solved_count": 16752,
+  "has_official_ru": true
+}

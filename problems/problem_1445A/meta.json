@@ -1,0 +1,21 @@
+{
+  "cf_id": "1445A",
+  "slug": "array-rearrangment-1445a",
+  "name_en": "Array Rearrangment",
+  "name_ru": "Переупорядочивание массива",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1445/A",
+  "solved_count": 20491,
+  "has_official_ru": true
+}

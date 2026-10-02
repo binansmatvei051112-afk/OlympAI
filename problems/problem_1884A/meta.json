@@ -1,0 +1,23 @@
+{
+  "cf_id": "1884A",
+  "slug": "simple-design-1884a",
+  "name_en": "Simple Design",
+  "name_ru": "Простая конструкция",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1884/A",
+  "solved_count": 19375,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1294B",
+  "slug": "collecting-packages-1294b",
+  "name_en": "Collecting Packages",
+  "name_ru": "Сбор посылок",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1294/B",
+  "solved_count": 23187,
+  "has_official_ru": true
+}

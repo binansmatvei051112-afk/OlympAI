@@ -1,0 +1,21 @@
+{
+  "cf_id": "292B",
+  "slug": "network-topology-292b",
+  "name_en": "Network Topology",
+  "name_ru": "Топология сети",
+  "rating": 1200,
+  "tags_en": [
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/292/B",
+  "solved_count": 11076,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2232C1",
+  "slug": "seating-arrangement-easy-version-2232c1",
+  "name_en": "Seating Arrangement (Easy Version)",
+  "name_ru": "Рассадка за столами (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2232/C1",
+  "solved_count": 12595,
+  "has_official_ru": true
+}

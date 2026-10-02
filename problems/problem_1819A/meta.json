@@ -1,0 +1,21 @@
+{
+  "cf_id": "1819A",
+  "slug": "constructive-problem-1819a",
+  "name_en": "Constructive Problem",
+  "name_ru": "Конструктивная задача",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1819/A",
+  "solved_count": 14861,
+  "has_official_ru": true
+}

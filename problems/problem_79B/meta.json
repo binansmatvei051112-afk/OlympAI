@@ -1,0 +1,21 @@
+{
+  "cf_id": "79B",
+  "slug": "colorful-field-79b",
+  "name_en": "Colorful Field",
+  "name_ru": "Разноцветное поле",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/79/B",
+  "solved_count": 8103,
+  "has_official_ru": true
+}

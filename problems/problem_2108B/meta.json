@@ -1,0 +1,27 @@
+{
+  "cf_id": "2108B",
+  "slug": "sumdamental-decomposition-2108b",
+  "name_en": "SUMdamental Decomposition",
+  "name_ru": "Разложение в сумму",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2108/B",
+  "solved_count": 15050,
+  "has_official_ru": true
+}

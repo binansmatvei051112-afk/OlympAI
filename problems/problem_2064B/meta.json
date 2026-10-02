@@ -1,0 +1,25 @@
+{
+  "cf_id": "2064B",
+  "slug": "variety-is-discouraged-2064b",
+  "name_en": "Variety is Discouraged",
+  "name_ru": "Разнообразие не приветствуется",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2064/B",
+  "solved_count": 20590,
+  "has_official_ru": true
+}

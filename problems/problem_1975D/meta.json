@@ -1,0 +1,29 @@
+{
+  "cf_id": "1975D",
+  "slug": "paint-the-tree-1975d",
+  "name_en": "Paint the Tree",
+  "name_ru": "Раскрасьте дерево",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1975/D",
+  "solved_count": 7758,
+  "has_official_ru": true
+}

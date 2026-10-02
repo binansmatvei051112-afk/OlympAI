@@ -1,0 +1,21 @@
+{
+  "cf_id": "2233A",
+  "slug": "ai-project-development-2233a",
+  "name_en": "AI Project Development",
+  "name_ru": "Разработка ИИ-проекта",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2233/A",
+  "solved_count": 23673,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1540A",
+  "slug": "great-graphs-1540a",
+  "name_en": "Great Graphs",
+  "name_ru": "Отличные графы",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "shortest paths",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1540/A",
+  "solved_count": 15172,
+  "has_official_ru": true
+}

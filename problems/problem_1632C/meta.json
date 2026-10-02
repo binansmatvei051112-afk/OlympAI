@@ -1,0 +1,27 @@
+{
+  "cf_id": "1632C",
+  "slug": "strange-test-1632c",
+  "name_en": "Strange Test",
+  "name_ru": "Странная контрольная",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1632/C",
+  "solved_count": 14305,
+  "has_official_ru": true
+}

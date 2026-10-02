@@ -1,0 +1,25 @@
+{
+  "cf_id": "1688B",
+  "slug": "patchouli-s-magical-talisman-1688b",
+  "name_en": "Patchouli's Magical Talisman",
+  "name_ru": "Волшебный талисман Patchouli",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1688/B",
+  "solved_count": 19224,
+  "has_official_ru": true
+}

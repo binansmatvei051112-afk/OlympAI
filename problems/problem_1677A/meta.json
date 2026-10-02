@@ -1,0 +1,23 @@
+{
+  "cf_id": "1677A",
+  "slug": "tokitsukaze-and-strange-inequality-1677a",
+  "name_en": "Tokitsukaze and Strange Inequality",
+  "name_ru": "Tokitsukaze и странное неравенство",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1677/A",
+  "solved_count": 9498,
+  "has_official_ru": true
+}

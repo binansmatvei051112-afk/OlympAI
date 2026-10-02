@@ -1,0 +1,21 @@
+{
+  "cf_id": "2112A",
+  "slug": "race-2112a",
+  "name_en": "Race",
+  "name_ru": "Гонка",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2112/A",
+  "solved_count": 29940,
+  "has_official_ru": true
+}

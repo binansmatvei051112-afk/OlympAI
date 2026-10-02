@@ -1,0 +1,21 @@
+{
+  "cf_id": "2160B",
+  "slug": "distinct-elements-2160b",
+  "name_en": "Distinct Elements",
+  "name_ru": "Различные элементы",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2160/B",
+  "solved_count": 18722,
+  "has_official_ru": true
+}

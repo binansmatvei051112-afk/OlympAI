@@ -1,0 +1,23 @@
+{
+  "cf_id": "1205A",
+  "slug": "almost-equal-1205a",
+  "name_en": "Almost Equal",
+  "name_ru": "Почти равные",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1205/A",
+  "solved_count": 14844,
+  "has_official_ru": true
+}

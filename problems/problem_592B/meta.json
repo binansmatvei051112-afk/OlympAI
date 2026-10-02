@@ -1,0 +1,19 @@
+{
+  "cf_id": "592B",
+  "slug": "the-monster-and-the-squirrel-592b",
+  "name_en": "The Monster and the Squirrel",
+  "name_ru": "Белочка и чудовище",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/592/B",
+  "solved_count": 8898,
+  "has_official_ru": true
+}

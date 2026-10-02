@@ -1,0 +1,21 @@
+{
+  "cf_id": "1249B1",
+  "slug": "books-exchange-easy-version-1249b1",
+  "name_en": "Books Exchange (easy version)",
+  "name_ru": "Обмен книгами (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "dsu",
+    "math"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1249/B1",
+  "solved_count": 22692,
+  "has_official_ru": true
+}

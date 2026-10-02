@@ -1,0 +1,29 @@
+{
+  "cf_id": "2190B1",
+  "slug": "sub-rbs-easy-version-2190b1",
+  "name_en": "Sub-RBS (Easy Version)",
+  "name_ru": "Под-ПСП (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2190/B1",
+  "solved_count": 11833,
+  "has_official_ru": true
+}

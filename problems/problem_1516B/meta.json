@@ -1,0 +1,25 @@
+{
+  "cf_id": "1516B",
+  "slug": "agaga-xooorrr-1516b",
+  "name_en": "AGAGA XOOORRR",
+  "name_ru": "AGAGA XOOORRR",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1516/B",
+  "solved_count": 27399,
+  "has_official_ru": true
+}

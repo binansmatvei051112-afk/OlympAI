@@ -1,0 +1,23 @@
+{
+  "cf_id": "1165B",
+  "slug": "polycarp-training-1165b",
+  "name_en": "Polycarp Training",
+  "name_ru": "Тренировки Поликарпа",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1165/B",
+  "solved_count": 25128,
+  "has_official_ru": true
+}

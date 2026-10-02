@@ -1,0 +1,25 @@
+{
+  "cf_id": "1941F",
+  "slug": "rudolf-and-imbalance-1941f",
+  "name_en": "Rudolf and Imbalance",
+  "name_ru": "Рудольф и дисбаланс",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1941/F",
+  "solved_count": 7655,
+  "has_official_ru": true
+}

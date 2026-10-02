@@ -1,0 +1,25 @@
+{
+  "cf_id": "1955E",
+  "slug": "long-inversions-1955e",
+  "name_en": "Long Inversions",
+  "name_ru": "Длинное инвертирование",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1955/E",
+  "solved_count": 10926,
+  "has_official_ru": true
+}

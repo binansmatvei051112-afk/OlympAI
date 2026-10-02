@@ -1,0 +1,25 @@
+{
+  "cf_id": "1473A",
+  "slug": "replacing-elements-1473a",
+  "name_en": "Replacing Elements",
+  "name_ru": "Замена элементов",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1473/A",
+  "solved_count": 37951,
+  "has_official_ru": true
+}

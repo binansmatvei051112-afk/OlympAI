@@ -1,0 +1,23 @@
+{
+  "cf_id": "2072B",
+  "slug": "having-been-a-treasurer-in-the-past-i-help-goblins-deceive-2072b",
+  "name_en": "Having Been a Treasurer in the Past, I Help Goblins Deceive",
+  "name_ru": "Будучи казначеем в прошлом, я помогаю гоблинам обманывать людей",
+  "rating": 900,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2072/B",
+  "solved_count": 31779,
+  "has_official_ru": true
+}

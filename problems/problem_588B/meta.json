@@ -1,0 +1,19 @@
+{
+  "cf_id": "588B",
+  "slug": "duff-in-love-588b",
+  "name_en": "Duff in Love",
+  "name_ru": "Влюбленная Duff",
+  "rating": 1300,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/588/B",
+  "solved_count": 15216,
+  "has_official_ru": true
+}

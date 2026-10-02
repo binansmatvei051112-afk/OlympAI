@@ -1,0 +1,29 @@
+{
+  "cf_id": "1659C",
+  "slug": "line-empire-1659c",
+  "name_en": "Line Empire",
+  "name_ru": "Империя на прямой",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1659/C",
+  "solved_count": 16439,
+  "has_official_ru": true
+}

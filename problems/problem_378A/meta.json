@@ -1,0 +1,19 @@
+{
+  "cf_id": "378A",
+  "slug": "playing-with-dice-378a",
+  "name_en": "Playing with Dice",
+  "name_ru": "Игра с кубиком",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/378/A",
+  "solved_count": 26311,
+  "has_official_ru": true
+}

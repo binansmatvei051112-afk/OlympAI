@@ -1,0 +1,25 @@
+{
+  "cf_id": "2028C",
+  "slug": "alice-s-adventures-in-cutting-cake-2028c",
+  "name_en": "Alice's Adventures in Cutting Cake",
+  "name_ru": "Приключения Алисы в нарезании торта",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2028/C",
+  "solved_count": 10422,
+  "has_official_ru": true
+}

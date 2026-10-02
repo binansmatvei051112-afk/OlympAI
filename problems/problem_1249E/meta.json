@@ -1,0 +1,21 @@
+{
+  "cf_id": "1249E",
+  "slug": "by-elevator-or-stairs-1249e",
+  "name_en": "By Elevator or Stairs?",
+  "name_ru": "На лифте или по лестнице?",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1249/E",
+  "solved_count": 11494,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1418C",
+  "slug": "mortal-kombat-tower-1418c",
+  "name_en": "Mortal Kombat Tower",
+  "name_ru": "Mortal Kombat Tower",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1418/C",
+  "solved_count": 30815,
+  "has_official_ru": true
+}

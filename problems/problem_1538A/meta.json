@@ -1,0 +1,23 @@
+{
+  "cf_id": "1538A",
+  "slug": "stone-game-1538a",
+  "name_en": "Stone Game",
+  "name_ru": "Каменная игра",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1538/A",
+  "solved_count": 41251,
+  "has_official_ru": true
+}

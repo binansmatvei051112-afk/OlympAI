@@ -1,0 +1,27 @@
+{
+  "cf_id": "1997D",
+  "slug": "maximize-the-root-1997d",
+  "name_en": "Maximize the Root",
+  "name_ru": "Максимизация корня",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1997/D",
+  "solved_count": 16549,
+  "has_official_ru": true
+}

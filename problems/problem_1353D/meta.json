@@ -1,0 +1,23 @@
+{
+  "cf_id": "1353D",
+  "slug": "constructing-the-array-1353d",
+  "name_en": "Constructing the Array",
+  "name_ru": "Построение массива",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1353/D",
+  "solved_count": 20934,
+  "has_official_ru": true
+}

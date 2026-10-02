@@ -1,0 +1,33 @@
+{
+  "cf_id": "1845D",
+  "slug": "rating-system-1845d",
+  "name_en": "Rating System",
+  "name_ru": "Рейтинговая система",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "dsu",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1845/D",
+  "solved_count": 9431,
+  "has_official_ru": true
+}

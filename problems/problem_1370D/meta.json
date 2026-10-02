@@ -1,0 +1,27 @@
+{
+  "cf_id": "1370D",
+  "slug": "odd-even-subsequence-1370d",
+  "name_en": "Odd-Even Subsequence",
+  "name_ru": "Чет-нечет подпоследовательность",
+  "rating": 2000,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "dsu",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1370/D",
+  "solved_count": 11408,
+  "has_official_ru": true
+}

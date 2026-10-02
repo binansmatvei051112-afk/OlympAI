@@ -1,0 +1,19 @@
+{
+  "cf_id": "2200A",
+  "slug": "eating-game-2200a",
+  "name_en": "Eating Game",
+  "name_ru": "Игра в поедание",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2200/A",
+  "solved_count": 32220,
+  "has_official_ru": true
+}

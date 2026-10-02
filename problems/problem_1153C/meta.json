@@ -1,0 +1,21 @@
+{
+  "cf_id": "1153C",
+  "slug": "serval-and-parenthesis-sequence-1153c",
+  "name_en": "Serval and Parenthesis Sequence",
+  "name_ru": "Сервал и скобочная последовательность",
+  "rating": 1700,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1153/C",
+  "solved_count": 7834,
+  "has_official_ru": true
+}

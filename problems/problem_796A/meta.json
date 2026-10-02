@@ -1,0 +1,21 @@
+{
+  "cf_id": "796A",
+  "slug": "buying-a-house-796a",
+  "name_en": "Buying A House",
+  "name_ru": "Покупка дома",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/796/A",
+  "solved_count": 13945,
+  "has_official_ru": true
+}

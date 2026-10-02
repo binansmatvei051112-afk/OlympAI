@@ -1,0 +1,29 @@
+{
+  "cf_id": "1284B",
+  "slug": "new-year-and-ascent-sequence-1284b",
+  "name_en": "New Year and Ascent Sequence",
+  "name_ru": "Новый год и восходящая последовательность",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "data structures",
+    "dp",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1284/B",
+  "solved_count": 11628,
+  "has_official_ru": true
+}

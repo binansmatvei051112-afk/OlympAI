@@ -1,0 +1,25 @@
+{
+  "cf_id": "1419D1",
+  "slug": "sage-s-birthday-easy-version-1419d1",
+  "name_en": "Sage's Birthday (easy version)",
+  "name_ru": "День рождения Сажи (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1419/D1",
+  "solved_count": 26754,
+  "has_official_ru": true
+}

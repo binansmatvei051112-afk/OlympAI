@@ -1,0 +1,25 @@
+{
+  "cf_id": "1339A",
+  "slug": "filling-diamonds-1339a",
+  "name_en": "Filling Diamonds",
+  "name_ru": "Заполнение ромбами",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1339/A",
+  "solved_count": 34659,
+  "has_official_ru": true
+}

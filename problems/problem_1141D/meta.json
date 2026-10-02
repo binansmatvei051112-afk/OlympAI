@@ -1,0 +1,21 @@
+{
+  "cf_id": "1141D",
+  "slug": "colored-boots-1141d",
+  "name_en": "Colored Boots",
+  "name_ru": "Цветные ботинки",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1141/D",
+  "solved_count": 9064,
+  "has_official_ru": true
+}

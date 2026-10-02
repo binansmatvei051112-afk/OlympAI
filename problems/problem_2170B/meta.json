@@ -1,0 +1,21 @@
+{
+  "cf_id": "2170B",
+  "slug": "addition-on-a-segment-2170b",
+  "name_en": "Addition on a Segment",
+  "name_ru": "Добавление на отрезке",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2170/B",
+  "solved_count": 15670,
+  "has_official_ru": true
+}

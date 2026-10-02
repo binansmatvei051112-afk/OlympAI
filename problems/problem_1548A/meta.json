@@ -1,0 +1,23 @@
+{
+  "cf_id": "1548A",
+  "slug": "web-of-lies-1548a",
+  "name_en": "Web of Lies",
+  "name_ru": "Паутина лжи",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1548/A",
+  "solved_count": 17988,
+  "has_official_ru": true
+}

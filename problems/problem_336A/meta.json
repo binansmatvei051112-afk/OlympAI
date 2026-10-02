@@ -1,0 +1,21 @@
+{
+  "cf_id": "336A",
+  "slug": "vasily-the-bear-and-triangle-336a",
+  "name_en": "Vasily the Bear and Triangle",
+  "name_ru": "Медведь Василий и треугольник",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/336/A",
+  "solved_count": 10798,
+  "has_official_ru": true
+}

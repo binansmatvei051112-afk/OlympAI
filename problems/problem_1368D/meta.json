@@ -1,0 +1,23 @@
+{
+  "cf_id": "1368D",
+  "slug": "and-or-and-square-sum-1368d",
+  "name_en": "AND, OR and square sum",
+  "name_ru": "AND, OR и сумма квадратов",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1368/D",
+  "solved_count": 14466,
+  "has_official_ru": true
+}

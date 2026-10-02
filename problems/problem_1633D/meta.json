@@ -1,0 +1,21 @@
+{
+  "cf_id": "1633D",
+  "slug": "make-them-equal-1633d",
+  "name_en": "Make Them Equal",
+  "name_ru": "Сделай равными",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1633/D",
+  "solved_count": 20115,
+  "has_official_ru": true
+}

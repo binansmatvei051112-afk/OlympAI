@@ -1,0 +1,21 @@
+{
+  "cf_id": "1008B",
+  "slug": "turn-the-rectangles-1008b",
+  "name_en": "Turn the Rectangles",
+  "name_ru": "Поверните прямоугольники",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1008/B",
+  "solved_count": 12824,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "352A",
+  "slug": "jeff-and-digits-352a",
+  "name_en": "Jeff and Digits",
+  "name_ru": "Джефф и цифры",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/352/A",
+  "solved_count": 29203,
+  "has_official_ru": true
+}

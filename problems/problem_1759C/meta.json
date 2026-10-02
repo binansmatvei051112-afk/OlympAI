@@ -1,0 +1,23 @@
+{
+  "cf_id": "1759C",
+  "slug": "thermostat-1759c",
+  "name_en": "Thermostat",
+  "name_ru": "Термостат",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1759/C",
+  "solved_count": 19701,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1373A",
+  "slug": "donut-shops-1373a",
+  "name_en": "Donut Shops",
+  "name_ru": "Магазины пончиков",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1373/A",
+  "solved_count": 30107,
+  "has_official_ru": true
+}

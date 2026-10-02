@@ -1,0 +1,23 @@
+{
+  "cf_id": "1006E",
+  "slug": "military-problem-1006e",
+  "name_en": "Military Problem",
+  "name_ru": "Военная задача",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1006/E",
+  "solved_count": 12208,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "268C",
+  "slug": "beautiful-sets-of-points-268c",
+  "name_en": "Beautiful Sets of Points",
+  "name_ru": "Красивые множества точек",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/268/C",
+  "solved_count": 14791,
+  "has_official_ru": true
+}

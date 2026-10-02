@@ -1,0 +1,25 @@
+{
+  "cf_id": "1982A",
+  "slug": "soccer-1982a",
+  "name_en": "Soccer",
+  "name_ru": "Футбол",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1982/A",
+  "solved_count": 27742,
+  "has_official_ru": true
+}

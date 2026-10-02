@@ -1,0 +1,27 @@
+{
+  "cf_id": "2234C",
+  "slug": "vessels-heights-and-two-versions-easy-version-2234c",
+  "name_en": "Vessels, Heights and Two Versions (Easy Version)",
+  "name_ru": "Сосуды, высоты, две версии (простая версия)",
+  "rating": 1200,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2234/C",
+  "solved_count": 12658,
+  "has_official_ru": true
+}

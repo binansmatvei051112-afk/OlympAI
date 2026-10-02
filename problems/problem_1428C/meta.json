@@ -1,0 +1,25 @@
+{
+  "cf_id": "1428C",
+  "slug": "abbb-1428c",
+  "name_en": "ABBB",
+  "name_ru": "ABBB",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1428/C",
+  "solved_count": 23176,
+  "has_official_ru": true
+}

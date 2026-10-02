@@ -1,0 +1,19 @@
+{
+  "cf_id": "1191A",
+  "slug": "tokitsukaze-and-enhancement-1191a",
+  "name_en": "Tokitsukaze and Enhancement",
+  "name_ru": "Tokitsukaze и улучшение",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1191/A",
+  "solved_count": 19150,
+  "has_official_ru": true
+}

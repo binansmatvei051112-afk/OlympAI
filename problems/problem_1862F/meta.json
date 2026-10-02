@@ -1,0 +1,25 @@
+{
+  "cf_id": "1862F",
+  "slug": "magic-will-save-the-world-1862f",
+  "name_en": "Magic Will Save the World",
+  "name_ru": "Волшебство спасёт мир",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1862/F",
+  "solved_count": 7856,
+  "has_official_ru": true
+}

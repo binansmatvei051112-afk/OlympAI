@@ -1,0 +1,19 @@
+{
+  "cf_id": "32A",
+  "slug": "reconnaissance-32a",
+  "name_en": "Reconnaissance",
+  "name_ru": "Разведка",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/32/A",
+  "solved_count": 15497,
+  "has_official_ru": true
+}

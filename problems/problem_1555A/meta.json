@@ -1,0 +1,21 @@
+{
+  "cf_id": "1555A",
+  "slug": "pizzaforces-1555a",
+  "name_en": "PizzaForces",
+  "name_ru": "PizzaForces",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1555/A",
+  "solved_count": 30723,
+  "has_official_ru": true
+}

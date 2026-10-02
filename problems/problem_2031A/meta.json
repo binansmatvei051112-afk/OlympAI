@@ -1,0 +1,25 @@
+{
+  "cf_id": "2031A",
+  "slug": "penchick-and-modern-monument-2031a",
+  "name_en": "Penchick and Modern Monument",
+  "name_ru": "Пенчик и современная статуя",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2031/A",
+  "solved_count": 21437,
+  "has_official_ru": true
+}

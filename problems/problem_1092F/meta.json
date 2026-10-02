@@ -1,0 +1,23 @@
+{
+  "cf_id": "1092F",
+  "slug": "tree-with-maximum-cost-1092f",
+  "name_en": "Tree with Maximum Cost",
+  "name_ru": "Дерево максимальной стоимости",
+  "rating": 1900,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1092/F",
+  "solved_count": 11920,
+  "has_official_ru": true
+}

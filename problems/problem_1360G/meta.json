@@ -1,0 +1,23 @@
+{
+  "cf_id": "1360G",
+  "slug": "a-b-matrix-1360g",
+  "name_en": "A/B Matrix",
+  "name_ru": "A/B матрица",
+  "rating": 1900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1360/G",
+  "solved_count": 8440,
+  "has_official_ru": true
+}

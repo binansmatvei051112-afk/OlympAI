@@ -1,0 +1,23 @@
+{
+  "cf_id": "1512C",
+  "slug": "a-b-palindrome-1512c",
+  "name_en": "A-B Palindrome",
+  "name_ru": "A-B палиндром",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1512/C",
+  "solved_count": 22189,
+  "has_official_ru": true
+}

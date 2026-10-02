@@ -1,0 +1,21 @@
+{
+  "cf_id": "2240B",
+  "slug": "ai-finds-nothing-here-2240b",
+  "name_en": "AI Finds Nothing Here",
+  "name_ru": "ИИ ничего здесь не найдёт",
+  "rating": 1100,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2240/B",
+  "solved_count": 11374,
+  "has_official_ru": true
+}

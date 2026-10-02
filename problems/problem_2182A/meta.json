@@ -1,0 +1,25 @@
+{
+  "cf_id": "2182A",
+  "slug": "new-year-string-2182a",
+  "name_en": "New Year String",
+  "name_ru": "Новогодняя строка",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2182/A",
+  "solved_count": 26615,
+  "has_official_ru": true
+}

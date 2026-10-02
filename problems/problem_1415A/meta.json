@@ -1,0 +1,21 @@
+{
+  "cf_id": "1415A",
+  "slug": "prison-break-1415a",
+  "name_en": "Prison Break",
+  "name_ru": "Побег из тюрьмы",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1415/A",
+  "solved_count": 15953,
+  "has_official_ru": true
+}

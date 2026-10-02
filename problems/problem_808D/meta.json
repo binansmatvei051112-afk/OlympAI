@@ -1,0 +1,23 @@
+{
+  "cf_id": "808D",
+  "slug": "array-division-808d",
+  "name_en": "Array Division",
+  "name_ru": "Разделение массива",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/808/D",
+  "solved_count": 8502,
+  "has_official_ru": true
+}

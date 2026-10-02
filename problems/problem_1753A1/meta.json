@@ -1,0 +1,23 @@
+{
+  "cf_id": "1753A1",
+  "slug": "make-nonzero-sum-easy-version-1753a1",
+  "name_en": "Make Nonzero Sum (easy version)",
+  "name_ru": "Нулевая сумма (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1753/A1",
+  "solved_count": 16662,
+  "has_official_ru": true
+}

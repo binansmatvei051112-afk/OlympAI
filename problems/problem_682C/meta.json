@@ -1,0 +1,25 @@
+{
+  "cf_id": "682C",
+  "slug": "alyona-and-the-tree-682c",
+  "name_en": "Alyona and the Tree",
+  "name_ru": "Алёна и дерево",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/682/C",
+  "solved_count": 8344,
+  "has_official_ru": true
+}

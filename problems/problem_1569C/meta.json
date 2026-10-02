@@ -1,0 +1,21 @@
+{
+  "cf_id": "1569C",
+  "slug": "jury-meeting-1569c",
+  "name_en": "Jury Meeting",
+  "name_ru": "Заседание жюри",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1569/C",
+  "solved_count": 13598,
+  "has_official_ru": true
+}

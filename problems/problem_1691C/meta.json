@@ -1,0 +1,27 @@
+{
+  "cf_id": "1691C",
+  "slug": "sum-of-substrings-1691c",
+  "name_en": "Sum of Substrings",
+  "name_ru": "Сумма подстрок",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1691/C",
+  "solved_count": 17512,
+  "has_official_ru": true
+}

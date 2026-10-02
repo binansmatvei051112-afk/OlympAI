@@ -1,0 +1,25 @@
+{
+  "cf_id": "1538C",
+  "slug": "number-of-pairs-1538c",
+  "name_en": "Number of Pairs",
+  "name_ru": "Количество пар",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1538/C",
+  "solved_count": 36605,
+  "has_official_ru": true
+}

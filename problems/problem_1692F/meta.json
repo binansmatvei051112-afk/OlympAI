@@ -1,0 +1,21 @@
+{
+  "cf_id": "1692F",
+  "slug": "3sum-1692f",
+  "name_en": "3SUM",
+  "name_ru": "3-Сумма",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1692/F",
+  "solved_count": 28255,
+  "has_official_ru": true
+}

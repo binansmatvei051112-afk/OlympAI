@@ -1,0 +1,25 @@
+{
+  "cf_id": "1647B",
+  "slug": "madoka-and-the-elegant-gift-1647b",
+  "name_en": "Madoka and the Elegant Gift",
+  "name_ru": "Мадока и элегантный подарок",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1647/B",
+  "solved_count": 17293,
+  "has_official_ru": true
+}

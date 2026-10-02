@@ -1,0 +1,21 @@
+{
+  "cf_id": "2069A",
+  "slug": "was-there-an-array-2069a",
+  "name_en": "Was there an Array?",
+  "name_ru": "А был ли массив?",
+  "rating": 800,
+  "tags_en": [
+    "graph matchings",
+    "greedy"
+  ],
+  "tags_ru": [
+    "паросочетания",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2069/A",
+  "solved_count": 26877,
+  "has_official_ru": true
+}

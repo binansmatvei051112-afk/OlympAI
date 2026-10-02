@@ -1,0 +1,19 @@
+{
+  "cf_id": "262A",
+  "slug": "roma-and-lucky-numbers-262a",
+  "name_en": "Roma and Lucky Numbers",
+  "name_ru": "Рома и счастливые цифры",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/262/A",
+  "solved_count": 22744,
+  "has_official_ru": true
+}

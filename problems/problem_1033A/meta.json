@@ -1,0 +1,23 @@
+{
+  "cf_id": "1033A",
+  "slug": "king-escape-1033a",
+  "name_en": "King Escape",
+  "name_ru": "Побег короля",
+  "rating": 1000,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1033/A",
+  "solved_count": 16719,
+  "has_official_ru": true
+}

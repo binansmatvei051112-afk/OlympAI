@@ -1,0 +1,23 @@
+{
+  "cf_id": "1851A",
+  "slug": "escalator-conversations-1851a",
+  "name_en": "Escalator Conversations",
+  "name_ru": "Разговоры на эскалаторе",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1851/A",
+  "solved_count": 31851,
+  "has_official_ru": true
+}

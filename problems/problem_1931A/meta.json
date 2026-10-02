@@ -1,0 +1,21 @@
+{
+  "cf_id": "1931A",
+  "slug": "recovering-a-small-string-1931a",
+  "name_en": "Recovering a Small String",
+  "name_ru": "Восстановление маленькой строки",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1931/A",
+  "solved_count": 40506,
+  "has_official_ru": true
+}

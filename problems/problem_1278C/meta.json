@@ -1,0 +1,25 @@
+{
+  "cf_id": "1278C",
+  "slug": "berry-jam-1278c",
+  "name_en": "Berry Jam",
+  "name_ru": "Ягодное варенье",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1278/C",
+  "solved_count": 8843,
+  "has_official_ru": true
+}

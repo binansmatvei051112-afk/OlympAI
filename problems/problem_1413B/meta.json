@@ -1,0 +1,19 @@
+{
+  "cf_id": "1413B",
+  "slug": "a-new-technique-1413b",
+  "name_en": "A New Technique",
+  "name_ru": "Новая техника",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1413/B",
+  "solved_count": 12119,
+  "has_official_ru": true
+}

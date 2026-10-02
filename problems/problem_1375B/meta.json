@@ -1,0 +1,21 @@
+{
+  "cf_id": "1375B",
+  "slug": "neighbor-grid-1375b",
+  "name_en": "Neighbor Grid",
+  "name_ru": "Таблица соседей",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1375/B",
+  "solved_count": 17933,
+  "has_official_ru": true
+}

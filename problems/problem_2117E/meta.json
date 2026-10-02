@@ -1,0 +1,21 @@
+{
+  "cf_id": "2117E",
+  "slug": "lost-soul-2117e",
+  "name_en": "Lost Soul",
+  "name_ru": "Потерянная душа",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2117/E",
+  "solved_count": 12510,
+  "has_official_ru": true
+}

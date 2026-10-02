@@ -1,0 +1,21 @@
+{
+  "cf_id": "2133D",
+  "slug": "chicken-jockey-2133d",
+  "name_en": "Chicken Jockey",
+  "name_ru": "Наездник на курице",
+  "rating": 1900,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2133/D",
+  "solved_count": 7945,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "630F",
+  "slug": "selection-of-personnel-630f",
+  "name_en": "Selection of Personnel",
+  "name_ru": "Подбор кадров",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/630/F",
+  "solved_count": 8222,
+  "has_official_ru": true
+}

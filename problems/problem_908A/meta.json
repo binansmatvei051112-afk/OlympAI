@@ -1,0 +1,21 @@
+{
+  "cf_id": "908A",
+  "slug": "new-year-and-counting-cards-908a",
+  "name_en": "New Year and Counting Cards",
+  "name_ru": "Новый год и количество карт",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/908/A",
+  "solved_count": 15996,
+  "has_official_ru": true
+}

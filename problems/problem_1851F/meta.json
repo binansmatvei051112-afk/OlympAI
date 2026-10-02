@@ -1,0 +1,27 @@
+{
+  "cf_id": "1851F",
+  "slug": "lisa-and-the-martians-1851f",
+  "name_en": "Lisa and the Martians",
+  "name_ru": "Лиза и марсиане",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math",
+    "strings",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика",
+    "строки",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1851/F",
+  "solved_count": 7901,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1619C",
+  "slug": "wrong-addition-1619c",
+  "name_en": "Wrong Addition",
+  "name_ru": "Неправильное сложение",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1619/C",
+  "solved_count": 23112,
+  "has_official_ru": true
+}

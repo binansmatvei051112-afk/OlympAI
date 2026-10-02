@@ -1,0 +1,21 @@
+{
+  "cf_id": "581B",
+  "slug": "luxurious-houses-581b",
+  "name_en": "Luxurious Houses",
+  "name_ru": "Элитные дома",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/581/B",
+  "solved_count": 13804,
+  "has_official_ru": true
+}

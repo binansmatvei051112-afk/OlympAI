@@ -1,0 +1,23 @@
+{
+  "cf_id": "1895B",
+  "slug": "points-and-minimum-distance-1895b",
+  "name_en": "Points and Minimum Distance",
+  "name_ru": "Точки и минимальное расстояние",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1895/B",
+  "solved_count": 21773,
+  "has_official_ru": true
+}

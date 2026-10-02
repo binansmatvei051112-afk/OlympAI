@@ -1,0 +1,27 @@
+{
+  "cf_id": "1598C",
+  "slug": "delete-two-elements-1598c",
+  "name_en": "Delete Two Elements",
+  "name_ru": "Удаление двух элементов",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1598/C",
+  "solved_count": 24197,
+  "has_official_ru": true
+}

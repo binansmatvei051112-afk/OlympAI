@@ -1,0 +1,19 @@
+{
+  "cf_id": "1741E",
+  "slug": "sending-a-sequence-over-the-network-1741e",
+  "name_en": "Sending a Sequence Over the Network",
+  "name_ru": "Передача последовательности по сети",
+  "rating": 1600,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1741/E",
+  "solved_count": 19221,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1288A",
+  "slug": "deadline-1288a",
+  "name_en": "Deadline",
+  "name_ru": "Дедлайн",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1288/A",
+  "solved_count": 19517,
+  "has_official_ru": true
+}

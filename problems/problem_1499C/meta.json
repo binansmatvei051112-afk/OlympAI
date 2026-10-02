@@ -1,0 +1,25 @@
+{
+  "cf_id": "1499C",
+  "slug": "minimum-grid-path-1499c",
+  "name_en": "Minimum Grid Path",
+  "name_ru": "Минимальный путь на поле",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1499/C",
+  "solved_count": 13603,
+  "has_official_ru": true
+}

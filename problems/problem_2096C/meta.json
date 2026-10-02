@@ -1,0 +1,21 @@
+{
+  "cf_id": "2096C",
+  "slug": "wonderful-city-2096c",
+  "name_en": "Wonderful City",
+  "name_ru": "Удивительный город",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2096/C",
+  "solved_count": 8539,
+  "has_official_ru": true
+}

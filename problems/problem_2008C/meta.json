@@ -1,0 +1,23 @@
+{
+  "cf_id": "2008C",
+  "slug": "longest-good-array-2008c",
+  "name_en": "Longest Good Array",
+  "name_ru": "Самый длинный хороший массив",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2008/C",
+  "solved_count": 37411,
+  "has_official_ru": true
+}

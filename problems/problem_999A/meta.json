@@ -1,0 +1,21 @@
+{
+  "cf_id": "999A",
+  "slug": "mishka-and-contest-999a",
+  "name_en": "Mishka and Contest",
+  "name_ru": "Мишка и контест",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/999/A",
+  "solved_count": 25675,
+  "has_official_ru": true
+}

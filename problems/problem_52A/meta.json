@@ -1,0 +1,19 @@
+{
+  "cf_id": "52A",
+  "slug": "123-sequence-52a",
+  "name_en": "123-sequence",
+  "name_ru": "123-последовательность",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/52/A",
+  "solved_count": 10987,
+  "has_official_ru": true
+}

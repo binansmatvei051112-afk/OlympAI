@@ -1,0 +1,27 @@
+{
+  "cf_id": "1995B1",
+  "slug": "bouquet-easy-version-1995b1",
+  "name_en": "Bouquet (Easy Version)",
+  "name_ru": "Букет (легкая версия)",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1995/B1",
+  "solved_count": 21498,
+  "has_official_ru": true
+}

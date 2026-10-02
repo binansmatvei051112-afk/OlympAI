@@ -1,0 +1,25 @@
+{
+  "cf_id": "1690E",
+  "slug": "price-maximization-1690e",
+  "name_en": "Price Maximization",
+  "name_ru": "Максимизация цен",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1690/E",
+  "solved_count": 17351,
+  "has_official_ru": true
+}

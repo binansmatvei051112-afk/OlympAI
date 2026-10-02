@@ -1,0 +1,21 @@
+{
+  "cf_id": "2218B",
+  "slug": "the-67th-6-7-integer-problem-2218b",
+  "name_en": "The 67th 6-7 Integer Problem",
+  "name_ru": "67-я задача про 6-7 целых чисел",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2218/B",
+  "solved_count": 42605,
+  "has_official_ru": true
+}

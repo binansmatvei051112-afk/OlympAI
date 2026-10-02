@@ -1,0 +1,21 @@
+{
+  "cf_id": "1144C",
+  "slug": "two-shuffled-sequences-1144c",
+  "name_en": "Two Shuffled Sequences",
+  "name_ru": "Две перемешанные последовательности",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1144/C",
+  "solved_count": 16617,
+  "has_official_ru": true
+}

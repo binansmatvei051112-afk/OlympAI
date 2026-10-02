@@ -1,0 +1,19 @@
+{
+  "cf_id": "607B",
+  "slug": "zuma-607b",
+  "name_en": "Zuma",
+  "name_ru": "Zuma",
+  "rating": 1900,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/607/B",
+  "solved_count": 17730,
+  "has_official_ru": true
+}

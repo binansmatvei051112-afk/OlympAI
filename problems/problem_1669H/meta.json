@@ -1,0 +1,23 @@
+{
+  "cf_id": "1669H",
+  "slug": "maximal-and-1669h",
+  "name_en": "Maximal AND",
+  "name_ru": "Максимальный AND",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1669/H",
+  "solved_count": 32225,
+  "has_official_ru": true
+}

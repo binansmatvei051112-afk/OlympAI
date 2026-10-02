@@ -1,0 +1,23 @@
+{
+  "cf_id": "2040B",
+  "slug": "paint-a-strip-2040b",
+  "name_en": "Paint a Strip",
+  "name_ru": "Раскрасить полоску",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2040/B",
+  "solved_count": 24820,
+  "has_official_ru": true
+}

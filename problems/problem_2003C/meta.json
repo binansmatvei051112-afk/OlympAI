@@ -1,0 +1,25 @@
+{
+  "cf_id": "2003C",
+  "slug": "turtle-and-good-pairs-2003c",
+  "name_en": "Turtle and Good Pairs",
+  "name_ru": "Черепаха и хорошие пары",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2003/C",
+  "solved_count": 22265,
+  "has_official_ru": true
+}

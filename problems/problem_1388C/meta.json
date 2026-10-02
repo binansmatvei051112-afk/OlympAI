@@ -1,0 +1,25 @@
+{
+  "cf_id": "1388C",
+  "slug": "uncle-bogdan-and-country-happiness-1388c",
+  "name_en": "Uncle Bogdan and Country Happiness",
+  "name_ru": "Дядя Богдан и настроение страны",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "greedy",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1388/C",
+  "solved_count": 10547,
+  "has_official_ru": true
+}

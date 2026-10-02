@@ -1,0 +1,19 @@
+{
+  "cf_id": "227B",
+  "slug": "effective-approach-227b",
+  "name_en": "Effective Approach",
+  "name_ru": "Эффективный подход",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/227/B",
+  "solved_count": 33407,
+  "has_official_ru": true
+}

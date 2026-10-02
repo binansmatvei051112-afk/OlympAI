@@ -1,0 +1,21 @@
+{
+  "cf_id": "1081A",
+  "slug": "definite-game-1081a",
+  "name_en": "Definite Game",
+  "name_ru": "Определенная игра",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1081/A",
+  "solved_count": 13379,
+  "has_official_ru": true
+}

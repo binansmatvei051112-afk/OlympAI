@@ -1,0 +1,19 @@
+{
+  "cf_id": "519A",
+  "slug": "a-and-b-and-chess-519a",
+  "name_en": "A and B and Chess",
+  "name_ru": "A и B и шахматы",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/519/A",
+  "solved_count": 20335,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2034B",
+  "slug": "rakhsh-s-revival-2034b",
+  "name_en": "Rakhsh's Revival",
+  "name_ru": "Возрождение Рахша",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2034/B",
+  "solved_count": 16332,
+  "has_official_ru": true
+}

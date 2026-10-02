@@ -1,0 +1,21 @@
+{
+  "cf_id": "1269A",
+  "slug": "equation-1269a",
+  "name_en": "Equation",
+  "name_ru": "Уравнение",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1269/A",
+  "solved_count": 24706,
+  "has_official_ru": true
+}

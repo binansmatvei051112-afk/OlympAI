@@ -1,0 +1,21 @@
+{
+  "cf_id": "1945D",
+  "slug": "seraphim-the-owl-1945d",
+  "name_en": "Seraphim the Owl",
+  "name_ru": "Филин Серафим",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1945/D",
+  "solved_count": 17631,
+  "has_official_ru": true
+}

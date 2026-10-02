@@ -1,0 +1,21 @@
+{
+  "cf_id": "2140A",
+  "slug": "shift-sort-2140a",
+  "name_en": "Shift Sort",
+  "name_ru": "Сортировка сдвигом",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2140/A",
+  "solved_count": 23299,
+  "has_official_ru": true
+}

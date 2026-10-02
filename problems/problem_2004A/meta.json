@@ -1,0 +1,21 @@
+{
+  "cf_id": "2004A",
+  "slug": "closest-point-2004a",
+  "name_en": "Closest Point",
+  "name_ru": "Ближайшая точка",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2004/A",
+  "solved_count": 34124,
+  "has_official_ru": true
+}

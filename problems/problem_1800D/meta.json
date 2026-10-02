@@ -1,0 +1,25 @@
+{
+  "cf_id": "1800D",
+  "slug": "remove-two-letters-1800d",
+  "name_en": "Remove Two Letters",
+  "name_ru": "Удали два символа",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1800/D",
+  "solved_count": 30583,
+  "has_official_ru": true
+}

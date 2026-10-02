@@ -1,0 +1,21 @@
+{
+  "cf_id": "2256B",
+  "slug": "domino-tiles-2256b",
+  "name_en": "Domino Tiles",
+  "name_ru": "Плитки домино",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2256/B",
+  "solved_count": 17128,
+  "has_official_ru": true
+}

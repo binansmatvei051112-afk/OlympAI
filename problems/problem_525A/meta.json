@@ -1,0 +1,23 @@
+{
+  "cf_id": "525A",
+  "slug": "vitaliy-and-pie-525a",
+  "name_en": "Vitaliy and Pie",
+  "name_ru": "Виталий и пирожок",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/525/A",
+  "solved_count": 16738,
+  "has_official_ru": true
+}

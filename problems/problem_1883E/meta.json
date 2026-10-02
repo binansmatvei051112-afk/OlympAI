@@ -1,0 +1,21 @@
+{
+  "cf_id": "1883E",
+  "slug": "look-back-1883e",
+  "name_en": "Look Back",
+  "name_ru": "Оглянись",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/E",
+  "solved_count": 10235,
+  "has_official_ru": true
+}

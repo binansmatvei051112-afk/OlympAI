@@ -1,0 +1,23 @@
+{
+  "cf_id": "1629A",
+  "slug": "download-more-ram-1629a",
+  "name_en": "Download More RAM",
+  "name_ru": "Скачивание оперативной памяти",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1629/A",
+  "solved_count": 31184,
+  "has_official_ru": true
+}

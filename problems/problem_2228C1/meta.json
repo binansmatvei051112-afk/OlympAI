@@ -1,0 +1,27 @@
+{
+  "cf_id": "2228C1",
+  "slug": "cirno-and-number-easy-version-2228c1",
+  "name_en": "Cirno and Number (Easy Version)",
+  "name_ru": "Цирно и число (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2228/C1",
+  "solved_count": 8439,
+  "has_official_ru": true
+}

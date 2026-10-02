@@ -1,0 +1,19 @@
+{
+  "cf_id": "2209A",
+  "slug": "flip-flops-2209a",
+  "name_en": "Flip Flops",
+  "name_ru": "Шлёпки",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2209/A",
+  "solved_count": 23923,
+  "has_official_ru": true
+}

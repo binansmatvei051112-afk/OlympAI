@@ -1,0 +1,21 @@
+{
+  "cf_id": "2267A",
+  "slug": "turn-into-a-palindrome-2267a",
+  "name_en": "Turn Into a Palindrome",
+  "name_ru": "Превратить в палиндром",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2267/A",
+  "solved_count": 16968,
+  "has_official_ru": true
+}

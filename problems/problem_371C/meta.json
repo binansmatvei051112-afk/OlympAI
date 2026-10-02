@@ -1,0 +1,21 @@
+{
+  "cf_id": "371C",
+  "slug": "hamburgers-371c",
+  "name_en": "Hamburgers",
+  "name_ru": "Гамбургеры",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/371/C",
+  "solved_count": 37446,
+  "has_official_ru": true
+}

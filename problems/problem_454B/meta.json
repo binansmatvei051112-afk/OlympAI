@@ -1,0 +1,19 @@
+{
+  "cf_id": "454B",
+  "slug": "little-pony-and-sort-by-shift-454b",
+  "name_en": "Little Pony and Sort by Shift",
+  "name_ru": "Маленькая пони и сортировка сдвигами",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/454/B",
+  "solved_count": 19330,
+  "has_official_ru": true
+}

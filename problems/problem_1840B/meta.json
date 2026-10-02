@@ -1,0 +1,23 @@
+{
+  "cf_id": "1840B",
+  "slug": "binary-cafe-1840b",
+  "name_en": "Binary Cafe",
+  "name_ru": "Бинарная кофейня",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1840/B",
+  "solved_count": 25160,
+  "has_official_ru": true
+}

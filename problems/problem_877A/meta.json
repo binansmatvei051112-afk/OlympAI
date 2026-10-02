@@ -1,0 +1,21 @@
+{
+  "cf_id": "877A",
+  "slug": "alex-and-broken-contest-877a",
+  "name_en": "Alex and broken contest",
+  "name_ru": "Леша и сломаный контест",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/877/A",
+  "solved_count": 11639,
+  "has_official_ru": true
+}

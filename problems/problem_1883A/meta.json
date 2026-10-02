@@ -1,0 +1,19 @@
+{
+  "cf_id": "1883A",
+  "slug": "morning-1883a",
+  "name_en": "Morning",
+  "name_ru": "Утро",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/A",
+  "solved_count": 29955,
+  "has_official_ru": true
+}

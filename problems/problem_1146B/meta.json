@@ -1,0 +1,21 @@
+{
+  "cf_id": "1146B",
+  "slug": "hate-a-1146b",
+  "name_en": "Hate \"A\"",
+  "name_ru": "Ненавидьте \"A\"",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1146/B",
+  "solved_count": 9468,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2111B",
+  "slug": "fibonacci-cubes-2111b",
+  "name_en": "Fibonacci Cubes",
+  "name_ru": "Кубики Фибоначчи",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2111/B",
+  "solved_count": 18424,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1904B",
+  "slug": "collecting-game-1904b",
+  "name_en": "Collecting Game",
+  "name_ru": "Игра в коллекционирование",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1904/B",
+  "solved_count": 31528,
+  "has_official_ru": true
+}

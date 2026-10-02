@@ -1,0 +1,19 @@
+{
+  "cf_id": "1141B",
+  "slug": "maximal-continuous-rest-1141b",
+  "name_en": "Maximal Continuous Rest",
+  "name_ru": "Максимальный непрерывный отдых",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1141/B",
+  "solved_count": 23520,
+  "has_official_ru": true
+}

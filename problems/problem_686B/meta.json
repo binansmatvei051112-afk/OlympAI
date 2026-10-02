@@ -1,0 +1,23 @@
+{
+  "cf_id": "686B",
+  "slug": "little-robber-girl-s-zoo-686b",
+  "name_en": "Little Robber Girl's Zoo",
+  "name_ru": "Зверинец маленькой разбойницы",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/686/B",
+  "solved_count": 8064,
+  "has_official_ru": true
+}

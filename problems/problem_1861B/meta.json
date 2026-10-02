@@ -1,0 +1,23 @@
+{
+  "cf_id": "1861B",
+  "slug": "two-binary-strings-1861b",
+  "name_en": "Two Binary Strings",
+  "name_ru": "Две бинарных строки",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1861/B",
+  "solved_count": 24391,
+  "has_official_ru": true
+}

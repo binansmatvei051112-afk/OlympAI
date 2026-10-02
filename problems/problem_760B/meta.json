@@ -1,0 +1,21 @@
+{
+  "cf_id": "760B",
+  "slug": "frodo-and-pillows-760b",
+  "name_en": "Frodo and pillows",
+  "name_ru": "Фродо и подушки",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/760/B",
+  "solved_count": 8066,
+  "has_official_ru": true
+}

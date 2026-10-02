@@ -1,0 +1,23 @@
+{
+  "cf_id": "2218F",
+  "slug": "the-67th-tree-problem-2218f",
+  "name_en": "The 67th Tree Problem",
+  "name_ru": "67-я задача про дерево",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2218/F",
+  "solved_count": 9600,
+  "has_official_ru": true
+}

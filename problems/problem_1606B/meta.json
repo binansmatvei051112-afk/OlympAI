@@ -1,0 +1,23 @@
+{
+  "cf_id": "1606B",
+  "slug": "update-files-1606b",
+  "name_en": "Update Files",
+  "name_ru": "Файлы обновлений",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1606/B",
+  "solved_count": 19770,
+  "has_official_ru": true
+}

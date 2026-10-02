@@ -1,0 +1,23 @@
+{
+  "cf_id": "1478C",
+  "slug": "nezzar-and-symmetric-array-1478c",
+  "name_en": "Nezzar and Symmetric Array",
+  "name_ru": "Nezzar и симметричный массив",
+  "rating": 1700,
+  "tags_en": [
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1478/C",
+  "solved_count": 10803,
+  "has_official_ru": true
+}

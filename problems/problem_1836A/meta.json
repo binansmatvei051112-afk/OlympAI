@@ -1,0 +1,21 @@
+{
+  "cf_id": "1836A",
+  "slug": "destroyer-1836a",
+  "name_en": "Destroyer",
+  "name_ru": "Разрушитель",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1836/A",
+  "solved_count": 21647,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "2018C",
+  "slug": "tree-pruning-2018c",
+  "name_en": "Tree Pruning",
+  "name_ru": "Стрижка деревьев",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "greedy",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2018/C",
+  "solved_count": 10511,
+  "has_official_ru": true
+}

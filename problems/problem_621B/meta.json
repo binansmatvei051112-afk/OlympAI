@@ -1,0 +1,21 @@
+{
+  "cf_id": "621B",
+  "slug": "wet-shark-and-bishops-621b",
+  "name_en": "Wet Shark and Bishops",
+  "name_ru": "Мокрая Акула и слоны",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "implementation"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/621/B",
+  "solved_count": 11716,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1421A",
+  "slug": "xorwice-1421a",
+  "name_en": "XORwice",
+  "name_ru": "Ксорим",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1421/A",
+  "solved_count": 37320,
+  "has_official_ru": true
+}

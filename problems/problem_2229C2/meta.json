@@ -1,0 +1,23 @@
+{
+  "cf_id": "2229C2",
+  "slug": "we-be-flipping-hard-version-2229c2",
+  "name_en": "We Be Flipping (Hard Version)",
+  "name_ru": "Время переворотов (сложная версия)",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2229/C2",
+  "solved_count": 9083,
+  "has_official_ru": true
+}

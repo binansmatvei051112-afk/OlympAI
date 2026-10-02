@@ -1,0 +1,19 @@
+{
+  "cf_id": "716A",
+  "slug": "crazy-computer-716a",
+  "name_en": "Crazy Computer",
+  "name_ru": "Чокнутый компьютер",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/716/A",
+  "solved_count": 24299,
+  "has_official_ru": true
+}

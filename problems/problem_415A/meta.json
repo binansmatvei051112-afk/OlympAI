@@ -1,0 +1,19 @@
+{
+  "cf_id": "415A",
+  "slug": "mashmokh-and-lights-415a",
+  "name_en": "Mashmokh and Lights",
+  "name_ru": "Машмох и лампочки",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/415/A",
+  "solved_count": 9715,
+  "has_official_ru": true
+}

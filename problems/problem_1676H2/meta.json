@@ -1,0 +1,23 @@
+{
+  "cf_id": "1676H2",
+  "slug": "maximum-crossings-hard-version-1676h2",
+  "name_en": "Maximum Crossings (Hard Version)",
+  "name_ru": "Максимизация пересечений (сложная версия)",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "divide and conquer",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "разделяй и властвуй",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/H2",
+  "solved_count": 13681,
+  "has_official_ru": true
+}

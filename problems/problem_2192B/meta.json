@@ -1,0 +1,21 @@
+{
+  "cf_id": "2192B",
+  "slug": "flipping-binary-string-2192b",
+  "name_en": "Flipping Binary String",
+  "name_ru": "Инверсия бинарной строки",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2192/B",
+  "solved_count": 16377,
+  "has_official_ru": true
+}

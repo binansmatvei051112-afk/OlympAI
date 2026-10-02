@@ -1,0 +1,25 @@
+{
+  "cf_id": "1560E",
+  "slug": "polycarp-and-string-transformation-1560e",
+  "name_en": "Polycarp and String Transformation",
+  "name_ru": "Поликарп и преобразование строки",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1560/E",
+  "solved_count": 8965,
+  "has_official_ru": true
+}

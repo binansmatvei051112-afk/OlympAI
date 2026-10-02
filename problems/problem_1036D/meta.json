@@ -1,0 +1,21 @@
+{
+  "cf_id": "1036D",
+  "slug": "vasya-and-arrays-1036d",
+  "name_en": "Vasya and Arrays",
+  "name_ru": "Вася и массивы",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1036/D",
+  "solved_count": 10873,
+  "has_official_ru": true
+}

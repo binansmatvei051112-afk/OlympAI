@@ -1,0 +1,27 @@
+{
+  "cf_id": "1155D",
+  "slug": "beautiful-array-1155d",
+  "name_en": "Beautiful Array",
+  "name_ru": "Красивый массив",
+  "rating": 1900,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "divide and conquer",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1155/D",
+  "solved_count": 8063,
+  "has_official_ru": true
+}

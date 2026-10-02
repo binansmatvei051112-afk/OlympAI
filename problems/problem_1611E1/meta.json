@@ -1,0 +1,27 @@
+{
+  "cf_id": "1611E1",
+  "slug": "escape-the-maze-easy-version-1611e1",
+  "name_en": "Escape The Maze (easy version)",
+  "name_ru": "Побег из лабиринта (простая версия)",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "greedy",
+    "shortest paths",
+    "trees",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1611/E1",
+  "solved_count": 8612,
+  "has_official_ru": true
+}

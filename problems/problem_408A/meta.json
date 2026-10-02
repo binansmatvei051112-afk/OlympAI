@@ -1,0 +1,19 @@
+{
+  "cf_id": "408A",
+  "slug": "line-to-cashier-408a",
+  "name_en": "Line to Cashier",
+  "name_ru": "Очередь на кассе",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/408/A",
+  "solved_count": 12183,
+  "has_official_ru": true
+}

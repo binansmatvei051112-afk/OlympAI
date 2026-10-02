@@ -1,0 +1,23 @@
+{
+  "cf_id": "2145C",
+  "slug": "monocarp-s-string-2145c",
+  "name_en": "Monocarp's String",
+  "name_ru": "Строка Монокарпа",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2145/C",
+  "solved_count": 16521,
+  "has_official_ru": true
+}

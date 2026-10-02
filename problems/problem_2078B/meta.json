@@ -1,0 +1,27 @@
+{
+  "cf_id": "2078B",
+  "slug": "vicious-labyrinth-2078b",
+  "name_en": "Vicious Labyrinth",
+  "name_ru": "Зловещий Лабиринт",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2078/B",
+  "solved_count": 18786,
+  "has_official_ru": true
+}

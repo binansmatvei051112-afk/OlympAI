@@ -1,0 +1,21 @@
+{
+  "cf_id": "632C",
+  "slug": "the-smallest-string-concatenation-632c",
+  "name_en": "The Smallest String Concatenation",
+  "name_ru": "Наименьшая конкатенация строк",
+  "rating": 1700,
+  "tags_en": [
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/632/C",
+  "solved_count": 11163,
+  "has_official_ru": true
+}

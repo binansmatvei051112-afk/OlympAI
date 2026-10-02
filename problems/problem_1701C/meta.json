@@ -1,0 +1,25 @@
+{
+  "cf_id": "1701C",
+  "slug": "schedule-management-1701c",
+  "name_en": "Schedule Management",
+  "name_ru": "Организация расписания",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1701/C",
+  "solved_count": 25943,
+  "has_official_ru": true
+}

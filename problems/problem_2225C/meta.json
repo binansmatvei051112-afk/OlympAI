@@ -1,0 +1,21 @@
+{
+  "cf_id": "2225C",
+  "slug": "red-black-pairs-2225c",
+  "name_en": "Red-Black Pairs",
+  "name_ru": "Красно-чёрные пары",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2225/C",
+  "solved_count": 14712,
+  "has_official_ru": true
+}

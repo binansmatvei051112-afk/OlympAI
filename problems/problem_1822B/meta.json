@@ -1,0 +1,23 @@
+{
+  "cf_id": "1822B",
+  "slug": "karina-and-array-1822b",
+  "name_en": "Karina and Array",
+  "name_ru": "Карина и массив",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1822/B",
+  "solved_count": 26805,
+  "has_official_ru": true
+}

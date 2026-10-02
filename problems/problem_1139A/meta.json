@@ -1,0 +1,21 @@
+{
+  "cf_id": "1139A",
+  "slug": "even-substrings-1139a",
+  "name_en": "Even Substrings",
+  "name_ru": "Чётные подстроки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1139/A",
+  "solved_count": 17819,
+  "has_official_ru": true
+}

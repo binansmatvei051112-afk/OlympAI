@@ -1,0 +1,23 @@
+{
+  "cf_id": "2148D",
+  "slug": "destruction-of-the-dandelion-fields-2148d",
+  "name_en": "Destruction of the Dandelion Fields",
+  "name_ru": "Уничтожение полей одуванчиков",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2148/D",
+  "solved_count": 28383,
+  "has_official_ru": true
+}

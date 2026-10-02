@@ -1,0 +1,25 @@
+{
+  "cf_id": "1324F",
+  "slug": "maximum-white-subtree-1324f",
+  "name_en": "Maximum White Subtree",
+  "name_ru": "Максимально белое поддерево",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1324/F",
+  "solved_count": 14179,
+  "has_official_ru": true
+}

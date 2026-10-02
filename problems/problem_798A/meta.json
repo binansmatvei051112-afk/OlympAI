@@ -1,0 +1,23 @@
+{
+  "cf_id": "798A",
+  "slug": "mike-and-palindrome-798a",
+  "name_en": "Mike and palindrome",
+  "name_ru": "Майк и палиндром",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/798/A",
+  "solved_count": 24346,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1646C",
+  "slug": "factorials-and-powers-of-two-1646c",
+  "name_en": "Factorials and Powers of Two",
+  "name_ru": "Факториалы и степени двойки",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1646/C",
+  "solved_count": 21156,
+  "has_official_ru": true
+}

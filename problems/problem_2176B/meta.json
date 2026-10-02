@@ -1,0 +1,23 @@
+{
+  "cf_id": "2176B",
+  "slug": "optimal-shifts-2176b",
+  "name_en": "Optimal Shifts",
+  "name_ru": "Оптимальные сдвиги",
+  "rating": 1000,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2176/B",
+  "solved_count": 24271,
+  "has_official_ru": true
+}

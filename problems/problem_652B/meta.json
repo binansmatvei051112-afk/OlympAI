@@ -1,0 +1,19 @@
+{
+  "cf_id": "652B",
+  "slug": "z-sort-652b",
+  "name_en": "z-sort",
+  "name_ru": "z-сортировка",
+  "rating": 1000,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/652/B",
+  "solved_count": 12191,
+  "has_official_ru": true
+}

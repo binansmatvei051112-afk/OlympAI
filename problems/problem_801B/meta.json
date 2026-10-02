@@ -1,0 +1,23 @@
+{
+  "cf_id": "801B",
+  "slug": "valued-keys-801b",
+  "name_en": "Valued Keys",
+  "name_ru": "Весомые Клавиши",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/801/B",
+  "solved_count": 11341,
+  "has_official_ru": true
+}

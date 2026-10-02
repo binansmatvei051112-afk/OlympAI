@@ -1,0 +1,21 @@
+{
+  "cf_id": "1775A2",
+  "slug": "gardener-and-the-capybaras-hard-version-1775a2",
+  "name_en": "Gardener and the Capybaras (hard version)",
+  "name_ru": "Садовник и капибары (сложная версия)",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1775/A2",
+  "solved_count": 20167,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "998A",
+  "slug": "balloons-998a",
+  "name_en": "Balloons",
+  "name_ru": "Шарики",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/998/A",
+  "solved_count": 10257,
+  "has_official_ru": true
+}

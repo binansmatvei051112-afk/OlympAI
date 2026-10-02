@@ -1,0 +1,25 @@
+{
+  "cf_id": "948A",
+  "slug": "protect-sheep-948a",
+  "name_en": "Protect Sheep",
+  "name_ru": "Защитить овец",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/948/A",
+  "solved_count": 15736,
+  "has_official_ru": true
+}

@@ -1,0 +1,33 @@
+{
+  "cf_id": "2063C",
+  "slug": "remove-exactly-two-2063c",
+  "name_en": "Remove Exactly Two",
+  "name_ru": "Удалить ровно две",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2063/C",
+  "solved_count": 15507,
+  "has_official_ru": true
+}

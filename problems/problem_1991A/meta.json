@@ -1,0 +1,21 @@
+{
+  "cf_id": "1991A",
+  "slug": "maximize-the-last-element-1991a",
+  "name_en": "Maximize the Last Element",
+  "name_ru": "Максимизируйте оставшийся элемент",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1991/A",
+  "solved_count": 24671,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "659A",
+  "slug": "round-house-659a",
+  "name_en": "Round House",
+  "name_ru": "Круглый дом",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/659/A",
+  "solved_count": 17082,
+  "has_official_ru": true
+}

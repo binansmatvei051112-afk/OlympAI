@@ -1,0 +1,19 @@
+{
+  "cf_id": "1183A",
+  "slug": "nearest-interesting-number-1183a",
+  "name_en": "Nearest Interesting Number",
+  "name_ru": "Ближайшее интересное число",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1183/A",
+  "solved_count": 27313,
+  "has_official_ru": true
+}

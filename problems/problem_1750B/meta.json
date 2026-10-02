@@ -1,0 +1,23 @@
+{
+  "cf_id": "1750B",
+  "slug": "maximum-substring-1750b",
+  "name_en": "Maximum Substring",
+  "name_ru": "Максимальная подстрока",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1750/B",
+  "solved_count": 16897,
+  "has_official_ru": true
+}

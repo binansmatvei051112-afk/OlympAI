@@ -1,0 +1,23 @@
+{
+  "cf_id": "2144C",
+  "slug": "non-descending-arrays-2144c",
+  "name_en": "Non-Descending Arrays",
+  "name_ru": "Неубывающие массивы",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2144/C",
+  "solved_count": 16049,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1881B",
+  "slug": "three-threadlets-1881b",
+  "name_en": "Three Threadlets",
+  "name_ru": "Три паутинки",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1881/B",
+  "solved_count": 29245,
+  "has_official_ru": true
+}

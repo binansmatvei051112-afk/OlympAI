@@ -1,0 +1,23 @@
+{
+  "cf_id": "1733D1",
+  "slug": "zero-one-easy-version-1733d1",
+  "name_en": "Zero-One (Easy Version)",
+  "name_ru": "Ноль-один (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1733/D1",
+  "solved_count": 15259,
+  "has_official_ru": true
+}

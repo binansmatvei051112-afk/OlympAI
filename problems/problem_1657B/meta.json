@@ -1,0 +1,19 @@
+{
+  "cf_id": "1657B",
+  "slug": "xy-sequence-1657b",
+  "name_en": "XY Sequence",
+  "name_ru": "XY последовательность",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1657/B",
+  "solved_count": 23761,
+  "has_official_ru": true
+}

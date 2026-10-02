@@ -1,0 +1,29 @@
+{
+  "cf_id": "2040C",
+  "slug": "ordered-permutations-2040c",
+  "name_en": "Ordered Permutations",
+  "name_ru": "Упорядоченные перестановки",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2040/C",
+  "solved_count": 11206,
+  "has_official_ru": true
+}

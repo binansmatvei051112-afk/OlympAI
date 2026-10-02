@@ -1,0 +1,25 @@
+{
+  "cf_id": "1574C",
+  "slug": "slay-the-dragon-1574c",
+  "name_en": "Slay the Dragon",
+  "name_ru": "Slay the Dragon",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1574/C",
+  "solved_count": 18902,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "570D",
+  "slug": "tree-requests-570d",
+  "name_en": "Tree Requests",
+  "name_ru": "Деревянные запросы",
+  "rating": 2200,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/570/D",
+  "solved_count": 9589,
+  "has_official_ru": true
+}

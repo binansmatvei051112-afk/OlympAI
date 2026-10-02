@@ -1,0 +1,23 @@
+{
+  "cf_id": "1798D",
+  "slug": "shocking-arrangement-1798d",
+  "name_en": "Shocking Arrangement",
+  "name_ru": "Шокирующая расстановка",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1798/D",
+  "solved_count": 15233,
+  "has_official_ru": true
+}

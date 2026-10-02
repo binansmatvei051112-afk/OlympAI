@@ -1,0 +1,25 @@
+{
+  "cf_id": "276C",
+  "slug": "little-girl-and-maximum-sum-276c",
+  "name_en": "Little Girl and Maximum Sum",
+  "name_ru": "Девочка и максимальная сумма",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/276/C",
+  "solved_count": 43714,
+  "has_official_ru": true
+}

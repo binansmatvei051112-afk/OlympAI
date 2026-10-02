@@ -1,0 +1,19 @@
+{
+  "cf_id": "2193B",
+  "slug": "reverse-a-permutation-2193b",
+  "name_en": "Reverse a Permutation",
+  "name_ru": "Перевернуть перестановку",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2193/B",
+  "solved_count": 31777,
+  "has_official_ru": true
+}

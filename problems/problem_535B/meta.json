@@ -1,0 +1,25 @@
+{
+  "cf_id": "535B",
+  "slug": "tavas-and-saddas-535b",
+  "name_en": "Tavas and SaDDas",
+  "name_ru": "Тавас и СаДДас",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "combinatorics",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "комбинаторика",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/535/B",
+  "solved_count": 27293,
+  "has_official_ru": true
+}

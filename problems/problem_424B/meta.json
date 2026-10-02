@@ -1,0 +1,25 @@
+{
+  "cf_id": "424B",
+  "slug": "megacity-424b",
+  "name_en": "Megacity",
+  "name_ru": "Город-миллионер",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/424/B",
+  "solved_count": 8556,
+  "has_official_ru": true
+}

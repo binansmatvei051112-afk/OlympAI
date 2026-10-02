@@ -1,0 +1,19 @@
+{
+  "cf_id": "658A",
+  "slug": "bear-and-reverse-radewoosh-658a",
+  "name_en": "Bear and Reverse Radewoosh",
+  "name_ru": "Медвежонок и развёрнутый Радевуш",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/658/A",
+  "solved_count": 7805,
+  "has_official_ru": true
+}

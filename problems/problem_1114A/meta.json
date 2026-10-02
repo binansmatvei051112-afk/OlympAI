@@ -1,0 +1,23 @@
+{
+  "cf_id": "1114A",
+  "slug": "got-any-grapes-1114a",
+  "name_en": "Got Any Grapes?",
+  "name_ru": "Виноград",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1114/A",
+  "solved_count": 19880,
+  "has_official_ru": true
+}

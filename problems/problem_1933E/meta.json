@@ -1,0 +1,25 @@
+{
+  "cf_id": "1933E",
+  "slug": "turtle-vs-rabbit-race-optimal-trainings-1933e",
+  "name_en": "Turtle vs. Rabbit Race: Optimal Trainings",
+  "name_ru": "Оптимальные тренировки",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "math",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "математика",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1933/E",
+  "solved_count": 13991,
+  "has_official_ru": true
+}

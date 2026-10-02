@@ -1,0 +1,21 @@
+{
+  "cf_id": "1674B",
+  "slug": "dictionary-1674b",
+  "name_en": "Dictionary",
+  "name_ru": "Словарь",
+  "rating": 800,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1674/B",
+  "solved_count": 30237,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1851E",
+  "slug": "nastya-and-potions-1851e",
+  "name_en": "Nastya and Potions",
+  "name_ru": "Настя и зелья",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "sortings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1851/E",
+  "solved_count": 13800,
+  "has_official_ru": true
+}

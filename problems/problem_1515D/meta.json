@@ -1,0 +1,23 @@
+{
+  "cf_id": "1515D",
+  "slug": "phoenix-and-socks-1515d",
+  "name_en": "Phoenix and Socks",
+  "name_ru": "Феникс и носки",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1515/D",
+  "solved_count": 13019,
+  "has_official_ru": true
+}

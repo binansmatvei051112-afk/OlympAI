@@ -1,0 +1,29 @@
+{
+  "cf_id": "1559D1",
+  "slug": "mocha-and-diana-easy-version-1559d1",
+  "name_en": "Mocha and Diana (Easy Version)",
+  "name_ru": "Mocha и Diana (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dsu",
+    "graphs",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1559/D1",
+  "solved_count": 16743,
+  "has_official_ru": true
+}

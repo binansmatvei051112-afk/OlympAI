@@ -1,0 +1,25 @@
+{
+  "cf_id": "432D",
+  "slug": "prefixes-and-suffixes-432d",
+  "name_en": "Prefixes and Suffixes",
+  "name_ru": "Префиксы и суффиксы",
+  "rating": 2000,
+  "tags_en": [
+    "dp",
+    "string suffix structures",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "суффиксные структуры",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/432/D",
+  "solved_count": 13046,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1525B",
+  "slug": "permutation-sort-1525b",
+  "name_en": "Permutation Sort",
+  "name_ru": "Сортировка перестановки",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1525/B",
+  "solved_count": 26897,
+  "has_official_ru": true
+}

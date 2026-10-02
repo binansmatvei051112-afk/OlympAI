@@ -1,0 +1,23 @@
+{
+  "cf_id": "2146A",
+  "slug": "equal-occurrences-2146a",
+  "name_en": "Equal Occurrences",
+  "name_ru": "Равные вхождения",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2146/A",
+  "solved_count": 22743,
+  "has_official_ru": true
+}

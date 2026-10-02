@@ -1,0 +1,25 @@
+{
+  "cf_id": "1722E",
+  "slug": "counting-rectangles-1722e",
+  "name_en": "Counting Rectangles",
+  "name_ru": "Считаем прямоугольники",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 6000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1722/E",
+  "solved_count": 13965,
+  "has_official_ru": true
+}

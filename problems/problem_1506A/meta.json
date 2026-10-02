@@ -1,0 +1,19 @@
+{
+  "cf_id": "1506A",
+  "slug": "strange-table-1506a",
+  "name_en": "Strange Table",
+  "name_ru": "Странная таблица",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1506/A",
+  "solved_count": 32990,
+  "has_official_ru": true
+}

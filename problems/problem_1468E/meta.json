@@ -1,0 +1,19 @@
+{
+  "cf_id": "1468E",
+  "slug": "four-segments-1468e",
+  "name_en": "Four Segments",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1468/E",
+  "solved_count": 9897,
+  "has_official_ru": false
+}

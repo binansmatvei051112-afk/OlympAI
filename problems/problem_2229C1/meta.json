@@ -1,0 +1,21 @@
+{
+  "cf_id": "2229C1",
+  "slug": "we-be-flipping-easy-version-2229c1",
+  "name_en": "We Be Flipping (Easy Version)",
+  "name_ru": "Время переворотов (простая версия)",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2229/C1",
+  "solved_count": 16463,
+  "has_official_ru": true
+}

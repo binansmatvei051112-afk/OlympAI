@@ -1,0 +1,21 @@
+{
+  "cf_id": "1786B",
+  "slug": "cake-assembly-line-1786b",
+  "name_en": "Cake Assembly Line",
+  "name_ru": "Производство тортов",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1786/B",
+  "solved_count": 9930,
+  "has_official_ru": true
+}

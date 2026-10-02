@@ -1,0 +1,27 @@
+{
+  "cf_id": "1257C",
+  "slug": "dominated-subarray-1257c",
+  "name_en": "Dominated Subarray",
+  "name_ru": "Задоминированный подмассив",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1257/C",
+  "solved_count": 17471,
+  "has_official_ru": true
+}

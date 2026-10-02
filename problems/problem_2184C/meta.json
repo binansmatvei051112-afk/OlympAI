@@ -1,0 +1,27 @@
+{
+  "cf_id": "2184C",
+  "slug": "huge-pile-2184c",
+  "name_en": "Huge Pile",
+  "name_ru": "Огромная куча",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2184/C",
+  "solved_count": 23682,
+  "has_official_ru": true
+}

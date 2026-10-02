@@ -1,0 +1,27 @@
+{
+  "cf_id": "1320A",
+  "slug": "journey-planning-1320a",
+  "name_en": "Journey Planning",
+  "name_ru": "Планирование путешествия",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1320/A",
+  "solved_count": 23344,
+  "has_official_ru": true
+}

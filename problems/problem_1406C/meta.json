@@ -1,0 +1,25 @@
+{
+  "cf_id": "1406C",
+  "slug": "link-cut-centroids-1406c",
+  "name_en": "Link Cut Centroids",
+  "name_ru": "Link Cut центроиды",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1406/C",
+  "solved_count": 12306,
+  "has_official_ru": true
+}

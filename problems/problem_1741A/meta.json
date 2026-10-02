@@ -1,0 +1,21 @@
+{
+  "cf_id": "1741A",
+  "slug": "compare-t-shirt-sizes-1741a",
+  "name_en": "Compare T-Shirt Sizes",
+  "name_ru": "Сравни размеры футболок",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1741/A",
+  "solved_count": 34168,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1336B",
+  "slug": "xenia-and-colorful-gems-1336b",
+  "name_en": "Xenia and Colorful Gems",
+  "name_ru": "Xenia и разноцветные камушки",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1336/B",
+  "solved_count": 12377,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2104E",
+  "slug": "unpleasant-strings-2104e",
+  "name_en": "Unpleasant Strings",
+  "name_ru": "Некрасивые строки",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2104/E",
+  "solved_count": 8462,
+  "has_official_ru": true
+}

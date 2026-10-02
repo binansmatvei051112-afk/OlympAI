@@ -1,0 +1,19 @@
+{
+  "cf_id": "1696B",
+  "slug": "nit-destroys-the-universe-1696b",
+  "name_en": "NIT Destroys the Universe",
+  "name_ru": "НИТ уничтожает вселенную",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1696/B",
+  "solved_count": 40914,
+  "has_official_ru": true
+}

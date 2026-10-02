@@ -1,0 +1,19 @@
+{
+  "cf_id": "1101E",
+  "slug": "polycarp-s-new-job-1101e",
+  "name_en": "Polycarp's New Job",
+  "name_ru": "Новая работа Поликарпа",
+  "rating": 1500,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1101/E",
+  "solved_count": 8302,
+  "has_official_ru": true
+}

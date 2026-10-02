@@ -1,0 +1,21 @@
+{
+  "cf_id": "1657A",
+  "slug": "integer-moves-1657a",
+  "name_en": "Integer Moves",
+  "name_ru": "Целочисленные действия",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1657/A",
+  "solved_count": 25066,
+  "has_official_ru": true
+}

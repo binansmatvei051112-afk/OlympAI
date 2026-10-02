@@ -1,0 +1,23 @@
+{
+  "cf_id": "1467A",
+  "slug": "wizard-of-orz-1467a",
+  "name_en": "Wizard of Orz",
+  "name_ru": "Волшебник страны Orz",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1467/A",
+  "solved_count": 25472,
+  "has_official_ru": true
+}

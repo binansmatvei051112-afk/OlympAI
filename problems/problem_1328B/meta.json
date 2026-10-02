@@ -1,0 +1,27 @@
+{
+  "cf_id": "1328B",
+  "slug": "k-th-beautiful-string-1328b",
+  "name_en": "K-th Beautiful String",
+  "name_ru": "K-я красивая строка",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "combinatorics",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "комбинаторика",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1328/B",
+  "solved_count": 32760,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1700C",
+  "slug": "helping-the-nature-1700c",
+  "name_en": "Helping the Nature",
+  "name_ru": "Помогаем природе",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1700/C",
+  "solved_count": 12383,
+  "has_official_ru": true
+}

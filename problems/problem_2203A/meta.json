@@ -1,0 +1,19 @@
+{
+  "cf_id": "2203A",
+  "slug": "towers-of-boxes-2203a",
+  "name_en": "Towers of Boxes",
+  "name_ru": "Башни из коробок",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2203/A",
+  "solved_count": 20393,
+  "has_official_ru": true
+}

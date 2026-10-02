@@ -1,0 +1,19 @@
+{
+  "cf_id": "977F",
+  "slug": "consecutive-subsequence-977f",
+  "name_en": "Consecutive Subsequence",
+  "name_ru": "Последовательная подпоследовательность",
+  "rating": 1700,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/977/F",
+  "solved_count": 26648,
+  "has_official_ru": true
+}

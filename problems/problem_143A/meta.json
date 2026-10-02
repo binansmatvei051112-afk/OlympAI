@@ -1,0 +1,21 @@
+{
+  "cf_id": "143A",
+  "slug": "help-vasilisa-the-wise-2-143a",
+  "name_en": "Help Vasilisa the Wise 2",
+  "name_ru": "Помогите Василисе Премудрой 2",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/143/A",
+  "solved_count": 15789,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "2240A",
+  "slug": "another-popcount-problem-2240a",
+  "name_en": "Another Popcount Problem",
+  "name_ru": "Ещё одна задача про popcount",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2240/A",
+  "solved_count": 17340,
+  "has_official_ru": true
+}

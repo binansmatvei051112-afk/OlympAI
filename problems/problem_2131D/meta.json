@@ -1,0 +1,25 @@
+{
+  "cf_id": "2131D",
+  "slug": "arboris-contractio-2131d",
+  "name_en": "Arboris Contractio",
+  "name_ru": "Сжатие дерева",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "graphs",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "графы",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2131/D",
+  "solved_count": 15147,
+  "has_official_ru": true
+}

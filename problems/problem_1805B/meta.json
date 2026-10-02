@@ -1,0 +1,21 @@
+{
+  "cf_id": "1805B",
+  "slug": "the-string-has-a-target-1805b",
+  "name_en": "The String Has a Target",
+  "name_ru": "У строки есть цель",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1805/B",
+  "solved_count": 20608,
+  "has_official_ru": true
+}

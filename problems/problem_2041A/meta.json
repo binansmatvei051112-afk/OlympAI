@@ -1,0 +1,21 @@
+{
+  "cf_id": "2041A",
+  "slug": "the-bento-box-adventure-2041a",
+  "name_en": "The Bento Box Adventure",
+  "name_ru": null,
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2041/A",
+  "solved_count": 11716,
+  "has_official_ru": false
+}

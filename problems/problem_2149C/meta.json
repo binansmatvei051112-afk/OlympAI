@@ -1,0 +1,19 @@
+{
+  "cf_id": "2149C",
+  "slug": "mex-rose-2149c",
+  "name_en": "MEX rose",
+  "name_ru": "MEX rose",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2149/C",
+  "solved_count": 29799,
+  "has_official_ru": true
+}

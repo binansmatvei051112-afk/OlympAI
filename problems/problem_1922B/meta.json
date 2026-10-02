@@ -1,0 +1,25 @@
+{
+  "cf_id": "1922B",
+  "slug": "forming-triangles-1922b",
+  "name_en": "Forming Triangles",
+  "name_ru": "Формирование треугольников",
+  "rating": 1200,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1922/B",
+  "solved_count": 23854,
+  "has_official_ru": true
+}

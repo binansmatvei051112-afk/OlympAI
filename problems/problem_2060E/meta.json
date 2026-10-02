@@ -1,0 +1,25 @@
+{
+  "cf_id": "2060E",
+  "slug": "graph-composition-2060e",
+  "name_en": "Graph Composition",
+  "name_ru": "Составление графа",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2060/E",
+  "solved_count": 13126,
+  "has_official_ru": true
+}

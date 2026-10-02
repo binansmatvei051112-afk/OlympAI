@@ -1,0 +1,21 @@
+{
+  "cf_id": "1855A",
+  "slug": "dalton-the-teacher-1855a",
+  "name_en": "Dalton the Teacher",
+  "name_ru": "Учитель Дальтон",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1855/A",
+  "solved_count": 30213,
+  "has_official_ru": true
+}

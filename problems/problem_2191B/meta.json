@@ -1,0 +1,21 @@
+{
+  "cf_id": "2191B",
+  "slug": "mex-reordering-2191b",
+  "name_en": "MEX Reordering",
+  "name_ru": "Перестановка MEX",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2191/B",
+  "solved_count": 21350,
+  "has_official_ru": true
+}

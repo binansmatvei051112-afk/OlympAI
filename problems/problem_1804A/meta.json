@@ -1,0 +1,21 @@
+{
+  "cf_id": "1804A",
+  "slug": "lame-king-1804a",
+  "name_en": "Lame King",
+  "name_ru": "Хромой король",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1804/A",
+  "solved_count": 18817,
+  "has_official_ru": true
+}

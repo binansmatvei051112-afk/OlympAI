@@ -1,0 +1,23 @@
+{
+  "cf_id": "1904D1",
+  "slug": "set-to-max-easy-version-1904d1",
+  "name_en": "Set To Max (Easy Version)",
+  "name_ru": "Присвоить максимум (простая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1904/D1",
+  "solved_count": 8923,
+  "has_official_ru": true
+}

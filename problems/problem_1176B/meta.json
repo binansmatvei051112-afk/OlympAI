@@ -1,0 +1,19 @@
+{
+  "cf_id": "1176B",
+  "slug": "merge-it-1176b",
+  "name_en": "Merge it!",
+  "name_ru": "Объединяй!",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1176/B",
+  "solved_count": 18515,
+  "has_official_ru": true
+}

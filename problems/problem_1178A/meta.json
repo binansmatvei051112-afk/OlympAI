@@ -1,0 +1,19 @@
+{
+  "cf_id": "1178A",
+  "slug": "prime-minister-1178a",
+  "name_en": "Prime Minister",
+  "name_ru": "Премьер-министр",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1178/A",
+  "solved_count": 11345,
+  "has_official_ru": true
+}

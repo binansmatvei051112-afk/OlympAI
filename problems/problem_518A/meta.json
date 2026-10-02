@@ -1,0 +1,21 @@
+{
+  "cf_id": "518A",
+  "slug": "vitaly-and-strings-518a",
+  "name_en": "Vitaly and Strings",
+  "name_ru": "Виталий и строки",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/518/A",
+  "solved_count": 9609,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "931A",
+  "slug": "friends-meeting-931a",
+  "name_en": "Friends Meeting",
+  "name_ru": "Встреча друзей",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/931/A",
+  "solved_count": 13214,
+  "has_official_ru": true
+}

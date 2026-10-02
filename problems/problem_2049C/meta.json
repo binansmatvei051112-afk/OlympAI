@@ -1,0 +1,25 @@
+{
+  "cf_id": "2049C",
+  "slug": "mex-cycle-2049c",
+  "name_en": "MEX Cycle",
+  "name_ru": "MEX-цикл",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2049/C",
+  "solved_count": 14106,
+  "has_official_ru": true
+}

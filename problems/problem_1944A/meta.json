@@ -1,0 +1,23 @@
+{
+  "cf_id": "1944A",
+  "slug": "destroying-bridges-1944a",
+  "name_en": "Destroying Bridges",
+  "name_ru": "Разрушение мостов",
+  "rating": 800,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1944/A",
+  "solved_count": 29792,
+  "has_official_ru": true
+}

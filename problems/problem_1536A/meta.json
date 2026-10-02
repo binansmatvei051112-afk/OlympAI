@@ -1,0 +1,21 @@
+{
+  "cf_id": "1536A",
+  "slug": "omkar-and-bad-story-1536a",
+  "name_en": "Omkar and Bad Story",
+  "name_ru": "Омкар и плохая легенда",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1536/A",
+  "solved_count": 20910,
+  "has_official_ru": true
+}

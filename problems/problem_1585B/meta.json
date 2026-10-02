@@ -1,0 +1,19 @@
+{
+  "cf_id": "1585B",
+  "slug": "array-eversion-1585b",
+  "name_en": "Array Eversion",
+  "name_ru": "Выворачивание массива",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1585/B",
+  "solved_count": 16455,
+  "has_official_ru": true
+}

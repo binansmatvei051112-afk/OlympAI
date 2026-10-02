@@ -1,0 +1,27 @@
+{
+  "cf_id": "2132E",
+  "slug": "arithmetics-competition-2132e",
+  "name_en": "Arithmetics Competition",
+  "name_ru": "Соревнование по арифметике",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "sortings",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/E",
+  "solved_count": 8673,
+  "has_official_ru": true
+}

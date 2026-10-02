@@ -1,0 +1,23 @@
+{
+  "cf_id": "385A",
+  "slug": "bear-and-raspberry-385a",
+  "name_en": "Bear and Raspberry",
+  "name_ru": "Медведь и малина",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/385/A",
+  "solved_count": 17468,
+  "has_official_ru": true
+}

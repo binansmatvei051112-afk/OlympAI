@@ -1,0 +1,21 @@
+{
+  "cf_id": "2041E",
+  "slug": "beautiful-array-2041e",
+  "name_en": "Beautiful Array",
+  "name_ru": null,
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2041/E",
+  "solved_count": 10370,
+  "has_official_ru": false
+}

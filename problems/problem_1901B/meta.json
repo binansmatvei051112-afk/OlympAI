@@ -1,0 +1,21 @@
+{
+  "cf_id": "1901B",
+  "slug": "chip-and-ribbon-1901b",
+  "name_en": "Chip and Ribbon",
+  "name_ru": "Фишка и лента",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1901/B",
+  "solved_count": 17321,
+  "has_official_ru": true
+}

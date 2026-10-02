@@ -1,0 +1,23 @@
+{
+  "cf_id": "1157E",
+  "slug": "minimum-array-1157e",
+  "name_en": "Minimum Array",
+  "name_ru": "Минимальный массив",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1157/E",
+  "solved_count": 9407,
+  "has_official_ru": true
+}

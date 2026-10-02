@@ -1,0 +1,21 @@
+{
+  "cf_id": "1400A",
+  "slug": "string-similarity-1400a",
+  "name_en": "String Similarity",
+  "name_ru": "Похожие строки",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1400/A",
+  "solved_count": 28123,
+  "has_official_ru": true
+}

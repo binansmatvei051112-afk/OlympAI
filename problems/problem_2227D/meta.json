@@ -1,0 +1,31 @@
+{
+  "cf_id": "2227D",
+  "slug": "palindromex-2227d",
+  "name_en": "Palindromex",
+  "name_ru": "ПалиндроМЕХ",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2227/D",
+  "solved_count": 14989,
+  "has_official_ru": true
+}

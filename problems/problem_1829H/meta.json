@@ -1,0 +1,25 @@
+{
+  "cf_id": "1829H",
+  "slug": "don-t-blame-me-1829h",
+  "name_en": "Don't Blame Me",
+  "name_ru": "Не вините меня",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/H",
+  "solved_count": 11609,
+  "has_official_ru": true
+}

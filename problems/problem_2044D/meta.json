@@ -1,0 +1,23 @@
+{
+  "cf_id": "2044D",
+  "slug": "harder-problem-2044d",
+  "name_en": "Harder Problem",
+  "name_ru": "Задача посложнее",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2044/D",
+  "solved_count": 24835,
+  "has_official_ru": true
+}

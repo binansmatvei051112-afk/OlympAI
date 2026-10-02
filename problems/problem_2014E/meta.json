@@ -1,0 +1,23 @@
+{
+  "cf_id": "2014E",
+  "slug": "rendez-vous-de-marian-et-robin-2014e",
+  "name_en": "Rendez-vous de Marian et Robin",
+  "name_ru": "Встреча Мариан и Робина",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2014/E",
+  "solved_count": 9680,
+  "has_official_ru": true
+}

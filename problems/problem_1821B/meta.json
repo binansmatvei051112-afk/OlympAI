@@ -1,0 +1,21 @@
+{
+  "cf_id": "1821B",
+  "slug": "sort-the-subarray-1821b",
+  "name_en": "Sort the Subarray",
+  "name_ru": "Отсортируй подмассив",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1821/B",
+  "solved_count": 31311,
+  "has_official_ru": true
+}

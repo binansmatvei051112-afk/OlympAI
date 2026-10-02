@@ -1,0 +1,19 @@
+{
+  "cf_id": "1613C",
+  "slug": "poisoned-dagger-1613c",
+  "name_en": "Poisoned Dagger",
+  "name_ru": "Отравленный кинжал",
+  "rating": 1200,
+  "tags_en": [
+    "binary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1613/C",
+  "solved_count": 31617,
+  "has_official_ru": true
+}

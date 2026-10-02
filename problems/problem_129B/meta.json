@@ -1,0 +1,25 @@
+{
+  "cf_id": "129B",
+  "slug": "students-and-shoelaces-129b",
+  "name_en": "Students and Shoelaces",
+  "name_ru": "Шнурки и шестиклассники",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/129/B",
+  "solved_count": 14274,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1511D",
+  "slug": "min-cost-string-1511d",
+  "name_en": "Min Cost String",
+  "name_ru": "Строка минимальной стоимости",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1511/D",
+  "solved_count": 12645,
+  "has_official_ru": true
+}

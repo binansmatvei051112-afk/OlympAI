@@ -1,0 +1,21 @@
+{
+  "cf_id": "118E",
+  "slug": "bertown-roads-118e",
+  "name_en": "Bertown roads",
+  "name_ru": "Дороги в Бертауне",
+  "rating": 2000,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/118/E",
+  "solved_count": 9289,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "334A",
+  "slug": "candy-bags-334a",
+  "name_en": "Candy Bags",
+  "name_ru": "Пакетики с конфетами",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/334/A",
+  "solved_count": 20347,
+  "has_official_ru": true
+}

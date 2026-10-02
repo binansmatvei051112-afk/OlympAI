@@ -1,0 +1,21 @@
+{
+  "cf_id": "1154C",
+  "slug": "gourmet-cat-1154c",
+  "name_en": "Gourmet Cat",
+  "name_ru": "Котик-гурман",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1154/C",
+  "solved_count": 11674,
+  "has_official_ru": true
+}

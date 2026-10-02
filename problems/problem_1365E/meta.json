@@ -1,0 +1,21 @@
+{
+  "cf_id": "1365E",
+  "slug": "maximum-subsequence-value-1365e",
+  "name_en": "Maximum Subsequence Value",
+  "name_ru": "Максимальное значение подпоследовательности",
+  "rating": 1900,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1365/E",
+  "solved_count": 8513,
+  "has_official_ru": true
+}

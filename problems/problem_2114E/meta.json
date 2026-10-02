@@ -1,0 +1,25 @@
+{
+  "cf_id": "2114E",
+  "slug": "kirei-attacks-the-estate-2114e",
+  "name_en": "Kirei Attacks the Estate",
+  "name_ru": "Кирей атакует поместье",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2114/E",
+  "solved_count": 14682,
+  "has_official_ru": true
+}

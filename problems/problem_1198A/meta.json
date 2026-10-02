@@ -1,0 +1,21 @@
+{
+  "cf_id": "1198A",
+  "slug": "mp3-1198a",
+  "name_en": "MP3",
+  "name_ru": "MP3",
+  "rating": 1600,
+  "tags_en": [
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1198/A",
+  "solved_count": 10243,
+  "has_official_ru": true
+}

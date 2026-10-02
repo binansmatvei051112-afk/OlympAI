@@ -1,0 +1,19 @@
+{
+  "cf_id": "1303B",
+  "slug": "national-project-1303b",
+  "name_en": "National Project",
+  "name_ru": "Национальный проект",
+  "rating": 1400,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1303/B",
+  "solved_count": 17081,
+  "has_official_ru": true
+}

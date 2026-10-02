@@ -1,0 +1,19 @@
+{
+  "cf_id": "780B",
+  "slug": "the-meeting-place-cannot-be-changed-780b",
+  "name_en": "The Meeting Place Cannot Be Changed",
+  "name_ru": "Место встречи изменить нельзя",
+  "rating": 1600,
+  "tags_en": [
+    "binary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/780/B",
+  "solved_count": 13805,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "616D",
+  "slug": "longest-k-good-segment-616d",
+  "name_en": "Longest k-Good Segment",
+  "name_ru": "Наидлиннейший k-хороший подотрезок",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/616/D",
+  "solved_count": 13416,
+  "has_official_ru": true
+}

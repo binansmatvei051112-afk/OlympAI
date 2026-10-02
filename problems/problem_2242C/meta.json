@@ -1,0 +1,27 @@
+{
+  "cf_id": "2242C",
+  "slug": "unstable-elements-2242c",
+  "name_en": "Unstable Elements",
+  "name_ru": "Нестабильные элементы",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2242/C",
+  "solved_count": 11913,
+  "has_official_ru": true
+}

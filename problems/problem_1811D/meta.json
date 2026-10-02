@@ -1,0 +1,23 @@
+{
+  "cf_id": "1811D",
+  "slug": "umka-and-a-long-flight-1811d",
+  "name_en": "Umka and a Long Flight",
+  "name_ru": "Умка и долгий перелёт",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1811/D",
+  "solved_count": 8846,
+  "has_official_ru": true
+}

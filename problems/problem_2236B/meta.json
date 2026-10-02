@@ -1,0 +1,23 @@
+{
+  "cf_id": "2236B",
+  "slug": "tatar-tv-show-2236b",
+  "name_en": "Tatar TV Show",
+  "name_ru": "Татарское телешоу",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2236/B",
+  "solved_count": 29474,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2003A",
+  "slug": "turtle-and-good-strings-2003a",
+  "name_en": "Turtle and Good Strings",
+  "name_ru": "Черепаха и хорошие строки",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2003/A",
+  "solved_count": 33066,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2035C",
+  "slug": "alya-and-permutation-2035c",
+  "name_en": "Alya and Permutation",
+  "name_ru": "Аля и перестановка",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2035/C",
+  "solved_count": 11915,
+  "has_official_ru": true
+}

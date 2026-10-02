@@ -1,0 +1,23 @@
+{
+  "cf_id": "1443C",
+  "slug": "the-delivery-dilemma-1443c",
+  "name_en": "The Delivery Dilemma",
+  "name_ru": "Дилемма о доставке",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1443/C",
+  "solved_count": 17179,
+  "has_official_ru": true
+}

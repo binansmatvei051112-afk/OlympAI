@@ -1,0 +1,21 @@
+{
+  "cf_id": "747B",
+  "slug": "mammoth-s-genome-decoding-747b",
+  "name_en": "Mammoth's Genome Decoding",
+  "name_ru": "Расшифровка генома мамонта",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/747/B",
+  "solved_count": 9778,
+  "has_official_ru": true
+}

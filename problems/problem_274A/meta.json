@@ -1,0 +1,23 @@
+{
+  "cf_id": "274A",
+  "slug": "k-multiple-free-set-274a",
+  "name_en": "k-Multiple Free Set",
+  "name_ru": "Множество свободное от k-делимости",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/274/A",
+  "solved_count": 10928,
+  "has_official_ru": true
+}

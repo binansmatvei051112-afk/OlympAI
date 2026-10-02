@@ -1,0 +1,23 @@
+{
+  "cf_id": "231C",
+  "slug": "to-add-or-not-to-add-231c",
+  "name_en": "To Add or Not to Add",
+  "name_ru": "Прибавляй не прибавляй",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/231/C",
+  "solved_count": 9955,
+  "has_official_ru": true
+}

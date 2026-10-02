@@ -1,0 +1,21 @@
+{
+  "cf_id": "287B",
+  "slug": "pipeline-287b",
+  "name_en": "Pipeline",
+  "name_ru": "Трубопровод",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 400,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/287/B",
+  "solved_count": 12094,
+  "has_official_ru": true
+}

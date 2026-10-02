@@ -1,0 +1,23 @@
+{
+  "cf_id": "1853B",
+  "slug": "fibonaccharsis-1853b",
+  "name_en": "Fibonaccharsis",
+  "name_ru": "Фибоначчарсис",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1853/B",
+  "solved_count": 20146,
+  "has_official_ru": true
+}

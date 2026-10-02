@@ -1,0 +1,23 @@
+{
+  "cf_id": "1774B",
+  "slug": "coloring-1774b",
+  "name_en": "Coloring",
+  "name_ru": "Покраска",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1774/B",
+  "solved_count": 14237,
+  "has_official_ru": true
+}

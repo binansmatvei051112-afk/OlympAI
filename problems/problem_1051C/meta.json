@@ -1,0 +1,27 @@
+{
+  "cf_id": "1051C",
+  "slug": "vasya-and-multisets-1051c",
+  "name_en": "Vasya and Multisets",
+  "name_ru": "Вася и мультимножества",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1051/C",
+  "solved_count": 10029,
+  "has_official_ru": true
+}

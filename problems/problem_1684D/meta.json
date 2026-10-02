@@ -1,0 +1,23 @@
+{
+  "cf_id": "1684D",
+  "slug": "traps-1684d",
+  "name_en": "Traps",
+  "name_ru": "Ловушки",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1684/D",
+  "solved_count": 10941,
+  "has_official_ru": true
+}

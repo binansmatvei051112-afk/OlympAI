@@ -1,0 +1,21 @@
+{
+  "cf_id": "1704A",
+  "slug": "two-0-1-sequences-1704a",
+  "name_en": "Two 0-1 Sequences",
+  "name_ru": "Две 0-1 последовательности",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1704/A",
+  "solved_count": 16771,
+  "has_official_ru": true
+}

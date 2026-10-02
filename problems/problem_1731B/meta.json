@@ -1,0 +1,21 @@
+{
+  "cf_id": "1731B",
+  "slug": "kill-demodogs-1731b",
+  "name_en": "Kill Demodogs",
+  "name_ru": "Уничтожение демодогов",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1731/B",
+  "solved_count": 29318,
+  "has_official_ru": true
+}

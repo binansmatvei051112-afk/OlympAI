@@ -1,0 +1,21 @@
+{
+  "cf_id": "877B",
+  "slug": "nikita-and-string-877b",
+  "name_en": "Nikita and string",
+  "name_ru": "Никита и строка",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/877/B",
+  "solved_count": 12271,
+  "has_official_ru": true
+}

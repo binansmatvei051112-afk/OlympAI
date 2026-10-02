@@ -1,0 +1,29 @@
+{
+  "cf_id": "1461D",
+  "slug": "divide-and-summarize-1461d",
+  "name_en": "Divide and Summarize",
+  "name_ru": "Разделяй и суммируй",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "divide and conquer",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "разделяй и властвуй",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1461/D",
+  "solved_count": 10475,
+  "has_official_ru": true
+}

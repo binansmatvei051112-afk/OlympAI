@@ -1,0 +1,23 @@
+{
+  "cf_id": "1675E",
+  "slug": "replace-with-the-previous-minimize-1675e",
+  "name_en": "Replace With the Previous, Minimize",
+  "name_ru": "Замени на предыдущий, минимизируй",
+  "rating": 1500,
+  "tags_en": [
+    "dsu",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1675/E",
+  "solved_count": 12309,
+  "has_official_ru": true
+}

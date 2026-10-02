@@ -1,0 +1,21 @@
+{
+  "cf_id": "747A",
+  "slug": "display-size-747a",
+  "name_en": "Display Size",
+  "name_ru": "Размер монитора",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/747/A",
+  "solved_count": 11358,
+  "has_official_ru": true
+}

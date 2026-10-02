@@ -1,0 +1,21 @@
+{
+  "cf_id": "915C",
+  "slug": "permute-digits-915c",
+  "name_en": "Permute Digits",
+  "name_ru": "Переставь цифры",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/915/C",
+  "solved_count": 7648,
+  "has_official_ru": true
+}

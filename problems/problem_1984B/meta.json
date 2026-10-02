@@ -1,0 +1,21 @@
+{
+  "cf_id": "1984B",
+  "slug": "large-addition-1984b",
+  "name_en": "Large Addition",
+  "name_ru": "Большое сложение",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1984/B",
+  "solved_count": 21356,
+  "has_official_ru": true
+}

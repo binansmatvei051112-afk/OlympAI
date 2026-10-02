@@ -1,0 +1,21 @@
+{
+  "cf_id": "116B",
+  "slug": "little-pigs-and-wolves-116b",
+  "name_en": "Little Pigs and Wolves",
+  "name_ru": "Поросята и волки",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/116/B",
+  "solved_count": 14760,
+  "has_official_ru": true
+}

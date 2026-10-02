@@ -1,0 +1,19 @@
+{
+  "cf_id": "1234A",
+  "slug": "equalize-prices-again-1234a",
+  "name_en": "Equalize Prices Again",
+  "name_ru": "Очередное приравнивание цен",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1234/A",
+  "solved_count": 29834,
+  "has_official_ru": true
+}

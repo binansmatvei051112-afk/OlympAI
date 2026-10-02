@@ -1,0 +1,23 @@
+{
+  "cf_id": "35C",
+  "slug": "fire-again-35c",
+  "name_en": "Fire Again",
+  "name_ru": "Опять пожар",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/35/C",
+  "solved_count": 9181,
+  "has_official_ru": true
+}

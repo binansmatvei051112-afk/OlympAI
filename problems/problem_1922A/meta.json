@@ -1,0 +1,23 @@
+{
+  "cf_id": "1922A",
+  "slug": "tricky-template-1922a",
+  "name_en": "Tricky Template",
+  "name_ru": "Необычный шаблон",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1922/A",
+  "solved_count": 29112,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "911B",
+  "slug": "two-cakes-911b",
+  "name_en": "Two Cakes",
+  "name_ru": "Два торта",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/911/B",
+  "solved_count": 12956,
+  "has_official_ru": true
+}

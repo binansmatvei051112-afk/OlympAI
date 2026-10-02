@@ -1,0 +1,19 @@
+{
+  "cf_id": "572A",
+  "slug": "arrays-572a",
+  "name_en": "Arrays",
+  "name_ru": "Массивы",
+  "rating": 900,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/572/A",
+  "solved_count": 18750,
+  "has_official_ru": true
+}

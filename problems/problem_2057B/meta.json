@@ -1,0 +1,21 @@
+{
+  "cf_id": "2057B",
+  "slug": "gorilla-and-the-exam-2057b",
+  "name_en": "Gorilla and the Exam",
+  "name_ru": "Горилла и зачет",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2057/B",
+  "solved_count": 23836,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1230A",
+  "slug": "dawid-and-bags-of-candies-1230a",
+  "name_en": "Dawid and Bags of Candies",
+  "name_ru": "Давид и мешки с конфетами",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1230/A",
+  "solved_count": 23152,
+  "has_official_ru": true
+}

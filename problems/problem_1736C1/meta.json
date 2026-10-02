@@ -1,0 +1,25 @@
+{
+  "cf_id": "1736C1",
+  "slug": "good-subarrays-easy-version-1736c1",
+  "name_en": "Good Subarrays (Easy Version)",
+  "name_ru": "Хорошие подмассивы (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "schedules",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "расписания",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1736/C1",
+  "solved_count": 16798,
+  "has_official_ru": true
+}

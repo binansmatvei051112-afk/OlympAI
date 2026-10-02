@@ -1,0 +1,23 @@
+{
+  "cf_id": "1554D",
+  "slug": "diane-1554d",
+  "name_en": "Diane",
+  "name_ru": "Диана",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1554/D",
+  "solved_count": 10742,
+  "has_official_ru": true
+}

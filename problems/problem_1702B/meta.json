@@ -1,0 +1,19 @@
+{
+  "cf_id": "1702B",
+  "slug": "polycarp-writes-a-string-from-memory-1702b",
+  "name_en": "Polycarp Writes a String from Memory",
+  "name_ru": "Поликарп пишет строку по памяти",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1702/B",
+  "solved_count": 29685,
+  "has_official_ru": true
+}

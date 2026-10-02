@@ -1,0 +1,21 @@
+{
+  "cf_id": "2046A",
+  "slug": "swap-columns-and-find-a-path-2046a",
+  "name_en": "Swap Columns and Find a Path",
+  "name_ru": "Переставьте столбцы и найдите путь",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2046/A",
+  "solved_count": 17377,
+  "has_official_ru": true
+}

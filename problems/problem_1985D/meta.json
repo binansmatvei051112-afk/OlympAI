@@ -1,0 +1,21 @@
+{
+  "cf_id": "1985D",
+  "slug": "manhattan-circle-1985d",
+  "name_en": "Manhattan Circle",
+  "name_ru": "Манхэттенский круг",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1985/D",
+  "solved_count": 42389,
+  "has_official_ru": true
+}

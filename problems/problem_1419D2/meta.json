@@ -1,0 +1,29 @@
+{
+  "cf_id": "1419D2",
+  "slug": "sage-s-birthday-hard-version-1419d2",
+  "name_en": "Sage's Birthday (hard version)",
+  "name_ru": "День рождения Сажи (сложная версия)",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1419/D2",
+  "solved_count": 17745,
+  "has_official_ru": true
+}

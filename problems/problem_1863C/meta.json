@@ -1,0 +1,21 @@
+{
+  "cf_id": "1863C",
+  "slug": "mex-repetition-1863c",
+  "name_en": "MEX Repetition",
+  "name_ru": "MEX много раз",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1863/C",
+  "solved_count": 15774,
+  "has_official_ru": true
+}

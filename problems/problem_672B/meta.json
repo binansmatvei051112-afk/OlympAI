@@ -1,0 +1,23 @@
+{
+  "cf_id": "672B",
+  "slug": "different-is-good-672b",
+  "name_en": "Different is Good",
+  "name_ru": "Разнообразие - это хорошо",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/672/B",
+  "solved_count": 18776,
+  "has_official_ru": true
+}

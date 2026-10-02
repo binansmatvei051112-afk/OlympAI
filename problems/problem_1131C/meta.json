@@ -1,0 +1,23 @@
+{
+  "cf_id": "1131C",
+  "slug": "birthday-1131c",
+  "name_en": "Birthday",
+  "name_ru": "День рождения",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1131/C",
+  "solved_count": 15838,
+  "has_official_ru": true
+}

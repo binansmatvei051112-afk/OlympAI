@@ -1,0 +1,21 @@
+{
+  "cf_id": "1150B",
+  "slug": "tiling-challenge-1150b",
+  "name_en": "Tiling Challenge",
+  "name_ru": "Испытание замощением",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1150/B",
+  "solved_count": 11946,
+  "has_official_ru": true
+}

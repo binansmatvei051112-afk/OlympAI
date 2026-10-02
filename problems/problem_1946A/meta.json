@@ -1,0 +1,23 @@
+{
+  "cf_id": "1946A",
+  "slug": "median-of-an-array-1946a",
+  "name_en": "Median of an Array",
+  "name_ru": "Медиана массива",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1946/A",
+  "solved_count": 29050,
+  "has_official_ru": true
+}

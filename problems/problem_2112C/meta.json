@@ -1,0 +1,25 @@
+{
+  "cf_id": "2112C",
+  "slug": "coloring-game-2112c",
+  "name_en": "Coloring Game",
+  "name_ru": "Игра с раскрашиванием",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2112/C",
+  "solved_count": 18438,
+  "has_official_ru": true
+}

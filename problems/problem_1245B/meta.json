@@ -1,0 +1,23 @@
+{
+  "cf_id": "1245B",
+  "slug": "restricted-rps-1245b",
+  "name_en": "Restricted RPS",
+  "name_ru": "Камень-ножницы-бумага с ограничениями",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1245/B",
+  "solved_count": 14638,
+  "has_official_ru": true
+}

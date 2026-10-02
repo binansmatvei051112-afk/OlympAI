@@ -1,0 +1,21 @@
+{
+  "cf_id": "2237C",
+  "slug": "duck-surplus-2237c",
+  "name_en": "Duck Surplus",
+  "name_ru": "Излишек утят",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2237/C",
+  "solved_count": 16633,
+  "has_official_ru": true
+}

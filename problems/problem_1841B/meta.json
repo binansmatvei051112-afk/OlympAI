@@ -1,0 +1,19 @@
+{
+  "cf_id": "1841B",
+  "slug": "keep-it-beautiful-1841b",
+  "name_en": "Keep it Beautiful",
+  "name_ru": "Сохраняем массив красивым",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1841/B",
+  "solved_count": 24502,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "855B",
+  "slug": "marvolo-gaunt-s-ring-855b",
+  "name_en": "Marvolo Gaunt's Ring",
+  "name_ru": "Кольцо Марвала Мракса",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/855/B",
+  "solved_count": 10087,
+  "has_official_ru": true
+}

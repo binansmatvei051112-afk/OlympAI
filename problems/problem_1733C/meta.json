@@ -1,0 +1,21 @@
+{
+  "cf_id": "1733C",
+  "slug": "parity-shuffle-sorting-1733c",
+  "name_en": "Parity Shuffle Sorting",
+  "name_ru": "Сортировка четностью",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1733/C",
+  "solved_count": 17321,
+  "has_official_ru": true
+}

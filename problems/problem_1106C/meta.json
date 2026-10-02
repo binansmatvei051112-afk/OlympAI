@@ -1,0 +1,25 @@
+{
+  "cf_id": "1106C",
+  "slug": "lunar-new-year-and-number-division-1106c",
+  "name_en": "Lunar New Year and Number Division",
+  "name_ru": "Лунный новый год и разделение чисел",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1106/C",
+  "solved_count": 16423,
+  "has_official_ru": true
+}

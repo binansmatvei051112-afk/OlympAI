@@ -1,0 +1,21 @@
+{
+  "cf_id": "2195B",
+  "slug": "heapify-1-2195b",
+  "name_en": "Heapify 1",
+  "name_ru": "Heapify 1",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2195/B",
+  "solved_count": 27469,
+  "has_official_ru": true
+}

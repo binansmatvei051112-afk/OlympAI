@@ -1,0 +1,25 @@
+{
+  "cf_id": "1656B",
+  "slug": "subtract-operation-1656b",
+  "name_en": "Subtract Operation",
+  "name_ru": "Операция вычитания",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1656/B",
+  "solved_count": 29259,
+  "has_official_ru": true
+}

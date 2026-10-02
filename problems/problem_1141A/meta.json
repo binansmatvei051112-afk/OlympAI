@@ -1,0 +1,21 @@
+{
+  "cf_id": "1141A",
+  "slug": "game-23-1141a",
+  "name_en": "Game 23",
+  "name_ru": "Игра 23",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1141/A",
+  "solved_count": 40906,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1551B2",
+  "slug": "wonderful-coloring-2-1551b2",
+  "name_en": "Wonderful Coloring - 2",
+  "name_ru": "Чудесная раскраска - 2",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1551/B2",
+  "solved_count": 16891,
+  "has_official_ru": true
+}

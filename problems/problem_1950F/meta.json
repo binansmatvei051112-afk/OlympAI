@@ -1,0 +1,27 @@
+{
+  "cf_id": "1950F",
+  "slug": "0-1-2-tree-1950f",
+  "name_en": "0, 1, 2, Tree!",
+  "name_ru": "0, 1, 2, Tree!",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1950/F",
+  "solved_count": 11596,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "2026C",
+  "slug": "action-figures-2026c",
+  "name_en": "Action Figures",
+  "name_ru": "Коллекционные фигурки",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2026/C",
+  "solved_count": 13109,
+  "has_official_ru": true
+}

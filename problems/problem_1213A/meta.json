@@ -1,0 +1,19 @@
+{
+  "cf_id": "1213A",
+  "slug": "chips-moving-1213a",
+  "name_en": "Chips Moving",
+  "name_ru": "Перемещение фишек",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1213/A",
+  "solved_count": 25910,
+  "has_official_ru": true
+}

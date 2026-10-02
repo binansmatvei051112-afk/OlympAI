@@ -1,0 +1,25 @@
+{
+  "cf_id": "1996C",
+  "slug": "sort-1996c",
+  "name_en": "Sort",
+  "name_ru": "Сортировка",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1996/C",
+  "solved_count": 28784,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2065E",
+  "slug": "skibidus-and-rizz-2065e",
+  "name_en": "Skibidus and Rizz",
+  "name_ru": "Скибидус и rizz",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2065/E",
+  "solved_count": 12562,
+  "has_official_ru": true
+}

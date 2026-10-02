@@ -1,0 +1,29 @@
+{
+  "cf_id": "2025C",
+  "slug": "new-game-2025c",
+  "name_en": "New Game",
+  "name_ru": "Новая игра",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2025/C",
+  "solved_count": 19708,
+  "has_official_ru": true
+}

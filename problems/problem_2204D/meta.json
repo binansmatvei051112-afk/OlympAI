@@ -1,0 +1,25 @@
+{
+  "cf_id": "2204D",
+  "slug": "alternating-path-2204d",
+  "name_en": "Alternating Path",
+  "name_ru": "Чередующийся путь",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graph matchings",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "паросочетания",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2204/D",
+  "solved_count": 10431,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "980A",
+  "slug": "links-and-pearls-980a",
+  "name_en": "Links and Pearls",
+  "name_ru": "Нити и бусинки",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/980/A",
+  "solved_count": 11063,
+  "has_official_ru": true
+}

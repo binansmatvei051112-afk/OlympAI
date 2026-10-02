@@ -1,0 +1,23 @@
+{
+  "cf_id": "1288D",
+  "slug": "minimax-problem-1288d",
+  "name_en": "Minimax Problem",
+  "name_ru": "Задача Минимакс",
+  "rating": 2000,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1288/D",
+  "solved_count": 8783,
+  "has_official_ru": true
+}

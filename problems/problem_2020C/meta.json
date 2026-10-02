@@ -1,0 +1,29 @@
+{
+  "cf_id": "2020C",
+  "slug": "bitwise-balancing-2020c",
+  "name_en": "Bitwise Balancing",
+  "name_ru": "Битовый баланс",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "hashing",
+    "implementation",
+    "math",
+    "schedules",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "хеширование",
+    "реализация",
+    "математика",
+    "расписания",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2020/C",
+  "solved_count": 18955,
+  "has_official_ru": true
+}

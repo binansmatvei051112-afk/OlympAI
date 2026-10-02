@@ -1,0 +1,35 @@
+{
+  "cf_id": "1537E1",
+  "slug": "erase-and-extend-easy-version-1537e1",
+  "name_en": "Erase and Extend (Easy Version)",
+  "name_ru": "Удаляй и удлиняй (простая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "dp",
+    "greedy",
+    "hashing",
+    "implementation",
+    "string suffix structures",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "хеширование",
+    "реализация",
+    "суффиксные структуры",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1537/E1",
+  "solved_count": 17272,
+  "has_official_ru": true
+}

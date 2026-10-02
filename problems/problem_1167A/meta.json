@@ -1,0 +1,23 @@
+{
+  "cf_id": "1167A",
+  "slug": "telephone-number-1167a",
+  "name_en": "Telephone Number",
+  "name_ru": "Телефонный номер",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1167/A",
+  "solved_count": 20880,
+  "has_official_ru": true
+}

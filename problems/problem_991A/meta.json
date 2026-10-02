@@ -1,0 +1,19 @@
+{
+  "cf_id": "991A",
+  "slug": "if-at-first-you-don-t-succeed-991a",
+  "name_en": "If at first you don't succeed...",
+  "name_ru": "Пересдача",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/991/A",
+  "solved_count": 11320,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "2124B",
+  "slug": "minimise-sum-2124b",
+  "name_en": "Minimise Sum",
+  "name_ru": "Минимизируйте сумму",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2124/B",
+  "solved_count": 23167,
+  "has_official_ru": true
+}

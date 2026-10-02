@@ -1,0 +1,23 @@
+{
+  "cf_id": "1665B",
+  "slug": "array-cloning-technique-1665b",
+  "name_en": "Array Cloning Technique",
+  "name_ru": "Техника массивного клонирования",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1665/B",
+  "solved_count": 36787,
+  "has_official_ru": true
+}

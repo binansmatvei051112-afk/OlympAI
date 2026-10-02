@@ -1,0 +1,21 @@
+{
+  "cf_id": "322B",
+  "slug": "ciel-and-flowers-322b",
+  "name_en": "Ciel and Flowers",
+  "name_ru": "Ciel и цветы",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/322/B",
+  "solved_count": 13432,
+  "has_official_ru": true
+}

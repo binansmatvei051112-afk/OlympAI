@@ -1,0 +1,27 @@
+{
+  "cf_id": "1369D",
+  "slug": "tediouslee-1369d",
+  "name_en": "TediousLee",
+  "name_ru": "СоздатеЛи",
+  "rating": 1900,
+  "tags_en": [
+    "dp",
+    "graphs",
+    "greedy",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1369/D",
+  "solved_count": 9341,
+  "has_official_ru": true
+}

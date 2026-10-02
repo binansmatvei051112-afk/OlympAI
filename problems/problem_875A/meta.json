@@ -1,0 +1,21 @@
+{
+  "cf_id": "875A",
+  "slug": "classroom-watch-875a",
+  "name_en": "Classroom Watch",
+  "name_ru": "Дежурство по классу",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/875/A",
+  "solved_count": 10386,
+  "has_official_ru": true
+}

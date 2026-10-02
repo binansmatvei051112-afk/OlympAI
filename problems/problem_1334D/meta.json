@@ -1,0 +1,25 @@
+{
+  "cf_id": "1334D",
+  "slug": "minimum-euler-cycle-1334d",
+  "name_en": "Minimum Euler Cycle",
+  "name_ru": "Минимальный эйлеров цикл",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1334/D",
+  "solved_count": 7817,
+  "has_official_ru": true
+}

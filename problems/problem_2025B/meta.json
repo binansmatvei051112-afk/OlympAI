@@ -1,0 +1,23 @@
+{
+  "cf_id": "2025B",
+  "slug": "binomial-coefficients-kind-of-2025b",
+  "name_en": "Binomial Coefficients, Kind Of",
+  "name_ru": "Биномиальные коэффициенты, ну типа",
+  "rating": 1100,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2025/B",
+  "solved_count": 19987,
+  "has_official_ru": true
+}

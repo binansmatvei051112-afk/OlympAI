@@ -1,0 +1,21 @@
+{
+  "cf_id": "1420B",
+  "slug": "rock-and-lever-1420b",
+  "name_en": "Rock and Lever",
+  "name_ru": "Камень и рычаг",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1420/B",
+  "solved_count": 38844,
+  "has_official_ru": true
+}

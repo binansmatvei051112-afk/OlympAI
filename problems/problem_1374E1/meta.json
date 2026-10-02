@@ -1,0 +1,23 @@
+{
+  "cf_id": "1374E1",
+  "slug": "reading-books-easy-version-1374e1",
+  "name_en": "Reading Books (easy version)",
+  "name_ru": "Чтение книг (простая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1374/E1",
+  "solved_count": 15210,
+  "has_official_ru": true
+}

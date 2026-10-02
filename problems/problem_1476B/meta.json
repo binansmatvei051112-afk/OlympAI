@@ -1,0 +1,25 @@
+{
+  "cf_id": "1476B",
+  "slug": "inflation-1476b",
+  "name_en": "Inflation",
+  "name_ru": "Инфляция",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1476/B",
+  "solved_count": 21970,
+  "has_official_ru": true
+}

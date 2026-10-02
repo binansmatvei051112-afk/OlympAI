@@ -1,0 +1,27 @@
+{
+  "cf_id": "2111D",
+  "slug": "creating-a-schedule-2111d",
+  "name_en": "Creating a Schedule",
+  "name_ru": "Составляем расписание",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2111/D",
+  "solved_count": 12526,
+  "has_official_ru": true
+}

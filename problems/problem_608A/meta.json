@@ -1,0 +1,21 @@
+{
+  "cf_id": "608A",
+  "slug": "saitama-destroys-hotel-608a",
+  "name_en": "Saitama Destroys Hotel",
+  "name_ru": "Сайтама громит гостиницу",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/608/A",
+  "solved_count": 10088,
+  "has_official_ru": true
+}

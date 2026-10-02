@@ -1,0 +1,21 @@
+{
+  "cf_id": "1988B",
+  "slug": "make-majority-1988b",
+  "name_en": "Make Majority",
+  "name_ru": "Сделать большинство",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1988/B",
+  "solved_count": 27006,
+  "has_official_ru": true
+}

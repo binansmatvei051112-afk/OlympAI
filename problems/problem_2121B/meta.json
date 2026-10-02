@@ -1,0 +1,23 @@
+{
+  "cf_id": "2121B",
+  "slug": "above-the-clouds-2121b",
+  "name_en": "Above the Clouds",
+  "name_ru": "Выше облаков",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2121/B",
+  "solved_count": 33089,
+  "has_official_ru": true
+}

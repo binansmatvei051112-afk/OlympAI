@@ -1,0 +1,25 @@
+{
+  "cf_id": "1345B",
+  "slug": "card-constructions-1345b",
+  "name_en": "Card Constructions",
+  "name_ru": "Карточные пирамиды",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1345/B",
+  "solved_count": 28572,
+  "has_official_ru": true
+}

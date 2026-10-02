@@ -1,0 +1,19 @@
+{
+  "cf_id": "1132F",
+  "slug": "clear-the-string-1132f",
+  "name_en": "Clear the String",
+  "name_ru": "Удали строку",
+  "rating": 2000,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1132/F",
+  "solved_count": 11972,
+  "has_official_ru": true
+}

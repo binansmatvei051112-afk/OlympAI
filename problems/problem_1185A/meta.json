@@ -1,0 +1,19 @@
+{
+  "cf_id": "1185A",
+  "slug": "ropewalkers-1185a",
+  "name_en": "Ropewalkers",
+  "name_ru": "Канатоходцы",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1185/A",
+  "solved_count": 15501,
+  "has_official_ru": true
+}

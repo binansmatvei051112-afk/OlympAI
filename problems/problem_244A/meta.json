@@ -1,0 +1,19 @@
+{
+  "cf_id": "244A",
+  "slug": "dividing-orange-244a",
+  "name_en": "Dividing Orange",
+  "name_ru": "Мы делили апельсин",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/244/A",
+  "solved_count": 8712,
+  "has_official_ru": true
+}

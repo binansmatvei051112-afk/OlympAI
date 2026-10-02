@@ -1,0 +1,21 @@
+{
+  "cf_id": "450B",
+  "slug": "jzzhu-and-sequences-450b",
+  "name_en": "Jzzhu and Sequences",
+  "name_ru": "Jzzhu и последовательности",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/450/B",
+  "solved_count": 29411,
+  "has_official_ru": true
+}

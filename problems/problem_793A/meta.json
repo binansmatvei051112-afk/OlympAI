@@ -1,0 +1,21 @@
+{
+  "cf_id": "793A",
+  "slug": "oleg-and-shares-793a",
+  "name_en": "Oleg and shares",
+  "name_ru": "Олег и акции",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/793/A",
+  "solved_count": 8261,
+  "has_official_ru": true
+}

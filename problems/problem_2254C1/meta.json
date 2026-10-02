@@ -1,0 +1,19 @@
+{
+  "cf_id": "2254C1",
+  "slug": "marenol-easy-version-2254c1",
+  "name_en": "Marenol (easy version)",
+  "name_ru": "Marenol (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2254/C1",
+  "solved_count": 20445,
+  "has_official_ru": true
+}

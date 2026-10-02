@@ -1,0 +1,25 @@
+{
+  "cf_id": "1996E",
+  "slug": "decode-1996e",
+  "name_en": "Decode",
+  "name_ru": "Декодирование",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "data structures",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "структуры данных",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1996/E",
+  "solved_count": 13021,
+  "has_official_ru": true
+}

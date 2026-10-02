@@ -1,0 +1,27 @@
+{
+  "cf_id": "1681D",
+  "slug": "required-length-1681d",
+  "name_en": "Required Length",
+  "name_ru": "Требуемая длина",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dp",
+    "hashing",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование",
+    "хеширование",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1681/D",
+  "solved_count": 10986,
+  "has_official_ru": true
+}

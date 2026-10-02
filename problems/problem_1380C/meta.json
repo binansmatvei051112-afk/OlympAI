@@ -1,0 +1,27 @@
+{
+  "cf_id": "1380C",
+  "slug": "create-the-teams-1380c",
+  "name_en": "Create The Teams",
+  "name_ru": "Собери команды",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1380/C",
+  "solved_count": 23145,
+  "has_official_ru": true
+}

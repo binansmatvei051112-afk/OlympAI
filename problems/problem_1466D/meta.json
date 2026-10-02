@@ -1,0 +1,25 @@
+{
+  "cf_id": "1466D",
+  "slug": "13th-labour-of-heracles-1466d",
+  "name_en": "13th Labour of Heracles",
+  "name_ru": "Тринадцатый подвиг Геракла",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1466/D",
+  "solved_count": 15613,
+  "has_official_ru": true
+}

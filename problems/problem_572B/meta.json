@@ -1,0 +1,25 @@
+{
+  "cf_id": "572B",
+  "slug": "order-book-572b",
+  "name_en": "Order Book",
+  "name_ru": "Биржевые заявки",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/572/B",
+  "solved_count": 9147,
+  "has_official_ru": true
+}

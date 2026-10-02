@@ -1,0 +1,21 @@
+{
+  "cf_id": "601A",
+  "slug": "the-two-routes-601a",
+  "name_en": "The Two Routes",
+  "name_ru": "Два пути",
+  "rating": 1600,
+  "tags_en": [
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/601/A",
+  "solved_count": 14380,
+  "has_official_ru": true
+}

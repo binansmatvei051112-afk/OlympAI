@@ -1,0 +1,25 @@
+{
+  "cf_id": "2030A",
+  "slug": "a-gift-from-orangutan-2030a",
+  "name_en": "A Gift From Orangutan",
+  "name_ru": "Подарок от орангутана",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2030/A",
+  "solved_count": 28030,
+  "has_official_ru": true
+}

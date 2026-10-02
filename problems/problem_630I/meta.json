@@ -1,0 +1,21 @@
+{
+  "cf_id": "630I",
+  "slug": "parking-lot-630i",
+  "name_en": "Parking Lot",
+  "name_ru": "Автостоянка",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/630/I",
+  "solved_count": 8673,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1635A",
+  "slug": "min-or-sum-1635a",
+  "name_en": "Min Or Sum",
+  "name_ru": "Минимальная OR сумма",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1635/A",
+  "solved_count": 26757,
+  "has_official_ru": true
+}

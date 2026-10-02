@@ -1,0 +1,21 @@
+{
+  "cf_id": "1159B",
+  "slug": "expansion-coefficient-of-the-array-1159b",
+  "name_en": "Expansion coefficient of the array",
+  "name_ru": "Коэффициент расширения массива",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1159/B",
+  "solved_count": 7892,
+  "has_official_ru": true
+}

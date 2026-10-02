@@ -1,0 +1,25 @@
+{
+  "cf_id": "1334C",
+  "slug": "circle-of-monsters-1334c",
+  "name_en": "Circle of Monsters",
+  "name_ru": "Круг монстров",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1334/C",
+  "solved_count": 18297,
+  "has_official_ru": true
+}

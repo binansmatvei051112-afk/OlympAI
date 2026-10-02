@@ -1,0 +1,29 @@
+{
+  "cf_id": "2048D",
+  "slug": "kevin-and-competition-memories-2048d",
+  "name_en": "Kevin and Competition Memories",
+  "name_ru": "Кевин и воспоминания о соревнованиях",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2048/D",
+  "solved_count": 8632,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1986B",
+  "slug": "matrix-stabilization-1986b",
+  "name_en": "Matrix Stabilization",
+  "name_ru": "Стабилизация матрицы",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1986/B",
+  "solved_count": 30593,
+  "has_official_ru": true
+}

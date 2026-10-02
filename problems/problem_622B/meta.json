@@ -1,0 +1,19 @@
+{
+  "cf_id": "622B",
+  "slug": "the-time-622b",
+  "name_en": "The Time",
+  "name_ru": "Время",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/622/B",
+  "solved_count": 11147,
+  "has_official_ru": true
+}

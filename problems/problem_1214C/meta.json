@@ -1,0 +1,21 @@
+{
+  "cf_id": "1214C",
+  "slug": "bad-sequence-1214c",
+  "name_en": "Bad Sequence",
+  "name_ru": "Плохая последовательность",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1214/C",
+  "solved_count": 14408,
+  "has_official_ru": true
+}

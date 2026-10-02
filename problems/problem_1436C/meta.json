@@ -1,0 +1,21 @@
+{
+  "cf_id": "1436C",
+  "slug": "binary-search-1436c",
+  "name_en": "Binary Search",
+  "name_ru": "Бинарный поиск",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "combinatorics"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1436/C",
+  "solved_count": 11913,
+  "has_official_ru": true
+}

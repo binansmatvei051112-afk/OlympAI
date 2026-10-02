@@ -1,0 +1,21 @@
+{
+  "cf_id": "1878B",
+  "slug": "aleksa-and-stack-1878b",
+  "name_en": "Aleksa and Stack",
+  "name_ru": "Алекса и стек",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1878/B",
+  "solved_count": 34667,
+  "has_official_ru": true
+}

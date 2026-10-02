@@ -1,0 +1,21 @@
+{
+  "cf_id": "799A",
+  "slug": "carrot-cakes-799a",
+  "name_en": "Carrot Cakes",
+  "name_ru": "Морковные торты",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/799/A",
+  "solved_count": 21785,
+  "has_official_ru": true
+}

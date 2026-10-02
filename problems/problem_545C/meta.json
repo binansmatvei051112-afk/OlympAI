@@ -1,0 +1,21 @@
+{
+  "cf_id": "545C",
+  "slug": "woodcutters-545c",
+  "name_en": "Woodcutters",
+  "name_ru": "Дровосеки",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/545/C",
+  "solved_count": 34703,
+  "has_official_ru": true
+}

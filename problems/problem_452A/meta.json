@@ -1,0 +1,23 @@
+{
+  "cf_id": "452A",
+  "slug": "eevee-452a",
+  "name_en": "Eevee",
+  "name_ru": "Eevee",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/452/A",
+  "solved_count": 8621,
+  "has_official_ru": true
+}

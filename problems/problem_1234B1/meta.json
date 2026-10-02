@@ -1,0 +1,19 @@
+{
+  "cf_id": "1234B1",
+  "slug": "social-network-easy-version-1234b1",
+  "name_en": "Social Network (easy version)",
+  "name_ru": "Социальная сеть (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1234/B1",
+  "solved_count": 19974,
+  "has_official_ru": true
+}

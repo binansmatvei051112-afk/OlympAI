@@ -1,0 +1,23 @@
+{
+  "cf_id": "1974D",
+  "slug": "ingenuity-2-1974d",
+  "name_en": "Ingenuity-2",
+  "name_ru": "Ingenuity-2",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1974/D",
+  "solved_count": 18210,
+  "has_official_ru": true
+}

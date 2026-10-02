@@ -1,0 +1,21 @@
+{
+  "cf_id": "295A",
+  "slug": "greg-and-array-295a",
+  "name_en": "Greg and Array",
+  "name_ru": "Егор и массив",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/295/A",
+  "solved_count": 28259,
+  "has_official_ru": true
+}

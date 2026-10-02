@@ -1,0 +1,21 @@
+{
+  "cf_id": "990B",
+  "slug": "micro-world-990b",
+  "name_en": "Micro-World",
+  "name_ru": "Микромир",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/990/B",
+  "solved_count": 8691,
+  "has_official_ru": true
+}

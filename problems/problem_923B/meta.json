@@ -1,0 +1,21 @@
+{
+  "cf_id": "923B",
+  "slug": "producing-snow-923b",
+  "name_en": "Producing Snow",
+  "name_ru": "Производство снега",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "data structures"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/923/B",
+  "solved_count": 7849,
+  "has_official_ru": true
+}

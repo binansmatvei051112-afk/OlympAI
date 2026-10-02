@@ -1,0 +1,21 @@
+{
+  "cf_id": "745A",
+  "slug": "hongcow-learns-the-cyclic-shift-745a",
+  "name_en": "Hongcow Learns the Cyclic Shift",
+  "name_ru": "Коровоконг изучает циклические сдвиги",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/745/A",
+  "solved_count": 11096,
+  "has_official_ru": true
+}

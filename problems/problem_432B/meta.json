@@ -1,0 +1,23 @@
+{
+  "cf_id": "432B",
+  "slug": "football-kit-432b",
+  "name_en": "Football Kit",
+  "name_ru": "Футбольная форма",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/432/B",
+  "solved_count": 12354,
+  "has_official_ru": true
+}

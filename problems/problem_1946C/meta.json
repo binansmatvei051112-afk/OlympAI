@@ -1,0 +1,27 @@
+{
+  "cf_id": "1946C",
+  "slug": "tree-cutting-1946c",
+  "name_en": "Tree Cutting",
+  "name_ru": "Разрезание дерева",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1946/C",
+  "solved_count": 14353,
+  "has_official_ru": true
+}

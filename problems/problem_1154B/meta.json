@@ -1,0 +1,19 @@
+{
+  "cf_id": "1154B",
+  "slug": "make-them-equal-1154b",
+  "name_en": "Make Them Equal",
+  "name_ru": "Сделай равными",
+  "rating": 1200,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1154/B",
+  "solved_count": 17937,
+  "has_official_ru": true
+}

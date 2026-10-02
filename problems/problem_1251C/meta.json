@@ -1,0 +1,21 @@
+{
+  "cf_id": "1251C",
+  "slug": "minimize-the-integer-1251c",
+  "name_en": "Minimize The Integer",
+  "name_ru": "Минимизируйте число",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1251/C",
+  "solved_count": 14838,
+  "has_official_ru": true
+}

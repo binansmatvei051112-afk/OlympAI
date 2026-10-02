@@ -1,0 +1,23 @@
+{
+  "cf_id": "1187E",
+  "slug": "tree-painting-1187e",
+  "name_en": "Tree Painting",
+  "name_ru": "Покраска дерева",
+  "rating": 2100,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1187/E",
+  "solved_count": 12660,
+  "has_official_ru": true
+}

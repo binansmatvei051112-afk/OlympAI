@@ -1,0 +1,21 @@
+{
+  "cf_id": "1923A",
+  "slug": "moving-chips-1923a",
+  "name_en": "Moving Chips",
+  "name_ru": "Перемещение фишек",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1923/A",
+  "solved_count": 26585,
+  "has_official_ru": true
+}

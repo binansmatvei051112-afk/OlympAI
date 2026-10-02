@@ -1,0 +1,23 @@
+{
+  "cf_id": "1700B",
+  "slug": "palindromic-numbers-1700b",
+  "name_en": "Palindromic Numbers",
+  "name_ru": "Палиндромные числа",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1700/B",
+  "solved_count": 20188,
+  "has_official_ru": true
+}

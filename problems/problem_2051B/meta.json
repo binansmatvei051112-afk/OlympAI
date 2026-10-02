@@ -1,0 +1,21 @@
+{
+  "cf_id": "2051B",
+  "slug": "journey-2051b",
+  "name_en": "Journey",
+  "name_ru": "Путешествие",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2051/B",
+  "solved_count": 41124,
+  "has_official_ru": true
+}

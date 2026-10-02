@@ -1,0 +1,25 @@
+{
+  "cf_id": "1846E2",
+  "slug": "rudolf-and-snowflakes-hard-version-1846e2",
+  "name_en": "Rudolf and Snowflakes (hard version)",
+  "name_ru": "Рудольф и снежинки (сложная версия)",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1846/E2",
+  "solved_count": 8952,
+  "has_official_ru": true
+}

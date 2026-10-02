@@ -1,0 +1,25 @@
+{
+  "cf_id": "1365C",
+  "slug": "rotation-matching-1365c",
+  "name_en": "Rotation Matching",
+  "name_ru": "Соответствия поворотом",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1365/C",
+  "solved_count": 25407,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "549A",
+  "slug": "face-detection-549a",
+  "name_en": "Face Detection",
+  "name_ru": "Определение лиц",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/549/A",
+  "solved_count": 10341,
+  "has_official_ru": true
+}

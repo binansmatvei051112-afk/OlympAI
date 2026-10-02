@@ -1,0 +1,25 @@
+{
+  "cf_id": "2242B",
+  "slug": "predominant-frequency-division-2242b",
+  "name_en": "Predominant Frequency Division",
+  "name_ru": "Преобладающее частотное разделение",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2242/B",
+  "solved_count": 18074,
+  "has_official_ru": true
+}

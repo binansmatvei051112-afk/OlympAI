@@ -1,0 +1,21 @@
+{
+  "cf_id": "732B",
+  "slug": "cormen-the-best-friend-of-a-man-732b",
+  "name_en": "Cormen — The Best Friend Of a Man",
+  "name_ru": "Кормен — лучший друг человека",
+  "rating": 1000,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/732/B",
+  "solved_count": 26041,
+  "has_official_ru": true
+}

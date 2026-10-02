@@ -1,0 +1,19 @@
+{
+  "cf_id": "1856A",
+  "slug": "tales-of-a-sort-1856a",
+  "name_en": "Tales of a Sort",
+  "name_ru": "Сказка о сортировке",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1856/A",
+  "solved_count": 28354,
+  "has_official_ru": true
+}

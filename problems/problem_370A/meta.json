@@ -1,0 +1,23 @@
+{
+  "cf_id": "370A",
+  "slug": "rook-bishop-and-king-370a",
+  "name_en": "Rook, Bishop and King",
+  "name_ru": "Ладья, слон и король",
+  "rating": 1100,
+  "tags_en": [
+    "graphs",
+    "math",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "математика",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/370/A",
+  "solved_count": 12337,
+  "has_official_ru": true
+}

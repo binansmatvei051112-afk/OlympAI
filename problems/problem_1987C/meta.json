@@ -1,0 +1,21 @@
+{
+  "cf_id": "1987C",
+  "slug": "basil-s-garden-1987c",
+  "name_en": "Basil's Garden",
+  "name_ru": "Сад Бейзила",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1987/C",
+  "solved_count": 21350,
+  "has_official_ru": true
+}

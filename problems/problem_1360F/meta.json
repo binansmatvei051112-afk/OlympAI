@@ -1,0 +1,29 @@
+{
+  "cf_id": "1360F",
+  "slug": "spy-string-1360f",
+  "name_en": "Spy-string",
+  "name_ru": "Строка-шпион",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1360/F",
+  "solved_count": 13819,
+  "has_official_ru": true
+}

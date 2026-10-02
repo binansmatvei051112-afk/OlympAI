@@ -1,0 +1,29 @@
+{
+  "cf_id": "1848B",
+  "slug": "vika-and-the-bridge-1848b",
+  "name_en": "Vika and the Bridge",
+  "name_ru": "Вика и мостик",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1848/B",
+  "solved_count": 27228,
+  "has_official_ru": true
+}

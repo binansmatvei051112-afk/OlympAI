@@ -1,0 +1,21 @@
+{
+  "cf_id": "1717B",
+  "slug": "madoka-and-underground-competitions-1717b",
+  "name_en": "Madoka and Underground Competitions",
+  "name_ru": "Мадока и подпольные соревнования",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1717/B",
+  "solved_count": 15762,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1808B",
+  "slug": "playing-in-a-casino-1808b",
+  "name_en": "Playing in a Casino",
+  "name_ru": "Игра в казино",
+  "rating": 1200,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1808/B",
+  "solved_count": 33243,
+  "has_official_ru": true
+}

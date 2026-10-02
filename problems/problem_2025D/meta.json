@@ -1,0 +1,29 @@
+{
+  "cf_id": "2025D",
+  "slug": "attribute-checks-2025d",
+  "name_en": "Attribute Checks",
+  "name_ru": "Проверка характеристик",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2025/D",
+  "solved_count": 8178,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1225B1",
+  "slug": "tv-subscriptions-easy-version-1225b1",
+  "name_en": "TV Subscriptions (Easy Version)",
+  "name_ru": "Покупка подписок на сериалы (упрощённая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1225/B1",
+  "solved_count": 12632,
+  "has_official_ru": true
+}

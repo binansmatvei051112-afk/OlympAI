@@ -1,0 +1,19 @@
+{
+  "cf_id": "137C",
+  "slug": "history-137c",
+  "name_en": "History",
+  "name_ru": "История",
+  "rating": 1500,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/137/C",
+  "solved_count": 7937,
+  "has_official_ru": true
+}

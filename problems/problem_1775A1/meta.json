@@ -1,0 +1,23 @@
+{
+  "cf_id": "1775A1",
+  "slug": "gardener-and-the-capybaras-easy-version-1775a1",
+  "name_en": "Gardener and the Capybaras (easy version)",
+  "name_ru": "Садовник и капибары (простая версия)",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1775/A1",
+  "solved_count": 20521,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1917C",
+  "slug": "watering-an-array-1917c",
+  "name_en": "Watering an Array",
+  "name_ru": "Поливка массива",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1917/C",
+  "solved_count": 12716,
+  "has_official_ru": true
+}

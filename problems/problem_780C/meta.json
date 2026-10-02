@@ -1,0 +1,25 @@
+{
+  "cf_id": "780C",
+  "slug": "andryusha-and-colored-balloons-780c",
+  "name_en": "Andryusha and Colored Balloons",
+  "name_ru": "Андрюша и разноцветные шарики",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/780/C",
+  "solved_count": 10337,
+  "has_official_ru": true
+}

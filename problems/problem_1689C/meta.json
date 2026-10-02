@@ -1,0 +1,23 @@
+{
+  "cf_id": "1689C",
+  "slug": "infected-tree-1689c",
+  "name_en": "Infected Tree",
+  "name_ru": "Зараженное дерево",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1689/C",
+  "solved_count": 14192,
+  "has_official_ru": true
+}

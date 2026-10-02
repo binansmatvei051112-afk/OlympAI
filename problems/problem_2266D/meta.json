@@ -1,0 +1,25 @@
+{
+  "cf_id": "2266D",
+  "slug": "falling-concrete-2266d",
+  "name_en": "Falling Concrete",
+  "name_ru": "Падающий бетон",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2266/D",
+  "solved_count": 8103,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "618A",
+  "slug": "slime-combining-618a",
+  "name_en": "Slime Combining",
+  "name_ru": "Объединение слизней",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/618/A",
+  "solved_count": 8922,
+  "has_official_ru": true
+}

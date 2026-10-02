@@ -1,0 +1,25 @@
+{
+  "cf_id": "1826A",
+  "slug": "trust-nobody-1826a",
+  "name_en": "Trust Nobody",
+  "name_ru": "Trust Nobody",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1826/A",
+  "solved_count": 17621,
+  "has_official_ru": true
+}

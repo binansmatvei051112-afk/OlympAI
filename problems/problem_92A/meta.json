@@ -1,0 +1,21 @@
+{
+  "cf_id": "92A",
+  "slug": "chips-92a",
+  "name_en": "Chips",
+  "name_ru": "Фишки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/92/A",
+  "solved_count": 21936,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1307C",
+  "slug": "cow-and-message-1307c",
+  "name_en": "Cow and Message",
+  "name_ru": "Корова и сообщение",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1307/C",
+  "solved_count": 12858,
+  "has_official_ru": true
+}

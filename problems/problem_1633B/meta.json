@@ -1,0 +1,19 @@
+{
+  "cf_id": "1633B",
+  "slug": "minority-1633b",
+  "name_en": "Minority",
+  "name_ru": "Меньшинство",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1633/B",
+  "solved_count": 29651,
+  "has_official_ru": true
+}

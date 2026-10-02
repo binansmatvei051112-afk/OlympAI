@@ -1,0 +1,21 @@
+{
+  "cf_id": "1366C",
+  "slug": "palindromic-paths-1366c",
+  "name_en": "Palindromic Paths",
+  "name_ru": "Палиндромные пути",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1366/C",
+  "solved_count": 14377,
+  "has_official_ru": true
+}

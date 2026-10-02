@@ -1,0 +1,23 @@
+{
+  "cf_id": "909A",
+  "slug": "generate-login-909a",
+  "name_en": "Generate Login",
+  "name_ru": "Генерация логина",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/909/A",
+  "solved_count": 10484,
+  "has_official_ru": true
+}

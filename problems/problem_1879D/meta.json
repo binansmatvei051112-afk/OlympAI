@@ -1,0 +1,27 @@
+{
+  "cf_id": "1879D",
+  "slug": "sum-of-xor-functions-1879d",
+  "name_en": "Sum of XOR Functions",
+  "name_ru": "Сумма функций XOR",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "divide and conquer",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1879/D",
+  "solved_count": 11381,
+  "has_official_ru": true
+}

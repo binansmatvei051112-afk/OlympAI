@@ -1,0 +1,25 @@
+{
+  "cf_id": "2211C1",
+  "slug": "equal-multisets-easy-version-2211c1",
+  "name_en": "Equal Multisets (Easy Version)",
+  "name_ru": "Равные мультимножества (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2211/C1",
+  "solved_count": 10861,
+  "has_official_ru": true
+}

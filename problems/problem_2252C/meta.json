@@ -1,0 +1,27 @@
+{
+  "cf_id": "2252C",
+  "slug": "risky-tower-2252c",
+  "name_en": "Risky Tower",
+  "name_ru": "Рискованная башня",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2252/C",
+  "solved_count": 10305,
+  "has_official_ru": true
+}

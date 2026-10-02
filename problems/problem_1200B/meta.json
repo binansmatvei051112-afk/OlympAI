@@ -1,0 +1,21 @@
+{
+  "cf_id": "1200B",
+  "slug": "block-adventure-1200b",
+  "name_en": "Block Adventure",
+  "name_ru": "Block Adventure",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1200/B",
+  "solved_count": 14818,
+  "has_official_ru": true
+}

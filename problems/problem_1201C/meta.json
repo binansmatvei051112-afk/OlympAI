@@ -1,0 +1,25 @@
+{
+  "cf_id": "1201C",
+  "slug": "maximum-median-1201c",
+  "name_en": "Maximum Median",
+  "name_ru": "Максимальная медиана",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1201/C",
+  "solved_count": 37194,
+  "has_official_ru": true
+}

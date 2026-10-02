@@ -1,0 +1,21 @@
+{
+  "cf_id": "991B",
+  "slug": "getting-an-a-991b",
+  "name_en": "Getting an A",
+  "name_ru": "Отлично!",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/991/B",
+  "solved_count": 13933,
+  "has_official_ru": true
+}

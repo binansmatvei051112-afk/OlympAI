@@ -1,0 +1,19 @@
+{
+  "cf_id": "1321A",
+  "slug": "contest-for-robots-1321a",
+  "name_en": "Contest for Robots",
+  "name_ru": "Контест для роботов",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1321/A",
+  "solved_count": 15101,
+  "has_official_ru": true
+}

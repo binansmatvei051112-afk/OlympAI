@@ -1,0 +1,19 @@
+{
+  "cf_id": "104A",
+  "slug": "blackjack-104a",
+  "name_en": "Blackjack",
+  "name_ru": "Блэкджек",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/104/A",
+  "solved_count": 17535,
+  "has_official_ru": true
+}

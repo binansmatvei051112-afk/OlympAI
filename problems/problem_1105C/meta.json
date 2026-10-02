@@ -1,0 +1,23 @@
+{
+  "cf_id": "1105C",
+  "slug": "ayoub-and-lost-array-1105c",
+  "name_en": "Ayoub and Lost Array",
+  "name_ru": "Аюб и утерянный массив",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1105/C",
+  "solved_count": 11871,
+  "has_official_ru": true
+}

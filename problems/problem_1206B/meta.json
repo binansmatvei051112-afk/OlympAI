@@ -1,0 +1,21 @@
+{
+  "cf_id": "1206B",
+  "slug": "make-product-equal-one-1206b",
+  "name_en": "Make Product Equal One",
+  "name_ru": "Сделайте произведение единицей",
+  "rating": 900,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1206/B",
+  "solved_count": 30032,
+  "has_official_ru": true
+}

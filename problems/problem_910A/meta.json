@@ -1,0 +1,25 @@
+{
+  "cf_id": "910A",
+  "slug": "the-way-to-home-910a",
+  "name_en": "The Way to Home",
+  "name_ru": "Путь домой",
+  "rating": 800,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/910/A",
+  "solved_count": 14562,
+  "has_official_ru": true
+}

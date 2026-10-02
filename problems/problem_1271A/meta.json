@@ -1,0 +1,23 @@
+{
+  "cf_id": "1271A",
+  "slug": "suits-1271a",
+  "name_en": "Suits",
+  "name_ru": "Костюмы",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1271/A",
+  "solved_count": 15766,
+  "has_official_ru": true
+}

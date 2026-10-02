@@ -1,0 +1,23 @@
+{
+  "cf_id": "2229A",
+  "slug": "slimes-on-a-line-2229a",
+  "name_en": "Slimes on a Line",
+  "name_ru": "Слаймы на прямой",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2229/A",
+  "solved_count": 19199,
+  "has_official_ru": true
+}

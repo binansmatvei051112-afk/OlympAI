@@ -1,0 +1,25 @@
+{
+  "cf_id": "2023A",
+  "slug": "concatenation-of-arrays-2023a",
+  "name_en": "Concatenation of Arrays",
+  "name_ru": "Склеивание массивов",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2023/A",
+  "solved_count": 17099,
+  "has_official_ru": true
+}

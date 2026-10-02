@@ -1,0 +1,21 @@
+{
+  "cf_id": "1284A",
+  "slug": "new-year-and-naming-1284a",
+  "name_en": "New Year and Naming",
+  "name_ru": "Новый год и названия",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1284/A",
+  "solved_count": 18636,
+  "has_official_ru": true
+}

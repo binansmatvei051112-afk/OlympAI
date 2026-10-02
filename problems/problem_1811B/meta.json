@@ -1,0 +1,21 @@
+{
+  "cf_id": "1811B",
+  "slug": "conveyor-belts-1811b",
+  "name_en": "Conveyor Belts",
+  "name_ru": "Конвейерные ленты",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1811/B",
+  "solved_count": 22669,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1047A",
+  "slug": "little-c-loves-3-i-1047a",
+  "name_en": "Little C Loves 3 I",
+  "name_ru": "Little C любит 3 I",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1047/A",
+  "solved_count": 21585,
+  "has_official_ru": true
+}

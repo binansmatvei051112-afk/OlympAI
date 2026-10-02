@@ -1,0 +1,21 @@
+{
+  "cf_id": "2266C",
+  "slug": "and-or-sort-2266c",
+  "name_en": "AND, OR, Sort!",
+  "name_ru": "И, ИЛИ, сортировка!",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2266/C",
+  "solved_count": 15351,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "801A",
+  "slug": "vicious-keyboard-801a",
+  "name_en": "Vicious Keyboard",
+  "name_ru": "Вредная Клавиатура",
+  "rating": 1100,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/801/A",
+  "solved_count": 7817,
+  "has_official_ru": true
+}

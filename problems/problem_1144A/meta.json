@@ -1,0 +1,21 @@
+{
+  "cf_id": "1144A",
+  "slug": "diverse-strings-1144a",
+  "name_en": "Diverse Strings",
+  "name_ru": "Разнообразные строки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1144/A",
+  "solved_count": 22322,
+  "has_official_ru": true
+}

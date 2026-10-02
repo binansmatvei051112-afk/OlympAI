@@ -1,0 +1,23 @@
+{
+  "cf_id": "1415C",
+  "slug": "bouncing-ball-1415c",
+  "name_en": "Bouncing Ball",
+  "name_ru": "Попрыгунчик",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1415/C",
+  "solved_count": 11879,
+  "has_official_ru": true
+}

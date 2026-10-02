@@ -1,0 +1,21 @@
+{
+  "cf_id": "1796B",
+  "slug": "asterisk-minor-template-1796b",
+  "name_en": "Asterisk-Minor Template",
+  "name_ru": "Хитрый шаблон",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1796/B",
+  "solved_count": 18607,
+  "has_official_ru": true
+}

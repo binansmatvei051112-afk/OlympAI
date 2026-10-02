@@ -1,0 +1,21 @@
+{
+  "cf_id": "168A",
+  "slug": "wizards-and-demonstration-168a",
+  "name_en": "Wizards and Demonstration",
+  "name_ru": "Волшебники и митинг",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/168/A",
+  "solved_count": 11695,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1133C",
+  "slug": "balanced-team-1133c",
+  "name_en": "Balanced Team",
+  "name_ru": "Сбалансированная команда",
+  "rating": 1200,
+  "tags_en": [
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1133/C",
+  "solved_count": 29467,
+  "has_official_ru": true
+}

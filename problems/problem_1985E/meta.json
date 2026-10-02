@@ -1,0 +1,23 @@
+{
+  "cf_id": "1985E",
+  "slug": "secret-box-1985e",
+  "name_en": "Secret Box",
+  "name_ru": "Секретный ящик",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1985/E",
+  "solved_count": 24066,
+  "has_official_ru": true
+}

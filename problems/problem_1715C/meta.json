@@ -1,0 +1,25 @@
+{
+  "cf_id": "1715C",
+  "slug": "monoblock-1715c",
+  "name_en": "Monoblock",
+  "name_ru": "Моноблок",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "data structures",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "структуры данных",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1715/C",
+  "solved_count": 10823,
+  "has_official_ru": true
+}

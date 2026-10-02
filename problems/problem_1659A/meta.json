@@ -1,0 +1,25 @@
+{
+  "cf_id": "1659A",
+  "slug": "red-versus-blue-1659a",
+  "name_en": "Red Versus Blue",
+  "name_ru": "Красные против синих",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1659/A",
+  "solved_count": 34607,
+  "has_official_ru": true
+}

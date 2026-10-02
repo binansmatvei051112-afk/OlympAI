@@ -1,0 +1,21 @@
+{
+  "cf_id": "463A",
+  "slug": "caisa-and-sugar-463a",
+  "name_en": "Caisa and Sugar",
+  "name_ru": "Caisa и сахар",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/463/A",
+  "solved_count": 9674,
+  "has_official_ru": true
+}

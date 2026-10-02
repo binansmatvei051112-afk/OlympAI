@@ -1,0 +1,21 @@
+{
+  "cf_id": "109A",
+  "slug": "lucky-sum-of-digits-109a",
+  "name_en": "Lucky Sum of Digits",
+  "name_ru": "Счастливая сумма цифр",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/109/A",
+  "solved_count": 20330,
+  "has_official_ru": true
+}

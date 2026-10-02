@@ -1,0 +1,23 @@
+{
+  "cf_id": "1355B",
+  "slug": "young-explorers-1355b",
+  "name_en": "Young Explorers",
+  "name_ru": "Юные следопыты",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1355/B",
+  "solved_count": 27834,
+  "has_official_ru": true
+}

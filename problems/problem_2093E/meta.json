@@ -1,0 +1,23 @@
+{
+  "cf_id": "2093E",
+  "slug": "min-max-mex-2093e",
+  "name_en": "Min Max MEX",
+  "name_ru": "Мин макс мех",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2093/E",
+  "solved_count": 14123,
+  "has_official_ru": true
+}

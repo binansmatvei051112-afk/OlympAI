@@ -1,0 +1,19 @@
+{
+  "cf_id": "675A",
+  "slug": "infinite-sequence-675a",
+  "name_en": "Infinite Sequence",
+  "name_ru": "Бесконечная последовательность",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/675/A",
+  "solved_count": 15792,
+  "has_official_ru": true
+}

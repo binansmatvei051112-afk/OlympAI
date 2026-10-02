@@ -1,0 +1,21 @@
+{
+  "cf_id": "1015D",
+  "slug": "walking-between-houses-1015d",
+  "name_en": "Walking Between Houses",
+  "name_ru": "Между домами",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1015/D",
+  "solved_count": 9117,
+  "has_official_ru": true
+}

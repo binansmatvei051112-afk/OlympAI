@@ -1,0 +1,19 @@
+{
+  "cf_id": "1157C1",
+  "slug": "increasing-subsequence-easy-version-1157c1",
+  "name_en": "Increasing Subsequence (easy version)",
+  "name_ru": "Возрастающая подпоследовательность (упрощенная версия)",
+  "rating": 1300,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1157/C1",
+  "solved_count": 13741,
+  "has_official_ru": true
+}

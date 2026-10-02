@@ -1,0 +1,25 @@
+{
+  "cf_id": "538B",
+  "slug": "quasi-binary-538b",
+  "name_en": "Quasi Binary",
+  "name_ru": "Квазидвоичная сумма",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/538/B",
+  "solved_count": 19647,
+  "has_official_ru": true
+}

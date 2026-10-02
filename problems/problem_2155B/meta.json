@@ -1,0 +1,21 @@
+{
+  "cf_id": "2155B",
+  "slug": "abraham-s-great-escape-2155b",
+  "name_en": "Abraham's Great Escape",
+  "name_ru": "Великий побег Авраама",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2155/B",
+  "solved_count": 18145,
+  "has_official_ru": true
+}

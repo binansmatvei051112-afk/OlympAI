@@ -1,0 +1,21 @@
+{
+  "cf_id": "2000C",
+  "slug": "numeric-string-template-2000c",
+  "name_en": "Numeric String Template",
+  "name_ru": "Числовой шаблон строки",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2000/C",
+  "solved_count": 32380,
+  "has_official_ru": true
+}

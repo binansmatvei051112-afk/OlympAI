@@ -1,0 +1,23 @@
+{
+  "cf_id": "437C",
+  "slug": "the-child-and-toy-437c",
+  "name_en": "The Child and Toy",
+  "name_ru": "Ребенок и игрушка",
+  "rating": 1400,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/437/C",
+  "solved_count": 15214,
+  "has_official_ru": true
+}

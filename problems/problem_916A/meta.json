@@ -1,0 +1,23 @@
+{
+  "cf_id": "916A",
+  "slug": "jamie-and-alarm-snooze-916a",
+  "name_en": "Jamie and Alarm Snooze",
+  "name_ru": "Джейми и откладывание будильника",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/916/A",
+  "solved_count": 9750,
+  "has_official_ru": true
+}

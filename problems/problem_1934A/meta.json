@@ -1,0 +1,21 @@
+{
+  "cf_id": "1934A",
+  "slug": "too-min-too-max-1934a",
+  "name_en": "Too Min Too Max",
+  "name_ru": "Слишком Мин Слишком Макс",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1934/A",
+  "solved_count": 27569,
+  "has_official_ru": true
+}

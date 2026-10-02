@@ -1,0 +1,21 @@
+{
+  "cf_id": "1722C",
+  "slug": "word-game-1722c",
+  "name_en": "Word Game",
+  "name_ru": "Игра в слова",
+  "rating": 800,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1722/C",
+  "solved_count": 37509,
+  "has_official_ru": true
+}

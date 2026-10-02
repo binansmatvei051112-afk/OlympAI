@@ -1,0 +1,23 @@
+{
+  "cf_id": "1801B",
+  "slug": "buying-gifts-1801b",
+  "name_en": "Buying gifts",
+  "name_ru": "Покупка подарков",
+  "rating": 1800,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1801/B",
+  "solved_count": 7829,
+  "has_official_ru": true
+}

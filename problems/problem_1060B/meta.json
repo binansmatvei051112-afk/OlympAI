@@ -1,0 +1,19 @@
+{
+  "cf_id": "1060B",
+  "slug": "maximum-sum-of-digits-1060b",
+  "name_en": "Maximum Sum of Digits",
+  "name_ru": "Максимальная сумма цифр",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1060/B",
+  "solved_count": 9643,
+  "has_official_ru": true
+}

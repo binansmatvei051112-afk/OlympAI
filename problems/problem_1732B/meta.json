@@ -1,0 +1,25 @@
+{
+  "cf_id": "1732B",
+  "slug": "ugu-1732b",
+  "name_en": "Ugu",
+  "name_ru": "Угу",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1732/B",
+  "solved_count": 17705,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1379A",
+  "slug": "acacius-and-string-1379a",
+  "name_en": "Acacius and String",
+  "name_ru": "Акакий и строка",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1379/A",
+  "solved_count": 12483,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1625B",
+  "slug": "elementary-particles-1625b",
+  "name_en": "Elementary Particles",
+  "name_ru": "Элементарные частицы",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1625/B",
+  "solved_count": 16995,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1912L",
+  "slug": "lol-lovers-1912l",
+  "name_en": "LOL Lovers",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1912/L",
+  "solved_count": 8833,
+  "has_official_ru": false
+}

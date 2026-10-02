@@ -1,0 +1,19 @@
+{
+  "cf_id": "1725A",
+  "slug": "accumulation-of-dominoes-1725a",
+  "name_en": "Accumulation of Dominoes",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1725/A",
+  "solved_count": 10274,
+  "has_official_ru": false
+}

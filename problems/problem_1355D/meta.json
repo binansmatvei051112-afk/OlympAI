@@ -1,0 +1,21 @@
+{
+  "cf_id": "1355D",
+  "slug": "game-with-array-1355d",
+  "name_en": "Game With Array",
+  "name_ru": "Игра с массивом",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1355/D",
+  "solved_count": 19253,
+  "has_official_ru": true
+}

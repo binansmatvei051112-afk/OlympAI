@@ -1,0 +1,19 @@
+{
+  "cf_id": "1256A",
+  "slug": "payment-without-change-1256a",
+  "name_en": "Payment Without Change",
+  "name_ru": "Оплата без сдачи",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1256/A",
+  "solved_count": 32896,
+  "has_official_ru": true
+}

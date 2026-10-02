@@ -1,0 +1,27 @@
+{
+  "cf_id": "920C",
+  "slug": "swap-adjacent-elements-920c",
+  "name_en": "Swap Adjacent Elements",
+  "name_ru": "Обмен соседних элементов",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "greedy",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/920/C",
+  "solved_count": 10135,
+  "has_official_ru": true
+}

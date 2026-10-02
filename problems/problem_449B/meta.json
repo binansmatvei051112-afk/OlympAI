@@ -1,0 +1,23 @@
+{
+  "cf_id": "449B",
+  "slug": "jzzhu-and-cities-449b",
+  "name_en": "Jzzhu and Cities",
+  "name_ru": "Jzzhu и города",
+  "rating": 2000,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/449/B",
+  "solved_count": 11529,
+  "has_official_ru": true
+}

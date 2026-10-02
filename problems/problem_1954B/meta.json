@@ -1,0 +1,21 @@
+{
+  "cf_id": "1954B",
+  "slug": "make-it-ugly-1954b",
+  "name_en": "Make It Ugly",
+  "name_ru": "Сделай его некрасивым",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1954/B",
+  "solved_count": 22137,
+  "has_official_ru": true
+}

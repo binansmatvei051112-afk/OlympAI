@@ -1,0 +1,27 @@
+{
+  "cf_id": "723D",
+  "slug": "lakes-in-berland-723d",
+  "name_en": "Lakes in Berland",
+  "name_ru": "Озёра в Берляндии",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/723/D",
+  "solved_count": 7651,
+  "has_official_ru": true
+}

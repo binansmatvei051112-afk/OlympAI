@@ -1,0 +1,19 @@
+{
+  "cf_id": "1714C",
+  "slug": "minimum-varied-number-1714c",
+  "name_en": "Minimum Varied Number",
+  "name_ru": "Минимальное разнообразное число",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1714/C",
+  "solved_count": 33869,
+  "has_official_ru": true
+}

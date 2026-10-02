@@ -1,0 +1,27 @@
+{
+  "cf_id": "466C",
+  "slug": "number-of-ways-466c",
+  "name_en": "Number of Ways",
+  "name_ru": "Количество способов",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/466/C",
+  "solved_count": 43603,
+  "has_official_ru": true
+}

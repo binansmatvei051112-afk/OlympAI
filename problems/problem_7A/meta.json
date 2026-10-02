@@ -1,0 +1,21 @@
+{
+  "cf_id": "7A",
+  "slug": "kalevitch-and-chess-7a",
+  "name_en": "Kalevitch and Chess",
+  "name_ru": "Калевич и шахматы",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/7/A",
+  "solved_count": 8344,
+  "has_official_ru": true
+}

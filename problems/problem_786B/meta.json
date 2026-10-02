@@ -1,0 +1,23 @@
+{
+  "cf_id": "786B",
+  "slug": "legacy-786b",
+  "name_en": "Legacy",
+  "name_ru": "Наследство",
+  "rating": 2300,
+  "tags_en": [
+    "data structures",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/786/B",
+  "solved_count": 8676,
+  "has_official_ru": true
+}

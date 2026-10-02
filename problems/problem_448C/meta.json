@@ -1,0 +1,23 @@
+{
+  "cf_id": "448C",
+  "slug": "painting-fence-448c",
+  "name_en": "Painting Fence",
+  "name_ru": "Про покраску забора",
+  "rating": 1900,
+  "tags_en": [
+    "divide and conquer",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/448/C",
+  "solved_count": 11260,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1159A",
+  "slug": "a-pile-of-stones-1159a",
+  "name_en": "A pile of stones",
+  "name_ru": "Куча из камней",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1159/A",
+  "solved_count": 13503,
+  "has_official_ru": true
+}

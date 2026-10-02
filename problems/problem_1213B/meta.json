@@ -1,0 +1,21 @@
+{
+  "cf_id": "1213B",
+  "slug": "bad-prices-1213b",
+  "name_en": "Bad Prices",
+  "name_ru": "Плохие цены",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1213/B",
+  "solved_count": 32517,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1901C",
+  "slug": "add-divide-and-floor-1901c",
+  "name_en": "Add, Divide and Floor",
+  "name_ru": "Прибавь, раздели и округли",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1901/C",
+  "solved_count": 14693,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1321C",
+  "slug": "remove-adjacent-1321c",
+  "name_en": "Remove Adjacent",
+  "name_ru": "Удаление соседних",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1321/C",
+  "solved_count": 10652,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "2164C",
+  "slug": "dungeon-2164c",
+  "name_en": "Dungeon",
+  "name_ru": "Подземелье",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2164/C",
+  "solved_count": 13535,
+  "has_official_ru": true
+}

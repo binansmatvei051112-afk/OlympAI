@@ -1,0 +1,21 @@
+{
+  "cf_id": "680A",
+  "slug": "bear-and-five-cards-680a",
+  "name_en": "Bear and Five Cards",
+  "name_ru": "Медвежонок и пять карт",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/680/A",
+  "solved_count": 13446,
+  "has_official_ru": true
+}

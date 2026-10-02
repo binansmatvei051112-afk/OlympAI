@@ -1,0 +1,21 @@
+{
+  "cf_id": "978B",
+  "slug": "file-name-978b",
+  "name_en": "File Name",
+  "name_ru": "Имя файла",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/978/B",
+  "solved_count": 41800,
+  "has_official_ru": true
+}

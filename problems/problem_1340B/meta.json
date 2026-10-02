@@ -1,0 +1,25 @@
+{
+  "cf_id": "1340B",
+  "slug": "nastya-and-scoreboard-1340b",
+  "name_en": "Nastya and Scoreboard",
+  "name_ru": "Настя и табло",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "dp",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1340/B",
+  "solved_count": 8380,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "673A",
+  "slug": "bear-and-game-673a",
+  "name_en": "Bear and Game",
+  "name_ru": "Медвежонок и Матч",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/673/A",
+  "solved_count": 10998,
+  "has_official_ru": true
+}

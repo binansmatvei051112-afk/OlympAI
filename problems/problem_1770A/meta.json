@@ -1,0 +1,21 @@
+{
+  "cf_id": "1770A",
+  "slug": "koxia-and-whiteboards-1770a",
+  "name_en": "Koxia and Whiteboards",
+  "name_ru": "Косия и доски",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1770/A",
+  "solved_count": 25596,
+  "has_official_ru": true
+}

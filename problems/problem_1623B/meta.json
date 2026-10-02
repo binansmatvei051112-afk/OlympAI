@@ -1,0 +1,25 @@
+{
+  "cf_id": "1623B",
+  "slug": "game-on-ranges-1623b",
+  "name_en": "Game on Ranges",
+  "name_ru": "Игра на отрезках",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1623/B",
+  "solved_count": 14798,
+  "has_official_ru": true
+}

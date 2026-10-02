@@ -1,0 +1,19 @@
+{
+  "cf_id": "707B",
+  "slug": "bakery-707b",
+  "name_en": "Bakery",
+  "name_ru": "Пекарня",
+  "rating": 1300,
+  "tags_en": [
+    "graphs"
+  ],
+  "tags_ru": [
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/707/B",
+  "solved_count": 13723,
+  "has_official_ru": true
+}

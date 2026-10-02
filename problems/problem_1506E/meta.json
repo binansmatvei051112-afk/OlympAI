@@ -1,0 +1,21 @@
+{
+  "cf_id": "1506E",
+  "slug": "restoring-the-permutation-1506e",
+  "name_en": "Restoring the Permutation",
+  "name_ru": "Восстановление перестановки",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1506/E",
+  "solved_count": 14452,
+  "has_official_ru": true
+}

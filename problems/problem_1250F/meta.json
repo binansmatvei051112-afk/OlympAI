@@ -1,0 +1,21 @@
+{
+  "cf_id": "1250F",
+  "slug": "data-center-1250f",
+  "name_en": "Data Center",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1250/F",
+  "solved_count": 8505,
+  "has_official_ru": false
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1678B1",
+  "slug": "tokitsukaze-and-good-01-string-easy-version-1678b1",
+  "name_en": "Tokitsukaze and Good 01-String (easy version)",
+  "name_ru": "Tokitsukaze и хорошая 01-строка (упрощенная версия)",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1678/B1",
+  "solved_count": 16711,
+  "has_official_ru": true
+}

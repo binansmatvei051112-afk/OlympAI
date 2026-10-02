@@ -1,0 +1,29 @@
+{
+  "cf_id": "1338B",
+  "slug": "edge-weight-assignment-1338b",
+  "name_en": "Edge Weight Assignment",
+  "name_ru": "Назначение весов ребрам",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dfs and similar",
+    "greedy",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1338/B",
+  "solved_count": 9800,
+  "has_official_ru": true
+}

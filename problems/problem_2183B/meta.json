@@ -1,0 +1,21 @@
+{
+  "cf_id": "2183B",
+  "slug": "yet-another-mex-problem-2183b",
+  "name_en": "Yet Another MEX Problem",
+  "name_ru": "Ещё одна задача на MEX",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2183/B",
+  "solved_count": 16939,
+  "has_official_ru": true
+}

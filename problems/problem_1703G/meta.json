@@ -1,0 +1,27 @@
+{
+  "cf_id": "1703G",
+  "slug": "good-key-bad-key-1703g",
+  "name_en": "Good Key, Bad Key",
+  "name_ru": "Хороший ключ, плохой ключ",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1703/G",
+  "solved_count": 13168,
+  "has_official_ru": true
+}

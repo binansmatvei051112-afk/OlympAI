@@ -1,0 +1,19 @@
+{
+  "cf_id": "1108A",
+  "slug": "two-distinct-points-1108a",
+  "name_en": "Two distinct points",
+  "name_ru": "Две различные точки",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1108/A",
+  "solved_count": 23579,
+  "has_official_ru": true
+}

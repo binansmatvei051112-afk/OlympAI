@@ -1,0 +1,19 @@
+{
+  "cf_id": "1093A",
+  "slug": "dice-rolling-1093a",
+  "name_en": "Dice Rolling",
+  "name_ru": "Броски кубика",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1093/A",
+  "solved_count": 18466,
+  "has_official_ru": true
+}

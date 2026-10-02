@@ -1,0 +1,23 @@
+{
+  "cf_id": "1703D",
+  "slug": "double-strings-1703d",
+  "name_en": "Double Strings",
+  "name_ru": "Двойные строки",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1703/D",
+  "solved_count": 29988,
+  "has_official_ru": true
+}

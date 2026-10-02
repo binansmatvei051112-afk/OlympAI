@@ -1,0 +1,21 @@
+{
+  "cf_id": "1744B",
+  "slug": "even-odd-increments-1744b",
+  "name_en": "Even-Odd Increments",
+  "name_ru": "Чётно-нечётные прибавления",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1744/B",
+  "solved_count": 25133,
+  "has_official_ru": true
+}

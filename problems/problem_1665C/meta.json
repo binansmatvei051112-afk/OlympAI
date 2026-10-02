@@ -1,0 +1,25 @@
+{
+  "cf_id": "1665C",
+  "slug": "tree-infection-1665c",
+  "name_en": "Tree Infection",
+  "name_ru": "Заражение дерева",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1665/C",
+  "solved_count": 10115,
+  "has_official_ru": true
+}

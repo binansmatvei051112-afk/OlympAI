@@ -1,0 +1,23 @@
+{
+  "cf_id": "245H",
+  "slug": "queries-for-number-of-palindromes-245h",
+  "name_en": "Queries for Number of Palindromes",
+  "name_ru": "Запросы на количество палиндромов",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/245/H",
+  "solved_count": 9812,
+  "has_official_ru": true
+}

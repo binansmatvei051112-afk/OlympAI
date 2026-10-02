@@ -1,0 +1,27 @@
+{
+  "cf_id": "1846C",
+  "slug": "rudolf-and-the-another-competition-1846c",
+  "name_en": "Rudolf and the Another Competition",
+  "name_ru": "Рудольф и очередное соревнование",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1846/C",
+  "solved_count": 21941,
+  "has_official_ru": true
+}

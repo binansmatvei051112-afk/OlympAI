@@ -1,0 +1,19 @@
+{
+  "cf_id": "1110A",
+  "slug": "parity-1110a",
+  "name_en": "Parity",
+  "name_ru": "Чётность",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1110/A",
+  "solved_count": 16315,
+  "has_official_ru": true
+}

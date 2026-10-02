@@ -1,0 +1,23 @@
+{
+  "cf_id": "2196B",
+  "slug": "another-problem-about-beautiful-pairs-2196b",
+  "name_en": "Another Problem about Beautiful Pairs",
+  "name_ru": "Очередная задача про красивые пары",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2196/B",
+  "solved_count": 9705,
+  "has_official_ru": true
+}

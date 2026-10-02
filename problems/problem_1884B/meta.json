@@ -1,0 +1,25 @@
+{
+  "cf_id": "1884B",
+  "slug": "haunted-house-1884b",
+  "name_en": "Haunted House",
+  "name_ru": "Дом с привидениями",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1884/B",
+  "solved_count": 15066,
+  "has_official_ru": true
+}

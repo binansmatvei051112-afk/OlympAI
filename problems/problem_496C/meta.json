@@ -1,0 +1,23 @@
+{
+  "cf_id": "496C",
+  "slug": "removing-columns-496c",
+  "name_en": "Removing Columns",
+  "name_ru": "Удаление столбцов",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/496/C",
+  "solved_count": 8241,
+  "has_official_ru": true
+}

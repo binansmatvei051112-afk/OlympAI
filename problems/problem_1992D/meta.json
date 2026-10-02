@@ -1,0 +1,23 @@
+{
+  "cf_id": "1992D",
+  "slug": "test-of-love-1992d",
+  "name_en": "Test of Love",
+  "name_ru": "Испытание любви",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1992/D",
+  "solved_count": 24738,
+  "has_official_ru": true
+}

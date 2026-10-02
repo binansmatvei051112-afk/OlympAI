@@ -1,0 +1,21 @@
+{
+  "cf_id": "1203D1",
+  "slug": "remove-the-substring-easy-version-1203d1",
+  "name_en": "Remove the Substring (easy version)",
+  "name_ru": "Удалите подстроку (простая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1203/D1",
+  "solved_count": 9659,
+  "has_official_ru": true
+}

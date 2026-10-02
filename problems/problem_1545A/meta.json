@@ -1,0 +1,19 @@
+{
+  "cf_id": "1545A",
+  "slug": "aquamoon-and-strange-sort-1545a",
+  "name_en": "AquaMoon and Strange Sort",
+  "name_ru": "AquaMoon и странная сортировка",
+  "rating": 1500,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1545/A",
+  "solved_count": 15055,
+  "has_official_ru": true
+}

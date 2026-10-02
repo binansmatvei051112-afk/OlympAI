@@ -1,0 +1,19 @@
+{
+  "cf_id": "285B",
+  "slug": "find-marble-285b",
+  "name_en": "Find Marble",
+  "name_ru": "Найди шарик",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/285/B",
+  "solved_count": 15868,
+  "has_official_ru": true
+}

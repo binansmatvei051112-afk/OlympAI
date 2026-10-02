@@ -1,0 +1,25 @@
+{
+  "cf_id": "2071B",
+  "slug": "perfecto-2071b",
+  "name_en": "Perfecto",
+  "name_ru": "Совершенство",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2071/B",
+  "solved_count": 21467,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "2053D",
+  "slug": "refined-product-optimality-2053d",
+  "name_en": "Refined Product Optimality",
+  "name_ru": "Оптимальность изысканных произведений",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "math",
+    "schedules",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "расписания",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2053/D",
+  "solved_count": 7877,
+  "has_official_ru": true
+}

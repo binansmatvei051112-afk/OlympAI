@@ -1,0 +1,27 @@
+{
+  "cf_id": "1492C",
+  "slug": "maximum-width-1492c",
+  "name_en": "Maximum width",
+  "name_ru": "Максимальная ширина",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1492/C",
+  "solved_count": 17776,
+  "has_official_ru": true
+}

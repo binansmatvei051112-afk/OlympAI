@@ -1,0 +1,21 @@
+{
+  "cf_id": "1334A",
+  "slug": "level-statistics-1334a",
+  "name_en": "Level Statistics",
+  "name_ru": "Статистика по уровню",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1334/A",
+  "solved_count": 24591,
+  "has_official_ru": true
+}

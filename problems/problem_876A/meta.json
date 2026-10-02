@@ -1,0 +1,19 @@
+{
+  "cf_id": "876A",
+  "slug": "trip-for-meal-876a",
+  "name_en": "Trip For Meal",
+  "name_ru": "Поход за едой",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/876/A",
+  "solved_count": 10186,
+  "has_official_ru": true
+}

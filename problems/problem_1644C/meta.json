@@ -1,0 +1,25 @@
+{
+  "cf_id": "1644C",
+  "slug": "increase-subarray-sums-1644c",
+  "name_en": "Increase Subarray Sums",
+  "name_ru": "Увеличь суммы подотрезков",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1644/C",
+  "solved_count": 15268,
+  "has_official_ru": true
+}

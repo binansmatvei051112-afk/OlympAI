@@ -1,0 +1,21 @@
+{
+  "cf_id": "583B",
+  "slug": "robot-s-task-583b",
+  "name_en": "Robot's Task",
+  "name_ru": "Задача робота",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/583/B",
+  "solved_count": 9030,
+  "has_official_ru": true
+}

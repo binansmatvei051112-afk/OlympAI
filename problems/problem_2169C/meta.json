@@ -1,0 +1,25 @@
+{
+  "cf_id": "2169C",
+  "slug": "range-operation-2169c",
+  "name_en": "Range Operation",
+  "name_ru": "Операция над подмассивом",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2169/C",
+  "solved_count": 13715,
+  "has_official_ru": true
+}

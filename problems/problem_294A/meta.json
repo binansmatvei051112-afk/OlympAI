@@ -1,0 +1,21 @@
+{
+  "cf_id": "294A",
+  "slug": "shaass-and-oskols-294a",
+  "name_en": "Shaass and Oskols",
+  "name_ru": "Шаасс и Осколы",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/294/A",
+  "solved_count": 29063,
+  "has_official_ru": true
+}

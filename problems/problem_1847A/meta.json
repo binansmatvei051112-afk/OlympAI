@@ -1,0 +1,21 @@
+{
+  "cf_id": "1847A",
+  "slug": "the-man-who-became-a-god-1847a",
+  "name_en": "The Man who became a God",
+  "name_ru": "Человек, ставший Богом",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1847/A",
+  "solved_count": 22992,
+  "has_official_ru": true
+}

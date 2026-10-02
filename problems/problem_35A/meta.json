@@ -1,0 +1,19 @@
+{
+  "cf_id": "35A",
+  "slug": "shell-game-35a",
+  "name_en": "Shell Game",
+  "name_ru": "Кручу, верчу, запутать хочу!",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/35/A",
+  "solved_count": 7742,
+  "has_official_ru": true
+}

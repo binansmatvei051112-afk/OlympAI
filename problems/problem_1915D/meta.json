@@ -1,0 +1,23 @@
+{
+  "cf_id": "1915D",
+  "slug": "unnatural-language-processing-1915d",
+  "name_en": "Unnatural Language Processing",
+  "name_ru": "Нестандартная обработка языка",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/D",
+  "solved_count": 35964,
+  "has_official_ru": true
+}

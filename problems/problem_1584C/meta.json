@@ -1,0 +1,23 @@
+{
+  "cf_id": "1584C",
+  "slug": "two-arrays-1584c",
+  "name_en": "Two Arrays",
+  "name_ru": "Два массива",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1584/C",
+  "solved_count": 17956,
+  "has_official_ru": true
+}

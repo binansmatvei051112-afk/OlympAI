@@ -1,0 +1,27 @@
+{
+  "cf_id": "1978C",
+  "slug": "manhattan-permutations-1978c",
+  "name_en": "Manhattan Permutations",
+  "name_ru": "Манхэттенские перестановки",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1978/C",
+  "solved_count": 18187,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1312E",
+  "slug": "array-shrinking-1312e",
+  "name_en": "Array Shrinking",
+  "name_ru": "Сжатие массива",
+  "rating": 2100,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1312/E",
+  "solved_count": 8154,
+  "has_official_ru": true
+}

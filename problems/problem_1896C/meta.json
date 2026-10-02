@@ -1,0 +1,25 @@
+{
+  "cf_id": "1896C",
+  "slug": "matching-arrays-1896c",
+  "name_en": "Matching Arrays",
+  "name_ru": "Сопоставление массивов",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1896/C",
+  "solved_count": 12025,
+  "has_official_ru": true
+}

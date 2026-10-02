@@ -1,0 +1,21 @@
+{
+  "cf_id": "2204A",
+  "slug": "passing-the-ball-2204a",
+  "name_en": "Passing the Ball",
+  "name_ru": "Передача мяча",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2204/A",
+  "solved_count": 23976,
+  "has_official_ru": true
+}

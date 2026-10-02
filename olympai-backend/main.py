@@ -1,5 +1,6 @@
 import os
 import sys
+import random
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -71,6 +72,30 @@ class SubmitRequest(BaseModel):
             raise ValueError("Размер исходного кода превышает лимит 256 КБ.")
         return v
 
+class ProblemBrief(BaseModel):
+    cf_id: str
+    slug: str
+    name_en: str
+    name_ru: str | None
+    rating: int | None
+    tags_ru: list[str]
+    tests_count: int
+
+class ProblemFull(ProblemBrief):
+    time_limit_ms: int
+    memory_limit_mb: int
+    source: str
+    statement_ru: str | None
+    statement_en: str | None
+
+class ProblemsListResponse(BaseModel):
+    problems: list[ProblemBrief]
+    total: int
+    page: int
+    per_page: int
+    
+    
+
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
@@ -86,6 +111,32 @@ def _db_submit_solution(data: SubmitRequest):
         )
         return cursor.fetchone()[0]
 
+def _db_get_random_problem(rating_min, rating_max):
+    where = ["is_public = TRUE"]
+    params = []
+
+    if rating_min is not None:
+        where.append("rating >= %s")
+        params.append(rating_min)
+    if rating_max is not None:
+        where.append("rating <= %s")
+        params.append(rating_max)
+
+    where_sql = " AND ".join(where)
+
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            f"""
+            SELECT cf_id, slug, name_en, name_ru, rating, tags_ru, tests_count
+            FROM problems
+            WHERE {where_sql}
+            ORDER BY RANDOM()
+            LIMIT 1
+            """,
+            params,
+        )
+        return cursor.fetchone()
+    
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(data: SubmitRequest):
     problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id}")
@@ -243,4 +294,24 @@ async def get_submission(id: int):
     except Exception as e:
         if isinstance(e, HTTPException):
             raise e
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/problems/random", response_model=ProblemBrief)
+async def get_random_problem(
+    rating_min: int | None = None,
+    rating_max: int | None = None,
+):
+    try:
+        row = await run_in_threadpool(_db_get_random_problem, rating_min, rating_max)
+        if not row:
+            raise HTTPException(status_code=404, detail="Задач по фильтру не найдено")
+        return {
+            "cf_id": row[0], "slug": row[1], "name_en": row[2], "name_ru": row[3],
+            "rating": row[4], "tags_ru": row[5] or [], "tests_count": row[6],
+        }
+    except HTTPException:
+        raise
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))

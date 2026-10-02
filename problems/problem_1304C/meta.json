@@ -1,0 +1,27 @@
+{
+  "cf_id": "1304C",
+  "slug": "air-conditioner-1304c",
+  "name_en": "Air Conditioner",
+  "name_ru": "Кондиционер",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1304/C",
+  "solved_count": 18138,
+  "has_official_ru": true
+}

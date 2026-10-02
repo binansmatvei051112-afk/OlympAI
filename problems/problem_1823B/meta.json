@@ -1,0 +1,23 @@
+{
+  "cf_id": "1823B",
+  "slug": "sort-with-step-1823b",
+  "name_en": "Sort with Step",
+  "name_ru": "Шаговая сортировка",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1823/B",
+  "solved_count": 18407,
+  "has_official_ru": true
+}

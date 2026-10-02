@@ -1,0 +1,19 @@
+{
+  "cf_id": "1945C",
+  "slug": "left-and-right-houses-1945c",
+  "name_en": "Left and Right Houses",
+  "name_ru": "Левые и правые дома",
+  "rating": 1200,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1945/C",
+  "solved_count": 17828,
+  "has_official_ru": true
+}

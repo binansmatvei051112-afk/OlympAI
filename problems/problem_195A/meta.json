@@ -1,0 +1,23 @@
+{
+  "cf_id": "195A",
+  "slug": "let-s-watch-football-195a",
+  "name_en": "Let's Watch Football",
+  "name_ru": "Посмотрим футбол",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/195/A",
+  "solved_count": 10385,
+  "has_official_ru": true
+}

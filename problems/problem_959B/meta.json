@@ -1,0 +1,23 @@
+{
+  "cf_id": "959B",
+  "slug": "mahmoud-and-ehab-and-the-message-959b",
+  "name_en": "Mahmoud and Ehab and the message",
+  "name_ru": "Махмуд, Эхаб и сообщение",
+  "rating": 1200,
+  "tags_en": [
+    "dsu",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/959/B",
+  "solved_count": 10751,
+  "has_official_ru": true
+}

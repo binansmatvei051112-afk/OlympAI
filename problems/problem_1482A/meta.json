@@ -1,0 +1,19 @@
+{
+  "cf_id": "1482A",
+  "slug": "prison-break-1482a",
+  "name_en": "Prison Break",
+  "name_ru": "Побег",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1482/A",
+  "solved_count": 21455,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1582D",
+  "slug": "vupsen-pupsen-and-0-1582d",
+  "name_en": "Vupsen, Pupsen and 0",
+  "name_ru": "Вупсень, Пупсень и 0",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1582/D",
+  "solved_count": 11751,
+  "has_official_ru": true
+}

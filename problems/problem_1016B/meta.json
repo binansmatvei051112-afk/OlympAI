@@ -1,0 +1,21 @@
+{
+  "cf_id": "1016B",
+  "slug": "segment-occurrences-1016b",
+  "name_en": "Segment Occurrences",
+  "name_ru": "Вхождения в отрезках",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1016/B",
+  "solved_count": 10269,
+  "has_official_ru": true
+}

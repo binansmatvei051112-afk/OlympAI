@@ -1,0 +1,25 @@
+{
+  "cf_id": "2132D",
+  "slug": "from-1-to-infinity-2132d",
+  "name_en": "From 1 to Infinity",
+  "name_ru": "От 1 до бесконечности",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/D",
+  "solved_count": 9342,
+  "has_official_ru": true
+}

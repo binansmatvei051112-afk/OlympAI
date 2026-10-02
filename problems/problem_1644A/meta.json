@@ -1,0 +1,19 @@
+{
+  "cf_id": "1644A",
+  "slug": "doors-and-keys-1644a",
+  "name_en": "Doors and Keys",
+  "name_ru": "Двери и ключи",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1644/A",
+  "solved_count": 28851,
+  "has_official_ru": true
+}

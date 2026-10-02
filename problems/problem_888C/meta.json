@@ -1,0 +1,23 @@
+{
+  "cf_id": "888C",
+  "slug": "k-dominant-character-888c",
+  "name_en": "K-Dominant Character",
+  "name_ru": "К-доминирующий символ",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/888/C",
+  "solved_count": 9154,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1498C",
+  "slug": "planar-reflections-1498c",
+  "name_en": "Planar Reflections",
+  "name_ru": "Отражения от плоскостей",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1498/C",
+  "solved_count": 12828,
+  "has_official_ru": true
+}

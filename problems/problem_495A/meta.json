@@ -1,0 +1,19 @@
+{
+  "cf_id": "495A",
+  "slug": "digital-counter-495a",
+  "name_en": "Digital Counter",
+  "name_ru": "Цифровой индикатор",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/495/A",
+  "solved_count": 9186,
+  "has_official_ru": true
+}

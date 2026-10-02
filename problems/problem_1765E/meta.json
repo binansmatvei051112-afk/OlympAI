@@ -1,0 +1,21 @@
+{
+  "cf_id": "1765E",
+  "slug": "exchange-1765e",
+  "name_en": "Exchange",
+  "name_ru": null,
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1765/E",
+  "solved_count": 12106,
+  "has_official_ru": false
+}

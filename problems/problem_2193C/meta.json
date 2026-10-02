@@ -1,0 +1,21 @@
+{
+  "cf_id": "2193C",
+  "slug": "replace-and-sum-2193c",
+  "name_en": "Replace and Sum",
+  "name_ru": "Заменяй и суммируй",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2193/C",
+  "solved_count": 31105,
+  "has_official_ru": true
+}

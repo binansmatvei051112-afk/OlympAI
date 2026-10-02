@@ -1,0 +1,23 @@
+{
+  "cf_id": "1900C",
+  "slug": "anji-s-binary-tree-1900c",
+  "name_en": "Anji's Binary Tree",
+  "name_ru": "Аньи и двоичное дерево",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1900/C",
+  "solved_count": 15593,
+  "has_official_ru": true
+}

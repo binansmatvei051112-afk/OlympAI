@@ -1,0 +1,25 @@
+{
+  "cf_id": "1893A",
+  "slug": "anonymous-informant-1893a",
+  "name_en": "Anonymous Informant",
+  "name_ru": "Анонимный информатор",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1893/A",
+  "solved_count": 15459,
+  "has_official_ru": true
+}

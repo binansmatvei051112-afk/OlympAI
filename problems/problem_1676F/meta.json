@@ -1,0 +1,27 @@
+{
+  "cf_id": "1676F",
+  "slug": "longest-strike-1676f",
+  "name_en": "Longest Strike",
+  "name_ru": "Самый длинный страйк",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/F",
+  "solved_count": 20835,
+  "has_official_ru": true
+}

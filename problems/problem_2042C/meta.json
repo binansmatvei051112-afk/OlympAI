@@ -1,0 +1,19 @@
+{
+  "cf_id": "2042C",
+  "slug": "competitive-fishing-2042c",
+  "name_en": "Competitive Fishing",
+  "name_ru": "Спортивная рыбалка",
+  "rating": 1800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2042/C",
+  "solved_count": 9048,
+  "has_official_ru": true
+}

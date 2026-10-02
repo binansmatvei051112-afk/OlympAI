@@ -1,0 +1,23 @@
+{
+  "cf_id": "2061C",
+  "slug": "kevin-and-puzzle-2061c",
+  "name_en": "Kevin and Puzzle",
+  "name_ru": "Кевин и головоломка",
+  "rating": 1600,
+  "tags_en": [
+    "2-sat",
+    "combinatorics",
+    "dp"
+  ],
+  "tags_ru": [
+    "2-SAT",
+    "комбинаторика",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2061/C",
+  "solved_count": 10443,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1106A",
+  "slug": "lunar-new-year-and-cross-counting-1106a",
+  "name_en": "Lunar New Year and Cross Counting",
+  "name_ru": "Лунный новый год и подсчет крестов",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1106/A",
+  "solved_count": 12973,
+  "has_official_ru": true
+}

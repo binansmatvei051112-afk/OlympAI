@@ -1,0 +1,21 @@
+{
+  "cf_id": "2259C",
+  "slug": "101-2259c",
+  "name_en": "101",
+  "name_ru": "101",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2259/C",
+  "solved_count": 18229,
+  "has_official_ru": true
+}

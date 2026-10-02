@@ -1,0 +1,21 @@
+{
+  "cf_id": "1439A1",
+  "slug": "binary-table-easy-version-1439a1",
+  "name_en": "Binary Table (Easy Version)",
+  "name_ru": "Бинарная таблица (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1439/A1",
+  "solved_count": 9849,
+  "has_official_ru": true
+}

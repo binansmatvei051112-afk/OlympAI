@@ -1,0 +1,31 @@
+{
+  "cf_id": "1979D",
+  "slug": "fixing-a-binary-string-1979d",
+  "name_en": "Fixing a Binary String",
+  "name_ru": "Исправление бинарной строки",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1979/D",
+  "solved_count": 8041,
+  "has_official_ru": true
+}

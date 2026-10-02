@@ -1,0 +1,21 @@
+{
+  "cf_id": "764B",
+  "slug": "timofey-and-cubes-764b",
+  "name_en": "Timofey and cubes",
+  "name_ru": "Тимофей и кубики",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/764/B",
+  "solved_count": 12812,
+  "has_official_ru": true
+}

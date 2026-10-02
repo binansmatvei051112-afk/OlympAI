@@ -1,0 +1,21 @@
+{
+  "cf_id": "2178A",
+  "slug": "yes-or-yes-2178a",
+  "name_en": "Yes or Yes",
+  "name_ru": "Да или Да",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2178/A",
+  "solved_count": 26915,
+  "has_official_ru": true
+}

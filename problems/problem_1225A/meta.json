@@ -1,0 +1,19 @@
+{
+  "cf_id": "1225A",
+  "slug": "forgetting-things-1225a",
+  "name_en": "Forgetting Things",
+  "name_ru": "Забывчивость",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1225/A",
+  "solved_count": 16800,
+  "has_official_ru": true
+}

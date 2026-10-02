@@ -1,0 +1,25 @@
+{
+  "cf_id": "1829D",
+  "slug": "gold-rush-1829d",
+  "name_en": "Gold Rush",
+  "name_ru": "Золотая лихорадка",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/D",
+  "solved_count": 35725,
+  "has_official_ru": true
+}

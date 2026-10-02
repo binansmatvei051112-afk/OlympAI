@@ -1,0 +1,23 @@
+{
+  "cf_id": "1182B",
+  "slug": "plus-from-picture-1182b",
+  "name_en": "Plus from Picture",
+  "name_ru": "Плюс из рисунка",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1182/B",
+  "solved_count": 12130,
+  "has_official_ru": true
+}

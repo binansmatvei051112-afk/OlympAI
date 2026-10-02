@@ -1,0 +1,19 @@
+{
+  "cf_id": "1509B",
+  "slug": "tmt-document-1509b",
+  "name_en": "TMT Document",
+  "name_ru": "ТМТ документ",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1509/B",
+  "solved_count": 23453,
+  "has_official_ru": true
+}

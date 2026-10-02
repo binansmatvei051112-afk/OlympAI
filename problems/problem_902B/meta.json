@@ -1,0 +1,23 @@
+{
+  "cf_id": "902B",
+  "slug": "coloring-a-tree-902b",
+  "name_en": "Coloring a Tree",
+  "name_ru": "Красим дерево",
+  "rating": 1200,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "greedy"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/902/B",
+  "solved_count": 12175,
+  "has_official_ru": true
+}

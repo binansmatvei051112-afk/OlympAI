@@ -1,0 +1,23 @@
+{
+  "cf_id": "2119A",
+  "slug": "add-or-xor-2119a",
+  "name_en": "Add or XOR",
+  "name_ru": "Плюс или XOR",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2119/A",
+  "solved_count": 27904,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "975C",
+  "slug": "valhalla-siege-975c",
+  "name_en": "Valhalla Siege",
+  "name_ru": "Осада Вальгаллы",
+  "rating": 1400,
+  "tags_en": [
+    "binary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/975/C",
+  "solved_count": 11518,
+  "has_official_ru": true
+}

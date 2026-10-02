@@ -1,0 +1,23 @@
+{
+  "cf_id": "2233C",
+  "slug": "cost-of-a-bracket-sequence-2233c",
+  "name_en": "Cost of a Bracket Sequence",
+  "name_ru": "Стоимость скобочной последовательности",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2233/C",
+  "solved_count": 9962,
+  "has_official_ru": true
+}

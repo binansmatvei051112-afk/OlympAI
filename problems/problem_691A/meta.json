@@ -1,0 +1,19 @@
+{
+  "cf_id": "691A",
+  "slug": "fashion-in-berland-691a",
+  "name_en": "Fashion in Berland",
+  "name_ru": "Берляндская мода",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/691/A",
+  "solved_count": 11401,
+  "has_official_ru": true
+}

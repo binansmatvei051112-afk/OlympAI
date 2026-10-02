@@ -1,0 +1,21 @@
+{
+  "cf_id": "1559B",
+  "slug": "mocha-and-red-and-blue-1559b",
+  "name_en": "Mocha and Red and Blue",
+  "name_ru": "Mocha и красное и синее",
+  "rating": 900,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1559/B",
+  "solved_count": 24524,
+  "has_official_ru": true
+}

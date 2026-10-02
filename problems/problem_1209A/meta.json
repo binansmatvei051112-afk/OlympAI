@@ -1,0 +1,23 @@
+{
+  "cf_id": "1209A",
+  "slug": "paint-the-numbers-1209a",
+  "name_en": "Paint the Numbers",
+  "name_ru": "Раскрашивание чисел",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1209/A",
+  "solved_count": 12993,
+  "has_official_ru": true
+}

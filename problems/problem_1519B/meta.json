@@ -1,0 +1,21 @@
+{
+  "cf_id": "1519B",
+  "slug": "the-cake-is-a-lie-1519b",
+  "name_en": "The Cake Is a Lie",
+  "name_ru": "Торт - это ложь",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1519/B",
+  "solved_count": 33795,
+  "has_official_ru": true
+}

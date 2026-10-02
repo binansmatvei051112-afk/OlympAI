@@ -1,0 +1,19 @@
+{
+  "cf_id": "1759B",
+  "slug": "lost-permutation-1759b",
+  "name_en": "Lost Permutation",
+  "name_ru": "Потерянная перестановка",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1759/B",
+  "solved_count": 23865,
+  "has_official_ru": true
+}

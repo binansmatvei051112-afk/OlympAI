@@ -1,0 +1,25 @@
+{
+  "cf_id": "1554C",
+  "slug": "mikasa-1554c",
+  "name_en": "Mikasa",
+  "name_ru": "Микаса",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1554/C",
+  "solved_count": 9957,
+  "has_official_ru": true
+}

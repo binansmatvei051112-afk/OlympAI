@@ -1,0 +1,23 @@
+{
+  "cf_id": "1620A",
+  "slug": "equal-or-not-equal-1620a",
+  "name_en": "Equal or Not Equal",
+  "name_ru": "Равно или не равно",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "dsu",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "СНМ (система непересекающихся множеств)",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1620/A",
+  "solved_count": 23428,
+  "has_official_ru": true
+}

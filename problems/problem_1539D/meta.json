@@ -1,0 +1,27 @@
+{
+  "cf_id": "1539D",
+  "slug": "pricefixed-1539d",
+  "name_en": "PriceFixed",
+  "name_ru": "PriceFixed",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1539/D",
+  "solved_count": 12972,
+  "has_official_ru": true
+}

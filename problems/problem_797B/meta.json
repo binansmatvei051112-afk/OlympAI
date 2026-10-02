@@ -1,0 +1,23 @@
+{
+  "cf_id": "797B",
+  "slug": "odd-sum-797b",
+  "name_en": "Odd sum",
+  "name_ru": "Нечетная сумма",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/797/B",
+  "solved_count": 11775,
+  "has_official_ru": true
+}

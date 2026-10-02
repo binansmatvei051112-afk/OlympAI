@@ -1,0 +1,21 @@
+{
+  "cf_id": "712B",
+  "slug": "memory-and-trident-712b",
+  "name_en": "Memory and Trident",
+  "name_ru": "Мемори и трезубец",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/712/B",
+  "solved_count": 10436,
+  "has_official_ru": true
+}

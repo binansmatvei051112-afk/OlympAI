@@ -1,0 +1,25 @@
+{
+  "cf_id": "1941B",
+  "slug": "rudolf-and-121-1941b",
+  "name_en": "Rudolf and 121",
+  "name_ru": "Рудольф и 121",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1941/B",
+  "solved_count": 35663,
+  "has_official_ru": true
+}

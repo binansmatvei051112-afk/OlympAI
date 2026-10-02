@@ -1,0 +1,27 @@
+{
+  "cf_id": "1973C",
+  "slug": "cat-fox-and-double-maximum-1973c",
+  "name_en": "Cat, Fox and Double Maximum",
+  "name_ru": "Кот, Лиса и Двойной максимум",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1973/C",
+  "solved_count": 10058,
+  "has_official_ru": true
+}

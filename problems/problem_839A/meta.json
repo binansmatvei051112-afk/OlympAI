@@ -1,0 +1,19 @@
+{
+  "cf_id": "839A",
+  "slug": "arya-and-bran-839a",
+  "name_en": "Arya and Bran",
+  "name_ru": "Арья и Бран",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/839/A",
+  "solved_count": 15100,
+  "has_official_ru": true
+}

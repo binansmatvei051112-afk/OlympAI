@@ -1,0 +1,21 @@
+{
+  "cf_id": "604B",
+  "slug": "more-cowbell-604b",
+  "name_en": "More Cowbell",
+  "name_ru": "Коровам - колокольчиков!",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/604/B",
+  "solved_count": 9091,
+  "has_official_ru": true
+}

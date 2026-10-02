@@ -1,0 +1,23 @@
+{
+  "cf_id": "1796A",
+  "slug": "typical-interview-problem-1796a",
+  "name_en": "Typical Interview Problem",
+  "name_ru": "Типичная задача с интервью",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1796/A",
+  "solved_count": 19805,
+  "has_official_ru": true
+}

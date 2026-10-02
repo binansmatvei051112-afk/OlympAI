@@ -1,0 +1,23 @@
+{
+  "cf_id": "919D",
+  "slug": "substring-919d",
+  "name_en": "Substring",
+  "name_ru": "Подстрока",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/919/D",
+  "solved_count": 13191,
+  "has_official_ru": true
+}

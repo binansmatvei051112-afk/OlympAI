@@ -1,0 +1,27 @@
+{
+  "cf_id": "1706A",
+  "slug": "another-string-minimization-problem-1706a",
+  "name_en": "Another String Minimization Problem",
+  "name_ru": "Очередная задача на минимизацию строки",
+  "rating": 800,
+  "tags_en": [
+    "2-sat",
+    "constructive algorithms",
+    "greedy",
+    "string suffix structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "2-SAT",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "суффиксные структуры",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1706/A",
+  "solved_count": 24399,
+  "has_official_ru": true
+}

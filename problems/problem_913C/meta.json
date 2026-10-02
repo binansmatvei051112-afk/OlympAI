@@ -1,0 +1,23 @@
+{
+  "cf_id": "913C",
+  "slug": "party-lemonade-913c",
+  "name_en": "Party Lemonade",
+  "name_ru": "Лимонад для вечеринки",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/913/C",
+  "solved_count": 8615,
+  "has_official_ru": true
+}

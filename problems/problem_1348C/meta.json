@@ -1,0 +1,25 @@
+{
+  "cf_id": "1348C",
+  "slug": "phoenix-and-distribution-1348c",
+  "name_en": "Phoenix and Distribution",
+  "name_ru": "Феникс и распределение",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1348/C",
+  "solved_count": 15710,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1918A",
+  "slug": "brick-wall-1918a",
+  "name_en": "Brick Wall",
+  "name_ru": "Кирпичная стена",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1918/A",
+  "solved_count": 32712,
+  "has_official_ru": true
+}

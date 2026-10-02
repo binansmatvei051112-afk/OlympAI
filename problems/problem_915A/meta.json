@@ -1,0 +1,19 @@
+{
+  "cf_id": "915A",
+  "slug": "garden-915a",
+  "name_en": "Garden",
+  "name_ru": "Сад",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/915/A",
+  "solved_count": 16234,
+  "has_official_ru": true
+}

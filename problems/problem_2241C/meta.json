@@ -1,0 +1,19 @@
+{
+  "cf_id": "2241C",
+  "slug": "removevomer-2241c",
+  "name_en": "RemovevomeR",
+  "name_ru": "УдалиладУ",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2241/C",
+  "solved_count": 22326,
+  "has_official_ru": true
+}

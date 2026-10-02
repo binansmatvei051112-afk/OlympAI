@@ -1,0 +1,21 @@
+{
+  "cf_id": "1215C",
+  "slug": "swap-letters-1215c",
+  "name_en": "Swap Letters",
+  "name_ru": "Обмен букв",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1215/C",
+  "solved_count": 12116,
+  "has_official_ru": true
+}

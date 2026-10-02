@@ -1,0 +1,21 @@
+{
+  "cf_id": "1937A",
+  "slug": "shuffle-party-1937a",
+  "name_en": "Shuffle Party",
+  "name_ru": "Перемешиватель",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1937/A",
+  "solved_count": 24968,
+  "has_official_ru": true
+}

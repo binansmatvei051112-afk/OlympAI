@@ -1,0 +1,23 @@
+{
+  "cf_id": "1994C",
+  "slug": "hungry-games-1994c",
+  "name_en": "Hungry Games",
+  "name_ru": "Голодные игры",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1994/C",
+  "solved_count": 14109,
+  "has_official_ru": true
+}

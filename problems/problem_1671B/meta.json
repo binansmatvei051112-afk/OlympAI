@@ -1,0 +1,23 @@
+{
+  "cf_id": "1671B",
+  "slug": "consecutive-points-segment-1671b",
+  "name_en": "Consecutive Points Segment",
+  "name_ru": "Отрезок последовательных точек",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1671/B",
+  "solved_count": 19954,
+  "has_official_ru": true
+}

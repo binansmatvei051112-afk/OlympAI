@@ -1,0 +1,19 @@
+{
+  "cf_id": "2051A",
+  "slug": "preparing-for-the-olympiad-2051a",
+  "name_en": "Preparing for the Olympiad",
+  "name_ru": "Подготовка к олимпиаде",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2051/A",
+  "solved_count": 35814,
+  "has_official_ru": true
+}

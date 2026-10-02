@@ -1,0 +1,23 @@
+{
+  "cf_id": "508B",
+  "slug": "anton-and-currency-you-all-know-508b",
+  "name_en": "Anton and currency you all know",
+  "name_ru": "Антон и та самая валюта",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/508/B",
+  "solved_count": 24262,
+  "has_official_ru": true
+}

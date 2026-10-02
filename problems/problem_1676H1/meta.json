@@ -1,0 +1,19 @@
+{
+  "cf_id": "1676H1",
+  "slug": "maximum-crossings-easy-version-1676h1",
+  "name_en": "Maximum Crossings (Easy Version)",
+  "name_ru": "Максимизация пересечений (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/H1",
+  "solved_count": 16742,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1059A",
+  "slug": "cashier-1059a",
+  "name_en": "Cashier",
+  "name_ru": "Кассир",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1059/A",
+  "solved_count": 14094,
+  "has_official_ru": true
+}

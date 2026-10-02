@@ -1,0 +1,23 @@
+{
+  "cf_id": "2238C",
+  "slug": "village-guilds-2238c",
+  "name_en": "Village Guilds",
+  "name_ru": "Деревенские гильдии",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2238/C",
+  "solved_count": 9752,
+  "has_official_ru": true
+}

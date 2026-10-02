@@ -1,0 +1,21 @@
+{
+  "cf_id": "2094B",
+  "slug": "bobritto-bandito-2094b",
+  "name_en": "Bobritto Bandito",
+  "name_ru": "Бобритто Бандито",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2094/B",
+  "solved_count": 34137,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1060A",
+  "slug": "phone-numbers-1060a",
+  "name_en": "Phone Numbers",
+  "name_ru": "Телефонные номера",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1060/A",
+  "solved_count": 16104,
+  "has_official_ru": true
+}

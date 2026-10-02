@@ -1,0 +1,27 @@
+{
+  "cf_id": "2038L",
+  "slug": "bridge-renovation-2038l",
+  "name_en": "Bridge Renovation",
+  "name_ru": null,
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2038/L",
+  "solved_count": 8492,
+  "has_official_ru": false
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1674D",
+  "slug": "a-b-c-sort-1674d",
+  "name_en": "A-B-C Sort",
+  "name_ru": "A-B-C Сортировка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1674/D",
+  "solved_count": 17993,
+  "has_official_ru": true
+}

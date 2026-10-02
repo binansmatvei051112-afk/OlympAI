@@ -1,0 +1,25 @@
+{
+  "cf_id": "1443B",
+  "slug": "saving-the-city-1443b",
+  "name_en": "Saving the City",
+  "name_ru": "Спасение города",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1443/B",
+  "solved_count": 16797,
+  "has_official_ru": true
+}

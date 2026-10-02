@@ -1,0 +1,19 @@
+{
+  "cf_id": "721A",
+  "slug": "one-dimensional-japanese-crossword-721a",
+  "name_en": "One-dimensional Japanese Crossword",
+  "name_ru": "Одномерный японский кроссворд",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/721/A",
+  "solved_count": 19507,
+  "has_official_ru": true
+}

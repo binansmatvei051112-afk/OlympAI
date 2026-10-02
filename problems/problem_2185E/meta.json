@@ -1,0 +1,25 @@
+{
+  "cf_id": "2185E",
+  "slug": "the-robotic-rush-2185e",
+  "name_en": "The Robotic Rush",
+  "name_ru": "Роботизированная спешка",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2185/E",
+  "solved_count": 11400,
+  "has_official_ru": true
+}

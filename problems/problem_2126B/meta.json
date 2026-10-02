@@ -1,0 +1,21 @@
+{
+  "cf_id": "2126B",
+  "slug": "no-casino-in-the-mountains-2126b",
+  "name_en": "No Casino in the Mountains",
+  "name_ru": "В горах нет казино",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2126/B",
+  "solved_count": 38843,
+  "has_official_ru": true
+}

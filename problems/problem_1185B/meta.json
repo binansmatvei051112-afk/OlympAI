@@ -1,0 +1,21 @@
+{
+  "cf_id": "1185B",
+  "slug": "email-from-polycarp-1185b",
+  "name_en": "Email from Polycarp",
+  "name_ru": "Письмо от Поликарпа",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1185/B",
+  "solved_count": 14449,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1472E",
+  "slug": "correct-placement-1472e",
+  "name_en": "Correct Placement",
+  "name_ru": "Правильная расстановка",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1472/E",
+  "solved_count": 9206,
+  "has_official_ru": true
+}

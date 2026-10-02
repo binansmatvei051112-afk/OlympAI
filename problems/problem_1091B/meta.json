@@ -1,0 +1,25 @@
+{
+  "cf_id": "1091B",
+  "slug": "new-year-and-the-treasure-geolocation-1091b",
+  "name_en": "New Year and the Treasure Geolocation",
+  "name_ru": "Новый год и местоположение сокровища",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1091/B",
+  "solved_count": 11068,
+  "has_official_ru": true
+}

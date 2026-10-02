@@ -1,0 +1,23 @@
+{
+  "cf_id": "302B",
+  "slug": "eugeny-and-play-list-302b",
+  "name_en": "Eugeny and Play List",
+  "name_ru": "Евгений и плейлист",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/302/B",
+  "solved_count": 9589,
+  "has_official_ru": true
+}

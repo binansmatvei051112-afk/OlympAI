@@ -1,0 +1,25 @@
+{
+  "cf_id": "2178B",
+  "slug": "impost-or-sus-2178b",
+  "name_en": "Impost or Sus",
+  "name_ru": "Предатель или sus",
+  "rating": 900,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2178/B",
+  "solved_count": 22797,
+  "has_official_ru": true
+}

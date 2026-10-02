@@ -1,0 +1,23 @@
+{
+  "cf_id": "1760E",
+  "slug": "binary-inversions-1760e",
+  "name_en": "Binary Inversions",
+  "name_ru": "Бинарные инверсии",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1760/E",
+  "solved_count": 23395,
+  "has_official_ru": true
+}

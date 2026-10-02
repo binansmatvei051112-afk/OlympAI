@@ -1,0 +1,21 @@
+{
+  "cf_id": "711A",
+  "slug": "bus-to-udayland-711a",
+  "name_en": "Bus to Udayland",
+  "name_ru": "Автобус в Удайлэнд",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/711/A",
+  "solved_count": 31213,
+  "has_official_ru": true
+}

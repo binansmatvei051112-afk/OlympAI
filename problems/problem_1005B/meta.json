@@ -1,0 +1,23 @@
+{
+  "cf_id": "1005B",
+  "slug": "delete-from-the-left-1005b",
+  "name_en": "Delete from the Left",
+  "name_ru": "Удаляй слева",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1005/B",
+  "solved_count": 28161,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1692E",
+  "slug": "binary-deque-1692e",
+  "name_en": "Binary Deque",
+  "name_ru": "Двоичный дек",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1692/E",
+  "solved_count": 36830,
+  "has_official_ru": true
+}

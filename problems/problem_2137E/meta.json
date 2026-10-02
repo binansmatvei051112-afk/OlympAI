@@ -1,0 +1,23 @@
+{
+  "cf_id": "2137E",
+  "slug": "mexification-2137e",
+  "name_en": "Mexification",
+  "name_ru": "Мексификация",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2137/E",
+  "solved_count": 10893,
+  "has_official_ru": true
+}

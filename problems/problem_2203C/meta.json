@@ -1,0 +1,25 @@
+{
+  "cf_id": "2203C",
+  "slug": "test-generator-2203c",
+  "name_en": "Test Generator",
+  "name_ru": "Генератор тестов",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2203/C",
+  "solved_count": 8283,
+  "has_official_ru": true
+}

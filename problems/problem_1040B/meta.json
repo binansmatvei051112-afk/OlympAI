@@ -1,0 +1,23 @@
+{
+  "cf_id": "1040B",
+  "slug": "shashlik-cooking-1040b",
+  "name_en": "Shashlik Cooking",
+  "name_ru": "Приготовление шашлыка",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1040/B",
+  "solved_count": 8024,
+  "has_official_ru": true
+}

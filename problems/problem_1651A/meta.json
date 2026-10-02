@@ -1,0 +1,19 @@
+{
+  "cf_id": "1651A",
+  "slug": "playoff-1651a",
+  "name_en": "Playoff",
+  "name_ru": "Плей-офф",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1651/A",
+  "solved_count": 26807,
+  "has_official_ru": true
+}

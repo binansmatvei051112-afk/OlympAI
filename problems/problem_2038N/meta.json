@@ -1,0 +1,19 @@
+{
+  "cf_id": "2038N",
+  "slug": "fixing-the-expression-2038n",
+  "name_en": "Fixing the Expression",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2038/N",
+  "solved_count": 11579,
+  "has_official_ru": false
+}

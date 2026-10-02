@@ -1,0 +1,21 @@
+{
+  "cf_id": "1144D",
+  "slug": "equalize-them-all-1144d",
+  "name_en": "Equalize Them All",
+  "name_ru": "Приравняй их все",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1144/D",
+  "solved_count": 10934,
+  "has_official_ru": true
+}

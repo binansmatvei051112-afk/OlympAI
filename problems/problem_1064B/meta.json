@@ -1,0 +1,19 @@
+{
+  "cf_id": "1064B",
+  "slug": "equations-of-mathematical-magic-1064b",
+  "name_en": "Equations of Mathematical Magic",
+  "name_ru": "Уравнения математической магии",
+  "rating": 1200,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1064/B",
+  "solved_count": 8048,
+  "has_official_ru": true
+}

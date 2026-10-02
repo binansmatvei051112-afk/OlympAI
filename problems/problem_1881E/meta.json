@@ -1,0 +1,19 @@
+{
+  "cf_id": "1881E",
+  "slug": "block-sequence-1881e",
+  "name_en": "Block Sequence",
+  "name_ru": "Блоковая последовательность",
+  "rating": 1500,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1881/E",
+  "solved_count": 26456,
+  "has_official_ru": true
+}

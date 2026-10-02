@@ -1,0 +1,21 @@
+{
+  "cf_id": "816A",
+  "slug": "karen-and-morning-816a",
+  "name_en": "Karen and Morning",
+  "name_ru": "Карен и утро",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/816/A",
+  "solved_count": 9866,
+  "has_official_ru": true
+}

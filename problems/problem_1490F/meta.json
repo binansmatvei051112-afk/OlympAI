@@ -1,0 +1,27 @@
+{
+  "cf_id": "1490F",
+  "slug": "equalize-the-array-1490f",
+  "name_en": "Equalize the Array",
+  "name_ru": "Уравняй массив",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1490/F",
+  "solved_count": 18870,
+  "has_official_ru": true
+}

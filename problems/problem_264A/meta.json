@@ -1,0 +1,25 @@
+{
+  "cf_id": "264A",
+  "slug": "escape-from-stones-264a",
+  "name_en": "Escape from Stones",
+  "name_ru": "Спастись от камней",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/264/A",
+  "solved_count": 11934,
+  "has_official_ru": true
+}

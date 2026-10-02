@@ -1,0 +1,23 @@
+{
+  "cf_id": "1466E",
+  "slug": "apollo-versus-pan-1466e",
+  "name_en": "Apollo versus Pan",
+  "name_ru": "Аполлон против Пана",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1466/E",
+  "solved_count": 8688,
+  "has_official_ru": true
+}

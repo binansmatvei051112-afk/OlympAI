@@ -1,0 +1,21 @@
+{
+  "cf_id": "1291B",
+  "slug": "array-sharpening-1291b",
+  "name_en": "Array Sharpening",
+  "name_ru": "Заострение массива",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1291/B",
+  "solved_count": 15591,
+  "has_official_ru": true
+}

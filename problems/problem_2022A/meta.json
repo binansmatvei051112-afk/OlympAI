@@ -1,0 +1,25 @@
+{
+  "cf_id": "2022A",
+  "slug": "bus-to-p-njamo-2022a",
+  "name_en": "Bus to Pénjamo",
+  "name_ru": "Автобус в Пенхамо",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2022/A",
+  "solved_count": 17518,
+  "has_official_ru": true
+}

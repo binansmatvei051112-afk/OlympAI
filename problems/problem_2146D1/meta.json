@@ -1,0 +1,27 @@
+{
+  "cf_id": "2146D1",
+  "slug": "max-sum-or-easy-version-2146d1",
+  "name_en": "Max Sum OR (Easy Version)",
+  "name_ru": "Максимальная сумма ИЛИ (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "divide and conquer",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2146/D1",
+  "solved_count": 11421,
+  "has_official_ru": true
+}

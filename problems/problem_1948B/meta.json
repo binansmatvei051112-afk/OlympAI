@@ -1,0 +1,25 @@
+{
+  "cf_id": "1948B",
+  "slug": "array-fix-1948b",
+  "name_en": "Array Fix",
+  "name_ru": "Исправление массива",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1948/B",
+  "solved_count": 26739,
+  "has_official_ru": true
+}

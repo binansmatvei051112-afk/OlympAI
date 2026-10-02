@@ -1,0 +1,21 @@
+{
+  "cf_id": "934B",
+  "slug": "a-prosperous-lot-934b",
+  "name_en": "A Prosperous Lot",
+  "name_ru": "Большая ставка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/934/B",
+  "solved_count": 9294,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "2056B",
+  "slug": "find-the-permutation-2056b",
+  "name_en": "Find the Permutation",
+  "name_ru": "Найдите перестановку",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2056/B",
+  "solved_count": 18343,
+  "has_official_ru": true
+}

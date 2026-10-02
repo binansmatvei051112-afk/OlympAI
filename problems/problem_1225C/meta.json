@@ -1,0 +1,23 @@
+{
+  "cf_id": "1225C",
+  "slug": "p-binary-1225c",
+  "name_en": "p-binary",
+  "name_ru": "p-двоичные числа",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1225/C",
+  "solved_count": 9970,
+  "has_official_ru": true
+}

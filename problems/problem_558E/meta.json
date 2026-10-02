@@ -1,0 +1,23 @@
+{
+  "cf_id": "558E",
+  "slug": "a-simple-task-558e",
+  "name_en": "A Simple Task",
+  "name_ru": "Простое задание",
+  "rating": 2300,
+  "tags_en": [
+    "data structures",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/558/E",
+  "solved_count": 7943,
+  "has_official_ru": true
+}

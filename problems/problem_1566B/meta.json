@@ -1,0 +1,25 @@
+{
+  "cf_id": "1566B",
+  "slug": "min-mex-cut-1566b",
+  "name_en": "MIN-MEX Cut",
+  "name_ru": "MIN-MEX разрез",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1566/B",
+  "solved_count": 21615,
+  "has_official_ru": true
+}

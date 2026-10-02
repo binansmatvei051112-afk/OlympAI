@@ -1,0 +1,25 @@
+{
+  "cf_id": "2211B",
+  "slug": "mickey-mouse-constructive-2211b",
+  "name_en": "Mickey Mouse Constructive",
+  "name_ru": "Конструктив Микки-Мауса",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2211/B",
+  "solved_count": 13351,
+  "has_official_ru": true
+}

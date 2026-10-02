@@ -1,0 +1,25 @@
+{
+  "cf_id": "2127D",
+  "slug": "root-was-built-by-love-broken-by-destiny-2127d",
+  "name_en": "Root was Built by Love, Broken by Destiny",
+  "name_ru": "Рута воспитала любовь, но сломала судьба",
+  "rating": 1800,
+  "tags_en": [
+    "combinatorics",
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2127/D",
+  "solved_count": 8484,
+  "has_official_ru": true
+}

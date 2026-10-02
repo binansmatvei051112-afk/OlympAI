@@ -1,0 +1,23 @@
+{
+  "cf_id": "554A",
+  "slug": "kyoya-and-photobooks-554a",
+  "name_en": "Kyoya and Photobooks",
+  "name_ru": "Кёя и фотокниги",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/554/A",
+  "solved_count": 14724,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "908B",
+  "slug": "new-year-and-buggy-bot-908b",
+  "name_en": "New Year and Buggy Bot",
+  "name_ru": "Новый год и ручной робот",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/908/B",
+  "solved_count": 8113,
+  "has_official_ru": true
+}

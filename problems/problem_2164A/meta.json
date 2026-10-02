@@ -1,0 +1,21 @@
+{
+  "cf_id": "2164A",
+  "slug": "sequence-game-2164a",
+  "name_en": "Sequence Game",
+  "name_ru": "Игра в последовательности",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2164/A",
+  "solved_count": 23562,
+  "has_official_ru": true
+}

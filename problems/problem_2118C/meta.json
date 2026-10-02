@@ -1,0 +1,25 @@
+{
+  "cf_id": "2118C",
+  "slug": "make-it-beautiful-2118c",
+  "name_en": "Make It Beautiful",
+  "name_ru": "Сделайте это красивым",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2118/C",
+  "solved_count": 19261,
+  "has_official_ru": true
+}

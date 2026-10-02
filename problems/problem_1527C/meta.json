@@ -1,0 +1,23 @@
+{
+  "cf_id": "1527C",
+  "slug": "sequence-pair-weight-1527c",
+  "name_en": "Sequence Pair Weight",
+  "name_ru": "Парный вес последовательности",
+  "rating": 1600,
+  "tags_en": [
+    "hashing",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "хеширование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1527/C",
+  "solved_count": 15380,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1767D",
+  "slug": "playoff-1767d",
+  "name_en": "Playoff",
+  "name_ru": "Плей-офф",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1767/D",
+  "solved_count": 11424,
+  "has_official_ru": true
+}

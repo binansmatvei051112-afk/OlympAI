@@ -1,0 +1,29 @@
+{
+  "cf_id": "1628A",
+  "slug": "meximum-array-1628a",
+  "name_en": "Meximum Array",
+  "name_ru": "MEX-массив",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1628/A",
+  "solved_count": 17298,
+  "has_official_ru": true
+}

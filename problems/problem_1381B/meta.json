@@ -1,0 +1,19 @@
+{
+  "cf_id": "1381B",
+  "slug": "unmerge-1381b",
+  "name_en": "Unmerge",
+  "name_ru": "Разъединение",
+  "rating": 1800,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1381/B",
+  "solved_count": 9766,
+  "has_official_ru": true
+}

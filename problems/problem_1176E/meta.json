@@ -1,0 +1,27 @@
+{
+  "cf_id": "1176E",
+  "slug": "cover-it-1176e",
+  "name_en": "Cover it!",
+  "name_ru": "Покрывай!",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1176/E",
+  "solved_count": 14316,
+  "has_official_ru": true
+}

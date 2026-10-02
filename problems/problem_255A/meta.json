@@ -1,0 +1,19 @@
+{
+  "cf_id": "255A",
+  "slug": "greg-s-workout-255a",
+  "name_en": "Greg's Workout",
+  "name_ru": "Тренировки Егора",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/255/A",
+  "solved_count": 31604,
+  "has_official_ru": true
+}

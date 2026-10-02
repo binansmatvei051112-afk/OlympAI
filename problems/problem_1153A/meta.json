@@ -1,0 +1,21 @@
+{
+  "cf_id": "1153A",
+  "slug": "serval-and-bus-1153a",
+  "name_en": "Serval and Bus",
+  "name_ru": "Сервал и автобус",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1153/A",
+  "solved_count": 12247,
+  "has_official_ru": true
+}

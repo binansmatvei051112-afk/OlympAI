@@ -1,0 +1,25 @@
+{
+  "cf_id": "2050D",
+  "slug": "digital-string-maximization-2050d",
+  "name_en": "Digital string maximization",
+  "name_ru": "Максимизация цифровой строки",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2050/D",
+  "solved_count": 19700,
+  "has_official_ru": true
+}

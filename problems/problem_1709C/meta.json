@@ -1,0 +1,25 @@
+{
+  "cf_id": "1709C",
+  "slug": "recover-an-rbs-1709c",
+  "name_en": "Recover an RBS",
+  "name_ru": "Восстанови ПСП",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1709/C",
+  "solved_count": 10767,
+  "has_official_ru": true
+}

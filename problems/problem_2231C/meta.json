@@ -1,0 +1,21 @@
+{
+  "cf_id": "2231C",
+  "slug": "chipmunk-theo-and-equality-2231c",
+  "name_en": "Chipmunk Theo and Equality",
+  "name_ru": "Бурундучонок Тео и равенство",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2231/C",
+  "solved_count": 12473,
+  "has_official_ru": true
+}

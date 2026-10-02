@@ -1,0 +1,27 @@
+{
+  "cf_id": "1676C",
+  "slug": "most-similar-words-1676c",
+  "name_en": "Most Similar Words",
+  "name_ru": "Самые похожие слова",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/C",
+  "solved_count": 35862,
+  "has_official_ru": true
+}

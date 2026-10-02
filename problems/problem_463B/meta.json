@@ -1,0 +1,23 @@
+{
+  "cf_id": "463B",
+  "slug": "caisa-and-pylons-463b",
+  "name_en": "Caisa and Pylons",
+  "name_ru": "Caisa и колонны",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/463/B",
+  "solved_count": 30500,
+  "has_official_ru": true
+}

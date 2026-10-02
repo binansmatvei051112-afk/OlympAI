@@ -1,0 +1,21 @@
+{
+  "cf_id": "1917A",
+  "slug": "least-product-1917a",
+  "name_en": "Least Product",
+  "name_ru": "Наименьшее произведение",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1917/A",
+  "solved_count": 27513,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1133A",
+  "slug": "middle-of-the-contest-1133a",
+  "name_en": "Middle of the Contest",
+  "name_ru": "Середина контеста",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1133/A",
+  "solved_count": 20132,
+  "has_official_ru": true
+}

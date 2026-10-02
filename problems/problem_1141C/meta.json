@@ -1,0 +1,19 @@
+{
+  "cf_id": "1141C",
+  "slug": "polycarp-restores-permutation-1141c",
+  "name_en": "Polycarp Restores Permutation",
+  "name_ru": "Поликарп восстанавливает перестановку",
+  "rating": 1500,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1141/C",
+  "solved_count": 12432,
+  "has_official_ru": true
+}

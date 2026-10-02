@@ -1,0 +1,21 @@
+{
+  "cf_id": "1366B",
+  "slug": "shuffle-1366b",
+  "name_en": "Shuffle",
+  "name_ru": "Перемешивание",
+  "rating": 1300,
+  "tags_en": [
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1366/B",
+  "solved_count": 30084,
+  "has_official_ru": true
+}

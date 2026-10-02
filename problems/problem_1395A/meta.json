@@ -1,0 +1,21 @@
+{
+  "cf_id": "1395A",
+  "slug": "boboniu-likes-to-color-balls-1395a",
+  "name_en": "Boboniu Likes to Color Balls",
+  "name_ru": "Boboniu нравится раскрашивать шары",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1395/A",
+  "solved_count": 25735,
+  "has_official_ru": true
+}

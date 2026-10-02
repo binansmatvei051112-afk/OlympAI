@@ -1,0 +1,21 @@
+{
+  "cf_id": "1558A",
+  "slug": "charmed-by-the-game-1558a",
+  "name_en": "Charmed by the Game",
+  "name_ru": "Очарованные игрой",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1558/A",
+  "solved_count": 11546,
+  "has_official_ru": true
+}

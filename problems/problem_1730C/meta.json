@@ -1,0 +1,25 @@
+{
+  "cf_id": "1730C",
+  "slug": "minimum-notation-1730c",
+  "name_en": "Minimum Notation",
+  "name_ru": "Минимальная запись",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1730/C",
+  "solved_count": 18144,
+  "has_official_ru": true
+}

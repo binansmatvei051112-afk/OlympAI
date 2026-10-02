@@ -1,0 +1,21 @@
+{
+  "cf_id": "2102B",
+  "slug": "the-picky-cat-2102b",
+  "name_en": "The Picky Cat",
+  "name_ru": "Привередливый кот",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2102/B",
+  "solved_count": 20509,
+  "has_official_ru": true
+}

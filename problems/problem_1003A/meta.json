@@ -1,0 +1,19 @@
+{
+  "cf_id": "1003A",
+  "slug": "polycarp-s-pockets-1003a",
+  "name_en": "Polycarp's Pockets",
+  "name_ru": "Карманы Поликарпа",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1003/A",
+  "solved_count": 30675,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "177A2",
+  "slug": "good-matrix-elements-177a2",
+  "name_en": "Good Matrix Elements",
+  "name_ru": "Хорошие элементы матрицы",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/177/A2",
+  "solved_count": 8760,
+  "has_official_ru": true
+}

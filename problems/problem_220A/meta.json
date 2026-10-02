@@ -1,0 +1,21 @@
+{
+  "cf_id": "220A",
+  "slug": "little-elephant-and-problem-220a",
+  "name_en": "Little Elephant and Problem",
+  "name_ru": "Маленький Слоник и проблема",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/220/A",
+  "solved_count": 13446,
+  "has_official_ru": true
+}

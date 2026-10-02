@@ -1,0 +1,25 @@
+{
+  "cf_id": "1660D",
+  "slug": "maximum-product-strikes-back-1660d",
+  "name_en": "Maximum Product Strikes Back",
+  "name_ru": "Максимальное произведение наносит ответный удар",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1660/D",
+  "solved_count": 12448,
+  "has_official_ru": true
+}

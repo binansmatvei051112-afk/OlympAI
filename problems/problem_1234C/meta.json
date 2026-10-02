@@ -1,0 +1,21 @@
+{
+  "cf_id": "1234C",
+  "slug": "pipes-1234c",
+  "name_en": "Pipes",
+  "name_ru": "Трубы",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1234/C",
+  "solved_count": 13737,
+  "has_official_ru": true
+}

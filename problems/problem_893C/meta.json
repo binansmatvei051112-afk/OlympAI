@@ -1,0 +1,23 @@
+{
+  "cf_id": "893C",
+  "slug": "rumor-893c",
+  "name_en": "Rumor",
+  "name_ru": "Слух",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/893/C",
+  "solved_count": 29693,
+  "has_official_ru": true
+}

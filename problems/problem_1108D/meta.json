@@ -1,0 +1,23 @@
+{
+  "cf_id": "1108D",
+  "slug": "diverse-garland-1108d",
+  "name_en": "Diverse Garland",
+  "name_ru": "Разнообразная гирлянда",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1108/D",
+  "solved_count": 16671,
+  "has_official_ru": true
+}

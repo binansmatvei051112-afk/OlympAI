@@ -1,0 +1,23 @@
+{
+  "cf_id": "1979A",
+  "slug": "guess-the-maximum-1979a",
+  "name_en": "Guess the Maximum",
+  "name_ru": "Угадай максимум",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1979/A",
+  "solved_count": 32182,
+  "has_official_ru": true
+}

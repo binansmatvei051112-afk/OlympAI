@@ -1,0 +1,25 @@
+{
+  "cf_id": "1860B",
+  "slug": "fancy-coins-1860b",
+  "name_en": "Fancy Coins",
+  "name_ru": "Юбилейные монеты",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1860/B",
+  "solved_count": 19347,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1705C",
+  "slug": "mark-and-his-unfinished-essay-1705c",
+  "name_en": "Mark and His Unfinished Essay",
+  "name_ru": "Марк и неоконченное эссе",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1705/C",
+  "solved_count": 14741,
+  "has_official_ru": true
+}

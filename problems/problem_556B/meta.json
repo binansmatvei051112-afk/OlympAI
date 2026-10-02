@@ -1,0 +1,21 @@
+{
+  "cf_id": "556B",
+  "slug": "case-of-fake-numbers-556b",
+  "name_en": "Case of Fake Numbers",
+  "name_ru": "Дело о поддельных шестеренках",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/556/B",
+  "solved_count": 8284,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "194A",
+  "slug": "exams-194a",
+  "name_en": "Exams",
+  "name_ru": "Экзамены",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/194/A",
+  "solved_count": 11096,
+  "has_official_ru": true
+}

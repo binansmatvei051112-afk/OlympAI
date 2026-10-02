@@ -1,0 +1,21 @@
+{
+  "cf_id": "834B",
+  "slug": "the-festive-evening-834b",
+  "name_en": "The Festive Evening",
+  "name_ru": "Торжественный вечер",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/834/B",
+  "solved_count": 9494,
+  "has_official_ru": true
+}

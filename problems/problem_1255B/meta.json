@@ -1,0 +1,21 @@
+{
+  "cf_id": "1255B",
+  "slug": "fridge-lockers-1255b",
+  "name_en": "Fridge Lockers",
+  "name_ru": "Замки для холодильников",
+  "rating": 1100,
+  "tags_en": [
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1255/B",
+  "solved_count": 12722,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1154D",
+  "slug": "walking-robot-1154d",
+  "name_en": "Walking Robot",
+  "name_ru": "Идущий робот",
+  "rating": 1500,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1154/D",
+  "solved_count": 10701,
+  "has_official_ru": true
+}

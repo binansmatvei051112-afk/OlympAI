@@ -1,0 +1,19 @@
+{
+  "cf_id": "1092A",
+  "slug": "uniform-string-1092a",
+  "name_en": "Uniform String",
+  "name_ru": "Равномерная строка",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1092/A",
+  "solved_count": 17416,
+  "has_official_ru": true
+}

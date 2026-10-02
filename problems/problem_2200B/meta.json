@@ -1,0 +1,25 @@
+{
+  "cf_id": "2200B",
+  "slug": "deletion-sort-2200b",
+  "name_en": "Deletion Sort",
+  "name_ru": "Сортировка удалением",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2200/B",
+  "solved_count": 28843,
+  "has_official_ru": true
+}

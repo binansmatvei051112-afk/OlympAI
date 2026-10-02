@@ -1,0 +1,31 @@
+{
+  "cf_id": "1383A",
+  "slug": "string-transformation-1-1383a",
+  "name_en": "String Transformation 1",
+  "name_ru": "Трансформация строки 1",
+  "rating": 1700,
+  "tags_en": [
+    "dsu",
+    "graphs",
+    "greedy",
+    "sortings",
+    "strings",
+    "trees",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки",
+    "деревья",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1383/A",
+  "solved_count": 11423,
+  "has_official_ru": true
+}

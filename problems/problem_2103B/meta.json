@@ -1,0 +1,21 @@
+{
+  "cf_id": "2103B",
+  "slug": "binary-typewriter-2103b",
+  "name_en": "Binary Typewriter",
+  "name_ru": "Бинарный печатный станок",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2103/B",
+  "solved_count": 18191,
+  "has_official_ru": true
+}

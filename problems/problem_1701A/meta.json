@@ -1,0 +1,19 @@
+{
+  "cf_id": "1701A",
+  "slug": "grass-field-1701a",
+  "name_en": "Grass Field",
+  "name_ru": "Поляна",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1701/A",
+  "solved_count": 27897,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "920A",
+  "slug": "water-the-garden-920a",
+  "name_en": "Water The Garden",
+  "name_ru": "Полив",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/920/A",
+  "solved_count": 8276,
+  "has_official_ru": true
+}

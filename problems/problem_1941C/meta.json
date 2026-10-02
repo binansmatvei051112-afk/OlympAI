@@ -1,0 +1,23 @@
+{
+  "cf_id": "1941C",
+  "slug": "rudolf-and-the-ugly-string-1941c",
+  "name_en": "Rudolf and the Ugly String",
+  "name_ru": "Рудольф и некрасивая строка",
+  "rating": 900,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1941/C",
+  "solved_count": 40203,
+  "has_official_ru": true
+}

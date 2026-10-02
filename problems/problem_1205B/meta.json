@@ -1,0 +1,25 @@
+{
+  "cf_id": "1205B",
+  "slug": "shortest-cycle-1205b",
+  "name_en": "Shortest Cycle",
+  "name_ru": "Кратчайший цикл",
+  "rating": 1900,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1205/B",
+  "solved_count": 7711,
+  "has_official_ru": true
+}

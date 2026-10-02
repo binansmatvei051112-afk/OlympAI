@@ -1,0 +1,29 @@
+{
+  "cf_id": "1547E",
+  "slug": "air-conditioners-1547e",
+  "name_en": "Air Conditioners",
+  "name_ru": "Кондиционеры",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "shortest paths",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "кратчайшие пути",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1547/E",
+  "solved_count": 16813,
+  "has_official_ru": true
+}

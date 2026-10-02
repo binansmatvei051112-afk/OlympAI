@@ -1,0 +1,23 @@
+{
+  "cf_id": "1366A",
+  "slug": "shovels-and-swords-1366a",
+  "name_en": "Shovels and Swords",
+  "name_ru": "Лопаты и мечи",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1366/A",
+  "solved_count": 33511,
+  "has_official_ru": true
+}

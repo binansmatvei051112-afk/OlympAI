@@ -1,0 +1,23 @@
+{
+  "cf_id": "1270B",
+  "slug": "interesting-subarray-1270b",
+  "name_en": "Interesting Subarray",
+  "name_ru": "Интересный подмассив",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1270/B",
+  "solved_count": 17641,
+  "has_official_ru": true
+}

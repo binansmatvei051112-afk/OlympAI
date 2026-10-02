@@ -1,0 +1,23 @@
+{
+  "cf_id": "2028B",
+  "slug": "alice-s-adventures-in-permuting-2028b",
+  "name_en": "Alice's Adventures in Permuting",
+  "name_ru": "Приключения Алисы в перестановках",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2028/B",
+  "solved_count": 13764,
+  "has_official_ru": true
+}

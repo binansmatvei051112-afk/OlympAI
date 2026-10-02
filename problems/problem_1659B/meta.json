@@ -1,0 +1,25 @@
+{
+  "cf_id": "1659B",
+  "slug": "bit-flipping-1659b",
+  "name_en": "Bit Flipping",
+  "name_ru": "Обращение битов",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1659/B",
+  "solved_count": 12257,
+  "has_official_ru": true
+}

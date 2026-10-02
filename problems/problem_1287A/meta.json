@@ -1,0 +1,21 @@
+{
+  "cf_id": "1287A",
+  "slug": "angry-students-1287a",
+  "name_en": "Angry Students",
+  "name_ru": "Злые школьники",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1287/A",
+  "solved_count": 23135,
+  "has_official_ru": true
+}

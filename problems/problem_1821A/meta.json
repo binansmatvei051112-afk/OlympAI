@@ -1,0 +1,21 @@
+{
+  "cf_id": "1821A",
+  "slug": "matching-1821a",
+  "name_en": "Matching",
+  "name_ru": "Сопоставление",
+  "rating": 800,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1821/A",
+  "solved_count": 21476,
+  "has_official_ru": true
+}

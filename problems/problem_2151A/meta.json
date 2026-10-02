@@ -1,0 +1,21 @@
+{
+  "cf_id": "2151A",
+  "slug": "incremental-subarray-2151a",
+  "name_en": "Incremental Subarray",
+  "name_ru": "Инкрементальный подмассив",
+  "rating": 800,
+  "tags_en": [
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2151/A",
+  "solved_count": 18787,
+  "has_official_ru": true
+}

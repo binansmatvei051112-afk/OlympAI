@@ -1,0 +1,27 @@
+{
+  "cf_id": "1982C",
+  "slug": "boring-day-1982c",
+  "name_en": "Boring Day",
+  "name_ru": "Скучный день",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1982/C",
+  "solved_count": 22538,
+  "has_official_ru": true
+}

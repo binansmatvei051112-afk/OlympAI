@@ -1,0 +1,27 @@
+{
+  "cf_id": "2084D",
+  "slug": "arcology-on-permafrost-2084d",
+  "name_en": "Arcology On Permafrost",
+  "name_ru": "Аркология и вечная мерзлота",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2084/D",
+  "solved_count": 9253,
+  "has_official_ru": true
+}

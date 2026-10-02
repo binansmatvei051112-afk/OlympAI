@@ -1,0 +1,29 @@
+{
+  "cf_id": "2020D",
+  "slug": "connect-the-dots-2020d",
+  "name_en": "Connect the Dots",
+  "name_ru": "Соедини точки",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "dsu",
+    "graphs",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2020/D",
+  "solved_count": 7663,
+  "has_official_ru": true
+}

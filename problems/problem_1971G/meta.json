@@ -1,0 +1,23 @@
+{
+  "cf_id": "1971G",
+  "slug": "xour-1971g",
+  "name_en": "XOUR",
+  "name_ru": "XOUR",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "dsu",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "СНМ (система непересекающихся множеств)",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/G",
+  "solved_count": 11958,
+  "has_official_ru": true
+}

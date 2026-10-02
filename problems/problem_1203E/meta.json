@@ -1,0 +1,21 @@
+{
+  "cf_id": "1203E",
+  "slug": "boxers-1203e",
+  "name_en": "Boxers",
+  "name_ru": "Боксёры",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1203/E",
+  "solved_count": 15325,
+  "has_official_ru": true
+}

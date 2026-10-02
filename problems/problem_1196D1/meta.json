@@ -1,0 +1,19 @@
+{
+  "cf_id": "1196D1",
+  "slug": "rgb-substring-easy-version-1196d1",
+  "name_en": "RGB Substring (easy version)",
+  "name_ru": "Подстрока RGB (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1196/D1",
+  "solved_count": 11258,
+  "has_official_ru": true
+}

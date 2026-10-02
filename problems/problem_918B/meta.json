@@ -1,0 +1,21 @@
+{
+  "cf_id": "918B",
+  "slug": "radio-station-918b",
+  "name_en": "Radio Station",
+  "name_ru": "Радиостанция",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/918/B",
+  "solved_count": 20773,
+  "has_official_ru": true
+}

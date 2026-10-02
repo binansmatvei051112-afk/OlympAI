@@ -1,0 +1,21 @@
+{
+  "cf_id": "1713B",
+  "slug": "optimal-reduction-1713b",
+  "name_en": "Optimal Reduction",
+  "name_ru": "Оптимальное уменьшение",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1713/B",
+  "solved_count": 22944,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1623A",
+  "slug": "robot-cleaner-1623a",
+  "name_en": "Robot Cleaner",
+  "name_ru": "Робот-пылесос",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1623/A",
+  "solved_count": 20883,
+  "has_official_ru": true
+}

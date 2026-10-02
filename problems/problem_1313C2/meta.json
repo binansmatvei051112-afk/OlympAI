@@ -1,0 +1,23 @@
+{
+  "cf_id": "1313C2",
+  "slug": "skyscrapers-hard-version-1313c2",
+  "name_en": "Skyscrapers (hard version)",
+  "name_ru": "Небоскрёбы (усложнённая версия)",
+  "rating": 1900,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1313/C2",
+  "solved_count": 7663,
+  "has_official_ru": true
+}

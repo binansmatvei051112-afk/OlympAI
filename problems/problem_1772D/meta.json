@@ -1,0 +1,21 @@
+{
+  "cf_id": "1772D",
+  "slug": "absolute-sorting-1772d",
+  "name_en": "Absolute Sorting",
+  "name_ru": "Абсолютная сортировка",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1772/D",
+  "solved_count": 19153,
+  "has_official_ru": true
+}

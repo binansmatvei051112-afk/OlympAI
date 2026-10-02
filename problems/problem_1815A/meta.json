@@ -1,0 +1,21 @@
+{
+  "cf_id": "1815A",
+  "slug": "ian-and-array-sorting-1815a",
+  "name_en": "Ian and Array Sorting",
+  "name_ru": "Ян и сортировка массива",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1815/A",
+  "solved_count": 16301,
+  "has_official_ru": true
+}

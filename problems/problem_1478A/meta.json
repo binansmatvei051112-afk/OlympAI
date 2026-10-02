@@ -1,0 +1,21 @@
+{
+  "cf_id": "1478A",
+  "slug": "nezzar-and-colorful-balls-1478a",
+  "name_en": "Nezzar and Colorful Balls",
+  "name_ru": "Nezzar и разноцветные шары",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1478/A",
+  "solved_count": 28277,
+  "has_official_ru": true
+}

@@ -1,0 +1,33 @@
+{
+  "cf_id": "2108C",
+  "slug": "neo-s-escape-2108c",
+  "name_en": "Neo's Escape",
+  "name_ru": "Побег Нео",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2108/C",
+  "solved_count": 15401,
+  "has_official_ru": true
+}

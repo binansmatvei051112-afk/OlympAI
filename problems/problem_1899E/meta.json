@@ -1,0 +1,23 @@
+{
+  "cf_id": "1899E",
+  "slug": "queue-sort-1899e",
+  "name_en": "Queue Sort",
+  "name_ru": "Очередная сортировка",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1899/E",
+  "solved_count": 18755,
+  "has_official_ru": true
+}

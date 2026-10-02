@@ -1,0 +1,25 @@
+{
+  "cf_id": "2112D",
+  "slug": "reachability-and-tree-2112d",
+  "name_en": "Reachability and Tree",
+  "name_ru": "Достижимость и дерево",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2112/D",
+  "solved_count": 9931,
+  "has_official_ru": true
+}

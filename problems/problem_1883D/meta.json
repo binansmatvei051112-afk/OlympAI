@@ -1,0 +1,21 @@
+{
+  "cf_id": "1883D",
+  "slug": "in-love-1883d",
+  "name_en": "In Love",
+  "name_ru": "Влюблино",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/D",
+  "solved_count": 14999,
+  "has_official_ru": true
+}

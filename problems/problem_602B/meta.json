@@ -1,0 +1,23 @@
+{
+  "cf_id": "602B",
+  "slug": "approximating-a-constant-range-602b",
+  "name_en": "Approximating a Constant Range",
+  "name_ru": "Аппроксимизация постоянного диапазона",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/602/B",
+  "solved_count": 12497,
+  "has_official_ru": true
+}

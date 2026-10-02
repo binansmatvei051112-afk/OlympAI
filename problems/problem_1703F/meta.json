@@ -1,0 +1,27 @@
+{
+  "cf_id": "1703F",
+  "slug": "yet-another-problem-about-pairs-satisfying-an-inequality-1703f",
+  "name_en": "Yet Another Problem About Pairs Satisfying an Inequality",
+  "name_ru": "Очередная задача про пары, удовлетворяющие неравенству",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1703/F",
+  "solved_count": 33103,
+  "has_official_ru": true
+}

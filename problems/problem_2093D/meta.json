@@ -1,0 +1,21 @@
+{
+  "cf_id": "2093D",
+  "slug": "skibidi-table-2093d",
+  "name_en": "Skibidi Table",
+  "name_ru": "Кайфовая таблица",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2093/D",
+  "solved_count": 12688,
+  "has_official_ru": true
+}

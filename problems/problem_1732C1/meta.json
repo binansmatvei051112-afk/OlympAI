@@ -1,0 +1,25 @@
+{
+  "cf_id": "1732C1",
+  "slug": "sheikh-easy-version-1732c1",
+  "name_en": "Sheikh (Easy version)",
+  "name_ru": "Шейх (простая версия)",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1732/C1",
+  "solved_count": 8098,
+  "has_official_ru": true
+}

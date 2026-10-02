@@ -1,0 +1,27 @@
+{
+  "cf_id": "61D",
+  "slug": "eternal-victory-61d",
+  "name_en": "Eternal Victory",
+  "name_ru": "Великая победа",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "greedy",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/61/D",
+  "solved_count": 7892,
+  "has_official_ru": true
+}

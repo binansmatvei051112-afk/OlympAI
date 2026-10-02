@@ -1,0 +1,27 @@
+{
+  "cf_id": "2120C",
+  "slug": "divine-tree-2120c",
+  "name_en": "Divine Tree",
+  "name_ru": "Божественное дерево",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2120/C",
+  "solved_count": 13172,
+  "has_official_ru": true
+}

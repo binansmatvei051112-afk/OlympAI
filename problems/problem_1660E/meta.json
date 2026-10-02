@@ -1,0 +1,25 @@
+{
+  "cf_id": "1660E",
+  "slug": "matrix-and-shifts-1660e",
+  "name_en": "Matrix and Shifts",
+  "name_ru": "Матрица и сдвиги",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1660/E",
+  "solved_count": 8412,
+  "has_official_ru": true
+}

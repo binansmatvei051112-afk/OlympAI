@@ -1,0 +1,25 @@
+{
+  "cf_id": "1798B",
+  "slug": "three-sevens-1798b",
+  "name_en": "Three Sevens",
+  "name_ru": "Три семёрки",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1798/B",
+  "solved_count": 19155,
+  "has_official_ru": true
+}

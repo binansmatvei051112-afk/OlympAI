@@ -1,0 +1,23 @@
+{
+  "cf_id": "2182C",
+  "slug": "production-of-snowmen-2182c",
+  "name_en": "Production of Snowmen",
+  "name_ru": "Производство снеговиков",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2182/C",
+  "solved_count": 16738,
+  "has_official_ru": true
+}

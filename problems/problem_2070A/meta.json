@@ -1,0 +1,21 @@
+{
+  "cf_id": "2070A",
+  "slug": "fizzbuzz-remixed-2070a",
+  "name_en": "FizzBuzz Remixed",
+  "name_ru": "FizzBuzz Remixed",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2070/A",
+  "solved_count": 26866,
+  "has_official_ru": true
+}

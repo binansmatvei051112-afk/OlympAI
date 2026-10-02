@@ -1,0 +1,23 @@
+{
+  "cf_id": "1728C",
+  "slug": "digital-logarithm-1728c",
+  "name_en": "Digital Logarithm",
+  "name_ru": "Цифровой логарифм",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1728/C",
+  "solved_count": 18241,
+  "has_official_ru": true
+}

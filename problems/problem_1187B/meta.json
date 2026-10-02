@@ -1,0 +1,23 @@
+{
+  "cf_id": "1187B",
+  "slug": "letters-shop-1187b",
+  "name_en": "Letters Shop",
+  "name_ru": "Магазин букв",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1187/B",
+  "solved_count": 13115,
+  "has_official_ru": true
+}

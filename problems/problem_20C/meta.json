@@ -1,0 +1,21 @@
+{
+  "cf_id": "20C",
+  "slug": "dijkstra-20c",
+  "name_en": "Dijkstra?",
+  "name_ru": "Алгоритм Дейкстры?",
+  "rating": 1900,
+  "tags_en": [
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/20/C",
+  "solved_count": 50967,
+  "has_official_ru": true
+}

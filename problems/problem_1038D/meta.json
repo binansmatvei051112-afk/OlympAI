@@ -1,0 +1,23 @@
+{
+  "cf_id": "1038D",
+  "slug": "slime-1038d",
+  "name_en": "Slime",
+  "name_ru": "Слизняки",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1038/D",
+  "solved_count": 9007,
+  "has_official_ru": true
+}

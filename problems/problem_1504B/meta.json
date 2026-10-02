@@ -1,0 +1,25 @@
+{
+  "cf_id": "1504B",
+  "slug": "flip-the-bits-1504b",
+  "name_en": "Flip the Bits",
+  "name_ru": "Меняем биты",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1504/B",
+  "solved_count": 27851,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1420C1",
+  "slug": "pok-mon-army-easy-version-1420c1",
+  "name_en": "Pokémon Army (easy version)",
+  "name_ru": "Армия покемонов (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1420/C1",
+  "solved_count": 19357,
+  "has_official_ru": true
+}

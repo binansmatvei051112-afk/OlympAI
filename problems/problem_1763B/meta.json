@@ -1,0 +1,29 @@
+{
+  "cf_id": "1763B",
+  "slug": "incinerate-1763b",
+  "name_en": "Incinerate",
+  "name_ru": "Испепеление",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1763/B",
+  "solved_count": 16749,
+  "has_official_ru": true
+}

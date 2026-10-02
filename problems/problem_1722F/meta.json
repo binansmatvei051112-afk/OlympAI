@@ -1,0 +1,21 @@
+{
+  "cf_id": "1722F",
+  "slug": "l-shapes-1722f",
+  "name_en": "L-shapes",
+  "name_ru": "L-фигуры",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "implementation"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1722/F",
+  "solved_count": 8197,
+  "has_official_ru": true
+}

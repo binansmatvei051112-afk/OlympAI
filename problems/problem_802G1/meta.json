@@ -1,0 +1,21 @@
+{
+  "cf_id": "802G1",
+  "slug": "fake-news-easy-802g1",
+  "name_en": "Fake News (easy)",
+  "name_ru": "Ложные Новости (простая)",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/802/G1",
+  "solved_count": 8331,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1847C",
+  "slug": "vampiric-powers-anyone-1847c",
+  "name_en": "Vampiric Powers, anyone?",
+  "name_ru": "Кто-нибудь хочет вампирские способности?",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1847/C",
+  "solved_count": 15090,
+  "has_official_ru": true
+}

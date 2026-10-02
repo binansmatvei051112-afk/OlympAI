@@ -1,0 +1,23 @@
+{
+  "cf_id": "603A",
+  "slug": "alternative-thinking-603a",
+  "name_en": "Alternative Thinking",
+  "name_ru": "Нестандартное мышление",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/603/A",
+  "solved_count": 8339,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1143A",
+  "slug": "the-doors-1143a",
+  "name_en": "The Doors",
+  "name_ru": "The Doors",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1143/A",
+  "solved_count": 14228,
+  "has_official_ru": true
+}

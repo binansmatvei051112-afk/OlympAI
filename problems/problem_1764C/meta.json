@@ -1,0 +1,21 @@
+{
+  "cf_id": "1764C",
+  "slug": "doremy-s-city-construction-1764c",
+  "name_en": "Doremy's City Construction",
+  "name_ru": "Дореми и строительство города",
+  "rating": 1400,
+  "tags_en": [
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1764/C",
+  "solved_count": 10580,
+  "has_official_ru": true
+}

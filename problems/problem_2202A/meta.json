@@ -1,0 +1,19 @@
+{
+  "cf_id": "2202A",
+  "slug": "parkour-design-2202a",
+  "name_en": "Parkour Design",
+  "name_ru": "Дизайн паркура",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2202/A",
+  "solved_count": 17785,
+  "has_official_ru": true
+}

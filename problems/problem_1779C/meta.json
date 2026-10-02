@@ -1,0 +1,21 @@
+{
+  "cf_id": "1779C",
+  "slug": "least-prefix-sum-1779c",
+  "name_en": "Least Prefix Sum",
+  "name_ru": "Наименьшая префиксная сумма",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1779/C",
+  "solved_count": 14954,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2148C",
+  "slug": "pacer-2148c",
+  "name_en": "Pacer",
+  "name_ru": "Тест на выносливость",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2148/C",
+  "solved_count": 26762,
+  "has_official_ru": true
+}

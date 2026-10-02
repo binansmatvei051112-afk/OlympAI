@@ -1,0 +1,25 @@
+{
+  "cf_id": "2156B",
+  "slug": "strange-machine-2156b",
+  "name_en": "Strange Machine",
+  "name_ru": "Странная установка",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2156/B",
+  "solved_count": 21962,
+  "has_official_ru": true
+}

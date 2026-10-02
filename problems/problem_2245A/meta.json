@@ -1,0 +1,19 @@
+{
+  "cf_id": "2245A",
+  "slug": "who-watches-the-watchpig-2245a",
+  "name_en": "Who Watches the Watchpig?",
+  "name_ru": "Кто сторожит свиносторожей?",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2245/A",
+  "solved_count": 14301,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1203C",
+  "slug": "common-divisors-1203c",
+  "name_en": "Common Divisors",
+  "name_ru": "Общие делители",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1203/C",
+  "solved_count": 25640,
+  "has_official_ru": true
+}

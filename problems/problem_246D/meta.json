@@ -1,0 +1,23 @@
+{
+  "cf_id": "246D",
+  "slug": "colorful-graph-246d",
+  "name_en": "Colorful Graph",
+  "name_ru": "Цветной граф",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/246/D",
+  "solved_count": 10462,
+  "has_official_ru": true
+}

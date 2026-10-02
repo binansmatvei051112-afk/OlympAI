@@ -1,0 +1,21 @@
+{
+  "cf_id": "842A",
+  "slug": "kirill-and-the-game-842a",
+  "name_en": "Kirill And The Game",
+  "name_ru": "Кирилл и игра",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/842/A",
+  "solved_count": 11370,
+  "has_official_ru": true
+}

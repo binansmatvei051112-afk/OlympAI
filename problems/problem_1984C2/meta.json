@@ -1,0 +1,25 @@
+{
+  "cf_id": "1984C2",
+  "slug": "magnitude-hard-version-1984c2",
+  "name_en": "Magnitude (Hard Version)",
+  "name_ru": "Величина (сложная версия)",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1984/C2",
+  "solved_count": 8937,
+  "has_official_ru": true
+}

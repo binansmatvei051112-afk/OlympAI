@@ -1,0 +1,19 @@
+{
+  "cf_id": "1742C",
+  "slug": "stripes-1742c",
+  "name_en": "Stripes",
+  "name_ru": "Полосы",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1742/C",
+  "solved_count": 41324,
+  "has_official_ru": true
+}

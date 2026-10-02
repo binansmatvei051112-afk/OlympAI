@@ -1,0 +1,19 @@
+{
+  "cf_id": "1101C",
+  "slug": "division-and-union-1101c",
+  "name_en": "Division and Union",
+  "name_ru": "Разбиение и объединение",
+  "rating": 1500,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1101/C",
+  "solved_count": 13236,
+  "has_official_ru": true
+}

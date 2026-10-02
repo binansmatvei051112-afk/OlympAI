@@ -1,0 +1,21 @@
+{
+  "cf_id": "1980C",
+  "slug": "sofia-and-the-lost-operations-1980c",
+  "name_en": "Sofia and the Lost Operations",
+  "name_ru": "София и утерянные операции",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1980/C",
+  "solved_count": 22123,
+  "has_official_ru": true
+}

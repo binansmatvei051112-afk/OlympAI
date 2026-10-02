@@ -1,0 +1,27 @@
+{
+  "cf_id": "1924A",
+  "slug": "did-we-get-everything-covered-1924a",
+  "name_en": "Did We Get Everything Covered?",
+  "name_ru": "Покрыли ли мы всё?",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "shortest paths",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1924/A",
+  "solved_count": 17193,
+  "has_official_ru": true
+}

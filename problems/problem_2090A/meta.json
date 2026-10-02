@@ -1,0 +1,21 @@
+{
+  "cf_id": "2090A",
+  "slug": "treasure-hunt-2090a",
+  "name_en": "Treasure Hunt",
+  "name_ru": "Поиск клада",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2090/A",
+  "solved_count": 21808,
+  "has_official_ru": true
+}

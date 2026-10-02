@@ -1,0 +1,23 @@
+{
+  "cf_id": "1299A",
+  "slug": "anu-has-a-function-1299a",
+  "name_en": "Anu Has a Function",
+  "name_ru": "У Ану есть функция",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1299/A",
+  "solved_count": 12720,
+  "has_official_ru": true
+}

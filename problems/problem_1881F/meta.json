@@ -1,0 +1,27 @@
+{
+  "cf_id": "1881F",
+  "slug": "minimum-maximum-distance-1881f",
+  "name_en": "Minimum Maximum Distance",
+  "name_ru": "Минимальное максимальное расстояние",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1881/F",
+  "solved_count": 10183,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1667A",
+  "slug": "make-it-increasing-1667a",
+  "name_en": "Make it Increasing",
+  "name_ru": "Сделай его возрастающим",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1667/A",
+  "solved_count": 15834,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1990C",
+  "slug": "mad-mad-sum-1990c",
+  "name_en": "Mad MAD Sum",
+  "name_ru": "Сумасшедшая MAD сумма",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1990/C",
+  "solved_count": 15035,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1029A",
+  "slug": "many-equal-substrings-1029a",
+  "name_en": "Many Equal Substrings",
+  "name_ru": "Много одинаковых подстрок",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1029/A",
+  "solved_count": 13703,
+  "has_official_ru": true
+}

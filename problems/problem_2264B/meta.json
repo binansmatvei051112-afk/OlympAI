@@ -1,0 +1,23 @@
+{
+  "cf_id": "2264B",
+  "slug": "knife-s-pill-farm-2264b",
+  "name_en": "Knife's Pill Farm",
+  "name_ru": "Ферма пилюль Найфа",
+  "rating": 1000,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2264/B",
+  "solved_count": 10892,
+  "has_official_ru": true
+}

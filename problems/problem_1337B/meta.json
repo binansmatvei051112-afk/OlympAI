@@ -1,0 +1,23 @@
+{
+  "cf_id": "1337B",
+  "slug": "kana-and-dragon-quest-game-1337b",
+  "name_en": "Kana and Dragon Quest game",
+  "name_ru": "Kana и игра Dragon Quest",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1337/B",
+  "solved_count": 37339,
+  "has_official_ru": true
+}

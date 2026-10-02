@@ -1,0 +1,25 @@
+{
+  "cf_id": "2114D",
+  "slug": "come-a-little-closer-2114d",
+  "name_en": "Come a Little Closer",
+  "name_ru": "Встаньте поближе",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2114/D",
+  "solved_count": 15178,
+  "has_official_ru": true
+}

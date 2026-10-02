@@ -1,0 +1,21 @@
+{
+  "cf_id": "300C",
+  "slug": "beautiful-numbers-300c",
+  "name_en": "Beautiful Numbers",
+  "name_ru": "Прекрасные числа",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "combinatorics"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/300/C",
+  "solved_count": 12880,
+  "has_official_ru": true
+}

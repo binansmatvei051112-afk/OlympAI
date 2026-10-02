@@ -1,0 +1,19 @@
+{
+  "cf_id": "1453A",
+  "slug": "cancel-the-trains-1453a",
+  "name_en": "Cancel the Trains",
+  "name_ru": "Отменить поезда",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1453/A",
+  "solved_count": 25284,
+  "has_official_ru": true
+}

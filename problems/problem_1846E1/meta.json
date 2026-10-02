@@ -1,0 +1,23 @@
+{
+  "cf_id": "1846E1",
+  "slug": "rudolf-and-snowflakes-simple-version-1846e1",
+  "name_en": "Rudolf and Snowflakes (simple version)",
+  "name_ru": "Рудольф и снежинки (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1846/E1",
+  "solved_count": 27599,
+  "has_official_ru": true
+}

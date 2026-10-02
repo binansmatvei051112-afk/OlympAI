@@ -1,0 +1,21 @@
+{
+  "cf_id": "1493B",
+  "slug": "planet-lapituletti-1493b",
+  "name_en": "Planet Lapituletti",
+  "name_ru": "Планета Лапитулетти",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1493/B",
+  "solved_count": 12649,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2101A",
+  "slug": "mex-in-the-grid-2101a",
+  "name_en": "Mex in the Grid",
+  "name_ru": "MEX на матрице",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2101/A",
+  "solved_count": 15846,
+  "has_official_ru": true
+}

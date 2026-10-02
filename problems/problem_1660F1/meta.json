@@ -1,0 +1,25 @@
+{
+  "cf_id": "1660F1",
+  "slug": "promising-string-easy-version-1660f1",
+  "name_en": "Promising String (easy version)",
+  "name_ru": "Перспективные подстроки (простая версия)",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1660/F1",
+  "solved_count": 8061,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1744D",
+  "slug": "divisibility-by-2-n-1744d",
+  "name_en": "Divisibility by 2^n",
+  "name_ru": "Делимость на 2^n",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1744/D",
+  "solved_count": 25014,
+  "has_official_ru": true
+}

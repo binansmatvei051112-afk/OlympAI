@@ -1,0 +1,25 @@
+{
+  "cf_id": "1305B",
+  "slug": "kuroni-and-simple-strings-1305b",
+  "name_en": "Kuroni and Simple Strings",
+  "name_ru": "Курони и простые строки",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1305/B",
+  "solved_count": 12602,
+  "has_official_ru": true
+}

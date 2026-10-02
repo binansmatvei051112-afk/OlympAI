@@ -1,0 +1,23 @@
+{
+  "cf_id": "1442A",
+  "slug": "extreme-subtraction-1442a",
+  "name_en": "Extreme Subtraction",
+  "name_ru": "Экстремальное вычитание",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1442/A",
+  "solved_count": 9919,
+  "has_official_ru": true
+}

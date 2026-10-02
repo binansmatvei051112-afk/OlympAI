@@ -1,0 +1,21 @@
+{
+  "cf_id": "1808A",
+  "slug": "lucky-numbers-1808a",
+  "name_en": "Lucky Numbers",
+  "name_ru": "Удачливые номера",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1808/A",
+  "solved_count": 21153,
+  "has_official_ru": true
+}

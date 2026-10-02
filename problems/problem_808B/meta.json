@@ -1,0 +1,23 @@
+{
+  "cf_id": "808B",
+  "slug": "average-sleep-time-808b",
+  "name_en": "Average Sleep Time",
+  "name_ru": "Средняя продолжительность сна",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/808/B",
+  "solved_count": 17059,
+  "has_official_ru": true
+}

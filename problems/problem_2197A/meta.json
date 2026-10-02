@@ -1,0 +1,27 @@
+{
+  "cf_id": "2197A",
+  "slug": "friendly-numbers-2197a",
+  "name_en": "Friendly Numbers",
+  "name_ru": "Дружеские числа",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "expression parsing",
+    "math",
+    "schedules"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "парсинг выражений",
+    "математика",
+    "расписания"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2197/A",
+  "solved_count": 24474,
+  "has_official_ru": true
+}

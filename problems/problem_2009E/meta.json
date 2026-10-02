@@ -1,0 +1,23 @@
+{
+  "cf_id": "2009E",
+  "slug": "klee-s-super-duper-large-array-2009e",
+  "name_en": "Klee's SUPER DUPER LARGE Array!!!",
+  "name_ru": "СУПЕР ДУПЕР БОЛЬШОЙ Массив Кли!!!",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "math",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2009/E",
+  "solved_count": 18421,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1391B",
+  "slug": "fix-you-1391b",
+  "name_en": "Fix You",
+  "name_ru": "Начни с себя",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1391/B",
+  "solved_count": 30359,
+  "has_official_ru": true
+}

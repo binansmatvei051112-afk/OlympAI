@@ -1,0 +1,25 @@
+{
+  "cf_id": "1605C",
+  "slug": "dominant-character-1605c",
+  "name_en": "Dominant Character",
+  "name_ru": "Доминантный характер",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1605/C",
+  "solved_count": 19239,
+  "has_official_ru": true
+}

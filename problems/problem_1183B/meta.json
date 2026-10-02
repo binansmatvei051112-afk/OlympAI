@@ -1,0 +1,19 @@
+{
+  "cf_id": "1183B",
+  "slug": "equalize-prices-1183b",
+  "name_en": "Equalize Prices",
+  "name_ru": "Приравнивание цен",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1183/B",
+  "solved_count": 19890,
+  "has_official_ru": true
+}

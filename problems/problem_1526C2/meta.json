@@ -1,0 +1,21 @@
+{
+  "cf_id": "1526C2",
+  "slug": "potions-hard-version-1526c2",
+  "name_en": "Potions (Hard Version)",
+  "name_ru": "Настойки (сложная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1526/C2",
+  "solved_count": 32793,
+  "has_official_ru": true
+}

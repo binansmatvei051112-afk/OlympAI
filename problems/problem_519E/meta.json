@@ -1,0 +1,27 @@
+{
+  "cf_id": "519E",
+  "slug": "a-and-b-and-lecture-rooms-519e",
+  "name_en": "A and B and Lecture Rooms",
+  "name_ru": "A и B и аудитории",
+  "rating": 2100,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/519/E",
+  "solved_count": 9157,
+  "has_official_ru": true
+}

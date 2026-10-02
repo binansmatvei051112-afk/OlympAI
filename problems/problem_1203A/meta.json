@@ -1,0 +1,19 @@
+{
+  "cf_id": "1203A",
+  "slug": "circle-of-students-1203a",
+  "name_en": "Circle of Students",
+  "name_ru": "Круг студентов",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1203/A",
+  "solved_count": 17853,
+  "has_official_ru": true
+}

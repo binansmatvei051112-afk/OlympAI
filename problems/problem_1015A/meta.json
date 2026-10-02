@@ -1,0 +1,19 @@
+{
+  "cf_id": "1015A",
+  "slug": "points-in-segments-1015a",
+  "name_en": "Points in Segments",
+  "name_ru": "Точки в отрезках",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1015/A",
+  "solved_count": 22824,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1830A",
+  "slug": "copil-copac-draws-trees-1830a",
+  "name_en": "Copil Copac Draws Trees",
+  "name_ru": "Copil Copac рисует деревья",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1830/A",
+  "solved_count": 22063,
+  "has_official_ru": true
+}

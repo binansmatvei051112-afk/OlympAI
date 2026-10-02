@@ -1,0 +1,25 @@
+{
+  "cf_id": "1530C",
+  "slug": "pursuit-1530c",
+  "name_en": "Pursuit",
+  "name_ru": "Погоня",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1530/C",
+  "solved_count": 15807,
+  "has_official_ru": true
+}

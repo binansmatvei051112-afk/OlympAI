@@ -1,0 +1,23 @@
+{
+  "cf_id": "954D",
+  "slug": "fight-against-traffic-954d",
+  "name_en": "Fight Against Traffic",
+  "name_ru": "Борьба с пробками",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/954/D",
+  "solved_count": 8186,
+  "has_official_ru": true
+}

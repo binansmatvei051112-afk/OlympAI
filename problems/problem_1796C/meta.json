@@ -1,0 +1,21 @@
+{
+  "cf_id": "1796C",
+  "slug": "maximum-set-1796c",
+  "name_en": "Maximum Set",
+  "name_ru": "Максимальное множество",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1796/C",
+  "solved_count": 12498,
+  "has_official_ru": true
+}

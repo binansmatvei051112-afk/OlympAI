@@ -1,0 +1,19 @@
+{
+  "cf_id": "1989A",
+  "slug": "catch-the-coin-1989a",
+  "name_en": "Catch the Coin",
+  "name_ru": "Поймай монетку",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1989/A",
+  "solved_count": 29825,
+  "has_official_ru": true
+}

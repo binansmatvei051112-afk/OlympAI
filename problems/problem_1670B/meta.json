@@ -1,0 +1,23 @@
+{
+  "cf_id": "1670B",
+  "slug": "dorms-war-1670b",
+  "name_en": "Dorms War",
+  "name_ru": "Общажные войны",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1670/B",
+  "solved_count": 13599,
+  "has_official_ru": true
+}

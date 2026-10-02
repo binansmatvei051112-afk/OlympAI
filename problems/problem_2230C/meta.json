@@ -1,0 +1,23 @@
+{
+  "cf_id": "2230C",
+  "slug": "arrange-the-numbers-in-a-circle-2230c",
+  "name_en": "Arrange the Numbers in a Circle",
+  "name_ru": "Расставьте числа по кругу",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2230/C",
+  "solved_count": 12094,
+  "has_official_ru": true
+}

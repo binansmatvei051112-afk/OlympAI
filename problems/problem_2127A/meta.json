@@ -1,0 +1,23 @@
+{
+  "cf_id": "2127A",
+  "slug": "mix-mex-max-2127a",
+  "name_en": "Mix Mex Max",
+  "name_ru": "Микс-Mex-Макс",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2127/A",
+  "solved_count": 22240,
+  "has_official_ru": true
+}

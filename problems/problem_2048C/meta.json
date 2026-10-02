@@ -1,0 +1,27 @@
+{
+  "cf_id": "2048C",
+  "slug": "kevin-and-binary-strings-2048c",
+  "name_en": "Kevin and Binary Strings",
+  "name_ru": "Кевин и бинарные строки",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2048/C",
+  "solved_count": 15580,
+  "has_official_ru": true
+}

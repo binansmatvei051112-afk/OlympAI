@@ -1,0 +1,23 @@
+{
+  "cf_id": "1975C",
+  "slug": "chamo-and-mocha-s-array-1975c",
+  "name_en": "Chamo and Mocha's Array",
+  "name_ru": "Массив Чамо и Мокки",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1975/C",
+  "solved_count": 17528,
+  "has_official_ru": true
+}

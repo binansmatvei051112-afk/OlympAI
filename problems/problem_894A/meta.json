@@ -1,0 +1,21 @@
+{
+  "cf_id": "894A",
+  "slug": "qaq-894a",
+  "name_en": "QAQ",
+  "name_ru": "QAQ",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/894/A",
+  "solved_count": 40293,
+  "has_official_ru": true
+}

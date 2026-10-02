@@ -1,0 +1,21 @@
+{
+  "cf_id": "1905B",
+  "slug": "begginer-s-zelda-1905b",
+  "name_en": "Begginer's Zelda",
+  "name_ru": "Зельда для новичков",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1905/B",
+  "solved_count": 19035,
+  "has_official_ru": true
+}

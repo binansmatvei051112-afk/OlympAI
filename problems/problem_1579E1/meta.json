@@ -1,0 +1,23 @@
+{
+  "cf_id": "1579E1",
+  "slug": "permutation-minimization-by-deque-1579e1",
+  "name_en": "Permutation Minimization by Deque",
+  "name_ru": "Минимизация перестановки деком",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1579/E1",
+  "solved_count": 25977,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1615C",
+  "slug": "menorah-1615c",
+  "name_en": "Menorah",
+  "name_ru": "Менора",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "graphs",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "графы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1615/C",
+  "solved_count": 9318,
+  "has_official_ru": true
+}

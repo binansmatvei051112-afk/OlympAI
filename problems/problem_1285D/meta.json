@@ -1,0 +1,33 @@
+{
+  "cf_id": "1285D",
+  "slug": "dr-evil-underscores-1285d",
+  "name_en": "Dr. Evil Underscores",
+  "name_ru": "Dr. Evil Underscores",
+  "rating": 1900,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dfs and similar",
+    "divide and conquer",
+    "dp",
+    "greedy",
+    "strings",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "DFS и подобные",
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1285/D",
+  "solved_count": 8866,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2094G",
+  "slug": "chimpanzini-bananini-2094g",
+  "name_en": "Chimpanzini Bananini",
+  "name_ru": "Шимпанзини Бананини",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2094/G",
+  "solved_count": 8291,
+  "has_official_ru": true
+}

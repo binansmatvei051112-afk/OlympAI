@@ -1,0 +1,23 @@
+{
+  "cf_id": "1151D",
+  "slug": "stas-and-the-queue-at-the-buffet-1151d",
+  "name_en": "Stas and the Queue at the Buffet",
+  "name_ru": "Стас и очередь в буфет",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1151/D",
+  "solved_count": 9284,
+  "has_official_ru": true
+}

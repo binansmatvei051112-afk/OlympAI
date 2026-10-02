@@ -1,0 +1,21 @@
+{
+  "cf_id": "43B",
+  "slug": "letter-43b",
+  "name_en": "Letter",
+  "name_ru": "Письмо",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/43/B",
+  "solved_count": 21230,
+  "has_official_ru": true
+}

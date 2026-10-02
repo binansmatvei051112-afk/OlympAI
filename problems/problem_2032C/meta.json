@@ -1,0 +1,25 @@
+{
+  "cf_id": "2032C",
+  "slug": "trinity-2032c",
+  "name_en": "Trinity",
+  "name_ru": "Тройка",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2032/C",
+  "solved_count": 16814,
+  "has_official_ru": true
+}

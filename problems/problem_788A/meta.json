@@ -1,0 +1,21 @@
+{
+  "cf_id": "788A",
+  "slug": "functions-again-788a",
+  "name_en": "Functions again",
+  "name_ru": "Снова функционалка",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/788/A",
+  "solved_count": 10339,
+  "has_official_ru": true
+}

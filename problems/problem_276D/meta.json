@@ -1,0 +1,27 @@
+{
+  "cf_id": "276D",
+  "slug": "little-girl-and-maximum-xor-276d",
+  "name_en": "Little Girl and Maximum XOR",
+  "name_ru": "Девочка и максимальный XOR",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "dp",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/276/D",
+  "solved_count": 17091,
+  "has_official_ru": true
+}

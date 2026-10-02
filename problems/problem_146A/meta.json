@@ -1,0 +1,19 @@
+{
+  "cf_id": "146A",
+  "slug": "lucky-ticket-146a",
+  "name_en": "Lucky Ticket",
+  "name_ru": "Счастливый билет",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/146/A",
+  "solved_count": 17412,
+  "has_official_ru": true
+}

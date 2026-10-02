@@ -1,0 +1,21 @@
+{
+  "cf_id": "2242A",
+  "slug": "bigrams-2242a",
+  "name_en": "Bigrams",
+  "name_ru": "Биграммы",
+  "rating": 800,
+  "tags_en": [
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2242/A",
+  "solved_count": 25330,
+  "has_official_ru": true
+}

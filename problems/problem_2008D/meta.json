@@ -1,0 +1,25 @@
+{
+  "cf_id": "2008D",
+  "slug": "sakurako-s-hobby-2008d",
+  "name_en": "Sakurako's Hobby",
+  "name_ru": "Хобби Сакурако",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "dsu",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2008/D",
+  "solved_count": 24068,
+  "has_official_ru": true
+}

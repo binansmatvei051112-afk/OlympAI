@@ -1,0 +1,31 @@
+{
+  "cf_id": "2171D",
+  "slug": "rae-taylor-and-trees-easy-version-2171d",
+  "name_en": "Rae Taylor and Trees (easy version)",
+  "name_ru": "Рэй Тейлор и деревья (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "dsu",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2171/D",
+  "solved_count": 12708,
+  "has_official_ru": true
+}

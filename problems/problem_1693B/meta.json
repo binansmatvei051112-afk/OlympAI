@@ -1,0 +1,25 @@
+{
+  "cf_id": "1693B",
+  "slug": "fake-plastic-trees-1693b",
+  "name_en": "Fake Plastic Trees",
+  "name_ru": "Фейковые пластиковые деревья",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1693/B",
+  "solved_count": 9816,
+  "has_official_ru": true
+}

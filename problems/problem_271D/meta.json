@@ -1,0 +1,21 @@
+{
+  "cf_id": "271D",
+  "slug": "good-substrings-271d",
+  "name_en": "Good Substrings",
+  "name_ru": "Хорошие подстрочки",
+  "rating": 1800,
+  "tags_en": [
+    "data structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/271/D",
+  "solved_count": 14948,
+  "has_official_ru": true
+}

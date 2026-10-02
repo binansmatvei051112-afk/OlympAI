@@ -1,0 +1,27 @@
+{
+  "cf_id": "2055C",
+  "slug": "the-trail-2055c",
+  "name_en": "The Trail",
+  "name_ru": "Тропа",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2055/C",
+  "solved_count": 17785,
+  "has_official_ru": true
+}

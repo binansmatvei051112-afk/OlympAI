@@ -1,0 +1,29 @@
+{
+  "cf_id": "2027C",
+  "slug": "add-zeros-2027c",
+  "name_en": "Add Zeros",
+  "name_ru": "Добавьте нули",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2027/C",
+  "solved_count": 14359,
+  "has_official_ru": true
+}

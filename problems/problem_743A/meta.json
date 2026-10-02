@@ -1,0 +1,23 @@
+{
+  "cf_id": "743A",
+  "slug": "vladik-and-flights-743a",
+  "name_en": "Vladik and flights",
+  "name_ru": "Владик и перелеты",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/743/A",
+  "solved_count": 11892,
+  "has_official_ru": true
+}

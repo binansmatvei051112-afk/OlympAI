@@ -1,0 +1,19 @@
+{
+  "cf_id": "1216D",
+  "slug": "swords-1216d",
+  "name_en": "Swords",
+  "name_ru": "Мечи",
+  "rating": 1300,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1216/D",
+  "solved_count": 12523,
+  "has_official_ru": true
+}

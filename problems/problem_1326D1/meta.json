@@ -1,0 +1,23 @@
+{
+  "cf_id": "1326D1",
+  "slug": "prefix-suffix-palindrome-easy-version-1326d1",
+  "name_en": "Prefix-Suffix Palindrome (Easy version)",
+  "name_ru": "Префиксно-суффиксный палиндром (упрощенная версия)",
+  "rating": 1500,
+  "tags_en": [
+    "hashing",
+    "string suffix structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "хеширование",
+    "суффиксные структуры",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1326/D1",
+  "solved_count": 13557,
+  "has_official_ru": true
+}

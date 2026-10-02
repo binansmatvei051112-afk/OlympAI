@@ -1,0 +1,23 @@
+{
+  "cf_id": "863B",
+  "slug": "kayaking-863b",
+  "name_en": "Kayaking",
+  "name_ru": "Сплав каякеров",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/863/B",
+  "solved_count": 11759,
+  "has_official_ru": true
+}

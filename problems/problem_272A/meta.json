@@ -1,0 +1,21 @@
+{
+  "cf_id": "272A",
+  "slug": "dima-and-friends-272a",
+  "name_en": "Dima and Friends",
+  "name_ru": "Дима и друзья",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/272/A",
+  "solved_count": 28271,
+  "has_official_ru": true
+}

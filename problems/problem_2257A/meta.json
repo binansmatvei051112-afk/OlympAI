@@ -1,0 +1,21 @@
+{
+  "cf_id": "2257A",
+  "slug": "creating-abbreviations-2257a",
+  "name_en": "Creating Abbreviations",
+  "name_ru": "Создание аббревиатур",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2257/A",
+  "solved_count": 20953,
+  "has_official_ru": true
+}

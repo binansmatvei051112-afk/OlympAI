@@ -1,0 +1,19 @@
+{
+  "cf_id": "978A",
+  "slug": "remove-duplicates-978a",
+  "name_en": "Remove Duplicates",
+  "name_ru": "Удаление дубликатов",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/978/A",
+  "solved_count": 32084,
+  "has_official_ru": true
+}

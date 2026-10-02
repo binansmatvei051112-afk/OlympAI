@@ -1,0 +1,23 @@
+{
+  "cf_id": "1814C",
+  "slug": "search-in-parallel-1814c",
+  "name_en": "Search in Parallel",
+  "name_ru": "Параллельный поиск",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1814/C",
+  "solved_count": 12729,
+  "has_official_ru": true
+}

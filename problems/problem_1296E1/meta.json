@@ -1,0 +1,27 @@
+{
+  "cf_id": "1296E1",
+  "slug": "string-coloring-easy-version-1296e1",
+  "name_en": "String Coloring (easy version)",
+  "name_ru": "Покраска строки (простая версия)",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "graphs",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1296/E1",
+  "solved_count": 8356,
+  "has_official_ru": true
+}

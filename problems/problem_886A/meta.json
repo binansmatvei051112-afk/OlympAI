@@ -1,0 +1,19 @@
+{
+  "cf_id": "886A",
+  "slug": "acm-icpc-886a",
+  "name_en": "ACM ICPC",
+  "name_ru": "ACM ICPC",
+  "rating": 1000,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/886/A",
+  "solved_count": 11375,
+  "has_official_ru": true
+}

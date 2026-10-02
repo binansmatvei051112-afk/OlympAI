@@ -1,0 +1,21 @@
+{
+  "cf_id": "1168A",
+  "slug": "increasing-by-modulo-1168a",
+  "name_en": "Increasing by Modulo",
+  "name_ru": "Возрастание по модулю",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1168/A",
+  "solved_count": 7816,
+  "has_official_ru": true
+}

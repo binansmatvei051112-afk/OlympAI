@@ -1,0 +1,19 @@
+{
+  "cf_id": "1009A",
+  "slug": "game-shopping-1009a",
+  "name_en": "Game Shopping",
+  "name_ru": "Покупка игр",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1009/A",
+  "solved_count": 12383,
+  "has_official_ru": true
+}

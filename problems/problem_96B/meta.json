@@ -1,0 +1,23 @@
+{
+  "cf_id": "96B",
+  "slug": "lucky-numbers-easy-96b",
+  "name_en": "Lucky Numbers (easy)",
+  "name_ru": "Счастливые числа (упрощенная версия)",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/96/B",
+  "solved_count": 19998,
+  "has_official_ru": true
+}

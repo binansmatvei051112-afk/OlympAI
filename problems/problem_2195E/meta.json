@@ -1,0 +1,23 @@
+{
+  "cf_id": "2195E",
+  "slug": "idiot-first-search-2195e",
+  "name_en": "Idiot First Search",
+  "name_ru": "Поиск дурака",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2195/E",
+  "solved_count": 9872,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2121D",
+  "slug": "1709-2121d",
+  "name_en": "1709",
+  "name_ru": "1709",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2121/D",
+  "solved_count": 18903,
+  "has_official_ru": true
+}

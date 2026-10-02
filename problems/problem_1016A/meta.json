@@ -1,0 +1,23 @@
+{
+  "cf_id": "1016A",
+  "slug": "death-note-1016a",
+  "name_en": "Death Note",
+  "name_ru": "Тетрадь Смерти",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1016/A",
+  "solved_count": 16137,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1699C",
+  "slug": "the-third-problem-1699c",
+  "name_en": "The Third Problem",
+  "name_ru": "Третья задача",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1699/C",
+  "solved_count": 10905,
+  "has_official_ru": true
+}

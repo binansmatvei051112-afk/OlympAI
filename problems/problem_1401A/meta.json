@@ -1,0 +1,21 @@
+{
+  "cf_id": "1401A",
+  "slug": "distance-and-axis-1401a",
+  "name_en": "Distance and Axis",
+  "name_ru": "Дистанция и ось",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1401/A",
+  "solved_count": 28930,
+  "has_official_ru": true
+}

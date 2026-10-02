@@ -1,0 +1,21 @@
+{
+  "cf_id": "2230A",
+  "slug": "optimal-purchase-2230a",
+  "name_en": "Optimal Purchase",
+  "name_ru": "Оптимальная покупка",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2230/A",
+  "solved_count": 24230,
+  "has_official_ru": true
+}

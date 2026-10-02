@@ -1,0 +1,29 @@
+{
+  "cf_id": "1257D",
+  "slug": "yet-another-monster-killing-problem-1257d",
+  "name_en": "Yet Another Monster Killing Problem",
+  "name_ru": "Очередная задача на сражение с монстрами",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1257/D",
+  "solved_count": 8367,
+  "has_official_ru": true
+}

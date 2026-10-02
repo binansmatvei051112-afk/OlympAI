@@ -1,0 +1,21 @@
+{
+  "cf_id": "1482B",
+  "slug": "restore-modulo-1482b",
+  "name_en": "Restore Modulo",
+  "name_ru": "Восстановление модуля",
+  "rating": 1500,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1482/B",
+  "solved_count": 9685,
+  "has_official_ru": true
+}

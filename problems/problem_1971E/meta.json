@@ -1,0 +1,23 @@
+{
+  "cf_id": "1971E",
+  "slug": "find-the-car-1971e",
+  "name_en": "Find the Car",
+  "name_ru": "Найти машину",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/E",
+  "solved_count": 18927,
+  "has_official_ru": true
+}

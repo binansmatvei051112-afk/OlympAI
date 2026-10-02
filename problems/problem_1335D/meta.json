@@ -1,0 +1,21 @@
+{
+  "cf_id": "1335D",
+  "slug": "anti-sudoku-1335d",
+  "name_en": "Anti-Sudoku",
+  "name_ru": "Анти-судоку",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1335/D",
+  "solved_count": 29832,
+  "has_official_ru": true
+}

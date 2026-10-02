@@ -1,0 +1,23 @@
+{
+  "cf_id": "1989B",
+  "slug": "substring-and-subsequence-1989b",
+  "name_en": "Substring and Subsequence",
+  "name_ru": "Подстрока и подпоследовательность",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1989/B",
+  "solved_count": 23764,
+  "has_official_ru": true
+}

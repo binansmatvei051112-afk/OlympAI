@@ -1,0 +1,21 @@
+{
+  "cf_id": "1088B",
+  "slug": "ehab-and-subtraction-1088b",
+  "name_en": "Ehab and subtraction",
+  "name_ru": "Ехаб и вычитания",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1088/B",
+  "solved_count": 13744,
+  "has_official_ru": true
+}

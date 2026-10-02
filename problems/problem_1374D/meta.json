@@ -1,0 +1,23 @@
+{
+  "cf_id": "1374D",
+  "slug": "zero-remainder-array-1374d",
+  "name_en": "Zero Remainder Array",
+  "name_ru": "Массив с нулевым остатком",
+  "rating": 1400,
+  "tags_en": [
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1374/D",
+  "solved_count": 33274,
+  "has_official_ru": true
+}

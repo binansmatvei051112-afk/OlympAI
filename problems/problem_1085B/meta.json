@@ -1,0 +1,19 @@
+{
+  "cf_id": "1085B",
+  "slug": "div-times-mod-1085b",
+  "name_en": "Div Times Mod",
+  "name_ru": "Div на Mod",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1085/B",
+  "solved_count": 10371,
+  "has_official_ru": true
+}

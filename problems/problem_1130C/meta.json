@@ -1,0 +1,23 @@
+{
+  "cf_id": "1130C",
+  "slug": "connect-1130c",
+  "name_en": "Connect",
+  "name_ru": "Соединить",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dsu"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1130/C",
+  "solved_count": 9592,
+  "has_official_ru": true
+}

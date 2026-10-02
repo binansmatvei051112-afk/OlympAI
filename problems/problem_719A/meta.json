@@ -1,0 +1,19 @@
+{
+  "cf_id": "719A",
+  "slug": "vitya-in-the-countryside-719a",
+  "name_en": "Vitya in the Countryside",
+  "name_ru": "Витя в деревне",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/719/A",
+  "solved_count": 16525,
+  "has_official_ru": true
+}

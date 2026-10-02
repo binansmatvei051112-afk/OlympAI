@@ -1,0 +1,29 @@
+{
+  "cf_id": "2059C",
+  "slug": "customer-service-2059c",
+  "name_en": "Customer Service",
+  "name_ru": "Обслуживание клиентов",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "graph matchings",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "паросочетания",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2059/C",
+  "solved_count": 12983,
+  "has_official_ru": true
+}

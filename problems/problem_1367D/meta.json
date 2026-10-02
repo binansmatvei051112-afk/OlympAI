@@ -1,0 +1,25 @@
+{
+  "cf_id": "1367D",
+  "slug": "task-on-the-board-1367d",
+  "name_en": "Task On The Board",
+  "name_ru": "Задача на доске",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1367/D",
+  "solved_count": 8948,
+  "has_official_ru": true
+}

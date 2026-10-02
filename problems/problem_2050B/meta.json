@@ -1,0 +1,23 @@
+{
+  "cf_id": "2050B",
+  "slug": "transfusion-2050b",
+  "name_en": "Transfusion",
+  "name_ru": "Переливайка",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2050/B",
+  "solved_count": 28005,
+  "has_official_ru": true
+}

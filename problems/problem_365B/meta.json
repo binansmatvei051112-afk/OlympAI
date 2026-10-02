@@ -1,0 +1,19 @@
+{
+  "cf_id": "365B",
+  "slug": "the-fibonacci-segment-365b",
+  "name_en": "The Fibonacci Segment",
+  "name_ru": "Отрезок Фибоначчи",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/365/B",
+  "solved_count": 15551,
+  "has_official_ru": true
+}

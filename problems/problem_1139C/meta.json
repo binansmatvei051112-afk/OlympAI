@@ -1,0 +1,27 @@
+{
+  "cf_id": "1139C",
+  "slug": "edgy-trees-1139c",
+  "name_en": "Edgy Trees",
+  "name_ru": "Дерево и рёбра",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1139/C",
+  "solved_count": 17894,
+  "has_official_ru": true
+}

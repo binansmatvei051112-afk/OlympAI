@@ -1,0 +1,23 @@
+{
+  "cf_id": "1721C",
+  "slug": "min-max-array-transformation-1721c",
+  "name_en": "Min-Max Array Transformation",
+  "name_ru": "Мин-макс преобразование массива",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1721/C",
+  "solved_count": 14787,
+  "has_official_ru": true
+}

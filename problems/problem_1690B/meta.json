@@ -1,0 +1,21 @@
+{
+  "cf_id": "1690B",
+  "slug": "array-decrements-1690b",
+  "name_en": "Array Decrements",
+  "name_ru": "Декременты массива",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1690/B",
+  "solved_count": 27163,
+  "has_official_ru": true
+}

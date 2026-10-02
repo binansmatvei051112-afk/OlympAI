@@ -1,0 +1,21 @@
+{
+  "cf_id": "1705A",
+  "slug": "mark-the-photographer-1705a",
+  "name_en": "Mark the Photographer",
+  "name_ru": "Фотограф Марк",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1705/A",
+  "solved_count": 26786,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "651A",
+  "slug": "joysticks-651a",
+  "name_en": "Joysticks",
+  "name_ru": "Джойстики",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/651/A",
+  "solved_count": 24380,
+  "has_official_ru": true
+}

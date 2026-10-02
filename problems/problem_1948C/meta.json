@@ -1,0 +1,29 @@
+{
+  "cf_id": "1948C",
+  "slug": "arrow-path-1948c",
+  "name_en": "Arrow Path",
+  "name_ru": "Стрелочный путь",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1948/C",
+  "solved_count": 21775,
+  "has_official_ru": true
+}

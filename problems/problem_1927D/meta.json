@@ -1,0 +1,31 @@
+{
+  "cf_id": "1927D",
+  "slug": "find-the-different-ones-1927d",
+  "name_en": "Find the Different Ones!",
+  "name_ru": "Найди различные!",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "dsu",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1927/D",
+  "solved_count": 36529,
+  "has_official_ru": true
+}

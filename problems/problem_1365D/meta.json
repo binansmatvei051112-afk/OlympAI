@@ -1,0 +1,31 @@
+{
+  "cf_id": "1365D",
+  "slug": "solve-the-maze-1365d",
+  "name_en": "Solve The Maze",
+  "name_ru": "Решить лабиринт",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "implementation",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1365/D",
+  "solved_count": 21744,
+  "has_official_ru": true
+}

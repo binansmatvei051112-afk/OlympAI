@@ -1,0 +1,25 @@
+{
+  "cf_id": "1921D",
+  "slug": "very-different-array-1921d",
+  "name_en": "Very Different Array",
+  "name_ru": "Сильно отличающийся массив",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1921/D",
+  "solved_count": 24888,
+  "has_official_ru": true
+}

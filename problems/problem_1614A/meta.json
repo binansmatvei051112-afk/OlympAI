@@ -1,0 +1,23 @@
+{
+  "cf_id": "1614A",
+  "slug": "divan-and-a-store-1614a",
+  "name_en": "Divan and a Store",
+  "name_ru": "Divan и магазин",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1614/A",
+  "solved_count": 24790,
+  "has_official_ru": true
+}

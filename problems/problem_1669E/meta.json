@@ -1,0 +1,23 @@
+{
+  "cf_id": "1669E",
+  "slug": "2-letter-strings-1669e",
+  "name_en": "2-Letter Strings",
+  "name_ru": "Двухбуквенные строки",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1669/E",
+  "solved_count": 22110,
+  "has_official_ru": true
+}

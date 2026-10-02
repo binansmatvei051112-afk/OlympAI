@@ -1,0 +1,21 @@
+{
+  "cf_id": "1672B",
+  "slug": "i-love-aaab-1672b",
+  "name_en": "I love AAAB",
+  "name_ru": "Я люблю AAAB",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1672/B",
+  "solved_count": 16575,
+  "has_official_ru": true
+}

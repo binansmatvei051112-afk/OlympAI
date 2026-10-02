@@ -1,0 +1,23 @@
+{
+  "cf_id": "1539B",
+  "slug": "love-song-1539b",
+  "name_en": "Love Song",
+  "name_ru": "Песня о любви",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1539/B",
+  "solved_count": 27077,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1721A",
+  "slug": "image-1721a",
+  "name_en": "Image",
+  "name_ru": "Изображение",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1721/A",
+  "solved_count": 28493,
+  "has_official_ru": true
+}

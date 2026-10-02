@@ -1,0 +1,21 @@
+{
+  "cf_id": "448B",
+  "slug": "suffix-structures-448b",
+  "name_en": "Suffix Structures",
+  "name_ru": "Про суффиксные структуры",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/448/B",
+  "solved_count": 17750,
+  "has_official_ru": true
+}

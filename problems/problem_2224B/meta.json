@@ -1,0 +1,25 @@
+{
+  "cf_id": "2224B",
+  "slug": "zhily-and-mex-and-max-2224b",
+  "name_en": "Zhily and Mex and Max",
+  "name_ru": "Жили, Mex и Max",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2224/B",
+  "solved_count": 9784,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1554B",
+  "slug": "cobb-1554b",
+  "name_en": "Cobb",
+  "name_ru": "Кобб",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1554/B",
+  "solved_count": 14035,
+  "has_official_ru": true
+}

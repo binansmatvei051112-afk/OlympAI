@@ -1,0 +1,23 @@
+{
+  "cf_id": "1512D",
+  "slug": "corrupted-array-1512d",
+  "name_en": "Corrupted Array",
+  "name_ru": "Испорченный массив",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1512/D",
+  "solved_count": 25099,
+  "has_official_ru": true
+}

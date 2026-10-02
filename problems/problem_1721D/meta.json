@@ -1,0 +1,27 @@
+{
+  "cf_id": "1721D",
+  "slug": "maximum-and-1721d",
+  "name_en": "Maximum AND",
+  "name_ru": "Максимальное И",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "dfs and similar",
+    "divide and conquer",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "DFS и подобные",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1721/D",
+  "solved_count": 7890,
+  "has_official_ru": true
+}

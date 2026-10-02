@@ -1,0 +1,21 @@
+{
+  "cf_id": "1839B",
+  "slug": "lamps-1839b",
+  "name_en": "Lamps",
+  "name_ru": "Лампочки",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1839/B",
+  "solved_count": 16760,
+  "has_official_ru": true
+}

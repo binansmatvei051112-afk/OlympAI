@@ -1,0 +1,21 @@
+{
+  "cf_id": "2171A",
+  "slug": "shizuku-hoshikawa-and-farm-legs-2171a",
+  "name_en": "Shizuku Hoshikawa and Farm Legs",
+  "name_ru": "Сизуку Хошикава и ноги на ферме",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2171/A",
+  "solved_count": 38929,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1003D",
+  "slug": "coins-and-queries-1003d",
+  "name_en": "Coins and Queries",
+  "name_ru": "Монеты и запросы",
+  "rating": 1600,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1003/D",
+  "solved_count": 8737,
+  "has_official_ru": true
+}

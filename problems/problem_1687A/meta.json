@@ -1,0 +1,21 @@
+{
+  "cf_id": "1687A",
+  "slug": "the-enchanted-forest-1687a",
+  "name_en": "The Enchanted Forest",
+  "name_ru": "Зачарованный лес",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1687/A",
+  "solved_count": 11578,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "332B",
+  "slug": "maximum-absurdity-332b",
+  "name_en": "Maximum Absurdity",
+  "name_ru": "Максимальная абсурдность",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/332/B",
+  "solved_count": 8890,
+  "has_official_ru": true
+}

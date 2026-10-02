@@ -1,0 +1,21 @@
+{
+  "cf_id": "607A",
+  "slug": "chain-reaction-607a",
+  "name_en": "Chain Reaction",
+  "name_ru": "Цепная реакция",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/607/A",
+  "solved_count": 11218,
+  "has_official_ru": true
+}

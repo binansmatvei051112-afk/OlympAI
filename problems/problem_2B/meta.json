@@ -1,0 +1,21 @@
+{
+  "cf_id": "2B",
+  "slug": "the-least-round-way-2b",
+  "name_en": "The least round way",
+  "name_ru": "Наименее круглый путь",
+  "rating": 2000,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2/B",
+  "solved_count": 13579,
+  "has_official_ru": true
+}

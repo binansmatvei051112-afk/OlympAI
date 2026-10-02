@@ -1,0 +1,23 @@
+{
+  "cf_id": "1846B",
+  "slug": "rudolph-and-tic-tac-toe-1846b",
+  "name_en": "Rudolph and Tic-Tac-Toe",
+  "name_ru": "Рудольф и крестики-нолики-плюсики",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1846/B",
+  "solved_count": 29194,
+  "has_official_ru": true
+}

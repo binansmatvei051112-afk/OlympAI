@@ -1,0 +1,23 @@
+{
+  "cf_id": "612C",
+  "slug": "replace-to-make-regular-bracket-sequence-612c",
+  "name_en": "Replace To Make Regular Bracket Sequence",
+  "name_ru": "Заменить до правильной скобочной последовательности",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "expression parsing",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "парсинг выражений",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/612/C",
+  "solved_count": 10342,
+  "has_official_ru": true
+}

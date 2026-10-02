@@ -1,0 +1,23 @@
+{
+  "cf_id": "2028A",
+  "slug": "alice-s-adventures-in-chess-2028a",
+  "name_en": "Alice's Adventures in \"Chess\"",
+  "name_ru": "Приключения Алисы в \"Шахматах\"",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2028/A",
+  "solved_count": 20961,
+  "has_official_ru": true
+}

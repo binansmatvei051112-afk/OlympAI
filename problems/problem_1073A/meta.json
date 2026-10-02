@@ -1,0 +1,21 @@
+{
+  "cf_id": "1073A",
+  "slug": "diverse-substring-1073a",
+  "name_en": "Diverse Substring",
+  "name_ru": "Разнообразная подстрока",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1073/A",
+  "solved_count": 17419,
+  "has_official_ru": true
+}

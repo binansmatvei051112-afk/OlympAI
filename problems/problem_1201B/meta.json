@@ -1,0 +1,21 @@
+{
+  "cf_id": "1201B",
+  "slug": "zero-array-1201b",
+  "name_en": "Zero Array",
+  "name_ru": "Обнуление массива",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1201/B",
+  "solved_count": 27232,
+  "has_official_ru": true
+}

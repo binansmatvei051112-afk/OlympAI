@@ -1,0 +1,25 @@
+{
+  "cf_id": "1497A",
+  "slug": "meximization-1497a",
+  "name_en": "Meximization",
+  "name_ru": "Мексимизация",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1497/A",
+  "solved_count": 26567,
+  "has_official_ru": true
+}

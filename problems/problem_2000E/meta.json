@@ -1,0 +1,25 @@
+{
+  "cf_id": "2000E",
+  "slug": "photoshoot-for-gorillas-2000e",
+  "name_en": "Photoshoot for Gorillas",
+  "name_ru": "Фотосессия для горилл",
+  "rating": 1400,
+  "tags_en": [
+    "combinatorics",
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2000/E",
+  "solved_count": 16854,
+  "has_official_ru": true
+}

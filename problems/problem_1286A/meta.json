@@ -1,0 +1,23 @@
+{
+  "cf_id": "1286A",
+  "slug": "garland-1286a",
+  "name_en": "Garland",
+  "name_ru": "Гирлянда",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1286/A",
+  "solved_count": 9898,
+  "has_official_ru": true
+}

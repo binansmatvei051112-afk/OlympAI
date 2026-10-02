@@ -1,0 +1,19 @@
+{
+  "cf_id": "2109A",
+  "slug": "it-s-time-to-duel-2109a",
+  "name_en": "It's Time To Duel",
+  "name_ru": "Время дуэли",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2109/A",
+  "solved_count": 27378,
+  "has_official_ru": true
+}

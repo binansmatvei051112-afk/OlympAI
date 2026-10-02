@@ -1,0 +1,23 @@
+{
+  "cf_id": "930A",
+  "slug": "peculiar-apple-tree-930a",
+  "name_en": "Peculiar apple-tree",
+  "name_ru": "Необычная яблоня",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/930/A",
+  "solved_count": 8674,
+  "has_official_ru": true
+}

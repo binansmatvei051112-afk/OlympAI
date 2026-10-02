@@ -1,0 +1,23 @@
+{
+  "cf_id": "459D",
+  "slug": "pashmak-and-parmida-s-problem-459d",
+  "name_en": "Pashmak and Parmida's problem",
+  "name_ru": "Задача Пашмака и Пармиды",
+  "rating": 1800,
+  "tags_en": [
+    "data structures",
+    "divide and conquer",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "разделяй и властвуй",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/459/D",
+  "solved_count": 14183,
+  "has_official_ru": true
+}

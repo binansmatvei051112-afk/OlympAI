@@ -1,0 +1,23 @@
+{
+  "cf_id": "2131B",
+  "slug": "alternating-series-2131b",
+  "name_en": "Alternating Series",
+  "name_ru": "Чередующаяся последовательность",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2131/B",
+  "solved_count": 31779,
+  "has_official_ru": true
+}

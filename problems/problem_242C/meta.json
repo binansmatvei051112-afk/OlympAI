@@ -1,0 +1,25 @@
+{
+  "cf_id": "242C",
+  "slug": "king-s-path-242c",
+  "name_en": "King's Path",
+  "name_ru": "Путь короля",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "hashing",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "хеширование",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/242/C",
+  "solved_count": 11770,
+  "has_official_ru": true
+}

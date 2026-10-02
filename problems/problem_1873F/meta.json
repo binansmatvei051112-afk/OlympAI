@@ -1,0 +1,25 @@
+{
+  "cf_id": "1873F",
+  "slug": "money-trees-1873f",
+  "name_en": "Money Trees",
+  "name_ru": "Деревья с деньгами",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1873/F",
+  "solved_count": 20648,
+  "has_official_ru": true
+}

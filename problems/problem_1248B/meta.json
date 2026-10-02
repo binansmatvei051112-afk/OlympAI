@@ -1,0 +1,23 @@
+{
+  "cf_id": "1248B",
+  "slug": "grow-the-tree-1248b",
+  "name_en": "Grow The Tree",
+  "name_ru": "Выращивание дерева",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1248/B",
+  "solved_count": 18211,
+  "has_official_ru": true
+}

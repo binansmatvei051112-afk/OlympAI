@@ -1,0 +1,21 @@
+{
+  "cf_id": "1388B",
+  "slug": "captain-flint-and-a-long-voyage-1388b",
+  "name_en": "Captain Flint and a Long Voyage",
+  "name_ru": "Капитан Флинт и дальнее плаванье",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1388/B",
+  "solved_count": 22925,
+  "has_official_ru": true
+}

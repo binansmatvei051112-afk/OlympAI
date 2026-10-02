@@ -1,0 +1,25 @@
+{
+  "cf_id": "1151B",
+  "slug": "dima-and-a-bad-xor-1151b",
+  "name_en": "Dima and a Bad XOR",
+  "name_ru": "Дима и плохой XOR",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "constructive algorithms",
+    "dp"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1151/B",
+  "solved_count": 13259,
+  "has_official_ru": true
+}

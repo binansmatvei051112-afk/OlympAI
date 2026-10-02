@@ -1,0 +1,29 @@
+{
+  "cf_id": "339C",
+  "slug": "xenia-and-weights-339c",
+  "name_en": "Xenia and Weights",
+  "name_ru": "Ксюша и гири",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/339/C",
+  "solved_count": 8854,
+  "has_official_ru": true
+}

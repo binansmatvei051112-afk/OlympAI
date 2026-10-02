@@ -1,0 +1,21 @@
+{
+  "cf_id": "259A",
+  "slug": "little-elephant-and-chess-259a",
+  "name_en": "Little Elephant and Chess",
+  "name_ru": "Маленький Слоник и шахматы",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/259/A",
+  "solved_count": 10206,
+  "has_official_ru": true
+}

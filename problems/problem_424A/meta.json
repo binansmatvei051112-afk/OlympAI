@@ -1,0 +1,19 @@
+{
+  "cf_id": "424A",
+  "slug": "squats-424a",
+  "name_en": "Squats",
+  "name_ru": "Паша и приседания",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/424/A",
+  "solved_count": 9421,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2038J",
+  "slug": "waiting-for-2038j",
+  "name_en": "Waiting for...",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2038/J",
+  "solved_count": 9083,
+  "has_official_ru": false
+}

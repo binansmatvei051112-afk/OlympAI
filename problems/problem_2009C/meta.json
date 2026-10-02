@@ -1,0 +1,21 @@
+{
+  "cf_id": "2009C",
+  "slug": "the-legend-of-freya-the-frog-2009c",
+  "name_en": "The Legend of Freya the Frog",
+  "name_ru": "Легенда о лягушке Лее",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2009/C",
+  "solved_count": 34159,
+  "has_official_ru": true
+}

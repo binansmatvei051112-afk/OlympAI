@@ -1,0 +1,19 @@
+{
+  "cf_id": "1204A",
+  "slug": "bowwow-and-the-timetable-1204a",
+  "name_en": "BowWow and the Timetable",
+  "name_ru": "BowWow и расписание",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1204/A",
+  "solved_count": 22599,
+  "has_official_ru": true
+}

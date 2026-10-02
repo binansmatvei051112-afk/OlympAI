@@ -1,0 +1,27 @@
+{
+  "cf_id": "1992E",
+  "slug": "novice-s-mistake-1992e",
+  "name_en": "Novice's Mistake",
+  "name_ru": "Ошибка новичка",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1992/E",
+  "solved_count": 11065,
+  "has_official_ru": true
+}

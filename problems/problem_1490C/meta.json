@@ -1,0 +1,23 @@
+{
+  "cf_id": "1490C",
+  "slug": "sum-of-cubes-1490c",
+  "name_en": "Sum of Cubes",
+  "name_ru": "Сумма кубов",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1490/C",
+  "solved_count": 40089,
+  "has_official_ru": true
+}

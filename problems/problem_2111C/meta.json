@@ -1,0 +1,23 @@
+{
+  "cf_id": "2111C",
+  "slug": "equal-values-2111c",
+  "name_en": "Equal Values",
+  "name_ru": "Равные значения",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2111/C",
+  "solved_count": 20331,
+  "has_official_ru": true
+}

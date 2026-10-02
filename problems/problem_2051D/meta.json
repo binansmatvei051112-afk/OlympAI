@@ -1,0 +1,23 @@
+{
+  "cf_id": "2051D",
+  "slug": "counting-pairs-2051d",
+  "name_en": "Counting Pairs",
+  "name_ru": "Подсчет количества пар",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2051/D",
+  "solved_count": 25064,
+  "has_official_ru": true
+}

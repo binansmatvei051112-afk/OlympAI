@@ -1,0 +1,21 @@
+{
+  "cf_id": "1679B",
+  "slug": "stone-age-problem-1679b",
+  "name_en": "Stone Age Problem",
+  "name_ru": "Задача каменного века",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1679/B",
+  "solved_count": 30002,
+  "has_official_ru": true
+}

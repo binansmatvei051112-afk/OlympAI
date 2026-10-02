@@ -1,0 +1,21 @@
+{
+  "cf_id": "2003D1",
+  "slug": "turtle-and-a-mex-problem-easy-version-2003d1",
+  "name_en": "Turtle and a MEX Problem (Easy Version)",
+  "name_ru": "Черепаха и задача о MEX (легкая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2003/D1",
+  "solved_count": 13808,
+  "has_official_ru": true
+}

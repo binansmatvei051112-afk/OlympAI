@@ -1,0 +1,23 @@
+{
+  "cf_id": "1704C",
+  "slug": "virus-1704c",
+  "name_en": "Virus",
+  "name_ru": "Вирус",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1704/C",
+  "solved_count": 27521,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1517C",
+  "slug": "fillomino-2-1517c",
+  "name_en": "Fillomino 2",
+  "name_ru": "Филломино 2",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1517/C",
+  "solved_count": 14310,
+  "has_official_ru": true
+}

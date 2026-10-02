@@ -1,0 +1,27 @@
+{
+  "cf_id": "1915G",
+  "slug": "bicycles-1915g",
+  "name_en": "Bicycles",
+  "name_ru": "Велосипеды",
+  "rating": 1800,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "implementation",
+    "shortest paths",
+    "sortings"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "кратчайшие пути",
+    "сортировки"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/G",
+  "solved_count": 10845,
+  "has_official_ru": true
+}

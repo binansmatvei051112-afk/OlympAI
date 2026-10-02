@@ -1,0 +1,25 @@
+{
+  "cf_id": "1889B",
+  "slug": "doremy-s-connecting-plan-1889b",
+  "name_en": "Doremy's Connecting Plan",
+  "name_ru": "План подключения от Дореми",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1889/B",
+  "solved_count": 8788,
+  "has_official_ru": true
+}

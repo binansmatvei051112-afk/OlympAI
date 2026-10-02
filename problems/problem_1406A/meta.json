@@ -1,0 +1,23 @@
+{
+  "cf_id": "1406A",
+  "slug": "subset-mex-1406a",
+  "name_en": "Subset Mex",
+  "name_ru": "Mex подмножеств",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1406/A",
+  "solved_count": 23397,
+  "has_official_ru": true
+}

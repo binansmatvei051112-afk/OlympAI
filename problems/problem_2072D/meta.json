@@ -1,0 +1,23 @@
+{
+  "cf_id": "2072D",
+  "slug": "for-wizards-the-exam-is-easy-but-i-couldn-t-handle-it-2072d",
+  "name_en": "For Wizards, the Exam Is Easy, but I Couldn't Handle It",
+  "name_ru": "Для магов нет ничего сложного в экзамене, но я его не осилил",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2072/D",
+  "solved_count": 18185,
+  "has_official_ru": true
+}

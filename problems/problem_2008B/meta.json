@@ -1,0 +1,23 @@
+{
+  "cf_id": "2008B",
+  "slug": "square-or-not-2008b",
+  "name_en": "Square or Not",
+  "name_ru": "Квадрат или нет",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2008/B",
+  "solved_count": 33456,
+  "has_official_ru": true
+}

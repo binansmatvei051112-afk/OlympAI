@@ -1,0 +1,23 @@
+{
+  "cf_id": "1352E",
+  "slug": "special-elements-1352e",
+  "name_en": "Special Elements",
+  "name_ru": "Особые элементы",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1352/E",
+  "solved_count": 24795,
+  "has_official_ru": true
+}

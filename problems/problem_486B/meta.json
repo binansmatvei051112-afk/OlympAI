@@ -1,0 +1,23 @@
+{
+  "cf_id": "486B",
+  "slug": "or-in-matrix-486b",
+  "name_en": "OR in Matrix",
+  "name_ru": "OR в матрице",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "hashing",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "хеширование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/486/B",
+  "solved_count": 19494,
+  "has_official_ru": true
+}

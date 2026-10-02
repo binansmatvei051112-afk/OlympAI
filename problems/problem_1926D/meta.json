@@ -1,0 +1,21 @@
+{
+  "cf_id": "1926D",
+  "slug": "vlad-and-division-1926d",
+  "name_en": "Vlad and Division",
+  "name_ru": "Влад и разделение",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1926/D",
+  "solved_count": 18873,
+  "has_official_ru": true
+}

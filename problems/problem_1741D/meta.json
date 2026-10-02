@@ -1,0 +1,27 @@
+{
+  "cf_id": "1741D",
+  "slug": "masha-and-a-beautiful-tree-1741d",
+  "name_en": "Masha and a Beautiful Tree",
+  "name_ru": "Маша и красивое дерево",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "divide and conquer",
+    "graphs",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "разделяй и властвуй",
+    "графы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1741/D",
+  "solved_count": 18941,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1380B",
+  "slug": "universal-solution-1380b",
+  "name_en": "Universal Solution",
+  "name_ru": "Универсальное решение",
+  "rating": 1400,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1380/B",
+  "solved_count": 15410,
+  "has_official_ru": true
+}

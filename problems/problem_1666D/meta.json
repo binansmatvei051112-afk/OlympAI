@@ -1,0 +1,19 @@
+{
+  "cf_id": "1666D",
+  "slug": "deletive-editing-1666d",
+  "name_en": "Deletive Editing",
+  "name_ru": null,
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1666/D",
+  "solved_count": 23701,
+  "has_official_ru": false
+}

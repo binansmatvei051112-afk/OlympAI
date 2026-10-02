@@ -1,0 +1,23 @@
+{
+  "cf_id": "1931F",
+  "slug": "chat-screenshots-1931f",
+  "name_en": "Chat Screenshots",
+  "name_ru": "Скриншоты чата",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1931/F",
+  "solved_count": 12973,
+  "has_official_ru": true
+}

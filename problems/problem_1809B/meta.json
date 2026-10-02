@@ -1,0 +1,23 @@
+{
+  "cf_id": "1809B",
+  "slug": "points-on-plane-1809b",
+  "name_en": "Points on Plane",
+  "name_ru": "Точки на плоскости",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1809/B",
+  "solved_count": 22842,
+  "has_official_ru": true
+}

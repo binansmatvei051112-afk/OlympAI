@@ -1,0 +1,21 @@
+{
+  "cf_id": "1063A",
+  "slug": "oh-those-palindromes-1063a",
+  "name_en": "Oh Those Palindromes",
+  "name_ru": "Ох уж эти палиндромы",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1063/A",
+  "solved_count": 11189,
+  "has_official_ru": true
+}

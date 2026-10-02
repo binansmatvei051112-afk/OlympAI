@@ -1,0 +1,25 @@
+{
+  "cf_id": "546B",
+  "slug": "soldier-and-badges-546b",
+  "name_en": "Soldier and Badges",
+  "name_ru": "Солдат и значки",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/546/B",
+  "solved_count": 18891,
+  "has_official_ru": true
+}

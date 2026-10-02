@@ -1,0 +1,23 @@
+{
+  "cf_id": "1857D",
+  "slug": "strong-vertices-1857d",
+  "name_en": "Strong Vertices",
+  "name_ru": "Сильные вершины",
+  "rating": 1300,
+  "tags_en": [
+    "math",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1857/D",
+  "solved_count": 31978,
+  "has_official_ru": true
+}

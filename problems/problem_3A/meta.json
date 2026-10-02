@@ -1,0 +1,21 @@
+{
+  "cf_id": "3A",
+  "slug": "shortest-path-of-the-king-3a",
+  "name_en": "Shortest path of the king",
+  "name_ru": "Кратчайший путь короля",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/3/A",
+  "solved_count": 22813,
+  "has_official_ru": true
+}

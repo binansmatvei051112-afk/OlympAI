@@ -1,0 +1,23 @@
+{
+  "cf_id": "348A",
+  "slug": "mafia-348a",
+  "name_en": "Mafia",
+  "name_ru": "Мафия",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/348/A",
+  "solved_count": 15103,
+  "has_official_ru": true
+}

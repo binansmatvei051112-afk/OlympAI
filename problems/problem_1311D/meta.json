@@ -1,0 +1,21 @@
+{
+  "cf_id": "1311D",
+  "slug": "three-integers-1311d",
+  "name_en": "Three Integers",
+  "name_ru": "Три целых числа",
+  "rating": 2000,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1311/D",
+  "solved_count": 10117,
+  "has_official_ru": true
+}

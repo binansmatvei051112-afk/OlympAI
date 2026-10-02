@@ -1,0 +1,25 @@
+{
+  "cf_id": "1598A",
+  "slug": "computer-game-1598a",
+  "name_en": "Computer Game",
+  "name_ru": "Компьютерная игра",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1598/A",
+  "solved_count": 26272,
+  "has_official_ru": true
+}

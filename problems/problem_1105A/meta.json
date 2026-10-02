@@ -1,0 +1,21 @@
+{
+  "cf_id": "1105A",
+  "slug": "salem-and-sticks-1105a",
+  "name_en": "Salem and Sticks",
+  "name_ru": "Салем и палочки",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1105/A",
+  "solved_count": 11660,
+  "has_official_ru": true
+}

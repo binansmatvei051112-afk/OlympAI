@@ -1,0 +1,23 @@
+{
+  "cf_id": "1574B",
+  "slug": "combinatorics-homework-1574b",
+  "name_en": "Combinatorics Homework",
+  "name_ru": "Домашнее задание",
+  "rating": 1100,
+  "tags_en": [
+    "combinatorics",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1574/B",
+  "solved_count": 18458,
+  "has_official_ru": true
+}

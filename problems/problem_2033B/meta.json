@@ -1,0 +1,23 @@
+{
+  "cf_id": "2033B",
+  "slug": "sakurako-and-water-2033b",
+  "name_en": "Sakurako and Water",
+  "name_ru": "Сакурако и вода",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2033/B",
+  "solved_count": 29483,
+  "has_official_ru": true
+}

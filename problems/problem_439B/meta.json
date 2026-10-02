@@ -1,0 +1,21 @@
+{
+  "cf_id": "439B",
+  "slug": "devu-the-dumb-guy-439b",
+  "name_en": "Devu, the Dumb Guy",
+  "name_ru": "Деву-дурачок",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/439/B",
+  "solved_count": 15124,
+  "has_official_ru": true
+}

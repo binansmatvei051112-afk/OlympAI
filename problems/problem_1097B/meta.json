@@ -1,0 +1,23 @@
+{
+  "cf_id": "1097B",
+  "slug": "petr-and-a-combination-lock-1097b",
+  "name_en": "Petr and a Combination Lock",
+  "name_ru": "Пётр и кодовый замок",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1097/B",
+  "solved_count": 37893,
+  "has_official_ru": true
+}

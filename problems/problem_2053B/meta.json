@@ -1,0 +1,25 @@
+{
+  "cf_id": "2053B",
+  "slug": "outstanding-impressionist-2053b",
+  "name_en": "Outstanding Impressionist",
+  "name_ru": "Выдающийся импрессионист",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2053/B",
+  "solved_count": 17391,
+  "has_official_ru": true
+}

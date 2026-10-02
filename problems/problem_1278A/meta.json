@@ -1,0 +1,23 @@
+{
+  "cf_id": "1278A",
+  "slug": "shuffle-hashing-1278a",
+  "name_en": "Shuffle Hashing",
+  "name_ru": "Хеширование перемешиванием",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1278/A",
+  "solved_count": 18646,
+  "has_official_ru": true
+}

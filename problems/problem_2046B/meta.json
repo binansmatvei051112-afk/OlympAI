@@ -1,0 +1,25 @@
+{
+  "cf_id": "2046B",
+  "slug": "move-back-at-a-cost-2046b",
+  "name_en": "Move Back at a Cost",
+  "name_ru": "В конец со штрафом",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2046/B",
+  "solved_count": 11406,
+  "has_official_ru": true
+}

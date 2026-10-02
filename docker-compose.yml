@@ -17,7 +17,6 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-      network: host
     container_name: olympai_backend
     restart: always
 

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1709A",
+  "slug": "three-doors-1709a",
+  "name_en": "Three Doors",
+  "name_ru": "Три двери",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1709/A",
+  "solved_count": 32089,
+  "has_official_ru": true
+}

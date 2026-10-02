@@ -1,0 +1,25 @@
+{
+  "cf_id": "1707A",
+  "slug": "doremy-s-iq-1707a",
+  "name_en": "Doremy's IQ",
+  "name_ru": "Дореми и её IQ",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1707/A",
+  "solved_count": 15800,
+  "has_official_ru": true
+}

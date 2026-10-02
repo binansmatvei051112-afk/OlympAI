@@ -1,0 +1,19 @@
+{
+  "cf_id": "621A",
+  "slug": "wet-shark-and-odd-and-even-621a",
+  "name_en": "Wet Shark and Odd and Even",
+  "name_ru": "Мокрая Акула и чётность",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/621/A",
+  "solved_count": 23262,
+  "has_official_ru": true
+}

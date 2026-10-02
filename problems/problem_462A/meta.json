@@ -1,0 +1,21 @@
+{
+  "cf_id": "462A",
+  "slug": "appleman-and-easy-task-462a",
+  "name_en": "Appleman and Easy Task",
+  "name_ru": "Яблов и простая задача",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/462/A",
+  "solved_count": 18011,
+  "has_official_ru": true
+}

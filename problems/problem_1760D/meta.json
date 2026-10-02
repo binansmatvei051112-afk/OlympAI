@@ -1,0 +1,21 @@
+{
+  "cf_id": "1760D",
+  "slug": "challenging-valleys-1760d",
+  "name_en": "Challenging Valleys",
+  "name_ru": "Долины с трудностями",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1760/D",
+  "solved_count": 27679,
+  "has_official_ru": true
+}

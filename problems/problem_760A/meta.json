@@ -1,0 +1,21 @@
+{
+  "cf_id": "760A",
+  "slug": "petr-and-a-calendar-760a",
+  "name_en": "Petr and a calendar",
+  "name_ru": "Петя и календарь",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/760/A",
+  "solved_count": 8721,
+  "has_official_ru": true
+}

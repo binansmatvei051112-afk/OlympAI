@@ -1,0 +1,21 @@
+{
+  "cf_id": "186A",
+  "slug": "comparing-strings-186a",
+  "name_en": "Comparing Strings",
+  "name_ru": "Строкосравнитель",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/186/A",
+  "solved_count": 18796,
+  "has_official_ru": true
+}

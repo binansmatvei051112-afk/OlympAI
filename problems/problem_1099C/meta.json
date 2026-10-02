@@ -1,0 +1,21 @@
+{
+  "cf_id": "1099C",
+  "slug": "postcard-1099c",
+  "name_en": "Postcard",
+  "name_ru": "Открытка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1099/C",
+  "solved_count": 10536,
+  "has_official_ru": true
+}

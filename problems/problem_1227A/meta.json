@@ -1,0 +1,19 @@
+{
+  "cf_id": "1227A",
+  "slug": "math-problem-1227a",
+  "name_en": "Math Problem",
+  "name_ru": "Математическая задача",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1227/A",
+  "solved_count": 10344,
+  "has_official_ru": true
+}

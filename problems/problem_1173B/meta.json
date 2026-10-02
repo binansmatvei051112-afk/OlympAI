@@ -1,0 +1,21 @@
+{
+  "cf_id": "1173B",
+  "slug": "nauuo-and-chess-1173b",
+  "name_en": "Nauuo and Chess",
+  "name_ru": "Nauuo и шахматы",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1173/B",
+  "solved_count": 9491,
+  "has_official_ru": true
+}

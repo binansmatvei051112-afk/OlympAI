@@ -1,0 +1,21 @@
+{
+  "cf_id": "560B",
+  "slug": "gerald-is-into-art-560b",
+  "name_en": "Gerald is into Art",
+  "name_ru": "Геральд увлекается исскусством",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/560/B",
+  "solved_count": 8335,
+  "has_official_ru": true
+}

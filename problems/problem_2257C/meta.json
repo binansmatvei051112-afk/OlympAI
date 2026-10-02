@@ -1,0 +1,27 @@
+{
+  "cf_id": "2257C",
+  "slug": "spying-on-the-beaver-2257c",
+  "name_en": "Spying on the Beaver",
+  "name_ru": "Наблюдение за бобром",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2257/C",
+  "solved_count": 12121,
+  "has_official_ru": true
+}

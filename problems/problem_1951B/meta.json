@@ -1,0 +1,23 @@
+{
+  "cf_id": "1951B",
+  "slug": "battle-cows-1951b",
+  "name_en": "Battle Cows",
+  "name_ru": "Битвы коров",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1951/B",
+  "solved_count": 17188,
+  "has_official_ru": true
+}

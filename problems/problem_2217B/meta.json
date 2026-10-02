@@ -1,0 +1,21 @@
+{
+  "cf_id": "2217B",
+  "slug": "flip-the-bit-easy-version-2217b",
+  "name_en": "Flip the Bit (Easy Version)",
+  "name_ru": "Инвертируй бит (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2217/B",
+  "solved_count": 18996,
+  "has_official_ru": true
+}

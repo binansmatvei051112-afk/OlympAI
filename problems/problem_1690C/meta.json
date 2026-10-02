@@ -1,0 +1,23 @@
+{
+  "cf_id": "1690C",
+  "slug": "restoring-the-duration-of-tasks-1690c",
+  "name_en": "Restoring the Duration of Tasks",
+  "name_ru": "Восстановление длительности выполнения заданий",
+  "rating": 800,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1690/C",
+  "solved_count": 28377,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1140B",
+  "slug": "good-string-1140b",
+  "name_en": "Good String",
+  "name_ru": "Хорошая строка",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1140/B",
+  "solved_count": 11805,
+  "has_official_ru": true
+}

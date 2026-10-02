@@ -1,0 +1,21 @@
+{
+  "cf_id": "678A",
+  "slug": "johny-likes-numbers-678a",
+  "name_en": "Johny Likes Numbers",
+  "name_ru": "Вася любит числа",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/678/A",
+  "solved_count": 15528,
+  "has_official_ru": true
+}

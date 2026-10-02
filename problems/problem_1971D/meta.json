@@ -1,0 +1,27 @@
+{
+  "cf_id": "1971D",
+  "slug": "binary-cut-1971d",
+  "name_en": "Binary Cut",
+  "name_ru": "Бинарное разбиение",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1971/D",
+  "solved_count": 31318,
+  "has_official_ru": true
+}

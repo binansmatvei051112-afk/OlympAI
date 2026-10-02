@@ -1,0 +1,23 @@
+{
+  "cf_id": "550C",
+  "slug": "divisibility-by-eight-550c",
+  "name_en": "Divisibility by Eight",
+  "name_ru": "Делимость на восемь",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/550/C",
+  "solved_count": 33068,
+  "has_official_ru": true
+}

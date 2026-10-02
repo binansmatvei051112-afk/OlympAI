@@ -1,0 +1,21 @@
+{
+  "cf_id": "1392D",
+  "slug": "omkar-and-bed-wars-1392d",
+  "name_en": "Omkar and Bed Wars",
+  "name_ru": "Омкар и Война кроватей",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1392/D",
+  "solved_count": 10073,
+  "has_official_ru": true
+}

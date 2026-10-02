@@ -1,0 +1,23 @@
+{
+  "cf_id": "771A",
+  "slug": "bear-and-friendship-condition-771a",
+  "name_en": "Bear and Friendship Condition",
+  "name_ru": "Мишка и условие дружбы",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/771/A",
+  "solved_count": 18285,
+  "has_official_ru": true
+}

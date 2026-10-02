@@ -1,0 +1,23 @@
+{
+  "cf_id": "776A",
+  "slug": "a-serial-killer-776a",
+  "name_en": "A Serial Killer",
+  "name_ru": "Серийный убийца",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/776/A",
+  "solved_count": 13003,
+  "has_official_ru": true
+}

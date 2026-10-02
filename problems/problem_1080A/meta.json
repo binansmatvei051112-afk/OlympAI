@@ -1,0 +1,19 @@
+{
+  "cf_id": "1080A",
+  "slug": "petya-and-origami-1080a",
+  "name_en": "Petya and Origami",
+  "name_ru": "Петя и оригами",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1080/A",
+  "solved_count": 19309,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "22A",
+  "slug": "second-order-statistics-22a",
+  "name_en": "Second Order Statistics",
+  "name_ru": "Вторая порядковая статистика",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/22/A",
+  "solved_count": 28457,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2106D",
+  "slug": "flower-boy-2106d",
+  "name_en": "Flower Boy",
+  "name_ru": "Цветочный мальчик",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2106/D",
+  "solved_count": 12840,
+  "has_official_ru": true
+}

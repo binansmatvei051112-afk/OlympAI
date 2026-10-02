@@ -1,0 +1,21 @@
+{
+  "cf_id": "1979B",
+  "slug": "xor-sequences-1979b",
+  "name_en": "XOR Sequences",
+  "name_ru": "XOR последовательности",
+  "rating": 1000,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1979/B",
+  "solved_count": 26955,
+  "has_official_ru": true
+}

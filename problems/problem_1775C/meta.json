@@ -1,0 +1,21 @@
+{
+  "cf_id": "1775C",
+  "slug": "interesting-sequence-1775c",
+  "name_en": "Interesting Sequence",
+  "name_ru": "Интересный ряд",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1775/C",
+  "solved_count": 15308,
+  "has_official_ru": true
+}

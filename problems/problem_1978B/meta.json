@@ -1,0 +1,25 @@
+{
+  "cf_id": "1978B",
+  "slug": "new-bakery-1978b",
+  "name_en": "New Bakery",
+  "name_ru": "Новая булочная",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1978/B",
+  "solved_count": 25782,
+  "has_official_ru": true
+}

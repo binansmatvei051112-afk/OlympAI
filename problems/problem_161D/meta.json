@@ -1,0 +1,23 @@
+{
+  "cf_id": "161D",
+  "slug": "distance-in-tree-161d",
+  "name_en": "Distance in Tree",
+  "name_ru": "Расстояние в дереве",
+  "rating": 1800,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/161/D",
+  "solved_count": 20756,
+  "has_official_ru": true
+}

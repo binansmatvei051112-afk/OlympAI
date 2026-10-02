@@ -1,0 +1,27 @@
+{
+  "cf_id": "2018A",
+  "slug": "cards-partition-2018a",
+  "name_en": "Cards Partition",
+  "name_ru": "Разбиение карт",
+  "rating": 1600,
+  "tags_en": [
+    "2-sat",
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "2-SAT",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2018/A",
+  "solved_count": 12967,
+  "has_official_ru": true
+}

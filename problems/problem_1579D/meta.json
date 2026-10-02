@@ -1,0 +1,23 @@
+{
+  "cf_id": "1579D",
+  "slug": "productive-meeting-1579d",
+  "name_en": "Productive Meeting",
+  "name_ru": "Продуктивная встреча",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1579/D",
+  "solved_count": 18796,
+  "has_official_ru": true
+}

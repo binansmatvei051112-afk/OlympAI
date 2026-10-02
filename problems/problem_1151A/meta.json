@@ -1,0 +1,21 @@
+{
+  "cf_id": "1151A",
+  "slug": "maxim-and-biology-1151a",
+  "name_en": "Maxim and Biology",
+  "name_ru": "Максим и биология",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1151/A",
+  "solved_count": 12034,
+  "has_official_ru": true
+}

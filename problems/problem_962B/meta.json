@@ -1,0 +1,23 @@
+{
+  "cf_id": "962B",
+  "slug": "students-in-railway-carriage-962b",
+  "name_en": "Students in Railway Carriage",
+  "name_ru": "Студенты в вагоне",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/962/B",
+  "solved_count": 8202,
+  "has_official_ru": true
+}

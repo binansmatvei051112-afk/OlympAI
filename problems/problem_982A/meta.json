@@ -1,0 +1,21 @@
+{
+  "cf_id": "982A",
+  "slug": "row-982a",
+  "name_en": "Row",
+  "name_ru": "Ряд",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/982/A",
+  "solved_count": 9881,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "785B",
+  "slug": "anton-and-classes-785b",
+  "name_en": "Anton and Classes",
+  "name_ru": "Антон и занятия",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/785/B",
+  "solved_count": 10737,
+  "has_official_ru": true
+}

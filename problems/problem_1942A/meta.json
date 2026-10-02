@@ -1,0 +1,21 @@
+{
+  "cf_id": "1942A",
+  "slug": "farmer-john-s-challenge-1942a",
+  "name_en": "Farmer John's Challenge",
+  "name_ru": "Челлендж фермера Джона",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1942/A",
+  "solved_count": 18667,
+  "has_official_ru": true
+}

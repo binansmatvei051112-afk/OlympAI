@@ -1,0 +1,21 @@
+{
+  "cf_id": "1146A",
+  "slug": "love-a-1146a",
+  "name_en": "Love \"A\"",
+  "name_ru": "Любите \"A\"",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1146/A",
+  "solved_count": 23891,
+  "has_official_ru": true
+}

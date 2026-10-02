@@ -1,0 +1,29 @@
+{
+  "cf_id": "1462E2",
+  "slug": "close-tuples-hard-version-1462e2",
+  "name_en": "Close Tuples (hard version)",
+  "name_ru": "Близкие наборы (сложная версия)",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "implementation",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "реализация",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1462/E2",
+  "solved_count": 11869,
+  "has_official_ru": true
+}

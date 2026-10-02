@@ -1,0 +1,21 @@
+{
+  "cf_id": "1711B",
+  "slug": "party-1711b",
+  "name_en": "Party",
+  "name_ru": "Вечеринка",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "graphs"
+  ],
+  "tags_ru": [
+    "перебор",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1711/B",
+  "solved_count": 14720,
+  "has_official_ru": true
+}

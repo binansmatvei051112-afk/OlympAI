@@ -1,0 +1,29 @@
+{
+  "cf_id": "763A",
+  "slug": "timofey-and-a-tree-763a",
+  "name_en": "Timofey and a tree",
+  "name_ru": "Тимофей и береза",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "graphs",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/763/A",
+  "solved_count": 12386,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1194C",
+  "slug": "from-s-to-t-1194c",
+  "name_en": "From S To T",
+  "name_ru": "От S к T",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1194/C",
+  "solved_count": 14846,
+  "has_official_ru": true
+}

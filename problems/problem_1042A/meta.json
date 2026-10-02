@@ -1,0 +1,21 @@
+{
+  "cf_id": "1042A",
+  "slug": "benches-1042a",
+  "name_en": "Benches",
+  "name_ru": "Лавочки",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1042/A",
+  "solved_count": 14300,
+  "has_official_ru": true
+}

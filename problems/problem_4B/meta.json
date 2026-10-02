@@ -1,0 +1,21 @@
+{
+  "cf_id": "4B",
+  "slug": "before-an-exam-4b",
+  "name_en": "Before an Exam",
+  "name_ru": "Перед экзаменом",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/4/B",
+  "solved_count": 30740,
+  "has_official_ru": true
+}

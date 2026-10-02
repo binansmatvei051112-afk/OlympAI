@@ -1,0 +1,23 @@
+{
+  "cf_id": "1734A",
+  "slug": "select-three-sticks-1734a",
+  "name_en": "Select Three Sticks",
+  "name_ru": "Выбор трех палочек",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1734/A",
+  "solved_count": 22585,
+  "has_official_ru": true
+}

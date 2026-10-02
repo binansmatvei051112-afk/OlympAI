@@ -1,0 +1,23 @@
+{
+  "cf_id": "1618D",
+  "slug": "array-and-operations-1618d",
+  "name_en": "Array and Operations",
+  "name_ru": "Массив и операции",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1618/D",
+  "solved_count": 21238,
+  "has_official_ru": true
+}

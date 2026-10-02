@@ -1,0 +1,23 @@
+{
+  "cf_id": "919A",
+  "slug": "supermarket-919a",
+  "name_en": "Supermarket",
+  "name_ru": "Супермаркет",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/919/A",
+  "solved_count": 17087,
+  "has_official_ru": true
+}

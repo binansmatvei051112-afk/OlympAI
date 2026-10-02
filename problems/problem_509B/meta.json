@@ -1,0 +1,23 @@
+{
+  "cf_id": "509B",
+  "slug": "painting-pebbles-509b",
+  "name_en": "Painting Pebbles",
+  "name_ru": "Раскраска шаров",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/509/B",
+  "solved_count": 10035,
+  "has_official_ru": true
+}

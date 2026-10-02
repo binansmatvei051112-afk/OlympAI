@@ -1,0 +1,23 @@
+{
+  "cf_id": "864B",
+  "slug": "polycarp-and-letters-864b",
+  "name_en": "Polycarp and Letters",
+  "name_ru": "Поликарп и буквы",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/864/B",
+  "solved_count": 10128,
+  "has_official_ru": true
+}

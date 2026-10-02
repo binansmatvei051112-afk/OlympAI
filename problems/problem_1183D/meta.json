@@ -1,0 +1,21 @@
+{
+  "cf_id": "1183D",
+  "slug": "candy-box-easy-version-1183d",
+  "name_en": "Candy Box (easy version)",
+  "name_ru": "Коробка с конфетами (легкая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1183/D",
+  "solved_count": 22273,
+  "has_official_ru": true
+}

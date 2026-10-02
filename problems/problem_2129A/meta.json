@@ -1,0 +1,29 @@
+{
+  "cf_id": "2129A",
+  "slug": "double-perspective-2129a",
+  "name_en": "Double Perspective",
+  "name_ru": "Двойная перспектива",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "dp",
+    "dsu",
+    "graphs",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2129/A",
+  "solved_count": 19384,
+  "has_official_ru": true
+}

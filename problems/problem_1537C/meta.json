@@ -1,0 +1,25 @@
+{
+  "cf_id": "1537C",
+  "slug": "challenging-cliffs-1537c",
+  "name_en": "Challenging Cliffs",
+  "name_ru": "Сложные скалы",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1537/C",
+  "solved_count": 31001,
+  "has_official_ru": true
+}

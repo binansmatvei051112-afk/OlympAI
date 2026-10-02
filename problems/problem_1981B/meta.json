@@ -1,0 +1,21 @@
+{
+  "cf_id": "1981B",
+  "slug": "turtle-and-an-infinite-sequence-1981b",
+  "name_en": "Turtle and an Infinite Sequence",
+  "name_ru": "Черепаха и бесконечная последовательность",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1981/B",
+  "solved_count": 16926,
+  "has_official_ru": true
+}

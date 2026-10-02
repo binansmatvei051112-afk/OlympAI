@@ -1,0 +1,25 @@
+{
+  "cf_id": "416C",
+  "slug": "booking-system-416c",
+  "name_en": "Booking System",
+  "name_ru": "Система бронирования",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/416/C",
+  "solved_count": 8863,
+  "has_official_ru": true
+}

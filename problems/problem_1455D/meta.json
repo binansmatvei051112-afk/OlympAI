@@ -1,0 +1,23 @@
+{
+  "cf_id": "1455D",
+  "slug": "sequence-and-swaps-1455d",
+  "name_en": "Sequence and Swaps",
+  "name_ru": "Последовательность и обмены",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1455/D",
+  "solved_count": 13394,
+  "has_official_ru": true
+}

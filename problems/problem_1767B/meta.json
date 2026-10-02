@@ -1,0 +1,23 @@
+{
+  "cf_id": "1767B",
+  "slug": "block-towers-1767b",
+  "name_en": "Block Towers",
+  "name_ru": "Башни из кубиков",
+  "rating": 800,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1767/B",
+  "solved_count": 22296,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "459A",
+  "slug": "pashmak-and-garden-459a",
+  "name_en": "Pashmak and Garden",
+  "name_ru": "Пашмак и сад",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/459/A",
+  "solved_count": 37176,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1840A",
+  "slug": "cipher-shifer-1840a",
+  "name_en": "Cipher Shifer",
+  "name_ru": "Шифр шифер",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1840/A",
+  "solved_count": 39173,
+  "has_official_ru": true
+}

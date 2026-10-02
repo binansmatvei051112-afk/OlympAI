@@ -1,0 +1,21 @@
+{
+  "cf_id": "1324B",
+  "slug": "yet-another-palindrome-problem-1324b",
+  "name_en": "Yet Another Palindrome Problem",
+  "name_ru": "Еще одна задача про палиндромы",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1324/B",
+  "solved_count": 31125,
+  "has_official_ru": true
+}

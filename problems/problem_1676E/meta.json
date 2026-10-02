@@ -1,0 +1,23 @@
+{
+  "cf_id": "1676E",
+  "slug": "eating-queries-1676e",
+  "name_en": "Eating Queries",
+  "name_ru": "Запросы на поедание конфет",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/E",
+  "solved_count": 34731,
+  "has_official_ru": true
+}

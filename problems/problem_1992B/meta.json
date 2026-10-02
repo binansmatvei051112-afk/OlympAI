@@ -1,0 +1,23 @@
+{
+  "cf_id": "1992B",
+  "slug": "angry-monk-1992b",
+  "name_en": "Angry Monk",
+  "name_ru": "Злой Monk",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1992/B",
+  "solved_count": 38687,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1065A",
+  "slug": "vasya-and-chocolate-1065a",
+  "name_en": "Vasya and Chocolate",
+  "name_ru": "Вася и шоколадки",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1065/A",
+  "solved_count": 15377,
+  "has_official_ru": true
+}

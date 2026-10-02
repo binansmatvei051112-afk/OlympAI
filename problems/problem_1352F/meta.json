@@ -1,0 +1,23 @@
+{
+  "cf_id": "1352F",
+  "slug": "binary-string-reconstruction-1352f",
+  "name_en": "Binary String Reconstruction",
+  "name_ru": "Восстановление 01-строки",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1352/F",
+  "solved_count": 20012,
+  "has_official_ru": true
+}

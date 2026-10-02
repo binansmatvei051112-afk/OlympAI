@@ -1,0 +1,21 @@
+{
+  "cf_id": "2155A",
+  "slug": "el-fucho-2155a",
+  "name_en": "El fucho",
+  "name_ru": "Эль фучо",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2155/A",
+  "solved_count": 26299,
+  "has_official_ru": true
+}

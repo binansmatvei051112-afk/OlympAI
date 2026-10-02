@@ -1,0 +1,31 @@
+{
+  "cf_id": "1935C",
+  "slug": "messenger-in-mac-1935c",
+  "name_en": "Messenger in MAC",
+  "name_ru": "Мессенджер в ЦПМ",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1935/C",
+  "solved_count": 10023,
+  "has_official_ru": true
+}

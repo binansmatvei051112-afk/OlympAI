@@ -1,0 +1,23 @@
+{
+  "cf_id": "1375D",
+  "slug": "replace-by-mex-1375d",
+  "name_en": "Replace by MEX",
+  "name_ru": "Заменить на MEX",
+  "rating": 1900,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1375/D",
+  "solved_count": 10353,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "340D",
+  "slug": "bubble-sort-graph-340d",
+  "name_en": "Bubble Sort Graph",
+  "name_ru": "Граф сортировки пузырьком",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/340/D",
+  "solved_count": 8067,
+  "has_official_ru": true
+}

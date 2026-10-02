@@ -1,0 +1,21 @@
+{
+  "cf_id": "2169B",
+  "slug": "drifting-away-2169b",
+  "name_en": "Drifting Away",
+  "name_ru": "Уплывая вдаль",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2169/B",
+  "solved_count": 17152,
+  "has_official_ru": true
+}

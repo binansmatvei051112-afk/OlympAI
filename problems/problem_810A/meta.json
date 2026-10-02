@@ -1,0 +1,21 @@
+{
+  "cf_id": "810A",
+  "slug": "straight-a-810a",
+  "name_en": "Straight «A»",
+  "name_ru": "На отлично!",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/810/A",
+  "solved_count": 9431,
+  "has_official_ru": true
+}

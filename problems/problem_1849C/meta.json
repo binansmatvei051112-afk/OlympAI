@@ -1,0 +1,27 @@
+{
+  "cf_id": "1849C",
+  "slug": "binary-string-copying-1849c",
+  "name_en": "Binary String Copying",
+  "name_ru": "Копирование бинарной строки",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "hashing",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "хеширование",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1849/C",
+  "solved_count": 12850,
+  "has_official_ru": true
+}

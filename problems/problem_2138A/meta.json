@@ -1,0 +1,23 @@
+{
+  "cf_id": "2138A",
+  "slug": "cake-assignment-2138a",
+  "name_en": "Cake Assignment",
+  "name_ru": "Распределение тортов",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2138/A",
+  "solved_count": 17964,
+  "has_official_ru": true
+}

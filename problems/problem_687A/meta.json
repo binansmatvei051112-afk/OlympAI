@@ -1,0 +1,21 @@
+{
+  "cf_id": "687A",
+  "slug": "np-hard-problem-687a",
+  "name_en": "NP-Hard Problem",
+  "name_ru": "NP-трудная задача",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/687/A",
+  "solved_count": 17150,
+  "has_official_ru": true
+}

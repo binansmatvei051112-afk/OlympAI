@@ -1,0 +1,19 @@
+{
+  "cf_id": "922B",
+  "slug": "magic-forest-922b",
+  "name_en": "Magic Forest",
+  "name_ru": "Волшебный лес",
+  "rating": 1300,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/922/B",
+  "solved_count": 9672,
+  "has_official_ru": true
+}

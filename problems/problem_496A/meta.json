@@ -1,0 +1,23 @@
+{
+  "cf_id": "496A",
+  "slug": "minimum-difficulty-496a",
+  "name_en": "Minimum Difficulty",
+  "name_ru": "Минимальная сложность",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/496/A",
+  "solved_count": 17324,
+  "has_official_ru": true
+}

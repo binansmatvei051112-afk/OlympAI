@@ -1,0 +1,21 @@
+{
+  "cf_id": "1409D",
+  "slug": "decrease-the-sum-of-digits-1409d",
+  "name_en": "Decrease the Sum of Digits",
+  "name_ru": "Уменьшение суммы цифр",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1409/D",
+  "solved_count": 21807,
+  "has_official_ru": true
+}

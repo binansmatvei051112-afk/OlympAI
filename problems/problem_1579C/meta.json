@@ -1,0 +1,21 @@
+{
+  "cf_id": "1579C",
+  "slug": "ticks-1579c",
+  "name_en": "Ticks",
+  "name_ru": "Галочки",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1579/C",
+  "solved_count": 11802,
+  "has_official_ru": true
+}

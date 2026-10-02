@@ -1,0 +1,27 @@
+{
+  "cf_id": "659E",
+  "slug": "new-reform-659e",
+  "name_en": "New Reform",
+  "name_ru": "Новая реформа",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/659/E",
+  "solved_count": 8192,
+  "has_official_ru": true
+}

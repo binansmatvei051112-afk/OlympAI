@@ -1,0 +1,23 @@
+{
+  "cf_id": "1152A",
+  "slug": "neko-finds-grapes-1152a",
+  "name_en": "Neko Finds Grapes",
+  "name_ru": "Неко и виноград",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1152/A",
+  "solved_count": 16350,
+  "has_official_ru": true
+}

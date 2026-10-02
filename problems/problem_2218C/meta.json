@@ -1,0 +1,23 @@
+{
+  "cf_id": "2218C",
+  "slug": "the-67th-permutation-problem-2218c",
+  "name_en": "The 67th Permutation Problem",
+  "name_ru": "67-я задача на перестановки",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2218/C",
+  "solved_count": 32347,
+  "has_official_ru": true
+}

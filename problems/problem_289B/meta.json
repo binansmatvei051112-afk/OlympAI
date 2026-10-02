@@ -1,0 +1,27 @@
+{
+  "cf_id": "289B",
+  "slug": "polo-the-penguin-and-matrix-289b",
+  "name_en": "Polo the Penguin and Matrix",
+  "name_ru": "Пингвин Поло и матрица",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation",
+    "sortings",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация",
+    "сортировки",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/289/B",
+  "solved_count": 19294,
+  "has_official_ru": true
+}

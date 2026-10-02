@@ -1,0 +1,27 @@
+{
+  "cf_id": "1534C",
+  "slug": "little-alawn-s-puzzle-1534c",
+  "name_en": "Little Alawn's Puzzle",
+  "name_ru": "Головоломка маленького Алана",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "dsu",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1534/C",
+  "solved_count": 14085,
+  "has_official_ru": true
+}

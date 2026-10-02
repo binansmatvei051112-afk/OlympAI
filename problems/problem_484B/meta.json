@@ -1,0 +1,25 @@
+{
+  "cf_id": "484B",
+  "slug": "maximum-value-484b",
+  "name_en": "Maximum Value",
+  "name_ru": "Максимальное значение",
+  "rating": 2100,
+  "tags_en": [
+    "binary search",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/484/B",
+  "solved_count": 7906,
+  "has_official_ru": true
+}

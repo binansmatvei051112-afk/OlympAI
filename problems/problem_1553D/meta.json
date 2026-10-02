@@ -1,0 +1,25 @@
+{
+  "cf_id": "1553D",
+  "slug": "backspace-1553d",
+  "name_en": "Backspace",
+  "name_ru": "Backspace",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1553/D",
+  "solved_count": 15380,
+  "has_official_ru": true
+}

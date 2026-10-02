@@ -1,0 +1,19 @@
+{
+  "cf_id": "2093A",
+  "slug": "ideal-generator-2093a",
+  "name_en": "Ideal Generator",
+  "name_ru": "Идеальный генератор",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2093/A",
+  "solved_count": 41903,
+  "has_official_ru": true
+}

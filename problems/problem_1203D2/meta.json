@@ -1,0 +1,25 @@
+{
+  "cf_id": "1203D2",
+  "slug": "remove-the-substring-hard-version-1203d2",
+  "name_en": "Remove the Substring (hard version)",
+  "name_ru": "Удалите подстроку (сложная версия)",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1203/D2",
+  "solved_count": 8466,
+  "has_official_ru": true
+}

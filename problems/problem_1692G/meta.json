@@ -1,0 +1,25 @@
+{
+  "cf_id": "1692G",
+  "slug": "2-sort-1692g",
+  "name_en": "2^Sort",
+  "name_ru": "2^Сортировка",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1692/G",
+  "solved_count": 28694,
+  "has_official_ru": true
+}

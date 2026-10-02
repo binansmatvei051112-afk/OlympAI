@@ -1,0 +1,21 @@
+{
+  "cf_id": "1876A",
+  "slug": "helmets-in-night-light-1876a",
+  "name_en": "Helmets in Night Light",
+  "name_ru": "Шлемы в светлой ночи",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1876/A",
+  "solved_count": 40076,
+  "has_official_ru": true
+}

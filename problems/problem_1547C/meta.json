@@ -1,0 +1,21 @@
+{
+  "cf_id": "1547C",
+  "slug": "pair-programming-1547c",
+  "name_en": "Pair Programming",
+  "name_ru": "Парное программирование",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1547/C",
+  "solved_count": 24796,
+  "has_official_ru": true
+}

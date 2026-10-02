@@ -1,0 +1,19 @@
+{
+  "cf_id": "999C",
+  "slug": "alphabetic-removals-999c",
+  "name_en": "Alphabetic Removals",
+  "name_ru": "Алфавитное удаление",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/999/C",
+  "solved_count": 21445,
+  "has_official_ru": true
+}

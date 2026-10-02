@@ -1,0 +1,23 @@
+{
+  "cf_id": "2072C",
+  "slug": "creating-keys-for-storages-has-become-my-main-skill-2072c",
+  "name_en": "Creating Keys for StORages Has Become My Main Skill",
+  "name_ru": "Создание ключей от хранИЛИщ стало моим основным навыком",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2072/C",
+  "solved_count": 20215,
+  "has_official_ru": true
+}

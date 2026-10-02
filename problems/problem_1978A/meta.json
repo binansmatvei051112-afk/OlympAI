@@ -1,0 +1,23 @@
+{
+  "cf_id": "1978A",
+  "slug": "alice-and-books-1978a",
+  "name_en": "Alice and Books",
+  "name_ru": "Алиса и книги",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1978/A",
+  "solved_count": 28995,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1832A",
+  "slug": "new-palindrome-1832a",
+  "name_en": "New Palindrome",
+  "name_ru": "Новый палиндром",
+  "rating": 800,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1832/A",
+  "solved_count": 29693,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "570C",
+  "slug": "replacement-570c",
+  "name_en": "Replacement",
+  "name_ru": "Замены",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/570/C",
+  "solved_count": 9635,
+  "has_official_ru": true
+}

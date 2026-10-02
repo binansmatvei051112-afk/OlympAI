@@ -1,0 +1,27 @@
+{
+  "cf_id": "1332C",
+  "slug": "k-complete-word-1332c",
+  "name_en": "K-Complete Word",
+  "name_ru": "K-полное слово",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1332/C",
+  "solved_count": 22182,
+  "has_official_ru": true
+}

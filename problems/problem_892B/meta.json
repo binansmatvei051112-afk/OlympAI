@@ -1,0 +1,23 @@
+{
+  "cf_id": "892B",
+  "slug": "wrath-892b",
+  "name_en": "Wrath",
+  "name_ru": "Гнев",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/892/B",
+  "solved_count": 10306,
+  "has_official_ru": true
+}

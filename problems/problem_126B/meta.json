@@ -1,0 +1,27 @@
+{
+  "cf_id": "126B",
+  "slug": "password-126b",
+  "name_en": "Password",
+  "name_ru": "Пароль",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "hashing",
+    "string suffix structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "хеширование",
+    "суффиксные структуры",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/126/B",
+  "solved_count": 26617,
+  "has_official_ru": true
+}

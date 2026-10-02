@@ -1,0 +1,23 @@
+{
+  "cf_id": "1323B",
+  "slug": "count-subrectangles-1323b",
+  "name_en": "Count Subrectangles",
+  "name_ru": "Посчитай подпрямоугольники",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1323/B",
+  "solved_count": 12625,
+  "has_official_ru": true
+}

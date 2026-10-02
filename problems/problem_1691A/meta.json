@@ -1,0 +1,23 @@
+{
+  "cf_id": "1691A",
+  "slug": "beat-the-odds-1691a",
+  "name_en": "Beat The Odds",
+  "name_ru": "Нет нечетности!",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1691/A",
+  "solved_count": 32650,
+  "has_official_ru": true
+}

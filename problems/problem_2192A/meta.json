@@ -1,0 +1,21 @@
+{
+  "cf_id": "2192A",
+  "slug": "string-rotation-game-2192a",
+  "name_en": "String Rotation Game",
+  "name_ru": "Игра со сдвигом строк",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2192/A",
+  "solved_count": 19287,
+  "has_official_ru": true
+}

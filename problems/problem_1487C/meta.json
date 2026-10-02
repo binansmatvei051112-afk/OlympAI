@@ -1,0 +1,31 @@
+{
+  "cf_id": "1487C",
+  "slug": "minimum-ties-1487c",
+  "name_en": "Minimum Ties",
+  "name_ru": "Как можно меньше ничьих",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dfs and similar",
+    "graphs",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1487/C",
+  "solved_count": 15643,
+  "has_official_ru": true
+}

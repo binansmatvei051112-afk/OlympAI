@@ -1,0 +1,25 @@
+{
+  "cf_id": "1682C",
+  "slug": "lis-or-reverse-lis-1682c",
+  "name_en": "LIS or Reverse LIS?",
+  "name_ru": "LIS или перевернутая LIS?",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1682/C",
+  "solved_count": 16769,
+  "has_official_ru": true
+}

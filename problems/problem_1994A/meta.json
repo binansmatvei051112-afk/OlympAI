@@ -1,0 +1,23 @@
+{
+  "cf_id": "1994A",
+  "slug": "diverse-game-1994a",
+  "name_en": "Diverse Game",
+  "name_ru": "Разнообразная игра",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1994/A",
+  "solved_count": 22543,
+  "has_official_ru": true
+}

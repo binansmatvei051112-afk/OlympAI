@@ -1,0 +1,23 @@
+{
+  "cf_id": "1213D2",
+  "slug": "equalizing-by-division-hard-version-1213d2",
+  "name_en": "Equalizing by Division (hard version)",
+  "name_ru": "Приравнивание делением (сложная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1213/D2",
+  "solved_count": 12451,
+  "has_official_ru": true
+}

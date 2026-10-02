@@ -1,0 +1,23 @@
+{
+  "cf_id": "1506C",
+  "slug": "double-ended-strings-1506c",
+  "name_en": "Double-ended Strings",
+  "name_ru": "Двусторонние строки",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1506/C",
+  "solved_count": 38719,
+  "has_official_ru": true
+}

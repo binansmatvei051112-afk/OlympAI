@@ -1,0 +1,23 @@
+{
+  "cf_id": "1494A",
+  "slug": "abc-string-1494a",
+  "name_en": "ABC String",
+  "name_ru": "Строка ABC",
+  "rating": 900,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1494/A",
+  "solved_count": 23131,
+  "has_official_ru": true
+}

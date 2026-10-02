@@ -1,0 +1,23 @@
+{
+  "cf_id": "1512E",
+  "slug": "permutation-by-sum-1512e",
+  "name_en": "Permutation by Sum",
+  "name_ru": "Перестановка по сумме",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1512/E",
+  "solved_count": 11566,
+  "has_official_ru": true
+}

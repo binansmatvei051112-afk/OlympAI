@@ -1,0 +1,19 @@
+{
+  "cf_id": "985B",
+  "slug": "switches-and-lamps-985b",
+  "name_en": "Switches and Lamps",
+  "name_ru": "Переключатели и лампы",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/985/B",
+  "solved_count": 8037,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1196C",
+  "slug": "robot-breakout-1196c",
+  "name_en": "Robot Breakout",
+  "name_ru": "Побег роботов",
+  "rating": 1500,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1196/C",
+  "solved_count": 9880,
+  "has_official_ru": true
+}

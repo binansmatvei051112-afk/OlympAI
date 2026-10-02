@@ -1,0 +1,19 @@
+{
+  "cf_id": "984A",
+  "slug": "game-984a",
+  "name_en": "Game",
+  "name_ru": "Игра",
+  "rating": 800,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/984/A",
+  "solved_count": 20955,
+  "has_official_ru": true
+}

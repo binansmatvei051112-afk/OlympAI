@@ -1,0 +1,23 @@
+{
+  "cf_id": "2091B",
+  "slug": "team-training-2091b",
+  "name_en": "Team Training",
+  "name_ru": "Командная тренировка",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2091/B",
+  "solved_count": 33364,
+  "has_official_ru": true
+}

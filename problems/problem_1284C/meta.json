@@ -1,0 +1,21 @@
+{
+  "cf_id": "1284C",
+  "slug": "new-year-and-permutation-1284c",
+  "name_en": "New Year and Permutation",
+  "name_ru": "Новый год и перестановка",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1284/C",
+  "solved_count": 9050,
+  "has_official_ru": true
+}

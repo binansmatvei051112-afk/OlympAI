@@ -1,0 +1,27 @@
+{
+  "cf_id": "1720B",
+  "slug": "interesting-sum-1720b",
+  "name_en": "Interesting Sum",
+  "name_ru": "Интересная сумма",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1720/B",
+  "solved_count": 22609,
+  "has_official_ru": true
+}

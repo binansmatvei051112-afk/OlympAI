@@ -1,0 +1,23 @@
+{
+  "cf_id": "463C",
+  "slug": "gargari-and-bishops-463c",
+  "name_en": "Gargari and Bishops",
+  "name_ru": "Gargari и слоны",
+  "rating": 1900,
+  "tags_en": [
+    "greedy",
+    "hashing",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "хеширование",
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/463/C",
+  "solved_count": 9312,
+  "has_official_ru": true
+}

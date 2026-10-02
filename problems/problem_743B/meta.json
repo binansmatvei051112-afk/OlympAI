@@ -1,0 +1,25 @@
+{
+  "cf_id": "743B",
+  "slug": "chloe-and-the-sequence-743b",
+  "name_en": "Chloe and the sequence",
+  "name_ru": "Хлоя и последовательность",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/743/B",
+  "solved_count": 16249,
+  "has_official_ru": true
+}

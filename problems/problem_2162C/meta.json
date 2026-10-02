@@ -1,0 +1,23 @@
+{
+  "cf_id": "2162C",
+  "slug": "beautiful-xor-2162c",
+  "name_en": "Beautiful XOR",
+  "name_ru": "Красивый XOR",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2162/C",
+  "solved_count": 22675,
+  "has_official_ru": true
+}

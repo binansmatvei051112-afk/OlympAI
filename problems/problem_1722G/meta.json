@@ -1,0 +1,23 @@
+{
+  "cf_id": "1722G",
+  "slug": "even-odd-xor-1722g",
+  "name_en": "Even-Odd XOR",
+  "name_ru": "Чётный-нечётный XOR",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1722/G",
+  "solved_count": 14874,
+  "has_official_ru": true
+}

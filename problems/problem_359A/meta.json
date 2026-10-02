@@ -1,0 +1,23 @@
+{
+  "cf_id": "359A",
+  "slug": "table-359a",
+  "name_en": "Table",
+  "name_ru": "Таблица",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/359/A",
+  "solved_count": 9360,
+  "has_official_ru": true
+}

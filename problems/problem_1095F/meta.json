@@ -1,0 +1,23 @@
+{
+  "cf_id": "1095F",
+  "slug": "make-it-connected-1095f",
+  "name_en": "Make It Connected",
+  "name_ru": "Сделай связным",
+  "rating": 1900,
+  "tags_en": [
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1095/F",
+  "solved_count": 8062,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "106A",
+  "slug": "card-game-106a",
+  "name_en": "Card Game",
+  "name_ru": "Дурак",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/106/A",
+  "solved_count": 8667,
+  "has_official_ru": true
+}

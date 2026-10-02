@@ -1,0 +1,19 @@
+{
+  "cf_id": "583A",
+  "slug": "asphalting-roads-583a",
+  "name_en": "Asphalting Roads",
+  "name_ru": "Асфальтирование дорог",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/583/A",
+  "solved_count": 11828,
+  "has_official_ru": true
+}

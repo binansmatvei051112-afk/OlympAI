@@ -1,0 +1,23 @@
+{
+  "cf_id": "2033C",
+  "slug": "sakurako-s-field-trip-2033c",
+  "name_en": "Sakurako's Field Trip",
+  "name_ru": "Экскурсия Сакурако",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2033/C",
+  "solved_count": 18505,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1093C",
+  "slug": "mishka-and-the-last-exam-1093c",
+  "name_en": "Mishka and the Last Exam",
+  "name_ru": "Мишка и последний экзамен",
+  "rating": 1300,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1093/C",
+  "solved_count": 9782,
+  "has_official_ru": true
+}

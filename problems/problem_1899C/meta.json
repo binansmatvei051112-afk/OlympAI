@@ -1,0 +1,23 @@
+{
+  "cf_id": "1899C",
+  "slug": "yarik-and-array-1899c",
+  "name_en": "Yarik and Array",
+  "name_ru": "Ярик и массив",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1899/C",
+  "solved_count": 38915,
+  "has_official_ru": true
+}

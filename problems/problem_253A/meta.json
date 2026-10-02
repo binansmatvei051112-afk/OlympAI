@@ -1,0 +1,19 @@
+{
+  "cf_id": "253A",
+  "slug": "boys-and-girls-253a",
+  "name_en": "Boys and Girls",
+  "name_ru": "Мальчики и девочки",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/253/A",
+  "solved_count": 12344,
+  "has_official_ru": true
+}

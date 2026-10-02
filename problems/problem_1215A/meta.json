@@ -1,0 +1,23 @@
+{
+  "cf_id": "1215A",
+  "slug": "yellow-cards-1215a",
+  "name_en": "Yellow Cards",
+  "name_ru": "Желтые карточки",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1215/A",
+  "solved_count": 12344,
+  "has_official_ru": true
+}

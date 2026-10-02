@@ -1,0 +1,23 @@
+{
+  "cf_id": "960B",
+  "slug": "minimize-the-error-960b",
+  "name_en": "Minimize the error",
+  "name_ru": "Минимизация ошибки",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/960/B",
+  "solved_count": 13641,
+  "has_official_ru": true
+}

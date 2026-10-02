@@ -1,0 +1,19 @@
+{
+  "cf_id": "6B",
+  "slug": "president-s-office-6b",
+  "name_en": "President's Office",
+  "name_ru": "Кабинет президента",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/6/B",
+  "solved_count": 15360,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1843C",
+  "slug": "sum-in-binary-tree-1843c",
+  "name_en": "Sum in Binary Tree",
+  "name_ru": "Сумма в бинарном дереве",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1843/C",
+  "solved_count": 40814,
+  "has_official_ru": true
+}

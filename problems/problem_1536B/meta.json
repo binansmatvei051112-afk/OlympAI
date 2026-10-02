@@ -1,0 +1,23 @@
+{
+  "cf_id": "1536B",
+  "slug": "prinzessin-der-verurteilung-1536b",
+  "name_en": "Prinzessin der Verurteilung",
+  "name_ru": "Принцесса Веруртейлунга",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1536/B",
+  "solved_count": 26995,
+  "has_official_ru": true
+}

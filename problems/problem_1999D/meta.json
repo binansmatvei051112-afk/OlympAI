@@ -1,0 +1,23 @@
+{
+  "cf_id": "1999D",
+  "slug": "slavic-s-exam-1999d",
+  "name_en": "Slavic's Exam",
+  "name_ru": "Экзамен Славика",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1999/D",
+  "solved_count": 33530,
+  "has_official_ru": true
+}

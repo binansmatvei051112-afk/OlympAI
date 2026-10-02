@@ -1,0 +1,23 @@
+{
+  "cf_id": "246A",
+  "slug": "buggy-sorting-246a",
+  "name_en": "Buggy Sorting",
+  "name_ru": "Неудачная сортировка",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/246/A",
+  "solved_count": 10384,
+  "has_official_ru": true
+}

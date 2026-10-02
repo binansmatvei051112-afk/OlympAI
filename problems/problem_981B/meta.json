@@ -1,0 +1,19 @@
+{
+  "cf_id": "981B",
+  "slug": "businessmen-problems-981b",
+  "name_en": "Businessmen Problems",
+  "name_ru": "Проблемы бизнесменов",
+  "rating": 1000,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/981/B",
+  "solved_count": 8171,
+  "has_official_ru": true
+}

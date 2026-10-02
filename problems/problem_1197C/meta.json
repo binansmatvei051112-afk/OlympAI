@@ -1,0 +1,21 @@
+{
+  "cf_id": "1197C",
+  "slug": "array-splitting-1197c",
+  "name_en": "Array Splitting",
+  "name_ru": "Разделение массива",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1197/C",
+  "solved_count": 15517,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1857B",
+  "slug": "maximum-rounding-1857b",
+  "name_en": "Maximum Rounding",
+  "name_ru": "Максимальное округление",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1857/B",
+  "solved_count": 25048,
+  "has_official_ru": true
+}

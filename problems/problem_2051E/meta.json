@@ -1,0 +1,27 @@
+{
+  "cf_id": "2051E",
+  "slug": "best-price-2051e",
+  "name_en": "Best Price",
+  "name_ru": "Лучшая цена",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2051/E",
+  "solved_count": 12497,
+  "has_official_ru": true
+}

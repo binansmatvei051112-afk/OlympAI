@@ -1,0 +1,21 @@
+{
+  "cf_id": "2110A",
+  "slug": "fashionable-array-2110a",
+  "name_en": "Fashionable Array",
+  "name_ru": "Модный массив",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2110/A",
+  "solved_count": 30481,
+  "has_official_ru": true
+}

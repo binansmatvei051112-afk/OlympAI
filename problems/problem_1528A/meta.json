@@ -1,0 +1,27 @@
+{
+  "cf_id": "1528A",
+  "slug": "parsa-s-humongous-tree-1528a",
+  "name_en": "Parsa's Humongous Tree",
+  "name_ru": "Огромное дерево Parsa",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "divide and conquer",
+    "dp",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1528/A",
+  "solved_count": 20372,
+  "has_official_ru": true
+}

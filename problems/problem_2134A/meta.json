@@ -1,0 +1,23 @@
+{
+  "cf_id": "2134A",
+  "slug": "painting-with-two-colors-2134a",
+  "name_en": "Painting With Two Colors",
+  "name_ru": "Раскраска двумя цветами",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2134/A",
+  "solved_count": 27684,
+  "has_official_ru": true
+}

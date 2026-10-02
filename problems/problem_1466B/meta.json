@@ -1,0 +1,21 @@
+{
+  "cf_id": "1466B",
+  "slug": "last-minute-enhancements-1466b",
+  "name_en": "Last minute enhancements",
+  "name_ru": "Улучшения в последнюю минуту",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1466/B",
+  "solved_count": 23711,
+  "has_official_ru": true
+}

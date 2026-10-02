@@ -1,0 +1,19 @@
+{
+  "cf_id": "821A",
+  "slug": "okabe-and-future-gadget-laboratory-821a",
+  "name_en": "Okabe and Future Gadget Laboratory",
+  "name_ru": "Окабэ и Лаборатория гаджетов будущего",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/821/A",
+  "solved_count": 9068,
+  "has_official_ru": true
+}

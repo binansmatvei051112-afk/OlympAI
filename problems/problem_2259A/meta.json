@@ -1,0 +1,23 @@
+{
+  "cf_id": "2259A",
+  "slug": "moo-language-school-2259a",
+  "name_en": "Moo Language School",
+  "name_ru": "Школа языка Му",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2259/A",
+  "solved_count": 27322,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1927C",
+  "slug": "choose-the-different-ones-1927c",
+  "name_en": "Choose the Different Ones!",
+  "name_ru": "Выбери различные!",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1927/C",
+  "solved_count": 32155,
+  "has_official_ru": true
+}

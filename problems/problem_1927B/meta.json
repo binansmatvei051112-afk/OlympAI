@@ -1,0 +1,23 @@
+{
+  "cf_id": "1927B",
+  "slug": "following-the-string-1927b",
+  "name_en": "Following the String",
+  "name_ru": "По следам строки",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1927/B",
+  "solved_count": 38907,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "922A",
+  "slug": "cloning-toys-922a",
+  "name_en": "Cloning Toys",
+  "name_ru": "Клонирование игрушек",
+  "rating": 1300,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/922/A",
+  "solved_count": 12744,
+  "has_official_ru": true
+}

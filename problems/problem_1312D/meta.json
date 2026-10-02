@@ -1,0 +1,21 @@
+{
+  "cf_id": "1312D",
+  "slug": "count-the-arrays-1312d",
+  "name_en": "Count the Arrays",
+  "name_ru": "Посчитайте массивы",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1312/D",
+  "solved_count": 10940,
+  "has_official_ru": true
+}

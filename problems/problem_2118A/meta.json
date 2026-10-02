@@ -1,0 +1,21 @@
+{
+  "cf_id": "2118A",
+  "slug": "equal-subsequences-2118a",
+  "name_en": "Equal Subsequences",
+  "name_ru": "Равные подпоследовательности",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2118/A",
+  "solved_count": 29615,
+  "has_official_ru": true
+}

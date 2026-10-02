@@ -1,0 +1,23 @@
+{
+  "cf_id": "2143B",
+  "slug": "discounts-2143b",
+  "name_en": "Discounts",
+  "name_ru": "Скидки",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2143/B",
+  "solved_count": 22617,
+  "has_official_ru": true
+}

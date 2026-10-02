@@ -1,0 +1,29 @@
+{
+  "cf_id": "1868B1",
+  "slug": "candy-party-easy-version-1868b1",
+  "name_en": "Candy Party (Easy Version)",
+  "name_ru": "Конфетная вечеринка (простая версия)",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1868/B1",
+  "solved_count": 8496,
+  "has_official_ru": true
+}

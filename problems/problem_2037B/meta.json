@@ -1,0 +1,21 @@
+{
+  "cf_id": "2037B",
+  "slug": "intercepted-inputs-2037b",
+  "name_en": "Intercepted Inputs",
+  "name_ru": "Перехваченные входные данные",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2037/B",
+  "solved_count": 25946,
+  "has_official_ru": true
+}

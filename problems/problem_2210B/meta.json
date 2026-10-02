@@ -1,0 +1,21 @@
+{
+  "cf_id": "2210B",
+  "slug": "simply-sitting-on-chairs-2210b",
+  "name_en": "Simply Sitting on Chairs",
+  "name_ru": "Просто сидим на стульях",
+  "rating": 900,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2210/B",
+  "solved_count": 20164,
+  "has_official_ru": true
+}

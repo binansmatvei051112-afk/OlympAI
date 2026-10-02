@@ -1,0 +1,23 @@
+{
+  "cf_id": "1843B",
+  "slug": "long-long-1843b",
+  "name_en": "Long Long",
+  "name_ru": "Лонг лонг",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1843/B",
+  "solved_count": 32684,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "1535C",
+  "slug": "unstable-string-1535c",
+  "name_en": "Unstable String",
+  "name_ru": "Нестабильная строка",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "implementation",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1535/C",
+  "solved_count": 18119,
+  "has_official_ru": true
+}

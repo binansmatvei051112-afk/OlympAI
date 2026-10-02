@@ -1,0 +1,19 @@
+{
+  "cf_id": "1015C",
+  "slug": "songs-compression-1015c",
+  "name_en": "Songs Compression",
+  "name_ru": "Сжатие песен",
+  "rating": 1100,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1015/C",
+  "solved_count": 21778,
+  "has_official_ru": true
+}

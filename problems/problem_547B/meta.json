@@ -1,0 +1,25 @@
+{
+  "cf_id": "547B",
+  "slug": "mike-and-feet-547b",
+  "name_en": "Mike and Feet",
+  "name_ru": "Майк и футы",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "dsu"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/547/B",
+  "solved_count": 11948,
+  "has_official_ru": true
+}

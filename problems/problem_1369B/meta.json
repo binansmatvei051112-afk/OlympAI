@@ -1,0 +1,23 @@
+{
+  "cf_id": "1369B",
+  "slug": "accuratelee-1369b",
+  "name_en": "AccurateLee",
+  "name_ru": "ОчиститеЛи",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1369/B",
+  "solved_count": 25810,
+  "has_official_ru": true
+}

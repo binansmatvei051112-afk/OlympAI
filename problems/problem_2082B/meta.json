@@ -1,0 +1,21 @@
+{
+  "cf_id": "2082B",
+  "slug": "floor-or-ceil-2082b",
+  "name_en": "Floor or Ceil",
+  "name_ru": "Округлить вверх или вниз",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2082/B",
+  "solved_count": 8758,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1095C",
+  "slug": "powers-of-two-1095c",
+  "name_en": "Powers Of Two",
+  "name_ru": "Степени двойки",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1095/C",
+  "solved_count": 20374,
+  "has_official_ru": true
+}

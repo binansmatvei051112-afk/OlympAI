@@ -1,0 +1,27 @@
+{
+  "cf_id": "2128D",
+  "slug": "sum-of-lds-2128d",
+  "name_en": "Sum of LDS",
+  "name_ru": "Сумма НУП",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2128/D",
+  "solved_count": 13150,
+  "has_official_ru": true
+}

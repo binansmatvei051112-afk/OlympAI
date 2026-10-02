@@ -1,0 +1,21 @@
+{
+  "cf_id": "991D",
+  "slug": "bishwock-991d",
+  "name_en": "Bishwock",
+  "name_ru": "Слонопотамы",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/991/D",
+  "solved_count": 7825,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1106D",
+  "slug": "lunar-new-year-and-a-wander-1106d",
+  "name_en": "Lunar New Year and a Wander",
+  "name_ru": "Лунный новый год и прогулка",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "dfs and similar",
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "DFS и подобные",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1106/D",
+  "solved_count": 21342,
+  "has_official_ru": true
+}

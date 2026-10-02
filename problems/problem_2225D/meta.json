@@ -1,0 +1,23 @@
+{
+  "cf_id": "2225D",
+  "slug": "exceptional-segments-2225d",
+  "name_en": "Exceptional Segments",
+  "name_ru": "Исключительные отрезки",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2225/D",
+  "solved_count": 8736,
+  "has_official_ru": true
+}

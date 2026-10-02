@@ -1,0 +1,23 @@
+{
+  "cf_id": "2194D",
+  "slug": "table-cut-2194d",
+  "name_en": "Table Cut",
+  "name_ru": "Разрез таблицы",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2194/D",
+  "solved_count": 8994,
+  "has_official_ru": true
+}

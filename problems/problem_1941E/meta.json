@@ -1,0 +1,25 @@
+{
+  "cf_id": "1941E",
+  "slug": "rudolf-and-k-bridges-1941e",
+  "name_en": "Rudolf and k Bridges",
+  "name_ru": "Рудольф и k мостов",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1941/E",
+  "solved_count": 12416,
+  "has_official_ru": true
+}

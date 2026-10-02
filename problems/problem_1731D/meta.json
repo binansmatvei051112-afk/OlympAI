@@ -1,0 +1,27 @@
+{
+  "cf_id": "1731D",
+  "slug": "valiant-s-new-map-1731d",
+  "name_en": "Valiant's New Map",
+  "name_ru": "Новая карта Valiant",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1731/D",
+  "solved_count": 8738,
+  "has_official_ru": true
+}

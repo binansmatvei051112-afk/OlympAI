@@ -1,0 +1,21 @@
+{
+  "cf_id": "1202A",
+  "slug": "you-are-given-two-binary-strings-1202a",
+  "name_en": "You Are Given Two Binary Strings...",
+  "name_ru": "Вам заданы две бинарные строки...",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1202/A",
+  "solved_count": 10983,
+  "has_official_ru": true
+}

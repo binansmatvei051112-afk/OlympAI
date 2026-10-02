@@ -1,0 +1,23 @@
+{
+  "cf_id": "2152C",
+  "slug": "triple-removal-2152c",
+  "name_en": "Triple Removal",
+  "name_ru": "Удаление троек",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2152/C",
+  "solved_count": 15070,
+  "has_official_ru": true
+}

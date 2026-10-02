@@ -1,0 +1,23 @@
+{
+  "cf_id": "1746B",
+  "slug": "rebellion-1746b",
+  "name_en": "Rebellion",
+  "name_ru": "Восстание",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1746/B",
+  "solved_count": 18913,
+  "has_official_ru": true
+}

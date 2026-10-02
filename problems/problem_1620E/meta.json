@@ -1,0 +1,25 @@
+{
+  "cf_id": "1620E",
+  "slug": "replace-the-numbers-1620e",
+  "name_en": "Replace the Numbers",
+  "name_ru": "Замена чисел",
+  "rating": 1900,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "dsu",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "СНМ (система непересекающихся множеств)",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1620/E",
+  "solved_count": 10194,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1375C",
+  "slug": "element-extermination-1375c",
+  "name_en": "Element Extermination",
+  "name_ru": "Уничтожение элементов",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1375/C",
+  "solved_count": 23317,
+  "has_official_ru": true
+}

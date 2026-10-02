@@ -1,0 +1,27 @@
+{
+  "cf_id": "1301C",
+  "slug": "ayoub-s-function-1301c",
+  "name_en": "Ayoub's function",
+  "name_ru": "Функция Айоуба",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1301/C",
+  "solved_count": 10002,
+  "has_official_ru": true
+}

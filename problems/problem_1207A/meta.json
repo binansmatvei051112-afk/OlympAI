@@ -1,0 +1,25 @@
+{
+  "cf_id": "1207A",
+  "slug": "there-are-two-types-of-burgers-1207a",
+  "name_en": "There Are Two Types Of Burgers",
+  "name_ru": "Бывает два типа бургеров",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1207/A",
+  "solved_count": 23717,
+  "has_official_ru": true
+}

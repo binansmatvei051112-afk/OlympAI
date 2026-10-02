@@ -1,0 +1,23 @@
+{
+  "cf_id": "518B",
+  "slug": "tanya-and-postcard-518b",
+  "name_en": "Tanya and Postcard",
+  "name_ru": "Таня и поздравление",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/518/B",
+  "solved_count": 8475,
+  "has_official_ru": true
+}

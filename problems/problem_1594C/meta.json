@@ -1,0 +1,25 @@
+{
+  "cf_id": "1594C",
+  "slug": "make-them-equal-1594c",
+  "name_en": "Make Them Equal",
+  "name_ru": "Сделай их равными",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1594/C",
+  "solved_count": 31103,
+  "has_official_ru": true
+}

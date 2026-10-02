@@ -1,0 +1,19 @@
+{
+  "cf_id": "1875D",
+  "slug": "jellyfish-and-mex-1875d",
+  "name_en": "Jellyfish and Mex",
+  "name_ru": "Медуза и Mex",
+  "rating": 1600,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1875/D",
+  "solved_count": 11889,
+  "has_official_ru": true
+}

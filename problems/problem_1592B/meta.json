@@ -1,0 +1,25 @@
+{
+  "cf_id": "1592B",
+  "slug": "hemose-shopping-1592b",
+  "name_en": "Hemose Shopping",
+  "name_ru": "Хемосе в магазинах",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "dsu",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "СНМ (система непересекающихся множеств)",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1592/B",
+  "solved_count": 17558,
+  "has_official_ru": true
+}

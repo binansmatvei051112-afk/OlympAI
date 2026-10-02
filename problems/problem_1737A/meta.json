@@ -1,0 +1,23 @@
+{
+  "cf_id": "1737A",
+  "slug": "ela-sorting-books-1737a",
+  "name_en": "Ela Sorting Books",
+  "name_ru": "Эла распределяет книги",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1737/A",
+  "solved_count": 11014,
+  "has_official_ru": true
+}

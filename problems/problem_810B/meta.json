@@ -1,0 +1,21 @@
+{
+  "cf_id": "810B",
+  "slug": "summer-sell-off-810b",
+  "name_en": "Summer sell-off",
+  "name_ru": "Летняя распродажа",
+  "rating": 1300,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/810/B",
+  "solved_count": 12828,
+  "has_official_ru": true
+}

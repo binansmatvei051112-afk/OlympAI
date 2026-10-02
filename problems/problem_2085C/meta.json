@@ -1,0 +1,25 @@
+{
+  "cf_id": "2085C",
+  "slug": "serval-and-the-formula-2085c",
+  "name_en": "Serval and The Formula",
+  "name_ru": "Сервал и формула",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2085/C",
+  "solved_count": 14223,
+  "has_official_ru": true
+}

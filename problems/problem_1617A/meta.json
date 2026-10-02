@@ -1,0 +1,25 @@
+{
+  "cf_id": "1617A",
+  "slug": "forbidden-subsequence-1617a",
+  "name_en": "Forbidden Subsequence",
+  "name_ru": "Запрещённая подпоследовательность",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1617/A",
+  "solved_count": 17125,
+  "has_official_ru": true
+}

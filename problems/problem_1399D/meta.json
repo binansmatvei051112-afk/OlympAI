@@ -1,0 +1,25 @@
+{
+  "cf_id": "1399D",
+  "slug": "binary-string-to-subsequences-1399d",
+  "name_en": "Binary String To Subsequences",
+  "name_ru": "Из бинарной строки в подпоследовательности",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1399/D",
+  "solved_count": 20182,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "2086D",
+  "slug": "even-string-2086d",
+  "name_en": "Even String",
+  "name_ru": "Четная строка",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "dp",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "динамическое программирование",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2086/D",
+  "solved_count": 8741,
+  "has_official_ru": true
+}

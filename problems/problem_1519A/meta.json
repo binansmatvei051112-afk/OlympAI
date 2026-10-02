@@ -1,0 +1,19 @@
+{
+  "cf_id": "1519A",
+  "slug": "red-and-blue-beans-1519a",
+  "name_en": "Red and Blue Beans",
+  "name_ru": "Красные и синие мармеладки",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1519/A",
+  "solved_count": 30882,
+  "has_official_ru": true
+}

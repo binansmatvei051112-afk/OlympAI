@@ -1,0 +1,19 @@
+{
+  "cf_id": "127B",
+  "slug": "canvas-frames-127b",
+  "name_en": "Canvas Frames",
+  "name_ru": "Рамки для картин",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/127/B",
+  "solved_count": 10747,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1991C",
+  "slug": "absolute-zero-1991c",
+  "name_en": "Absolute Zero",
+  "name_ru": "Абсолютный ноль",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1991/C",
+  "solved_count": 18159,
+  "has_official_ru": true
+}

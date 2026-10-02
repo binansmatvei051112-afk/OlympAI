@@ -1,0 +1,25 @@
+{
+  "cf_id": "1265B",
+  "slug": "beautiful-numbers-1265b",
+  "name_en": "Beautiful Numbers",
+  "name_ru": "Красивые числа",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1265/B",
+  "solved_count": 13706,
+  "has_official_ru": true
+}

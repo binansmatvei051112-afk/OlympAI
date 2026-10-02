@@ -1,0 +1,23 @@
+{
+  "cf_id": "1398C",
+  "slug": "good-subarrays-1398c",
+  "name_en": "Good Subarrays",
+  "name_ru": "Хорошие подотрезки",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1398/C",
+  "solved_count": 40210,
+  "has_official_ru": true
+}

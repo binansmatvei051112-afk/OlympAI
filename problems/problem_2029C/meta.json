@@ -1,0 +1,25 @@
+{
+  "cf_id": "2029C",
+  "slug": "new-rating-2029c",
+  "name_en": "New Rating",
+  "name_ru": "Новый рейтинг",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2029/C",
+  "solved_count": 7970,
+  "has_official_ru": true
+}

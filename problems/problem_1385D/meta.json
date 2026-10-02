@@ -1,0 +1,27 @@
+{
+  "cf_id": "1385D",
+  "slug": "a-good-string-1385d",
+  "name_en": "a-Good String",
+  "name_ru": "а-хорошая строка",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "divide and conquer",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1385/D",
+  "solved_count": 22632,
+  "has_official_ru": true
+}

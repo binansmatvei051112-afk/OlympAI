@@ -1,0 +1,25 @@
+{
+  "cf_id": "437B",
+  "slug": "the-child-and-set-437b",
+  "name_en": "The Child and Set",
+  "name_ru": "Ребенок и множество",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/437/B",
+  "solved_count": 10596,
+  "has_official_ru": true
+}

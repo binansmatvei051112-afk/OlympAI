@@ -1,0 +1,21 @@
+{
+  "cf_id": "1976B",
+  "slug": "increase-decrease-copy-1976b",
+  "name_en": "Increase/Decrease/Copy",
+  "name_ru": "Увеличение/уменьшение/копирование",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1976/B",
+  "solved_count": 25471,
+  "has_official_ru": true
+}

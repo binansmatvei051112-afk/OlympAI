@@ -1,0 +1,19 @@
+{
+  "cf_id": "1322A",
+  "slug": "unusual-competitions-1322a",
+  "name_en": "Unusual Competitions",
+  "name_ru": "Интересные конкурсы",
+  "rating": 1300,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1322/A",
+  "solved_count": 12973,
+  "has_official_ru": true
+}

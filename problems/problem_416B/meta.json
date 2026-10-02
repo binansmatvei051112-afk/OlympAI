@@ -1,0 +1,23 @@
+{
+  "cf_id": "416B",
+  "slug": "art-union-416b",
+  "name_en": "Art Union",
+  "name_ru": "Гильдия художников",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/416/B",
+  "solved_count": 9546,
+  "has_official_ru": true
+}

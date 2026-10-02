@@ -1,0 +1,23 @@
+{
+  "cf_id": "1167C",
+  "slug": "news-distribution-1167c",
+  "name_en": "News Distribution",
+  "name_ru": "Распространение новостей",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1167/C",
+  "solved_count": 28392,
+  "has_official_ru": true
+}

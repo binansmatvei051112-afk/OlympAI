@@ -1,0 +1,23 @@
+{
+  "cf_id": "1326C",
+  "slug": "permutation-partitions-1326c",
+  "name_en": "Permutation Partitions",
+  "name_ru": "Разбиения перестановки",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1326/C",
+  "solved_count": 16604,
+  "has_official_ru": true
+}

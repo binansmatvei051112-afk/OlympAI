@@ -1,0 +1,21 @@
+{
+  "cf_id": "2045C",
+  "slug": "saraga-2045c",
+  "name_en": "Saraga",
+  "name_ru": null,
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2045/C",
+  "solved_count": 7701,
+  "has_official_ru": false
+}

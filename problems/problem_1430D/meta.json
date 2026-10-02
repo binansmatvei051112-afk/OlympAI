@@ -1,0 +1,25 @@
+{
+  "cf_id": "1430D",
+  "slug": "string-deletion-1430d",
+  "name_en": "String Deletion",
+  "name_ru": "Удаление строки",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1430/D",
+  "solved_count": 9466,
+  "has_official_ru": true
+}

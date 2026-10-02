@@ -1,0 +1,21 @@
+{
+  "cf_id": "767A",
+  "slug": "snacktower-767a",
+  "name_en": "Snacktower",
+  "name_ru": "Снековик",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/767/A",
+  "solved_count": 23141,
+  "has_official_ru": true
+}

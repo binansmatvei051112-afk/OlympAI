@@ -1,0 +1,21 @@
+{
+  "cf_id": "1658C",
+  "slug": "shinju-and-the-lost-permutation-1658c",
+  "name_en": "Shinju and the Lost Permutation",
+  "name_ru": "Синдзю и потерянная перестановка",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1658/C",
+  "solved_count": 10047,
+  "has_official_ru": true
+}

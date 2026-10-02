@@ -1,0 +1,25 @@
+{
+  "cf_id": "86D",
+  "slug": "powerful-array-86d",
+  "name_en": "Powerful array",
+  "name_ru": "Мощный массив",
+  "rating": 2200,
+  "tags_en": [
+    "data structures",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/86/D",
+  "solved_count": 18145,
+  "has_official_ru": true
+}

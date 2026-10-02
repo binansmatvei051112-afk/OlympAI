@@ -1,0 +1,25 @@
+{
+  "cf_id": "2047B",
+  "slug": "replace-character-2047b",
+  "name_en": "Replace Character",
+  "name_ru": "Замените символ",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2047/B",
+  "solved_count": 19891,
+  "has_official_ru": true
+}

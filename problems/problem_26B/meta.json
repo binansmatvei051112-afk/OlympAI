@@ -1,0 +1,19 @@
+{
+  "cf_id": "26B",
+  "slug": "regular-bracket-sequence-26b",
+  "name_en": "Regular Bracket Sequence",
+  "name_ru": "Правильная скобочная подпоследовательность",
+  "rating": 1400,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/26/B",
+  "solved_count": 27667,
+  "has_official_ru": true
+}

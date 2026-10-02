@@ -1,0 +1,25 @@
+{
+  "cf_id": "1042B",
+  "slug": "vitamins-1042b",
+  "name_en": "Vitamins",
+  "name_ru": "Витамины",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1042/B",
+  "solved_count": 19854,
+  "has_official_ru": true
+}

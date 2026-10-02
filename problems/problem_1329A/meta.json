@@ -1,0 +1,25 @@
+{
+  "cf_id": "1329A",
+  "slug": "dreamoon-likes-coloring-1329a",
+  "name_en": "Dreamoon Likes Coloring",
+  "name_ru": "Dreamoon любит красить",
+  "rating": 1800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1329/A",
+  "solved_count": 9829,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1790A",
+  "slug": "polycarp-and-the-day-of-pi-1790a",
+  "name_en": "Polycarp and the Day of Pi",
+  "name_ru": "Поликарп и День числа Пи",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1790/A",
+  "solved_count": 41641,
+  "has_official_ru": true
+}

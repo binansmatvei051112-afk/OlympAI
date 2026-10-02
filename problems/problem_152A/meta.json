@@ -1,0 +1,19 @@
+{
+  "cf_id": "152A",
+  "slug": "marks-152a",
+  "name_en": "Marks",
+  "name_ru": "Оценки",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/152/A",
+  "solved_count": 18974,
+  "has_official_ru": true
+}

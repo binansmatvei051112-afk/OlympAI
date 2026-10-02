@@ -1,0 +1,21 @@
+{
+  "cf_id": "544B",
+  "slug": "sea-and-islands-544b",
+  "name_en": "Sea and Islands",
+  "name_ru": "Море и острова",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/544/B",
+  "solved_count": 9040,
+  "has_official_ru": true
+}

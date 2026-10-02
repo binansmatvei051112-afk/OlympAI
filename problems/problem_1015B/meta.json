@@ -1,0 +1,19 @@
+{
+  "cf_id": "1015B",
+  "slug": "obtaining-the-string-1015b",
+  "name_en": "Obtaining the String",
+  "name_ru": "Получение строки",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1015/B",
+  "solved_count": 12535,
+  "has_official_ru": true
+}

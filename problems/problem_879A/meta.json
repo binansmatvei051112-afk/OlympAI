@@ -1,0 +1,19 @@
+{
+  "cf_id": "879A",
+  "slug": "borya-s-diagnosis-879a",
+  "name_en": "Borya's Diagnosis",
+  "name_ru": "Диагноз Бори",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/879/A",
+  "solved_count": 9687,
+  "has_official_ru": true
+}

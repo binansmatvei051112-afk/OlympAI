@@ -1,0 +1,21 @@
+{
+  "cf_id": "1679C",
+  "slug": "rooks-defenders-1679c",
+  "name_en": "Rooks Defenders",
+  "name_ru": "Ладьи-защитники",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1679/C",
+  "solved_count": 11933,
+  "has_official_ru": true
+}

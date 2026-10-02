@@ -1,0 +1,21 @@
+{
+  "cf_id": "988D",
+  "slug": "points-and-powers-of-two-988d",
+  "name_en": "Points and Powers of Two",
+  "name_ru": "Точки и степени двойки",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/988/D",
+  "solved_count": 8178,
+  "has_official_ru": true
+}

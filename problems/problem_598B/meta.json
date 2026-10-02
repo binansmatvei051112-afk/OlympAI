@@ -1,0 +1,21 @@
+{
+  "cf_id": "598B",
+  "slug": "queries-on-a-string-598b",
+  "name_en": "Queries on a String",
+  "name_ru": "Запросы на строке",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/598/B",
+  "solved_count": 12455,
+  "has_official_ru": true
+}

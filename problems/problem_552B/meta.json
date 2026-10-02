@@ -1,0 +1,21 @@
+{
+  "cf_id": "552B",
+  "slug": "vanya-and-books-552b",
+  "name_en": "Vanya and Books",
+  "name_ru": "Ваня и книги",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/552/B",
+  "solved_count": 16200,
+  "has_official_ru": true
+}

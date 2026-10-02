@@ -1,0 +1,27 @@
+{
+  "cf_id": "1758D",
+  "slug": "range-sum-1758d",
+  "name_en": "Range = √Sum",
+  "name_ru": "Интервал = √Суммы",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "constructive algorithms",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1758/D",
+  "solved_count": 8820,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1328E",
+  "slug": "tree-queries-1328e",
+  "name_en": "Tree Queries",
+  "name_ru": "Запросы на дереве",
+  "rating": 1900,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1328/E",
+  "solved_count": 12841,
+  "has_official_ru": true
+}

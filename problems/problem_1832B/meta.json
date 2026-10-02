@@ -1,0 +1,23 @@
+{
+  "cf_id": "1832B",
+  "slug": "maximum-sum-1832b",
+  "name_en": "Maximum Sum",
+  "name_ru": "Максимальная сумма",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1832/B",
+  "solved_count": 39700,
+  "has_official_ru": true
+}

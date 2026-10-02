@@ -1,0 +1,21 @@
+{
+  "cf_id": "2098A",
+  "slug": "vadim-s-collection-2098a",
+  "name_en": "Vadim's Collection",
+  "name_ru": "Коллекция Вадима",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2098/A",
+  "solved_count": 15038,
+  "has_official_ru": true
+}

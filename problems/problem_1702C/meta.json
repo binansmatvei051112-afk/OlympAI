@@ -1,0 +1,21 @@
+{
+  "cf_id": "1702C",
+  "slug": "train-and-queries-1702c",
+  "name_en": "Train and Queries",
+  "name_ru": "Поезд и запросы",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1702/C",
+  "solved_count": 25990,
+  "has_official_ru": true
+}

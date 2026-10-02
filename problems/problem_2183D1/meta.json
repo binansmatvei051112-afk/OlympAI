@@ -1,0 +1,25 @@
+{
+  "cf_id": "2183D1",
+  "slug": "tree-coloring-easy-version-2183d1",
+  "name_en": "Tree Coloring (Easy Version)",
+  "name_ru": "Раскраска дерева (простая версия)",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2183/D1",
+  "solved_count": 9578,
+  "has_official_ru": true
+}

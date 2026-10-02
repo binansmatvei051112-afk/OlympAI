@@ -1,0 +1,21 @@
+{
+  "cf_id": "1300A",
+  "slug": "non-zero-1300a",
+  "name_en": "Non-zero",
+  "name_ru": "Ещё раз",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1300/A",
+  "solved_count": 21844,
+  "has_official_ru": true
+}

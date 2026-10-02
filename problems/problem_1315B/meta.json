@@ -1,0 +1,25 @@
+{
+  "cf_id": "1315B",
+  "slug": "homecoming-1315b",
+  "name_en": "Homecoming",
+  "name_ru": "Дорога домой",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1315/B",
+  "solved_count": 9742,
+  "has_official_ru": true
+}

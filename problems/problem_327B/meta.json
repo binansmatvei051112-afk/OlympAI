@@ -1,0 +1,19 @@
+{
+  "cf_id": "327B",
+  "slug": "hungry-sequence-327b",
+  "name_en": "Hungry Sequence",
+  "name_ru": "Голодная последовательность",
+  "rating": 1200,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/327/B",
+  "solved_count": 22016,
+  "has_official_ru": true
+}

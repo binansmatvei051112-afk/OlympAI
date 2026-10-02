@@ -1,0 +1,25 @@
+{
+  "cf_id": "1373D",
+  "slug": "maximum-sum-on-even-positions-1373d",
+  "name_en": "Maximum Sum on Even Positions",
+  "name_ru": "Максимальная сумма на четных позициях",
+  "rating": 1600,
+  "tags_en": [
+    "divide and conquer",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "разделяй и властвуй",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1373/D",
+  "solved_count": 18224,
+  "has_official_ru": true
+}

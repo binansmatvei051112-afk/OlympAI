@@ -1,0 +1,21 @@
+{
+  "cf_id": "369A",
+  "slug": "valera-and-plates-369a",
+  "name_en": "Valera and Plates",
+  "name_ru": "Валера и тарелки",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/369/A",
+  "solved_count": 12393,
+  "has_official_ru": true
+}

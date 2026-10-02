@@ -1,0 +1,23 @@
+{
+  "cf_id": "1870B",
+  "slug": "friendly-arrays-1870b",
+  "name_en": "Friendly Arrays",
+  "name_ru": "Дружные массивы",
+  "rating": 1200,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1870/B",
+  "solved_count": 16680,
+  "has_official_ru": true
+}

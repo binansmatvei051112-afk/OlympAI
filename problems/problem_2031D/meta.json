@@ -1,0 +1,33 @@
+{
+  "cf_id": "2031D",
+  "slug": "penchick-and-desert-rabbit-2031d",
+  "name_en": "Penchick and Desert Rabbit",
+  "name_ru": "Пенчик и пустынный кролик",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar",
+    "dp",
+    "dsu",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные",
+    "динамическое программирование",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2031/D",
+  "solved_count": 10284,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1539C",
+  "slug": "stable-groups-1539c",
+  "name_en": "Stable Groups",
+  "name_ru": "Стабильные группы",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1539/C",
+  "solved_count": 34091,
+  "has_official_ru": true
+}

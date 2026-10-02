@@ -1,0 +1,23 @@
+{
+  "cf_id": "1249C1",
+  "slug": "good-numbers-easy-version-1249c1",
+  "name_en": "Good Numbers (easy version)",
+  "name_ru": "Хорошие числа (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1249/C1",
+  "solved_count": 16739,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1822C",
+  "slug": "bun-lover-1822c",
+  "name_en": "Bun Lover",
+  "name_ru": "Любитель булочек",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1822/C",
+  "solved_count": 25107,
+  "has_official_ru": true
+}

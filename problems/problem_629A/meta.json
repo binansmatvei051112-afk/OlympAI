@@ -1,0 +1,25 @@
+{
+  "cf_id": "629A",
+  "slug": "far-relative-s-birthday-cake-629a",
+  "name_en": "Far Relative’s Birthday Cake",
+  "name_ru": "Дальние родственники и торт",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/629/A",
+  "solved_count": 15083,
+  "has_official_ru": true
+}

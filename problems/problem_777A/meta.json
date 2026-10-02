@@ -1,0 +1,23 @@
+{
+  "cf_id": "777A",
+  "slug": "shell-game-777a",
+  "name_en": "Shell Game",
+  "name_ru": "Игра в напёрстки",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/777/A",
+  "solved_count": 11060,
+  "has_official_ru": true
+}

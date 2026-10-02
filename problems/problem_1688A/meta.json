@@ -1,0 +1,21 @@
+{
+  "cf_id": "1688A",
+  "slug": "cirno-s-perfect-bitmasks-classroom-1688a",
+  "name_en": "Cirno's Perfect Bitmasks Classroom",
+  "name_ru": "Идеальный класс битмасок Cirno",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1688/A",
+  "solved_count": 23935,
+  "has_official_ru": true
+}

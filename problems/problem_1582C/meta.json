@@ -1,0 +1,27 @@
+{
+  "cf_id": "1582C",
+  "slug": "grandma-capa-knits-a-scarf-1582c",
+  "name_en": "Grandma Capa Knits a Scarf",
+  "name_ru": "Баба Капа вяжет шарф",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1582/C",
+  "solved_count": 26065,
+  "has_official_ru": true
+}

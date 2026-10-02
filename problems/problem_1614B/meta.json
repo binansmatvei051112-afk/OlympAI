@@ -1,0 +1,21 @@
+{
+  "cf_id": "1614B",
+  "slug": "divan-and-a-new-project-1614b",
+  "name_en": "Divan and a New Project",
+  "name_ru": "Divan и новый проект",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1614/B",
+  "solved_count": 32071,
+  "has_official_ru": true
+}

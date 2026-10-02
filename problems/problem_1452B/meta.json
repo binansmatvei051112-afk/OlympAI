@@ -1,0 +1,25 @@
+{
+  "cf_id": "1452B",
+  "slug": "toy-blocks-1452b",
+  "name_en": "Toy Blocks",
+  "name_ru": "Кубики",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1452/B",
+  "solved_count": 15657,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "862B",
+  "slug": "mahmoud-and-ehab-and-the-bipartiteness-862b",
+  "name_en": "Mahmoud and Ehab and the bipartiteness",
+  "name_ru": "Махмуд, Ехаб и двудольность",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/862/B",
+  "solved_count": 28239,
+  "has_official_ru": true
+}

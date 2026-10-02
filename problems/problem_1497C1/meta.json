@@ -1,0 +1,21 @@
+{
+  "cf_id": "1497C1",
+  "slug": "k-lcm-easy-version-1497c1",
+  "name_en": "k-LCM (easy version)",
+  "name_ru": "k-НОК (простая версия)",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1497/C1",
+  "solved_count": 29879,
+  "has_official_ru": true
+}

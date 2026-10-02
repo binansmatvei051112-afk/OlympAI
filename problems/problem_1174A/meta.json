@@ -1,0 +1,23 @@
+{
+  "cf_id": "1174A",
+  "slug": "ehab-fails-to-be-thanos-1174a",
+  "name_en": "Ehab Fails to Be Thanos",
+  "name_ru": "Ихаб не может стать Таносом",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1174/A",
+  "solved_count": 19512,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "580C",
+  "slug": "kefa-and-park-580c",
+  "name_en": "Kefa and Park",
+  "name_ru": "Кефа и парк",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/580/C",
+  "solved_count": 59938,
+  "has_official_ru": true
+}

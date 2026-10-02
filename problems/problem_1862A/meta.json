@@ -1,0 +1,25 @@
+{
+  "cf_id": "1862A",
+  "slug": "gift-carpet-1862a",
+  "name_en": "Gift Carpet",
+  "name_ru": "Ковёр в подарок",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1862/A",
+  "solved_count": 36826,
+  "has_official_ru": true
+}

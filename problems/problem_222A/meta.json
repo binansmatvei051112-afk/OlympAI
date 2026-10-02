@@ -1,0 +1,21 @@
+{
+  "cf_id": "222A",
+  "slug": "shooshuns-and-sequence-222a",
+  "name_en": "Shooshuns and Sequence",
+  "name_ru": "Шушанчики и последовательность",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/222/A",
+  "solved_count": 12071,
+  "has_official_ru": true
+}

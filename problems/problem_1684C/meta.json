@@ -1,0 +1,27 @@
+{
+  "cf_id": "1684C",
+  "slug": "column-swapping-1684c",
+  "name_en": "Column Swapping",
+  "name_ru": "Перестановка столбцов",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1684/C",
+  "solved_count": 13383,
+  "has_official_ru": true
+}

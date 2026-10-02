@@ -1,0 +1,23 @@
+{
+  "cf_id": "598D",
+  "slug": "igor-in-the-museum-598d",
+  "name_en": "Igor In the Museum",
+  "name_ru": "Игорь в музее",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/598/D",
+  "solved_count": 14024,
+  "has_official_ru": true
+}

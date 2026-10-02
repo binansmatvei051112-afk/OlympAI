@@ -1,0 +1,23 @@
+{
+  "cf_id": "1826D",
+  "slug": "running-miles-1826d",
+  "name_en": "Running Miles",
+  "name_ru": "Running Miles",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1826/D",
+  "solved_count": 16317,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "129A",
+  "slug": "cookies-129a",
+  "name_en": "Cookies",
+  "name_ru": "Печеньки",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/129/A",
+  "solved_count": 25762,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "940B",
+  "slug": "our-tanya-is-crying-out-loud-940b",
+  "name_en": "Our Tanya is Crying Out Loud",
+  "name_ru": "Наша Таня громко плачет",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/940/B",
+  "solved_count": 9621,
+  "has_official_ru": true
+}

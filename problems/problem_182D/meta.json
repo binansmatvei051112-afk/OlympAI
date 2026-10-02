@@ -1,0 +1,27 @@
+{
+  "cf_id": "182D",
+  "slug": "common-divisors-182d",
+  "name_en": "Common Divisors",
+  "name_ru": "Общие делители",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "hashing",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "хеширование",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/182/D",
+  "solved_count": 9499,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1584B",
+  "slug": "coloring-rectangles-1584b",
+  "name_en": "Coloring Rectangles",
+  "name_ru": "Покраска прямоугольников",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1584/B",
+  "solved_count": 14482,
+  "has_official_ru": true
+}

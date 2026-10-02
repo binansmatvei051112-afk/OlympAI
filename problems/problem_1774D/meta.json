@@ -1,0 +1,27 @@
+{
+  "cf_id": "1774D",
+  "slug": "same-count-one-1774d",
+  "name_en": "Same Count One",
+  "name_ru": "Одинаковое число единиц",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1774/D",
+  "solved_count": 9527,
+  "has_official_ru": true
+}

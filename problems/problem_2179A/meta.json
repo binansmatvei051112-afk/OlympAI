@@ -1,0 +1,21 @@
+{
+  "cf_id": "2179A",
+  "slug": "blackslex-and-password-2179a",
+  "name_en": "Blackslex and Password",
+  "name_ru": "Blackslex и пароль",
+  "rating": 800,
+  "tags_en": [
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2179/A",
+  "solved_count": 35981,
+  "has_official_ru": true
+}

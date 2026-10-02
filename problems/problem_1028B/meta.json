@@ -1,0 +1,21 @@
+{
+  "cf_id": "1028B",
+  "slug": "unnatural-conditions-1028b",
+  "name_en": "Unnatural Conditions",
+  "name_ru": "Неестественные условия",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1028/B",
+  "solved_count": 10503,
+  "has_official_ru": true
+}

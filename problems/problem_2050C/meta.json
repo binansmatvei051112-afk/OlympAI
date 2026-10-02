@@ -1,0 +1,23 @@
+{
+  "cf_id": "2050C",
+  "slug": "uninteresting-number-2050c",
+  "name_en": "Uninteresting Number",
+  "name_ru": "Неинтересное число",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2050/C",
+  "solved_count": 26000,
+  "has_official_ru": true
+}

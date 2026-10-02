@@ -1,0 +1,19 @@
+{
+  "cf_id": "1080B",
+  "slug": "margarite-and-the-best-present-1080b",
+  "name_en": "Margarite and the best present",
+  "name_ru": "Маргарита и лучший подарок",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1080/B",
+  "solved_count": 12791,
+  "has_official_ru": true
+}

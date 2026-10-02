@@ -1,0 +1,21 @@
+{
+  "cf_id": "1743B",
+  "slug": "permutation-value-1743b",
+  "name_en": "Permutation Value",
+  "name_ru": "Стоимость перестановки",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1743/B",
+  "solved_count": 23357,
+  "has_official_ru": true
+}

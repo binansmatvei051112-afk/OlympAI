@@ -1,0 +1,21 @@
+{
+  "cf_id": "1117A",
+  "slug": "best-subsegment-1117a",
+  "name_en": "Best Subsegment",
+  "name_ru": "Лучший подотрезок",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1117/A",
+  "solved_count": 11608,
+  "has_official_ru": true
+}

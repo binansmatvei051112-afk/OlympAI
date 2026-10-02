@@ -1,0 +1,25 @@
+{
+  "cf_id": "2103C",
+  "slug": "median-splits-2103c",
+  "name_en": "Median Splits",
+  "name_ru": "Медианные разбиения",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2103/C",
+  "solved_count": 11144,
+  "has_official_ru": true
+}

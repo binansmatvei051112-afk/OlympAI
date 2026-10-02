@@ -1,0 +1,23 @@
+{
+  "cf_id": "1364C",
+  "slug": "ehab-and-prefix-mexs-1364c",
+  "name_en": "Ehab and Prefix MEXs",
+  "name_ru": "Ехаб и префиксные MEXы",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1364/C",
+  "solved_count": 14615,
+  "has_official_ru": true
+}

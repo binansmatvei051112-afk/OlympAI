@@ -1,0 +1,21 @@
+{
+  "cf_id": "1214A",
+  "slug": "optimal-currency-exchange-1214a",
+  "name_en": "Optimal Currency Exchange",
+  "name_ru": "Оптимальный обмен валюты",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1214/A",
+  "solved_count": 9574,
+  "has_official_ru": true
+}

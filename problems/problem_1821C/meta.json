@@ -1,0 +1,25 @@
+{
+  "cf_id": "1821C",
+  "slug": "tear-it-apart-1821c",
+  "name_en": "Tear It Apart",
+  "name_ru": "Разорвать на части",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1821/C",
+  "solved_count": 16568,
+  "has_official_ru": true
+}

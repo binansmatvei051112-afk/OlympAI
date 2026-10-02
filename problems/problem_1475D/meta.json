@@ -1,0 +1,25 @@
+{
+  "cf_id": "1475D",
+  "slug": "cleaning-the-phone-1475d",
+  "name_en": "Cleaning the Phone",
+  "name_ru": "Очистка телефона",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1475/D",
+  "solved_count": 11424,
+  "has_official_ru": true
+}

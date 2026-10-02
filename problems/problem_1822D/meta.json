@@ -1,0 +1,21 @@
+{
+  "cf_id": "1822D",
+  "slug": "super-permutation-1822d",
+  "name_en": "Super-Permutation",
+  "name_ru": "Супер-перестановка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1822/D",
+  "solved_count": 19345,
+  "has_official_ru": true
+}

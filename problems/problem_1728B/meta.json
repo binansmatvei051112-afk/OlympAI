@@ -1,0 +1,21 @@
+{
+  "cf_id": "1728B",
+  "slug": "best-permutation-1728b",
+  "name_en": "Best Permutation",
+  "name_ru": "Лучшая перестановка",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1728/B",
+  "solved_count": 20828,
+  "has_official_ru": true
+}

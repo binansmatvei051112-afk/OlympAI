@@ -1,0 +1,23 @@
+{
+  "cf_id": "670D1",
+  "slug": "magic-powder-1-670d1",
+  "name_en": "Magic Powder - 1",
+  "name_ru": "Волшебный порошок - 1",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/670/D1",
+  "solved_count": 25750,
+  "has_official_ru": true
+}

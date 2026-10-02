@@ -1,0 +1,23 @@
+{
+  "cf_id": "723B",
+  "slug": "text-document-analysis-723b",
+  "name_en": "Text Document Analysis",
+  "name_ru": "Анализ текстового документа",
+  "rating": 1100,
+  "tags_en": [
+    "expression parsing",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "парсинг выражений",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/723/B",
+  "solved_count": 11055,
+  "has_official_ru": true
+}

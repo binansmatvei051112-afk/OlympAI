@@ -1,0 +1,19 @@
+{
+  "cf_id": "1245C",
+  "slug": "constanze-s-machine-1245c",
+  "name_en": "Constanze's Machine",
+  "name_ru": "Аппарат Констанции",
+  "rating": 1400,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1245/C",
+  "solved_count": 20458,
+  "has_official_ru": true
+}

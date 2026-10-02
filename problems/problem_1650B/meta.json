@@ -1,0 +1,19 @@
+{
+  "cf_id": "1650B",
+  "slug": "div-mod-1650b",
+  "name_en": "DIV + MOD",
+  "name_ru": "DIV + MOD",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1650/B",
+  "solved_count": 30373,
+  "has_official_ru": true
+}

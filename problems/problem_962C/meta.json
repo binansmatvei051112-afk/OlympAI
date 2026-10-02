@@ -1,0 +1,23 @@
+{
+  "cf_id": "962C",
+  "slug": "make-a-square-962c",
+  "name_en": "Make a Square",
+  "name_ru": "Сделай квадрат",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/962/C",
+  "solved_count": 8532,
+  "has_official_ru": true
+}

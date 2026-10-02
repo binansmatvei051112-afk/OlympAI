@@ -1,0 +1,21 @@
+{
+  "cf_id": "1779B",
+  "slug": "mknez-s-constructiveforces-task-1779b",
+  "name_en": "MKnez's ConstructiveForces Task",
+  "name_ru": "Конструктив от MKnez",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1779/B",
+  "solved_count": 25269,
+  "has_official_ru": true
+}

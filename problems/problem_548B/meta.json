@@ -1,0 +1,25 @@
+{
+  "cf_id": "548B",
+  "slug": "mike-and-fun-548b",
+  "name_en": "Mike and Fun",
+  "name_ru": "Майк и весёлая игра",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/548/B",
+  "solved_count": 9132,
+  "has_official_ru": true
+}

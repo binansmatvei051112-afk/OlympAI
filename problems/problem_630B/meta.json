@@ -1,0 +1,19 @@
+{
+  "cf_id": "630B",
+  "slug": "moore-s-law-630b",
+  "name_en": "Moore's Law",
+  "name_ru": "Закон Мура",
+  "rating": 1200,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/630/B",
+  "solved_count": 8501,
+  "has_official_ru": true
+}

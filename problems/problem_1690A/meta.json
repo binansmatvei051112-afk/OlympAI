@@ -1,0 +1,21 @@
+{
+  "cf_id": "1690A",
+  "slug": "print-a-pedestal-codeforces-logo-1690a",
+  "name_en": "Print a Pedestal (Codeforces logo?)",
+  "name_ru": "Выведите пьедестал (логотип Codeforces?)",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1690/A",
+  "solved_count": 35973,
+  "has_official_ru": true
+}

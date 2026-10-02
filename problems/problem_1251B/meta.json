@@ -1,0 +1,21 @@
+{
+  "cf_id": "1251B",
+  "slug": "binary-palindromes-1251b",
+  "name_en": "Binary Palindromes",
+  "name_ru": "Двоичные палиндромы",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1251/B",
+  "solved_count": 11722,
+  "has_official_ru": true
+}

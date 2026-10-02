@@ -1,0 +1,27 @@
+{
+  "cf_id": "1491D",
+  "slug": "zookeeper-and-the-infinite-zoo-1491d",
+  "name_en": "Zookeeper and The Infinite Zoo",
+  "name_ru": "Хранительница Бесконечного Зоопарка",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1491/D",
+  "solved_count": 8628,
+  "has_official_ru": true
+}

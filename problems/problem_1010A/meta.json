@@ -1,0 +1,21 @@
+{
+  "cf_id": "1010A",
+  "slug": "fly-1010a",
+  "name_en": "Fly",
+  "name_ru": "Полёт",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1010/A",
+  "solved_count": 9121,
+  "has_official_ru": true
+}

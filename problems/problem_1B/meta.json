@@ -1,0 +1,21 @@
+{
+  "cf_id": "1B",
+  "slug": "spreadsheets-1b",
+  "name_en": "Spreadsheets",
+  "name_ru": "Электронные таблицы",
+  "rating": 1600,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 10000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1/B",
+  "solved_count": 27323,
+  "has_official_ru": true
+}

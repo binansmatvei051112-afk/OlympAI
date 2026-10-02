@@ -1,0 +1,23 @@
+{
+  "cf_id": "727A",
+  "slug": "transformation-from-a-to-b-727a",
+  "name_en": "Transformation: from A to B",
+  "name_ru": "Превращение: из A в B",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/727/A",
+  "solved_count": 19036,
+  "has_official_ru": true
+}

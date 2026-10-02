@@ -1,0 +1,29 @@
+{
+  "cf_id": "1800E1",
+  "slug": "unforgivable-curse-easy-version-1800e1",
+  "name_en": "Unforgivable Curse (easy version)",
+  "name_ru": "Непростительное заклятие (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dsu",
+    "graphs",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1800/E1",
+  "solved_count": 16081,
+  "has_official_ru": true
+}

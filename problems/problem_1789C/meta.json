@@ -1,0 +1,25 @@
+{
+  "cf_id": "1789C",
+  "slug": "serval-and-toxel-s-arrays-1789c",
+  "name_en": "Serval and Toxel's Arrays",
+  "name_ru": "Serval и массивы Toxel",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1789/C",
+  "solved_count": 10139,
+  "has_official_ru": true
+}

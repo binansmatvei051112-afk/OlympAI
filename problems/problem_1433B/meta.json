@@ -1,0 +1,21 @@
+{
+  "cf_id": "1433B",
+  "slug": "yet-another-bookshelf-1433b",
+  "name_en": "Yet Another Bookshelf",
+  "name_ru": "Еще одна задача про книжную полку",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1433/B",
+  "solved_count": 30195,
+  "has_official_ru": true
+}

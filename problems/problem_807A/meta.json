@@ -1,0 +1,21 @@
+{
+  "cf_id": "807A",
+  "slug": "is-it-rated-807a",
+  "name_en": "Is it rated?",
+  "name_ru": "Is it rated?",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/807/A",
+  "solved_count": 23841,
+  "has_official_ru": true
+}

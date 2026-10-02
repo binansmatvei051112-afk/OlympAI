@@ -1,0 +1,19 @@
+{
+  "cf_id": "960A",
+  "slug": "check-the-string-960a",
+  "name_en": "Check the string",
+  "name_ru": "Проверка строки",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/960/A",
+  "solved_count": 8939,
+  "has_official_ru": true
+}

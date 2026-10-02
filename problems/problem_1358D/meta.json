@@ -1,0 +1,27 @@
+{
+  "cf_id": "1358D",
+  "slug": "the-best-vacation-1358d",
+  "name_en": "The Best Vacation",
+  "name_ru": "Лучший отпуск",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1358/D",
+  "solved_count": 8871,
+  "has_official_ru": true
+}

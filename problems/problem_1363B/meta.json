@@ -1,0 +1,21 @@
+{
+  "cf_id": "1363B",
+  "slug": "subsequence-hate-1363b",
+  "name_en": "Subsequence Hate",
+  "name_ru": "Ненависть к подпоследовальностям",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1363/B",
+  "solved_count": 27069,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2010B",
+  "slug": "three-brothers-2010b",
+  "name_en": "Three Brothers",
+  "name_ru": "Три брата",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2010/B",
+  "solved_count": 25297,
+  "has_official_ru": true
+}

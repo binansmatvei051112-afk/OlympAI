@@ -1,0 +1,25 @@
+{
+  "cf_id": "1355C",
+  "slug": "count-triangles-1355c",
+  "name_en": "Count Triangles",
+  "name_ru": "Сосчитайте треугольники",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "implementation",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1355/C",
+  "solved_count": 12449,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "349B",
+  "slug": "color-the-fence-349b",
+  "name_en": "Color the Fence",
+  "name_ru": "Раскраска забора",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/349/B",
+  "solved_count": 15309,
+  "has_official_ru": true
+}

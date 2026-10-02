@@ -1,0 +1,23 @@
+{
+  "cf_id": "1637D",
+  "slug": "yet-another-minimization-problem-1637d",
+  "name_en": "Yet Another Minimization Problem",
+  "name_ru": "Очередная задача на минимизацию",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1637/D",
+  "solved_count": 9202,
+  "has_official_ru": true
+}

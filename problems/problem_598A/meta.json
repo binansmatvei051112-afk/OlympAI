@@ -1,0 +1,19 @@
+{
+  "cf_id": "598A",
+  "slug": "tricky-sum-598a",
+  "name_en": "Tricky Sum",
+  "name_ru": "Хитрая сумма",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/598/A",
+  "solved_count": 33621,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1438B",
+  "slug": "valerii-against-everyone-1438b",
+  "name_en": "Valerii Against Everyone",
+  "name_ru": "Валерий против всех",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1438/B",
+  "solved_count": 31919,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1704B",
+  "slug": "luke-is-a-foodie-1704b",
+  "name_en": "Luke is a Foodie",
+  "name_ru": "Люк гурман",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1704/B",
+  "solved_count": 33462,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1810C",
+  "slug": "make-it-permutation-1810c",
+  "name_en": "Make It Permutation",
+  "name_ru": "Сделайте перестановку",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1810/C",
+  "solved_count": 16846,
+  "has_official_ru": true
+}

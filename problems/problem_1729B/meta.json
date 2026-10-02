@@ -1,0 +1,21 @@
+{
+  "cf_id": "1729B",
+  "slug": "decode-string-1729b",
+  "name_en": "Decode String",
+  "name_ru": "Расшифруй строку",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1729/B",
+  "solved_count": 32788,
+  "has_official_ru": true
+}

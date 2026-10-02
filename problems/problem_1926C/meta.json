@@ -1,0 +1,21 @@
+{
+  "cf_id": "1926C",
+  "slug": "vlad-and-a-sum-of-sum-of-digits-1926c",
+  "name_en": "Vlad and a Sum of Sum of Digits",
+  "name_ru": "Влад и сумма сумм цифр",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1926/C",
+  "solved_count": 33945,
+  "has_official_ru": true
+}

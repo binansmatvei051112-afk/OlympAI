@@ -1,0 +1,21 @@
+{
+  "cf_id": "1182A",
+  "slug": "filling-shapes-1182a",
+  "name_en": "Filling Shapes",
+  "name_ru": "Заполнение формами",
+  "rating": 1000,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1182/A",
+  "solved_count": 36499,
+  "has_official_ru": true
+}

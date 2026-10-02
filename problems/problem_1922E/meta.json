@@ -1,0 +1,27 @@
+{
+  "cf_id": "1922E",
+  "slug": "increasing-subsequences-1922e",
+  "name_en": "Increasing Subsequences",
+  "name_ru": "Возрастающие подпоследовательности",
+  "rating": 1800,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "divide and conquer",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1922/E",
+  "solved_count": 9403,
+  "has_official_ru": true
+}

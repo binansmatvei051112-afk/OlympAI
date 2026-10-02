@@ -1,0 +1,21 @@
+{
+  "cf_id": "1428B",
+  "slug": "belted-rooms-1428b",
+  "name_en": "Belted Rooms",
+  "name_ru": "Соединенные комнаты",
+  "rating": 1200,
+  "tags_en": [
+    "graphs",
+    "implementation"
+  ],
+  "tags_ru": [
+    "графы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1428/B",
+  "solved_count": 15335,
+  "has_official_ru": true
+}

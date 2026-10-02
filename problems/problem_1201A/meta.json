@@ -1,0 +1,21 @@
+{
+  "cf_id": "1201A",
+  "slug": "important-exam-1201a",
+  "name_en": "Important Exam",
+  "name_ru": "Важный экзамен",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1201/A",
+  "solved_count": 17286,
+  "has_official_ru": true
+}

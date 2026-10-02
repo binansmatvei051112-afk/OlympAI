@@ -1,0 +1,31 @@
+{
+  "cf_id": "1697C",
+  "slug": "awoo-s-favorite-problem-1697c",
+  "name_en": "awoo's Favorite Problem",
+  "name_ru": "Любимая задача awoo",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1697/C",
+  "solved_count": 16045,
+  "has_official_ru": true
+}

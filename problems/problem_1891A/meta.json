@@ -1,0 +1,21 @@
+{
+  "cf_id": "1891A",
+  "slug": "sorting-with-twos-1891a",
+  "name_en": "Sorting with Twos",
+  "name_ru": "Сортировка двойками",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1891/A",
+  "solved_count": 20717,
+  "has_official_ru": true
+}

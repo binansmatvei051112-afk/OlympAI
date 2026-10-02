@@ -1,0 +1,21 @@
+{
+  "cf_id": "2013D",
+  "slug": "minimize-the-difference-2013d",
+  "name_en": "Minimize the Difference",
+  "name_ru": "Минимизировать разницу",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2013/D",
+  "solved_count": 7733,
+  "has_official_ru": true
+}

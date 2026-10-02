@@ -1,0 +1,25 @@
+{
+  "cf_id": "1741C",
+  "slug": "minimize-the-thickness-1741c",
+  "name_en": "Minimize the Thickness",
+  "name_ru": "Минимизируй толщину",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1741/C",
+  "solved_count": 19674,
+  "has_official_ru": true
+}

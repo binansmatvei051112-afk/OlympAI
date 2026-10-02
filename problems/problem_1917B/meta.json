@@ -1,0 +1,27 @@
+{
+  "cf_id": "1917B",
+  "slug": "erase-first-or-second-letter-1917b",
+  "name_en": "Erase First or Second Letter",
+  "name_ru": "Удалить первый или второй символ",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "combinatorics",
+    "data structures",
+    "dp",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "комбинаторика",
+    "структуры данных",
+    "динамическое программирование",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1917/B",
+  "solved_count": 40560,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1301B",
+  "slug": "motarack-s-birthday-1301b",
+  "name_en": "Motarack's Birthday",
+  "name_ru": "День рождения Мотарака",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "ternary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "тернарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1301/B",
+  "solved_count": 15210,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1616B",
+  "slug": "mirror-in-the-string-1616b",
+  "name_en": "Mirror in the String",
+  "name_ru": "Зеркало в строке",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1616/B",
+  "solved_count": 20856,
+  "has_official_ru": true
+}

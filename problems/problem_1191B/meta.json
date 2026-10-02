@@ -1,0 +1,21 @@
+{
+  "cf_id": "1191B",
+  "slug": "tokitsukaze-and-mahjong-1191b",
+  "name_en": "Tokitsukaze and Mahjong",
+  "name_ru": "Tokitsukaze и маджонг",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1191/B",
+  "solved_count": 9914,
+  "has_official_ru": true
+}

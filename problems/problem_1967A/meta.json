@@ -1,0 +1,27 @@
+{
+  "cf_id": "1967A",
+  "slug": "permutation-counting-1967a",
+  "name_en": "Permutation Counting",
+  "name_ru": "Подсчет перестановок",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1967/A",
+  "solved_count": 15407,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "2241D",
+  "slug": "an-alternative-way-2241d",
+  "name_en": "An Alternative Way",
+  "name_ru": "Очередной способ",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2241/D",
+  "solved_count": 17054,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1175B",
+  "slug": "catch-overflow-1175b",
+  "name_en": "Catch Overflow!",
+  "name_ru": "Поймай переполнение!",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "expression parsing",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "парсинг выражений",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1175/B",
+  "solved_count": 12975,
+  "has_official_ru": true
+}

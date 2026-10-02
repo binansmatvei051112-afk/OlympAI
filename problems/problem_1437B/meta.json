@@ -1,0 +1,21 @@
+{
+  "cf_id": "1437B",
+  "slug": "reverse-binary-strings-1437b",
+  "name_en": "Reverse Binary Strings",
+  "name_ru": "Развороты бинарных строк",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1437/B",
+  "solved_count": 21186,
+  "has_official_ru": true
+}

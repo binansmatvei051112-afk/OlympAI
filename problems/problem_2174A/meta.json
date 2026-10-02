@@ -1,0 +1,23 @@
+{
+  "cf_id": "2174A",
+  "slug": "needle-in-a-haystack-2174a",
+  "name_en": "Needle in a Haystack",
+  "name_ru": "Иголка в стоге сена",
+  "rating": 1200,
+  "tags_en": [
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2174/A",
+  "solved_count": 15664,
+  "has_official_ru": true
+}

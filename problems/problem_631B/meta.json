@@ -1,0 +1,21 @@
+{
+  "cf_id": "631B",
+  "slug": "print-check-631b",
+  "name_en": "Print Check",
+  "name_ru": "Проверка печати",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/631/B",
+  "solved_count": 7950,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1594E1",
+  "slug": "rubik-s-cube-coloring-easy-version-1594e1",
+  "name_en": "Rubik's Cube Coloring (easy version)",
+  "name_ru": "Раскраска кубика Рубика (простая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1594/E1",
+  "solved_count": 12569,
+  "has_official_ru": true
+}

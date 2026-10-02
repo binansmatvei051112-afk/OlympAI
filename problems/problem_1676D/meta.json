@@ -1,0 +1,23 @@
+{
+  "cf_id": "1676D",
+  "slug": "x-sum-1676d",
+  "name_en": "X-Sum",
+  "name_ru": "X-сумма",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1676/D",
+  "solved_count": 30149,
+  "has_official_ru": true
+}

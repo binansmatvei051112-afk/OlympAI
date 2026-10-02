@@ -1,0 +1,21 @@
+{
+  "cf_id": "701B",
+  "slug": "cells-not-under-attack-701b",
+  "name_en": "Cells Not Under Attack",
+  "name_ru": "Клетки не под боем",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/701/B",
+  "solved_count": 12712,
+  "has_official_ru": true
+}

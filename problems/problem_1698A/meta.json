@@ -1,0 +1,21 @@
+{
+  "cf_id": "1698A",
+  "slug": "xor-mixup-1698a",
+  "name_en": "XOR Mixup",
+  "name_ru": "Путаница с исключающим ИЛИ",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1698/A",
+  "solved_count": 33581,
+  "has_official_ru": true
+}

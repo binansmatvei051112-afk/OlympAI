@@ -1,0 +1,23 @@
+{
+  "cf_id": "1771A",
+  "slug": "hossam-and-combinatorics-1771a",
+  "name_en": "Hossam and Combinatorics",
+  "name_ru": "Хоссам и комбинации",
+  "rating": 900,
+  "tags_en": [
+    "combinatorics",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1771/A",
+  "solved_count": 25817,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2077A",
+  "slug": "breach-of-faith-2077a",
+  "name_en": "Breach of Faith",
+  "name_ru": "Разрушенное доверие",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2077/A",
+  "solved_count": 15134,
+  "has_official_ru": true
+}

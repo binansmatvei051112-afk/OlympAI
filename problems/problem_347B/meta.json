@@ -1,0 +1,23 @@
+{
+  "cf_id": "347B",
+  "slug": "fixed-points-347b",
+  "name_en": "Fixed Points",
+  "name_ru": "Неподвижные точки",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/347/B",
+  "solved_count": 9975,
+  "has_official_ru": true
+}

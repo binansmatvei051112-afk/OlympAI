@@ -1,0 +1,25 @@
+{
+  "cf_id": "1555C",
+  "slug": "coin-rows-1555c",
+  "name_en": "Coin Rows",
+  "name_ru": "Ряды монет",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1555/C",
+  "solved_count": 24674,
+  "has_official_ru": true
+}

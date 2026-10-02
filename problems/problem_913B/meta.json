@@ -1,0 +1,21 @@
+{
+  "cf_id": "913B",
+  "slug": "christmas-spruce-913b",
+  "name_en": "Christmas Spruce",
+  "name_ru": "Новогодняя елка",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/913/B",
+  "solved_count": 20125,
+  "has_official_ru": true
+}

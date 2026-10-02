@@ -1,0 +1,27 @@
+{
+  "cf_id": "321C",
+  "slug": "ciel-the-commander-321c",
+  "name_en": "Ciel the Commander",
+  "name_ru": "Командир Ciel",
+  "rating": 2100,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "divide and conquer",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "разделяй и властвуй",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/321/C",
+  "solved_count": 10024,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "687C",
+  "slug": "the-values-you-can-make-687c",
+  "name_en": "The Values You Can Make",
+  "name_ru": "Значения, которые возможно набрать",
+  "rating": 1900,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/687/C",
+  "solved_count": 9324,
+  "has_official_ru": true
+}

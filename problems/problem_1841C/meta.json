@@ -1,0 +1,27 @@
+{
+  "cf_id": "1841C",
+  "slug": "ranom-numbers-1841c",
+  "name_en": "Ranom Numbers",
+  "name_ru": "Мирские числа",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1841/C",
+  "solved_count": 9314,
+  "has_official_ru": true
+}

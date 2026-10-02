@@ -1,0 +1,27 @@
+{
+  "cf_id": "1614C",
+  "slug": "divan-and-bitwise-operations-1614c",
+  "name_en": "Divan and bitwise operations",
+  "name_ru": "Divan и битовые операции",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "combinatorics",
+    "constructive algorithms",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1614/C",
+  "solved_count": 11519,
+  "has_official_ru": true
+}

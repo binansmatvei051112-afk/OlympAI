@@ -1,0 +1,23 @@
+{
+  "cf_id": "704A",
+  "slug": "thor-704a",
+  "name_en": "Thor",
+  "name_ru": "Тор",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/704/A",
+  "solved_count": 10410,
+  "has_official_ru": true
+}

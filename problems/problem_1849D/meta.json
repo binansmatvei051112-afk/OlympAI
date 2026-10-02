@@ -1,0 +1,23 @@
+{
+  "cf_id": "1849D",
+  "slug": "array-painting-1849d",
+  "name_en": "Array Painting",
+  "name_ru": "Покраска массива",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1849/D",
+  "solved_count": 10614,
+  "has_official_ru": true
+}

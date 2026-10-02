@@ -1,0 +1,19 @@
+{
+  "cf_id": "920B",
+  "slug": "tea-queue-920b",
+  "name_en": "Tea Queue",
+  "name_ru": "Очередь за чаем",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/920/B",
+  "solved_count": 8436,
+  "has_official_ru": true
+}

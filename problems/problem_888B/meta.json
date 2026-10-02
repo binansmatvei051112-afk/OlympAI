@@ -1,0 +1,19 @@
+{
+  "cf_id": "888B",
+  "slug": "buggy-robot-888b",
+  "name_en": "Buggy Robot",
+  "name_ru": "Неисправный робот",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/888/B",
+  "solved_count": 10912,
+  "has_official_ru": true
+}

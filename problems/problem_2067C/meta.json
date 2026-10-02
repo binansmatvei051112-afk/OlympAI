@@ -1,0 +1,25 @@
+{
+  "cf_id": "2067C",
+  "slug": "devyatkino-2067c",
+  "name_en": "Devyatkino",
+  "name_ru": "Девяткино",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2067/C",
+  "solved_count": 13176,
+  "has_official_ru": true
+}

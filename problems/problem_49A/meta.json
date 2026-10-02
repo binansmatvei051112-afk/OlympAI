@@ -1,0 +1,19 @@
+{
+  "cf_id": "49A",
+  "slug": "sleuth-49a",
+  "name_en": "Sleuth",
+  "name_ru": "Сыщик",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/49/A",
+  "solved_count": 15629,
+  "has_official_ru": true
+}

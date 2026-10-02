@@ -1,0 +1,21 @@
+{
+  "cf_id": "712A",
+  "slug": "memory-and-crow-712a",
+  "name_en": "Memory and Crow",
+  "name_ru": "Мемори и вороны",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/712/A",
+  "solved_count": 12752,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "721B",
+  "slug": "passwords-721b",
+  "name_en": "Passwords",
+  "name_ru": "Пароли",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/721/B",
+  "solved_count": 12554,
+  "has_official_ru": true
+}

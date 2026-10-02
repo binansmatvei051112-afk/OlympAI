@@ -1,0 +1,21 @@
+{
+  "cf_id": "748A",
+  "slug": "santa-claus-and-a-place-in-a-class-748a",
+  "name_en": "Santa Claus and a Place in a Class",
+  "name_ru": "Санта-Клаус и место в классе",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/748/A",
+  "solved_count": 9400,
+  "has_official_ru": true
+}

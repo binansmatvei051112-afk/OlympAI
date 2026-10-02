@@ -1,0 +1,21 @@
+{
+  "cf_id": "1993C",
+  "slug": "light-switches-1993c",
+  "name_en": "Light Switches",
+  "name_ru": "Переключатели света",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1993/C",
+  "solved_count": 16592,
+  "has_official_ru": true
+}

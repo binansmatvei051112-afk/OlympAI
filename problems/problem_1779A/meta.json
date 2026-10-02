@@ -1,0 +1,23 @@
+{
+  "cf_id": "1779A",
+  "slug": "hall-of-fame-1779a",
+  "name_en": "Hall of Fame",
+  "name_ru": "Зал славы",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1779/A",
+  "solved_count": 24176,
+  "has_official_ru": true
+}

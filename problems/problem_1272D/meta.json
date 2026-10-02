@@ -1,0 +1,21 @@
+{
+  "cf_id": "1272D",
+  "slug": "remove-one-element-1272d",
+  "name_en": "Remove One Element",
+  "name_ru": "Удалите один элемент",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1272/D",
+  "solved_count": 19754,
+  "has_official_ru": true
+}

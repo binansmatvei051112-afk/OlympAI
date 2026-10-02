@@ -1,0 +1,21 @@
+{
+  "cf_id": "2157B",
+  "slug": "expansion-plan-2-2157b",
+  "name_en": "Expansion Plan 2",
+  "name_ru": "План расширения 2",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2157/B",
+  "solved_count": 15625,
+  "has_official_ru": true
+}

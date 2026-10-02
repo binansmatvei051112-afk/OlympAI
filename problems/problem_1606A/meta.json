@@ -1,0 +1,19 @@
+{
+  "cf_id": "1606A",
+  "slug": "ab-balance-1606a",
+  "name_en": "AB Balance",
+  "name_ru": "Баланс AB",
+  "rating": 900,
+  "tags_en": [
+    "strings"
+  ],
+  "tags_ru": [
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1606/A",
+  "solved_count": 41381,
+  "has_official_ru": true
+}

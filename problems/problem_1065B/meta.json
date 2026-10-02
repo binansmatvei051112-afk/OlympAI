@@ -1,0 +1,21 @@
+{
+  "cf_id": "1065B",
+  "slug": "vasya-and-isolated-vertices-1065b",
+  "name_en": "Vasya and Isolated Vertices",
+  "name_ru": "Вася и изолированные вершины",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1065/B",
+  "solved_count": 11769,
+  "has_official_ru": true
+}

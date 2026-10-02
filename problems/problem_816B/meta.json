@@ -1,0 +1,23 @@
+{
+  "cf_id": "816B",
+  "slug": "karen-and-coffee-816b",
+  "name_en": "Karen and Coffee",
+  "name_ru": "Карен и кофе",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/816/B",
+  "solved_count": 30600,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1478B",
+  "slug": "nezzar-and-lucky-number-1478b",
+  "name_en": "Nezzar and Lucky Number",
+  "name_ru": "Nezzar и счастливые числа",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1478/B",
+  "solved_count": 19120,
+  "has_official_ru": true
+}

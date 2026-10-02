@@ -1,0 +1,21 @@
+{
+  "cf_id": "691B",
+  "slug": "s-palindrome-691b",
+  "name_en": "s-palindrome",
+  "name_ru": "s-палиндром",
+  "rating": 1600,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/691/B",
+  "solved_count": 8289,
+  "has_official_ru": true
+}

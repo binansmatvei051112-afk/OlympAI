@@ -1,0 +1,21 @@
+{
+  "cf_id": "596B",
+  "slug": "wilbur-and-array-596b",
+  "name_en": "Wilbur and Array",
+  "name_ru": "Вилбур и массив",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/596/B",
+  "solved_count": 10986,
+  "has_official_ru": true
+}

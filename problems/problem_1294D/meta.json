@@ -1,0 +1,25 @@
+{
+  "cf_id": "1294D",
+  "slug": "mex-maximizing-1294d",
+  "name_en": "MEX maximizing",
+  "name_ru": "Максимизация MEX",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1294/D",
+  "solved_count": 12896,
+  "has_official_ru": true
+}

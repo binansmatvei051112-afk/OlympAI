@@ -1,0 +1,21 @@
+{
+  "cf_id": "1681B",
+  "slug": "card-trick-1681b",
+  "name_en": "Card Trick",
+  "name_ru": "Карточный фокус",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1681/B",
+  "solved_count": 21208,
+  "has_official_ru": true
+}

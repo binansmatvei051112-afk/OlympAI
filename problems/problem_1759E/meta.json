@@ -1,0 +1,23 @@
+{
+  "cf_id": "1759E",
+  "slug": "the-humanoid-1759e",
+  "name_en": "The Humanoid",
+  "name_ru": "Гуманоид",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1759/E",
+  "solved_count": 12803,
+  "has_official_ru": true
+}

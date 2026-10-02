@@ -1,0 +1,19 @@
+{
+  "cf_id": "75A",
+  "slug": "life-without-zeros-75a",
+  "name_en": "Life Without Zeros",
+  "name_ru": "Жизнь без нулей",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/75/A",
+  "solved_count": 30589,
+  "has_official_ru": true
+}

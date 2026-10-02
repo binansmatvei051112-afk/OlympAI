@@ -1,0 +1,21 @@
+{
+  "cf_id": "1559C",
+  "slug": "mocha-and-hiking-1559c",
+  "name_en": "Mocha and Hiking",
+  "name_ru": "Mocha и прогулка",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1559/C",
+  "solved_count": 23384,
+  "has_official_ru": true
+}

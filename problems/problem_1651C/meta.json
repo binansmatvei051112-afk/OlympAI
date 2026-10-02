@@ -1,0 +1,23 @@
+{
+  "cf_id": "1651C",
+  "slug": "fault-tolerant-network-1651c",
+  "name_en": "Fault-tolerant Network",
+  "name_ru": "Отказоустойчивая сеть",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1651/C",
+  "solved_count": 11716,
+  "has_official_ru": true
+}

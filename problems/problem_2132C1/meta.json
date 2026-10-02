@@ -1,0 +1,21 @@
+{
+  "cf_id": "2132C1",
+  "slug": "the-cunning-seller-easy-version-2132c1",
+  "name_en": "The Cunning Seller (easy version)",
+  "name_ru": "Хитрый продавец (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2132/C1",
+  "solved_count": 28941,
+  "has_official_ru": true
+}

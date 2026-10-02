@@ -1,0 +1,23 @@
+{
+  "cf_id": "1140C",
+  "slug": "playlist-1140c",
+  "name_en": "Playlist",
+  "name_ru": "Плейлист",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1140/C",
+  "solved_count": 10590,
+  "has_official_ru": true
+}

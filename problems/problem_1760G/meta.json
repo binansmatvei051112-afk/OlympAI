@@ -1,0 +1,23 @@
+{
+  "cf_id": "1760G",
+  "slug": "slavicg-s-favorite-problem-1760g",
+  "name_en": "SlavicG's Favorite Problem",
+  "name_ru": "Любимая задача SlavicG-а",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1760/G",
+  "solved_count": 11135,
+  "has_official_ru": true
+}

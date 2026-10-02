@@ -1,0 +1,19 @@
+{
+  "cf_id": "984B",
+  "slug": "minesweeper-984b",
+  "name_en": "Minesweeper",
+  "name_ru": "Сапёр",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/984/B",
+  "solved_count": 8051,
+  "has_official_ru": true
+}

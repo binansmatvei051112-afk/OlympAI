@@ -1,0 +1,23 @@
+{
+  "cf_id": "441C",
+  "slug": "valera-and-tubes-441c",
+  "name_en": "Valera and Tubes",
+  "name_ru": "Валера и трубы",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/441/C",
+  "solved_count": 12110,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1851B",
+  "slug": "parity-sort-1851b",
+  "name_en": "Parity Sort",
+  "name_ru": "Сортировка четностью",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1851/B",
+  "solved_count": 33167,
+  "has_official_ru": true
+}

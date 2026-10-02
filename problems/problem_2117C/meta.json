@@ -1,0 +1,21 @@
+{
+  "cf_id": "2117C",
+  "slug": "cool-partition-2117c",
+  "name_en": "Cool Partition",
+  "name_ru": "Классное разделение",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2117/C",
+  "solved_count": 21959,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "706D",
+  "slug": "vasiliy-s-multiset-706d",
+  "name_en": "Vasiliy's Multiset",
+  "name_ru": "Мультимножество Василия",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "деревья"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/706/D",
+  "solved_count": 13548,
+  "has_official_ru": true
+}

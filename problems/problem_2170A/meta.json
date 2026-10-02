@@ -1,0 +1,27 @@
+{
+  "cf_id": "2170A",
+  "slug": "maximum-neighborhood-2170a",
+  "name_en": "Maximum Neighborhood",
+  "name_ru": "Максимальное соседство",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2170/A",
+  "solved_count": 20873,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1680A",
+  "slug": "minimums-and-maximums-1680a",
+  "name_en": "Minimums and Maximums",
+  "name_ru": "Минимумы и максимумы",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1680/A",
+  "solved_count": 22495,
+  "has_official_ru": true
+}

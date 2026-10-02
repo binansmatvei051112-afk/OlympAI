@@ -1,0 +1,25 @@
+{
+  "cf_id": "1671C",
+  "slug": "dolce-vita-1671c",
+  "name_en": "Dolce Vita",
+  "name_ru": "Dolce Vita",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1671/C",
+  "solved_count": 27960,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "16A",
+  "slug": "flag-16a",
+  "name_en": "Flag",
+  "name_ru": "Флаг",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/16/A",
+  "solved_count": 18045,
+  "has_official_ru": true
+}

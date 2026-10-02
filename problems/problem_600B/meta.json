@@ -1,0 +1,25 @@
+{
+  "cf_id": "600B",
+  "slug": "queries-about-less-or-equal-elements-600b",
+  "name_en": "Queries about less or equal elements",
+  "name_ru": "Запросы о количестве не превосходящих элементов",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/600/B",
+  "solved_count": 41993,
+  "has_official_ru": true
+}

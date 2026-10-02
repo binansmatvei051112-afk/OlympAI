@@ -1,0 +1,29 @@
+{
+  "cf_id": "5C",
+  "slug": "longest-regular-bracket-sequence-5c",
+  "name_en": "Longest Regular Bracket Sequence",
+  "name_ru": "Наибольшая правильная скобочная подстрока",
+  "rating": 1900,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "dp",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/5/C",
+  "solved_count": 19363,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "315A",
+  "slug": "sereja-and-bottles-315a",
+  "name_en": "Sereja and Bottles",
+  "name_ru": "Сережа и бутылки",
+  "rating": 1400,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/315/A",
+  "solved_count": 12503,
+  "has_official_ru": true
+}

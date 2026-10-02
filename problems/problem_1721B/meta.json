@@ -1,0 +1,19 @@
+{
+  "cf_id": "1721B",
+  "slug": "deadly-laser-1721b",
+  "name_en": "Deadly Laser",
+  "name_ru": "Смертоносный лазер",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1721/B",
+  "solved_count": 24136,
+  "has_official_ru": true
+}

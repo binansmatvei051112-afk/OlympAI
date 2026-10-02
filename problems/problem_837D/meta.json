@@ -1,0 +1,21 @@
+{
+  "cf_id": "837D",
+  "slug": "round-subset-837d",
+  "name_en": "Round Subset",
+  "name_ru": "Круглое подмножество",
+  "rating": 2100,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/837/D",
+  "solved_count": 8301,
+  "has_official_ru": true
+}

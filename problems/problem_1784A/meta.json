@@ -1,0 +1,21 @@
+{
+  "cf_id": "1784A",
+  "slug": "monsters-easy-version-1784a",
+  "name_en": "Monsters (easy version)",
+  "name_ru": "Монстры (простая версия)",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1784/A",
+  "solved_count": 17458,
+  "has_official_ru": true
+}

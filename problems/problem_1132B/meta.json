@@ -1,0 +1,21 @@
+{
+  "cf_id": "1132B",
+  "slug": "discounts-1132b",
+  "name_en": "Discounts",
+  "name_ru": "Скидки",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1132/B",
+  "solved_count": 14200,
+  "has_official_ru": true
+}

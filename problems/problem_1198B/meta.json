@@ -1,0 +1,25 @@
+{
+  "cf_id": "1198B",
+  "slug": "welfare-state-1198b",
+  "name_en": "Welfare State",
+  "name_ru": "Социальное государство",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1198/B",
+  "solved_count": 10209,
+  "has_official_ru": true
+}

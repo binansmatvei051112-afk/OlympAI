@@ -1,0 +1,23 @@
+{
+  "cf_id": "1461B",
+  "slug": "find-the-spruce-1461b",
+  "name_en": "Find the Spruce",
+  "name_ru": "Найди ель",
+  "rating": 1400,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1461/B",
+  "solved_count": 13435,
+  "has_official_ru": true
+}

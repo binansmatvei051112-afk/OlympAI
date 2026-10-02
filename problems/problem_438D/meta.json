@@ -1,0 +1,21 @@
+{
+  "cf_id": "438D",
+  "slug": "the-child-and-sequence-438d",
+  "name_en": "The Child and Sequence",
+  "name_ru": "Ребенок и последовательность",
+  "rating": 2300,
+  "tags_en": [
+    "data structures",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "математика"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/438/D",
+  "solved_count": 12805,
+  "has_official_ru": true
+}

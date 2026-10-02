@@ -1,0 +1,21 @@
+{
+  "cf_id": "714B",
+  "slug": "filya-and-homework-714b",
+  "name_en": "Filya and Homework",
+  "name_ru": "Филя и задание",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/714/B",
+  "solved_count": 15695,
+  "has_official_ru": true
+}

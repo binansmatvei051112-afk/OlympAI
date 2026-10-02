@@ -1,0 +1,23 @@
+{
+  "cf_id": "486C",
+  "slug": "palindrome-transformation-486c",
+  "name_en": "Palindrome Transformation",
+  "name_ru": "Преобразование в палиндром",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/486/C",
+  "solved_count": 12505,
+  "has_official_ru": true
+}

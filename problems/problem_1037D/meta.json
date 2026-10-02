@@ -1,0 +1,25 @@
+{
+  "cf_id": "1037D",
+  "slug": "valid-bfs-1037d",
+  "name_en": "Valid BFS?",
+  "name_ru": "Корректный BFS?",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graphs",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1037/D",
+  "solved_count": 21028,
+  "has_official_ru": true
+}

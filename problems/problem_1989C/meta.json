@@ -1,0 +1,21 @@
+{
+  "cf_id": "1989C",
+  "slug": "two-movies-1989c",
+  "name_en": "Two Movies",
+  "name_ru": "Два фильма",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1989/C",
+  "solved_count": 23182,
+  "has_official_ru": true
+}

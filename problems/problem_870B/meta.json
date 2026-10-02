@@ -1,0 +1,19 @@
+{
+  "cf_id": "870B",
+  "slug": "maximum-of-maximums-of-minimums-870b",
+  "name_en": "Maximum of Maximums of Minimums",
+  "name_ru": "Максимум максимума из минимумов",
+  "rating": 1200,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/870/B",
+  "solved_count": 10939,
+  "has_official_ru": true
+}

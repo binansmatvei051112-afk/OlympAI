@@ -1,0 +1,29 @@
+{
+  "cf_id": "1807G1",
+  "slug": "subsequence-addition-easy-version-1807g1",
+  "name_en": "Subsequence Addition (Easy Version)",
+  "name_ru": "Последовательное сложение (простая версия)",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1807/G1",
+  "solved_count": 22925,
+  "has_official_ru": true
+}

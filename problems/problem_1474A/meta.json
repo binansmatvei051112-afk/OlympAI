@@ -1,0 +1,19 @@
+{
+  "cf_id": "1474A",
+  "slug": "puzzle-from-the-future-1474a",
+  "name_en": "Puzzle From the Future",
+  "name_ru": "Загадка из будущего",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1474/A",
+  "solved_count": 23592,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1523C",
+  "slug": "compression-and-expansion-1523c",
+  "name_en": "Compression and Expansion",
+  "name_ru": "Вложить и выложить",
+  "rating": 1600,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1523/C",
+  "solved_count": 9231,
+  "has_official_ru": true
+}

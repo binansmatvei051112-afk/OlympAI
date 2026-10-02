@@ -1,0 +1,21 @@
+{
+  "cf_id": "1225B2",
+  "slug": "tv-subscriptions-hard-version-1225b2",
+  "name_en": "TV Subscriptions (Hard Version)",
+  "name_ru": "Покупка подписок на сериалы (усложнённая версия)",
+  "rating": 1300,
+  "tags_en": [
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1225/B2",
+  "solved_count": 12393,
+  "has_official_ru": true
+}

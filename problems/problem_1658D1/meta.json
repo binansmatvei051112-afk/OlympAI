@@ -1,0 +1,21 @@
+{
+  "cf_id": "1658D1",
+  "slug": "388535-easy-version-1658d1",
+  "name_en": "388535 (Easy Version)",
+  "name_ru": "388535 (упрощенная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1658/D1",
+  "solved_count": 10139,
+  "has_official_ru": true
+}

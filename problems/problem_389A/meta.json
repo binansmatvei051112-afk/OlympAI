@@ -1,0 +1,21 @@
+{
+  "cf_id": "389A",
+  "slug": "fox-and-number-game-389a",
+  "name_en": "Fox and Number Game",
+  "name_ru": "Лиса и игра с числами",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/389/A",
+  "solved_count": 15116,
+  "has_official_ru": true
+}

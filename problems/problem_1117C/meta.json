@@ -1,0 +1,19 @@
+{
+  "cf_id": "1117C",
+  "slug": "magic-ship-1117c",
+  "name_en": "Magic Ship",
+  "name_ru": "Волшебный корабль",
+  "rating": 1900,
+  "tags_en": [
+    "binary search"
+  ],
+  "tags_ru": [
+    "бинарный поиск"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1117/C",
+  "solved_count": 9811,
+  "has_official_ru": true
+}

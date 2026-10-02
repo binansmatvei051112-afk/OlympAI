@@ -1,0 +1,21 @@
+{
+  "cf_id": "1097C",
+  "slug": "yuhao-and-a-parenthesis-1097c",
+  "name_en": "Yuhao and a Parenthesis",
+  "name_ru": "Yuhao и скобки",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1097/C",
+  "solved_count": 8867,
+  "has_official_ru": true
+}

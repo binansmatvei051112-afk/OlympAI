@@ -1,0 +1,23 @@
+{
+  "cf_id": "1099B",
+  "slug": "squares-and-segments-1099b",
+  "name_en": "Squares and Segments",
+  "name_ru": "Квадраты и отрезки",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1099/B",
+  "solved_count": 11607,
+  "has_official_ru": true
+}

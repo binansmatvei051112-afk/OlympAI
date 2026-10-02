@@ -1,0 +1,23 @@
+{
+  "cf_id": "2192C",
+  "slug": "all-in-one-gun-2192c",
+  "name_en": "All-in-one Gun",
+  "name_ru": "Универсальное оружие",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2192/C",
+  "solved_count": 12601,
+  "has_official_ru": true
+}

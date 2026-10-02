@@ -1,0 +1,25 @@
+{
+  "cf_id": "1469C",
+  "slug": "building-a-fence-1469c",
+  "name_en": "Building a Fence",
+  "name_ru": "Построение забора",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1469/C",
+  "solved_count": 11809,
+  "has_official_ru": true
+}

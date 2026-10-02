@@ -1,0 +1,23 @@
+{
+  "cf_id": "1480B",
+  "slug": "the-great-hero-1480b",
+  "name_en": "The Great Hero",
+  "name_ru": "Великий герой",
+  "rating": 900,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1480/B",
+  "solved_count": 18048,
+  "has_official_ru": true
+}

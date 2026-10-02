@@ -1,0 +1,23 @@
+{
+  "cf_id": "1272B",
+  "slug": "snow-walking-robot-1272b",
+  "name_en": "Snow Walking Robot",
+  "name_ru": "Робот-cнегоход",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1272/B",
+  "solved_count": 14819,
+  "has_official_ru": true
+}

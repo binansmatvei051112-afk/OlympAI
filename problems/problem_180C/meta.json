@@ -1,0 +1,19 @@
+{
+  "cf_id": "180C",
+  "slug": "letter-180c",
+  "name_en": "Letter",
+  "name_ru": "Письмо",
+  "rating": 1400,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/180/C",
+  "solved_count": 8805,
+  "has_official_ru": true
+}

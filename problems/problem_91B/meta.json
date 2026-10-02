@@ -1,0 +1,21 @@
+{
+  "cf_id": "91B",
+  "slug": "queue-91b",
+  "name_en": "Queue",
+  "name_ru": "Очередь",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/91/B",
+  "solved_count": 8052,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1037C",
+  "slug": "equalize-1037c",
+  "name_en": "Equalize",
+  "name_ru": "Добиться равенства",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1037/C",
+  "solved_count": 20343,
+  "has_official_ru": true
+}

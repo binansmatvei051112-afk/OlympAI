@@ -1,0 +1,19 @@
+{
+  "cf_id": "884A",
+  "slug": "book-reading-884a",
+  "name_en": "Book Reading",
+  "name_ru": "Чтение книги",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/884/A",
+  "solved_count": 11487,
+  "has_official_ru": true
+}

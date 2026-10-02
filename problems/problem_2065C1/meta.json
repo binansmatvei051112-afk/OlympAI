@@ -1,0 +1,23 @@
+{
+  "cf_id": "2065C1",
+  "slug": "skibidus-and-fanum-tax-easy-version-2065c1",
+  "name_en": "Skibidus and Fanum Tax (easy version)",
+  "name_ru": "Скибидус и Fanum tax (простая версия)",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2065/C1",
+  "solved_count": 28734,
+  "has_official_ru": true
+}

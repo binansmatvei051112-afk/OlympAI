@@ -1,0 +1,25 @@
+{
+  "cf_id": "1333C",
+  "slug": "eugene-and-an-array-1333c",
+  "name_en": "Eugene and an array",
+  "name_ru": "Евгений и массив",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1333/C",
+  "solved_count": 13742,
+  "has_official_ru": true
+}

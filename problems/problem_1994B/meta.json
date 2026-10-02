@@ -1,0 +1,25 @@
+{
+  "cf_id": "1994B",
+  "slug": "fun-game-1994b",
+  "name_en": "Fun Game",
+  "name_ru": "Веселая игра",
+  "rating": 1100,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1994/B",
+  "solved_count": 19960,
+  "has_official_ru": true
+}

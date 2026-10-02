@@ -1,0 +1,19 @@
+{
+  "cf_id": "508A",
+  "slug": "pasha-and-pixels-508a",
+  "name_en": "Pasha and Pixels",
+  "name_ru": "Паша и пиксели",
+  "rating": 1100,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/508/A",
+  "solved_count": 8514,
+  "has_official_ru": true
+}

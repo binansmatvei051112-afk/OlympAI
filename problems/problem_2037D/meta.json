@@ -1,0 +1,23 @@
+{
+  "cf_id": "2037D",
+  "slug": "sharky-surfing-2037d",
+  "name_en": "Sharky Surfing",
+  "name_ru": "Акулий серфинг",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2037/D",
+  "solved_count": 15227,
+  "has_official_ru": true
+}

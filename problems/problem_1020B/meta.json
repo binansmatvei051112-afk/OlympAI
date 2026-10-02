@@ -1,0 +1,23 @@
+{
+  "cf_id": "1020B",
+  "slug": "badge-1020b",
+  "name_en": "Badge",
+  "name_ru": "Бейджик",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "перебор",
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1020/B",
+  "solved_count": 26414,
+  "has_official_ru": true
+}

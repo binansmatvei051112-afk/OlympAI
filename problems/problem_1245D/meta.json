@@ -1,0 +1,27 @@
+{
+  "cf_id": "1245D",
+  "slug": "shichikuji-and-power-grid-1245d",
+  "name_en": "Shichikuji and Power Grid",
+  "name_ru": "Шичикуджи и электросеть",
+  "rating": 1900,
+  "tags_en": [
+    "dsu",
+    "graphs",
+    "greedy",
+    "shortest paths",
+    "trees"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1245/D",
+  "solved_count": 10519,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "808A",
+  "slug": "lucky-year-808a",
+  "name_en": "Lucky Year",
+  "name_ru": "Счастливый год",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/808/A",
+  "solved_count": 11321,
+  "has_official_ru": true
+}

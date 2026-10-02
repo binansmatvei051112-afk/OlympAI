@@ -1,0 +1,23 @@
+{
+  "cf_id": "978D",
+  "slug": "almost-arithmetic-progression-978d",
+  "name_en": "Almost Arithmetic Progression",
+  "name_ru": "Почти арифметическая прогрессия",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/978/D",
+  "solved_count": 10185,
+  "has_official_ru": true
+}

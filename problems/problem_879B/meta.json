@@ -1,0 +1,21 @@
+{
+  "cf_id": "879B",
+  "slug": "table-tennis-879b",
+  "name_en": "Table Tennis",
+  "name_ru": "Настольный теннис",
+  "rating": 1200,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/879/B",
+  "solved_count": 14985,
+  "has_official_ru": true
+}

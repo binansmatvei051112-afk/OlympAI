@@ -1,0 +1,21 @@
+{
+  "cf_id": "289A",
+  "slug": "polo-the-penguin-and-segments-289a",
+  "name_en": "Polo the Penguin and Segments",
+  "name_ru": "Пингвин Поло и отрезки",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/289/A",
+  "solved_count": 10543,
+  "has_official_ru": true
+}

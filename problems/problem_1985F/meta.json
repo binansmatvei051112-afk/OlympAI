@@ -1,0 +1,21 @@
+{
+  "cf_id": "1985F",
+  "slug": "final-boss-1985f",
+  "name_en": "Final Boss",
+  "name_ru": "Финальный босс",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1985/F",
+  "solved_count": 20851,
+  "has_official_ru": true
+}

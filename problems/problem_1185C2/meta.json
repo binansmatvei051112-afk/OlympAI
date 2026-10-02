@@ -1,0 +1,25 @@
+{
+  "cf_id": "1185C2",
+  "slug": "exam-in-bersu-hard-version-1185c2",
+  "name_en": "Exam in BerSU (hard version)",
+  "name_ru": "Экзамен в БерГУ (усложнённая версия)",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1185/C2",
+  "solved_count": 7987,
+  "has_official_ru": true
+}

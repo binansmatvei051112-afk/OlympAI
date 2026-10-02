@@ -1,0 +1,23 @@
+{
+  "cf_id": "445B",
+  "slug": "dzy-loves-chemistry-445b",
+  "name_en": "DZY Loves Chemistry",
+  "name_ru": "DZY любит химию",
+  "rating": 1400,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "greedy"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/445/B",
+  "solved_count": 15598,
+  "has_official_ru": true
+}

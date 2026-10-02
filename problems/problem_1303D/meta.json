@@ -1,0 +1,21 @@
+{
+  "cf_id": "1303D",
+  "slug": "fill-the-bag-1303d",
+  "name_en": "Fill The Bag",
+  "name_ru": "Заполни сумку",
+  "rating": 1900,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1303/D",
+  "solved_count": 8025,
+  "has_official_ru": true
+}

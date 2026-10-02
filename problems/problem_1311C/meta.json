@@ -1,0 +1,19 @@
+{
+  "cf_id": "1311C",
+  "slug": "perform-the-combo-1311c",
+  "name_en": "Perform the Combo",
+  "name_ru": "Выполни комбо",
+  "rating": 1300,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1311/C",
+  "solved_count": 17092,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "778A",
+  "slug": "string-game-778a",
+  "name_en": "String Game",
+  "name_ru": "Игра на строке",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/778/A",
+  "solved_count": 13209,
+  "has_official_ru": true
+}

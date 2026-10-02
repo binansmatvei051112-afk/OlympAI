@@ -1,0 +1,19 @@
+{
+  "cf_id": "1101A",
+  "slug": "minimum-integer-1101a",
+  "name_en": "Minimum Integer",
+  "name_ru": "Минимальное число",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1101/A",
+  "solved_count": 19094,
+  "has_official_ru": true
+}

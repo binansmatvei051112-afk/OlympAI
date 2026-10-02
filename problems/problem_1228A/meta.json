@@ -1,0 +1,21 @@
+{
+  "cf_id": "1228A",
+  "slug": "distinct-digits-1228a",
+  "name_en": "Distinct Digits",
+  "name_ru": "Различные цифры",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1228/A",
+  "solved_count": 23495,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1693A",
+  "slug": "directional-increase-1693a",
+  "name_en": "Directional Increase",
+  "name_ru": "Ориентированное увеличение",
+  "rating": 1300,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1693/A",
+  "solved_count": 17634,
+  "has_official_ru": true
+}

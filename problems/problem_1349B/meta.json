@@ -1,0 +1,23 @@
+{
+  "cf_id": "1349B",
+  "slug": "orac-and-medians-1349b",
+  "name_en": "Orac and Medians",
+  "name_ru": "Орак и медианы",
+  "rating": 2000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1349/B",
+  "solved_count": 9074,
+  "has_official_ru": true
+}

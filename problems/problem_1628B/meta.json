@@ -1,0 +1,21 @@
+{
+  "cf_id": "1628B",
+  "slug": "peculiar-movie-preferences-1628b",
+  "name_en": "Peculiar Movie Preferences",
+  "name_ru": "Особые предпочтения в фильмах",
+  "rating": 1700,
+  "tags_en": [
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1628/B",
+  "solved_count": 12899,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2069C",
+  "slug": "beautiful-sequence-2069c",
+  "name_en": "Beautiful Sequence",
+  "name_ru": "Красивая последовательность",
+  "rating": 1500,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2069/C",
+  "solved_count": 15536,
+  "has_official_ru": true
+}

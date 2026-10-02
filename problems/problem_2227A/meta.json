@@ -1,0 +1,21 @@
+{
+  "cf_id": "2227A",
+  "slug": "koshary-2227a",
+  "name_en": "Koshary",
+  "name_ru": "Кошари",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2227/A",
+  "solved_count": 32995,
+  "has_official_ru": true
+}

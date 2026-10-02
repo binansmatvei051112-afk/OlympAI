@@ -1,0 +1,25 @@
+{
+  "cf_id": "1409E",
+  "slug": "two-platforms-1409e",
+  "name_en": "Two Platforms",
+  "name_ru": "Две платформы",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "dp",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "динамическое программирование",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1409/E",
+  "solved_count": 8573,
+  "has_official_ru": true
+}

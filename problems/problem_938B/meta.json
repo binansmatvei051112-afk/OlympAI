@@ -1,0 +1,21 @@
+{
+  "cf_id": "938B",
+  "slug": "run-for-your-prize-938b",
+  "name_en": "Run For Your Prize",
+  "name_ru": "В погоне за призом",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/938/B",
+  "solved_count": 9401,
+  "has_official_ru": true
+}

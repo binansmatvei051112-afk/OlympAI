@@ -1,0 +1,21 @@
+{
+  "cf_id": "2152A",
+  "slug": "increase-or-smash-2152a",
+  "name_en": "Increase or Smash",
+  "name_ru": "Увеличить или разбить",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 1024,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2152/A",
+  "solved_count": 25154,
+  "has_official_ru": true
+}

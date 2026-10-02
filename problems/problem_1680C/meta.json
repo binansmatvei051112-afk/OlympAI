@@ -1,0 +1,25 @@
+{
+  "cf_id": "1680C",
+  "slug": "binary-string-1680c",
+  "name_en": "Binary String",
+  "name_ru": "Двоичная строка",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1680/C",
+  "solved_count": 11400,
+  "has_official_ru": true
+}

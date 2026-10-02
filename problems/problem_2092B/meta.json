@@ -1,0 +1,25 @@
+{
+  "cf_id": "2092B",
+  "slug": "lady-bug-2092b",
+  "name_en": "Lady Bug",
+  "name_ru": "Леди Баг",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2092/B",
+  "solved_count": 25645,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1109A",
+  "slug": "sasha-and-a-bit-of-relax-1109a",
+  "name_en": "Sasha and a Bit of Relax",
+  "name_ru": "Саша и немного отдыха",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1109/A",
+  "solved_count": 9149,
+  "has_official_ru": true
+}

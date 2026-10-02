@@ -1,0 +1,23 @@
+{
+  "cf_id": "1282B1",
+  "slug": "k-for-the-price-of-one-easy-version-1282b1",
+  "name_en": "K for the Price of One (Easy Version)",
+  "name_ru": "K по цене одного (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1282/B1",
+  "solved_count": 12275,
+  "has_official_ru": true
+}

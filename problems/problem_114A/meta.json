@@ -1,0 +1,19 @@
+{
+  "cf_id": "114A",
+  "slug": "cifera-114a",
+  "name_en": "Cifera",
+  "name_ru": "Cifera",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/114/A",
+  "solved_count": 15376,
+  "has_official_ru": true
+}

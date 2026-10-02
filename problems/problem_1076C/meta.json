@@ -1,0 +1,21 @@
+{
+  "cf_id": "1076C",
+  "slug": "meme-problem-1076c",
+  "name_en": "Meme Problem",
+  "name_ru": "Мемная задача",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1076/C",
+  "solved_count": 13649,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "287A",
+  "slug": "iq-test-287a",
+  "name_en": "IQ Test",
+  "name_ru": "IQ-тест",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/287/A",
+  "solved_count": 22389,
+  "has_official_ru": true
+}

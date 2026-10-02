@@ -1,0 +1,21 @@
+{
+  "cf_id": "813C",
+  "slug": "the-tag-game-813c",
+  "name_en": "The Tag Game",
+  "name_ru": "Догонялки",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/813/C",
+  "solved_count": 8755,
+  "has_official_ru": true
+}

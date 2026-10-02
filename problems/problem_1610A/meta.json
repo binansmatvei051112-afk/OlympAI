@@ -1,0 +1,19 @@
+{
+  "cf_id": "1610A",
+  "slug": "anti-light-s-cell-guessing-1610a",
+  "name_en": "Anti Light's Cell Guessing",
+  "name_ru": "Угадывание клетки от Anti Light",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1610/A",
+  "solved_count": 17217,
+  "has_official_ru": true
+}

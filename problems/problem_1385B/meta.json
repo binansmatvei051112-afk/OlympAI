@@ -1,0 +1,19 @@
+{
+  "cf_id": "1385B",
+  "slug": "restore-the-permutation-by-merger-1385b",
+  "name_en": "Restore the Permutation by Merger",
+  "name_ru": "Восстановление перестановки после слияния",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1385/B",
+  "solved_count": 40044,
+  "has_official_ru": true
+}

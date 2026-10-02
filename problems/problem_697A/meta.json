@@ -1,0 +1,21 @@
+{
+  "cf_id": "697A",
+  "slug": "pineapple-incident-697a",
+  "name_en": "Pineapple Incident",
+  "name_ru": "Случай с ананасом",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/697/A",
+  "solved_count": 13512,
+  "has_official_ru": true
+}

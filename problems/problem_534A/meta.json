@@ -1,0 +1,23 @@
+{
+  "cf_id": "534A",
+  "slug": "exam-534a",
+  "name_en": "Exam",
+  "name_ru": "Экзамен",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/534/A",
+  "solved_count": 13020,
+  "has_official_ru": true
+}

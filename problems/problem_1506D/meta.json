@@ -1,0 +1,23 @@
+{
+  "cf_id": "1506D",
+  "slug": "epic-transformation-1506d",
+  "name_en": "Epic Transformation",
+  "name_ru": "Эпическая трансформация",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1506/D",
+  "solved_count": 26436,
+  "has_official_ru": true
+}

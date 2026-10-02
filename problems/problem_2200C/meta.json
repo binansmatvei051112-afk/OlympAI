@@ -1,0 +1,23 @@
+{
+  "cf_id": "2200C",
+  "slug": "specialty-string-2200c",
+  "name_en": "Specialty String",
+  "name_ru": "Специальная строка",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2200/C",
+  "solved_count": 25106,
+  "has_official_ru": true
+}

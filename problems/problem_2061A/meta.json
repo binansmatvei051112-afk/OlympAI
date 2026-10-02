@@ -1,0 +1,19 @@
+{
+  "cf_id": "2061A",
+  "slug": "kevin-and-arithmetic-2061a",
+  "name_en": "Kevin and Arithmetic",
+  "name_ru": "Кевин и арифметика",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2061/A",
+  "solved_count": 22584,
+  "has_official_ru": true
+}

@@ -1,0 +1,31 @@
+{
+  "cf_id": "1572A",
+  "slug": "book-1572a",
+  "name_en": "Book",
+  "name_ru": "Книга",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "brute force",
+    "data structures",
+    "dp",
+    "graphs",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "перебор",
+    "структуры данных",
+    "динамическое программирование",
+    "графы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1572/A",
+  "solved_count": 10814,
+  "has_official_ru": true
+}

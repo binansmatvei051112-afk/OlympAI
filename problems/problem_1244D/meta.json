@@ -1,0 +1,29 @@
+{
+  "cf_id": "1244D",
+  "slug": "paint-the-tree-1244d",
+  "name_en": "Paint the Tree",
+  "name_ru": "Покраска вершин",
+  "rating": 1800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "dp",
+    "graphs",
+    "implementation",
+    "trees"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "графы",
+    "реализация",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1244/D",
+  "solved_count": 8455,
+  "has_official_ru": true
+}

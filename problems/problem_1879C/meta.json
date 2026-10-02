@@ -1,0 +1,23 @@
+{
+  "cf_id": "1879C",
+  "slug": "make-it-alternating-1879c",
+  "name_en": "Make it Alternating",
+  "name_ru": "Чередуй!",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1879/C",
+  "solved_count": 29909,
+  "has_official_ru": true
+}

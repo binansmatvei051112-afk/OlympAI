@@ -1,0 +1,23 @@
+{
+  "cf_id": "977E",
+  "slug": "cyclic-components-977e",
+  "name_en": "Cyclic Components",
+  "name_ru": "Компоненты-циклы",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/977/E",
+  "solved_count": 27382,
+  "has_official_ru": true
+}

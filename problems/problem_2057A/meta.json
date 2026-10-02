@@ -1,0 +1,21 @@
+{
+  "cf_id": "2057A",
+  "slug": "mex-table-2057a",
+  "name_en": "MEX Table",
+  "name_ru": "Таблица MEX",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2057/A",
+  "solved_count": 27869,
+  "has_official_ru": true
+}

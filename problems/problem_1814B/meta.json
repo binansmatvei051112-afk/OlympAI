@@ -1,0 +1,21 @@
+{
+  "cf_id": "1814B",
+  "slug": "long-legs-1814b",
+  "name_en": "Long Legs",
+  "name_ru": "Длинные ноги",
+  "rating": 1700,
+  "tags_en": [
+    "brute force",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1814/B",
+  "solved_count": 11907,
+  "has_official_ru": true
+}

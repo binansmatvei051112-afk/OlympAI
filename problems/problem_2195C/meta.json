@@ -1,0 +1,21 @@
+{
+  "cf_id": "2195C",
+  "slug": "dice-roll-sequence-2195c",
+  "name_en": "Dice Roll Sequence",
+  "name_ru": "Последовательность бросков кубика",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2195/C",
+  "solved_count": 22708,
+  "has_official_ru": true
+}

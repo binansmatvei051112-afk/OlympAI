@@ -1,0 +1,21 @@
+{
+  "cf_id": "1036C",
+  "slug": "classy-numbers-1036c",
+  "name_en": "Classy Numbers",
+  "name_ru": "Шикарные числа",
+  "rating": 1900,
+  "tags_en": [
+    "combinatorics",
+    "dp"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1036/C",
+  "solved_count": 14798,
+  "has_official_ru": true
+}

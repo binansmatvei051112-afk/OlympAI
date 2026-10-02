@@ -1,0 +1,21 @@
+{
+  "cf_id": "2098B",
+  "slug": "sasha-and-the-apartment-purchase-2098b",
+  "name_en": "Sasha and the Apartment Purchase",
+  "name_ru": "Саша и покупка квартиры",
+  "rating": 1400,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2098/B",
+  "solved_count": 8295,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "215A",
+  "slug": "bicycle-chain-215a",
+  "name_en": "Bicycle Chain",
+  "name_ru": "Цепная передача",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/215/A",
+  "solved_count": 16432,
+  "has_official_ru": true
+}

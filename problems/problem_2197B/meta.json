@@ -1,0 +1,25 @@
+{
+  "cf_id": "2197B",
+  "slug": "array-and-permutation-2197b",
+  "name_en": "Array and Permutation",
+  "name_ru": "Массив и перестановка",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "schedules",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "реализация",
+    "расписания",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2197/B",
+  "solved_count": 17344,
+  "has_official_ru": true
+}

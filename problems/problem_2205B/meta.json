@@ -1,0 +1,21 @@
+{
+  "cf_id": "2205B",
+  "slug": "simons-and-cakes-for-success-2205b",
+  "name_en": "Simons and Cakes for Success",
+  "name_ru": "Симон и торты успеха",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2205/B",
+  "solved_count": 17906,
+  "has_official_ru": true
+}

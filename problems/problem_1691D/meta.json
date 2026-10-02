@@ -1,0 +1,29 @@
+{
+  "cf_id": "1691D",
+  "slug": "max-geq-sum-1691d",
+  "name_en": "Max GEQ Sum",
+  "name_ru": "Максимум не меньше суммы",
+  "rating": 1800,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "divide and conquer",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "разделяй и властвуй",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1691/D",
+  "solved_count": 7968,
+  "has_official_ru": true
+}

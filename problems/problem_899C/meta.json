@@ -1,0 +1,23 @@
+{
+  "cf_id": "899C",
+  "slug": "dividing-the-numbers-899c",
+  "name_en": "Dividing the numbers",
+  "name_ru": "Разбиение чисел",
+  "rating": 1300,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/899/C",
+  "solved_count": 9130,
+  "has_official_ru": true
+}

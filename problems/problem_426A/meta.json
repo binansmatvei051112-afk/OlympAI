@@ -1,0 +1,19 @@
+{
+  "cf_id": "426A",
+  "slug": "sereja-and-mugs-426a",
+  "name_en": "Sereja and Mugs",
+  "name_ru": "Сережа и кружки",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/426/A",
+  "solved_count": 10151,
+  "has_official_ru": true
+}

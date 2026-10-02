@@ -1,0 +1,21 @@
+{
+  "cf_id": "1729C",
+  "slug": "jumping-on-tiles-1729c",
+  "name_en": "Jumping on Tiles",
+  "name_ru": "Прыжки по плиткам",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1729/C",
+  "solved_count": 21841,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1573B",
+  "slug": "swaps-1573b",
+  "name_en": "Swaps",
+  "name_ru": "Смена мест",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1573/B",
+  "solved_count": 15747,
+  "has_official_ru": true
+}

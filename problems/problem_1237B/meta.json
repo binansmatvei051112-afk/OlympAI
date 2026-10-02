@@ -1,0 +1,23 @@
+{
+  "cf_id": "1237B",
+  "slug": "balanced-tunnel-1237b",
+  "name_en": "Balanced Tunnel",
+  "name_ru": "Сбалансированный тоннель",
+  "rating": 1300,
+  "tags_en": [
+    "data structures",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1237/B",
+  "solved_count": 24921,
+  "has_official_ru": true
+}

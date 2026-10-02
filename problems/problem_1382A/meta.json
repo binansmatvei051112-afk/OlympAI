@@ -1,0 +1,19 @@
+{
+  "cf_id": "1382A",
+  "slug": "common-subsequence-1382a",
+  "name_en": "Common Subsequence",
+  "name_ru": "Общая подпоследовательность",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1382/A",
+  "solved_count": 27569,
+  "has_official_ru": true
+}

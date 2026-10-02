@@ -1,0 +1,23 @@
+{
+  "cf_id": "2070D",
+  "slug": "tree-jumps-2070d",
+  "name_en": "Tree Jumps",
+  "name_ru": "Прыжки по дереву",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2070/D",
+  "solved_count": 11780,
+  "has_official_ru": true
+}

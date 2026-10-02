@@ -1,0 +1,21 @@
+{
+  "cf_id": "714A",
+  "slug": "meeting-of-old-friends-714a",
+  "name_en": "Meeting of Old Friends",
+  "name_ru": "Встреча друзей",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/714/A",
+  "solved_count": 11217,
+  "has_official_ru": true
+}

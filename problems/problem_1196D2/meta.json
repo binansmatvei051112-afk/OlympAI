@@ -1,0 +1,25 @@
+{
+  "cf_id": "1196D2",
+  "slug": "rgb-substring-hard-version-1196d2",
+  "name_en": "RGB Substring (hard version)",
+  "name_ru": "Подстрока RGB (сложная версия)",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1196/D2",
+  "solved_count": 10590,
+  "has_official_ru": true
+}

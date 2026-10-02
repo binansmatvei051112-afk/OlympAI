@@ -1,0 +1,21 @@
+{
+  "cf_id": "527A",
+  "slug": "playing-with-paper-527a",
+  "name_en": "Playing with Paper",
+  "name_ru": "Игра с бумагой",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/527/A",
+  "solved_count": 15838,
+  "has_official_ru": true
+}

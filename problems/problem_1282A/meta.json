@@ -1,0 +1,21 @@
+{
+  "cf_id": "1282A",
+  "slug": "temporarily-unavailable-1282a",
+  "name_en": "Temporarily unavailable",
+  "name_ru": "Абонент временно недоступен",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1282/A",
+  "solved_count": 15589,
+  "has_official_ru": true
+}

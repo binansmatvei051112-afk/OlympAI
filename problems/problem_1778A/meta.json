@@ -1,0 +1,21 @@
+{
+  "cf_id": "1778A",
+  "slug": "flip-flop-sum-1778a",
+  "name_en": "Flip Flop Sum",
+  "name_ru": "Сумма-перевёртыш",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1778/A",
+  "solved_count": 25936,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1361A",
+  "slug": "johnny-and-contribution-1361a",
+  "name_en": "Johnny and Contribution",
+  "name_ru": "Джонни и вклад",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "graphs",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "графы",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1361/A",
+  "solved_count": 8915,
+  "has_official_ru": true
+}

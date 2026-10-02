@@ -1,0 +1,25 @@
+{
+  "cf_id": "2167F",
+  "slug": "tree-tree-2167f",
+  "name_en": "Tree, TREE!!!",
+  "name_ru": "Дерево, ДЕРЕВО!!!",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2167/F",
+  "solved_count": 7917,
+  "has_official_ru": true
+}

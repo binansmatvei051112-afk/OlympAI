@@ -1,0 +1,23 @@
+{
+  "cf_id": "1327B",
+  "slug": "princesses-and-princes-1327b",
+  "name_en": "Princesses and Princes",
+  "name_ru": "Принцессы и принцы",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1327/B",
+  "solved_count": 19787,
+  "has_official_ru": true
+}

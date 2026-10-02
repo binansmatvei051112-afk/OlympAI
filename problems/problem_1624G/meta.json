@@ -1,0 +1,27 @@
+{
+  "cf_id": "1624G",
+  "slug": "minor-tree-1624g",
+  "name_en": "MinOr Tree",
+  "name_ru": "Дерево минимального ора",
+  "rating": 1900,
+  "tags_en": [
+    "bitmasks",
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1624/G",
+  "solved_count": 8043,
+  "has_official_ru": true
+}

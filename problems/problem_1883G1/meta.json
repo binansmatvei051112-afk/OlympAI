@@ -1,0 +1,23 @@
+{
+  "cf_id": "1883G1",
+  "slug": "dances-easy-version-1883g1",
+  "name_en": "Dances (Easy version)",
+  "name_ru": "Танцы (простая версия)",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1883/G1",
+  "solved_count": 21752,
+  "has_official_ru": true
+}

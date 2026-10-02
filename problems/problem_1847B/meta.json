@@ -1,0 +1,23 @@
+{
+  "cf_id": "1847B",
+  "slug": "hamon-odyssey-1847b",
+  "name_en": "Hamon Odyssey",
+  "name_ru": "Одиссея Хамона",
+  "rating": 1000,
+  "tags_en": [
+    "bitmasks",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1847/B",
+  "solved_count": 22692,
+  "has_official_ru": true
+}

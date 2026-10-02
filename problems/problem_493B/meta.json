@@ -1,0 +1,19 @@
+{
+  "cf_id": "493B",
+  "slug": "vasya-and-wrestling-493b",
+  "name_en": "Vasya and Wrestling",
+  "name_ru": "Вася и борьба",
+  "rating": 1400,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/493/B",
+  "solved_count": 14184,
+  "has_official_ru": true
+}

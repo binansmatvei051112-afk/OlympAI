@@ -1,0 +1,25 @@
+{
+  "cf_id": "2103A",
+  "slug": "common-multiple-2103a",
+  "name_en": "Common Multiple",
+  "name_ru": "Равное произведение",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2103/A",
+  "solved_count": 25330,
+  "has_official_ru": true
+}

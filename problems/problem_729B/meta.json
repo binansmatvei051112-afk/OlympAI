@@ -1,0 +1,21 @@
+{
+  "cf_id": "729B",
+  "slug": "spotlights-729b",
+  "name_en": "Spotlights",
+  "name_ru": "Прожекторы",
+  "rating": 1200,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/729/B",
+  "solved_count": 8847,
+  "has_official_ru": true
+}

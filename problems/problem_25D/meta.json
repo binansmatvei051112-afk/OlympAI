@@ -1,0 +1,23 @@
+{
+  "cf_id": "25D",
+  "slug": "roads-not-only-in-berland-25d",
+  "name_en": "Roads not only in Berland",
+  "name_ru": "Дороги не только в Берляндии",
+  "rating": 1900,
+  "tags_en": [
+    "dsu",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/25/D",
+  "solved_count": 17009,
+  "has_official_ru": true
+}

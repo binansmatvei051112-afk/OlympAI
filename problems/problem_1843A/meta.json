@@ -1,0 +1,23 @@
+{
+  "cf_id": "1843A",
+  "slug": "sasha-and-array-coloring-1843a",
+  "name_en": "Sasha and Array Coloring",
+  "name_ru": "Саша и раскраска массива",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1843/A",
+  "solved_count": 37882,
+  "has_official_ru": true
+}

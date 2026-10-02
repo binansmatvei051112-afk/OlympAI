@@ -1,0 +1,19 @@
+{
+  "cf_id": "699A",
+  "slug": "launch-of-collider-699a",
+  "name_en": "Launch of Collider",
+  "name_ru": "Старт коллайдера",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/699/A",
+  "solved_count": 19718,
+  "has_official_ru": true
+}

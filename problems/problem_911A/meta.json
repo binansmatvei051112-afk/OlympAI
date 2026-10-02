@@ -1,0 +1,19 @@
+{
+  "cf_id": "911A",
+  "slug": "nearest-minimums-911a",
+  "name_en": "Nearest Minimums",
+  "name_ru": "Ближайшие минимумы",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/911/A",
+  "solved_count": 12465,
+  "has_official_ru": true
+}

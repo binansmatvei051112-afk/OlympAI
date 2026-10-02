@@ -1,0 +1,21 @@
+{
+  "cf_id": "989A",
+  "slug": "a-blend-of-springtime-989a",
+  "name_en": "A Blend of Springtime",
+  "name_ru": "Весенний микс",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/989/A",
+  "solved_count": 11265,
+  "has_official_ru": true
+}

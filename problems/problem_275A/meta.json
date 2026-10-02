@@ -1,0 +1,19 @@
+{
+  "cf_id": "275A",
+  "slug": "lights-out-275a",
+  "name_en": "Lights Out",
+  "name_ru": "Уходя, гасите свет!",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/275/A",
+  "solved_count": 37532,
+  "has_official_ru": true
+}

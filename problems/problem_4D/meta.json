@@ -1,0 +1,21 @@
+{
+  "cf_id": "4D",
+  "slug": "mysterious-present-4d",
+  "name_en": "Mysterious Present",
+  "name_ru": "Загадочная посылка",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 64,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/4/D",
+  "solved_count": 12665,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "1481B",
+  "slug": "new-colony-1481b",
+  "name_en": "New Colony",
+  "name_ru": "Новая колония",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1481/B",
+  "solved_count": 20038,
+  "has_official_ru": true
+}

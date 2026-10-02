@@ -1,0 +1,21 @@
+{
+  "cf_id": "1627A",
+  "slug": "not-shading-1627a",
+  "name_en": "Not Shading",
+  "name_ru": "Не красить",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1627/A",
+  "solved_count": 25050,
+  "has_official_ru": true
+}

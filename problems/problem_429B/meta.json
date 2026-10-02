@@ -1,0 +1,19 @@
+{
+  "cf_id": "429B",
+  "slug": "working-out-429b",
+  "name_en": "Working out",
+  "name_ru": "Тренировка",
+  "rating": 1600,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/429/B",
+  "solved_count": 10629,
+  "has_official_ru": true
+}

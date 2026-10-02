@@ -1,0 +1,21 @@
+{
+  "cf_id": "1992C",
+  "slug": "gorilla-and-permutation-1992c",
+  "name_en": "Gorilla and Permutation",
+  "name_ru": "Горилла и перестановка",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1992/C",
+  "solved_count": 34026,
+  "has_official_ru": true
+}

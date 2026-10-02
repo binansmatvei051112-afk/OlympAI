@@ -1,0 +1,21 @@
+{
+  "cf_id": "1415B",
+  "slug": "repainting-street-1415b",
+  "name_en": "Repainting Street",
+  "name_ru": "Перекраска улицы",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1415/B",
+  "solved_count": 12612,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1152B",
+  "slug": "neko-performs-cat-furrier-transform-1152b",
+  "name_en": "Neko Performs Cat Furrier Transform",
+  "name_ru": "Кошачье преобразование фурфурье",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dfs and similar",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1152/B",
+  "solved_count": 9494,
+  "has_official_ru": true
+}

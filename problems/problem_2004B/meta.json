@@ -1,0 +1,21 @@
+{
+  "cf_id": "2004B",
+  "slug": "game-with-doors-2004b",
+  "name_en": "Game with Doors",
+  "name_ru": "Игра с дверьми",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2004/B",
+  "solved_count": 32505,
+  "has_official_ru": true
+}

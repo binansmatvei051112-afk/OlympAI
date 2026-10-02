@@ -1,0 +1,25 @@
+{
+  "cf_id": "1617C",
+  "slug": "paprika-and-permutation-1617c",
+  "name_en": "Paprika and Permutation",
+  "name_ru": "Паприка и перестановка",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1617/C",
+  "solved_count": 16197,
+  "has_official_ru": true
+}

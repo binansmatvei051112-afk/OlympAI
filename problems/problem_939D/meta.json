@@ -1,0 +1,27 @@
+{
+  "cf_id": "939D",
+  "slug": "love-rescue-939d",
+  "name_en": "Love Rescue",
+  "name_ru": "Спасение любви",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/939/D",
+  "solved_count": 8400,
+  "has_official_ru": true
+}

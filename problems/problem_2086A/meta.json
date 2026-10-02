@@ -1,0 +1,19 @@
+{
+  "cf_id": "2086A",
+  "slug": "cloudberry-jam-2086a",
+  "name_en": "Cloudberry Jam",
+  "name_ru": "Варенье из морошки",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2086/A",
+  "solved_count": 34258,
+  "has_official_ru": true
+}

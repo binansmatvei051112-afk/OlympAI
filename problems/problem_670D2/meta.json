@@ -1,0 +1,21 @@
+{
+  "cf_id": "670D2",
+  "slug": "magic-powder-2-670d2",
+  "name_en": "Magic Powder - 2",
+  "name_ru": "Волшебный порошок - 2",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "implementation"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/670/D2",
+  "solved_count": 21097,
+  "has_official_ru": true
+}

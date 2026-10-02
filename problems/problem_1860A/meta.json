@@ -1,0 +1,21 @@
+{
+  "cf_id": "1860A",
+  "slug": "not-a-substring-1860a",
+  "name_en": "Not a Substring",
+  "name_ru": "Не подстрока",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1860/A",
+  "solved_count": 23857,
+  "has_official_ru": true
+}

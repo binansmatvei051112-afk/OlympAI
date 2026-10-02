@@ -1,0 +1,19 @@
+{
+  "cf_id": "979A",
+  "slug": "pizza-pizza-pizza-979a",
+  "name_en": "Pizza, Pizza, Pizza!!!",
+  "name_ru": "Пицца, пицца, пицца!!!",
+  "rating": 1000,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 128,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/979/A",
+  "solved_count": 14842,
+  "has_official_ru": true
+}

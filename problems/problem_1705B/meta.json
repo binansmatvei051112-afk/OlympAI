@@ -1,0 +1,23 @@
+{
+  "cf_id": "1705B",
+  "slug": "mark-the-dust-sweeper-1705b",
+  "name_en": "Mark the Dust Sweeper",
+  "name_ru": "Марк-уборщик",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1705/B",
+  "solved_count": 25916,
+  "has_official_ru": true
+}

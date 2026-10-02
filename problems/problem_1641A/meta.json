@@ -1,0 +1,23 @@
+{
+  "cf_id": "1641A",
+  "slug": "great-sequence-1641a",
+  "name_en": "Great Sequence",
+  "name_ru": "Великая последовательность",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1641/A",
+  "solved_count": 19105,
+  "has_official_ru": true
+}

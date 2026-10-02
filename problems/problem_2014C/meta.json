@@ -1,0 +1,23 @@
+{
+  "cf_id": "2014C",
+  "slug": "robin-hood-in-town-2014c",
+  "name_en": "Robin Hood in Town",
+  "name_ru": "Робин Гуд в городе",
+  "rating": 1100,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2014/C",
+  "solved_count": 28504,
+  "has_official_ru": true
+}

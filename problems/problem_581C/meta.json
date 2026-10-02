@@ -1,0 +1,23 @@
+{
+  "cf_id": "581C",
+  "slug": "developing-skills-581c",
+  "name_en": "Developing Skills",
+  "name_ru": "Развитие навыков",
+  "rating": 1400,
+  "tags_en": [
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/581/C",
+  "solved_count": 7687,
+  "has_official_ru": true
+}

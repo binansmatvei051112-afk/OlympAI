@@ -1,0 +1,23 @@
+{
+  "cf_id": "279C",
+  "slug": "ladder-279c",
+  "name_en": "Ladder",
+  "name_ru": "Лесенка",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/279/C",
+  "solved_count": 9119,
+  "has_official_ru": true
+}

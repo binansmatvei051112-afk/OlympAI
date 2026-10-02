@@ -1,0 +1,21 @@
+{
+  "cf_id": "1878D",
+  "slug": "reverse-madness-1878d",
+  "name_en": "Reverse Madness",
+  "name_ru": "Безумные развороты",
+  "rating": 1600,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1878/D",
+  "solved_count": 10360,
+  "has_official_ru": true
+}

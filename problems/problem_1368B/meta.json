@@ -1,0 +1,27 @@
+{
+  "cf_id": "1368B",
+  "slug": "codeforces-subsequences-1368b",
+  "name_en": "Codeforces Subsequences",
+  "name_ru": "Подпоследовательности Codeforces",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1368/B",
+  "solved_count": 22014,
+  "has_official_ru": true
+}

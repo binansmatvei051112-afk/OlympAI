@@ -1,0 +1,21 @@
+{
+  "cf_id": "729A",
+  "slug": "interview-with-oleg-729a",
+  "name_en": "Interview with Oleg",
+  "name_ru": "Интервью с Олегом",
+  "rating": 900,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/729/A",
+  "solved_count": 8232,
+  "has_official_ru": true
+}

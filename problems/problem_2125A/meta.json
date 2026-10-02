@@ -1,0 +1,25 @@
+{
+  "cf_id": "2125A",
+  "slug": "difficult-contest-2125a",
+  "name_en": "Difficult Contest",
+  "name_ru": "Сложный контест",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2125/A",
+  "solved_count": 28791,
+  "has_official_ru": true
+}

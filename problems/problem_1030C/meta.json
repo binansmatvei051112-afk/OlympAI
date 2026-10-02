@@ -1,0 +1,19 @@
+{
+  "cf_id": "1030C",
+  "slug": "vasya-and-golden-ticket-1030c",
+  "name_en": "Vasya and Golden Ticket",
+  "name_ru": "Вася и золотой билет",
+  "rating": 1300,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1030/C",
+  "solved_count": 10042,
+  "has_official_ru": true
+}

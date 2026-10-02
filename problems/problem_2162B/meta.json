@@ -1,0 +1,21 @@
+{
+  "cf_id": "2162B",
+  "slug": "beautiful-string-2162b",
+  "name_en": "Beautiful String",
+  "name_ru": "Красивая строка",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2162/B",
+  "solved_count": 29354,
+  "has_official_ru": true
+}

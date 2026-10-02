@@ -1,0 +1,19 @@
+{
+  "cf_id": "1341A",
+  "slug": "nastya-and-rice-1341a",
+  "name_en": "Nastya and Rice",
+  "name_ru": "Настя и рис",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1341/A",
+  "solved_count": 30693,
+  "has_official_ru": true
+}

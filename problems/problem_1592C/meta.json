@@ -1,0 +1,29 @@
+{
+  "cf_id": "1592C",
+  "slug": "bakry-and-partitioning-1592c",
+  "name_en": "Bakry and Partitioning",
+  "name_ru": "Бакри и разделение",
+  "rating": 1700,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1592/C",
+  "solved_count": 9481,
+  "has_official_ru": true
+}

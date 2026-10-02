@@ -1,0 +1,21 @@
+{
+  "cf_id": "1867A",
+  "slug": "green-gold-dog-array-and-permutation-1867a",
+  "name_en": "green_gold_dog, array and permutation",
+  "name_ru": "green_gold_dog, массив и перестановка",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1867/A",
+  "solved_count": 21260,
+  "has_official_ru": true
+}

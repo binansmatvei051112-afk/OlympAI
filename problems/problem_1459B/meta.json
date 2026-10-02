@@ -1,0 +1,21 @@
+{
+  "cf_id": "1459B",
+  "slug": "move-and-turn-1459b",
+  "name_en": "Move and Turn",
+  "name_ru": "Ходы и повороты",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1459/B",
+  "solved_count": 22643,
+  "has_official_ru": true
+}

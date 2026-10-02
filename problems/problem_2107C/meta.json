@@ -1,0 +1,27 @@
+{
+  "cf_id": "2107C",
+  "slug": "maximum-subarray-sum-2107c",
+  "name_en": "Maximum Subarray Sum",
+  "name_ru": "Максимальная сумма подмассива",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "dp",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2107/C",
+  "solved_count": 12660,
+  "has_official_ru": true
+}

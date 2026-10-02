@@ -1,0 +1,23 @@
+{
+  "cf_id": "868A",
+  "slug": "bark-to-unlock-868a",
+  "name_en": "Bark to Unlock",
+  "name_ru": "Разблокируйте",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/868/A",
+  "solved_count": 10235,
+  "has_official_ru": true
+}

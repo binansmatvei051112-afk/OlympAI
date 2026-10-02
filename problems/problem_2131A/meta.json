@@ -1,0 +1,19 @@
+{
+  "cf_id": "2131A",
+  "slug": "lever-2131a",
+  "name_en": "Lever",
+  "name_ru": "Рычаг",
+  "rating": 800,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2131/A",
+  "solved_count": 40090,
+  "has_official_ru": true
+}

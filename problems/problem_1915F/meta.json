@@ -1,0 +1,23 @@
+{
+  "cf_id": "1915F",
+  "slug": "greetings-1915f",
+  "name_en": "Greetings",
+  "name_ru": "Приветствия",
+  "rating": 1500,
+  "tags_en": [
+    "data structures",
+    "divide and conquer",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "разделяй и властвуй",
+    "сортировки"
+  ],
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1915/F",
+  "solved_count": 24378,
+  "has_official_ru": true
+}

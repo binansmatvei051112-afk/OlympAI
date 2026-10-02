@@ -1,0 +1,25 @@
+{
+  "cf_id": "478B",
+  "slug": "random-teams-478b",
+  "name_en": "Random Teams",
+  "name_ru": "Случайные команды",
+  "rating": 1300,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/478/B",
+  "solved_count": 42502,
+  "has_official_ru": true
+}

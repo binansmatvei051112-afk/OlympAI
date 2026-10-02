@@ -1,0 +1,21 @@
+{
+  "cf_id": "1547A",
+  "slug": "shortest-path-with-obstacle-1547a",
+  "name_en": "Shortest Path with Obstacle",
+  "name_ru": "Кратчайший путь с препятствием",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1547/A",
+  "solved_count": 32628,
+  "has_official_ru": true
+}

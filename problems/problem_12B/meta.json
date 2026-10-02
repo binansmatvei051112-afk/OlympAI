@@ -1,0 +1,21 @@
+{
+  "cf_id": "12B",
+  "slug": "correct-solution-12b",
+  "name_en": "Correct Solution?",
+  "name_ru": "Правильное решение?",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/12/B",
+  "solved_count": 9984,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1496B",
+  "slug": "max-and-mex-1496b",
+  "name_en": "Max and Mex",
+  "name_ru": "Max и Mex",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1496/B",
+  "solved_count": 18472,
+  "has_official_ru": true
+}

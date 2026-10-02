@@ -1,0 +1,23 @@
+{
+  "cf_id": "251A",
+  "slug": "points-on-line-251a",
+  "name_en": "Points on Line",
+  "name_ru": "Точки на прямой",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "combinatorics",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "комбинаторика",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/251/A",
+  "solved_count": 22231,
+  "has_official_ru": true
+}

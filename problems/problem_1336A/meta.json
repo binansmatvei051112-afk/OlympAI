@@ -1,0 +1,27 @@
+{
+  "cf_id": "1336A",
+  "slug": "linova-and-kingdom-1336a",
+  "name_en": "Linova and Kingdom",
+  "name_ru": "Linova и королевство",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "greedy",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1336/A",
+  "solved_count": 26023,
+  "has_official_ru": true
+}

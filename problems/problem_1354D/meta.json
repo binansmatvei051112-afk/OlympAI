@@ -1,0 +1,21 @@
+{
+  "cf_id": "1354D",
+  "slug": "multiset-1354d",
+  "name_en": "Multiset",
+  "name_ru": "Мультимножество",
+  "rating": 1900,
+  "tags_en": [
+    "binary search",
+    "data structures"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 28,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1354/D",
+  "solved_count": 10784,
+  "has_official_ru": true
+}

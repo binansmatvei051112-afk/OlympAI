@@ -1,0 +1,29 @@
+{
+  "cf_id": "202A",
+  "slug": "llps-202a",
+  "name_en": "LLPS",
+  "name_ru": "ЛНПП",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/202/A",
+  "solved_count": 20313,
+  "has_official_ru": true
+}

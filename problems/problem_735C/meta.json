@@ -1,0 +1,25 @@
+{
+  "cf_id": "735C",
+  "slug": "tennis-championship-735c",
+  "name_en": "Tennis Championship",
+  "name_ru": "Теннисный Чемпионат",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/735/C",
+  "solved_count": 8101,
+  "has_official_ru": true
+}

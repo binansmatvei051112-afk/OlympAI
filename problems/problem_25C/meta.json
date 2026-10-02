@@ -1,0 +1,21 @@
+{
+  "cf_id": "25C",
+  "slug": "roads-in-berland-25c",
+  "name_en": "Roads in Berland",
+  "name_ru": "Дороги в Берляндии",
+  "rating": 1900,
+  "tags_en": [
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/25/C",
+  "solved_count": 8862,
+  "has_official_ru": true
+}

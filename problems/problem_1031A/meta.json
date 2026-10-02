@@ -1,0 +1,21 @@
+{
+  "cf_id": "1031A",
+  "slug": "golden-plate-1031a",
+  "name_en": "Golden Plate",
+  "name_ru": "Золотая тарелка",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1031/A",
+  "solved_count": 13490,
+  "has_official_ru": true
+}

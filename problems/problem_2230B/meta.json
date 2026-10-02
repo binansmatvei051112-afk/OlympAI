@@ -1,0 +1,23 @@
+{
+  "cf_id": "2230B",
+  "slug": "digit-string-2230b",
+  "name_en": "Digit String",
+  "name_ru": "Цифровая строка",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2230/B",
+  "solved_count": 17874,
+  "has_official_ru": true
+}

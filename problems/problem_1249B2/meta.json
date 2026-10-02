@@ -1,0 +1,23 @@
+{
+  "cf_id": "1249B2",
+  "slug": "books-exchange-hard-version-1249b2",
+  "name_en": "Books Exchange (hard version)",
+  "name_ru": "Обмен книгами (сложная версия)",
+  "rating": 1300,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "math"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1249/B2",
+  "solved_count": 18785,
+  "has_official_ru": true
+}

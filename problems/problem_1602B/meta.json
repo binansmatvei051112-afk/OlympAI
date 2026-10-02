@@ -1,0 +1,21 @@
+{
+  "cf_id": "1602B",
+  "slug": "divine-array-1602b",
+  "name_en": "Divine Array",
+  "name_ru": "Священный массив",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1602/B",
+  "solved_count": 14868,
+  "has_official_ru": true
+}

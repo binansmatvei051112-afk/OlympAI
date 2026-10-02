@@ -1,0 +1,25 @@
+{
+  "cf_id": "1473D",
+  "slug": "program-1473d",
+  "name_en": "Program",
+  "name_ru": "Программа",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1473/D",
+  "solved_count": 11247,
+  "has_official_ru": true
+}

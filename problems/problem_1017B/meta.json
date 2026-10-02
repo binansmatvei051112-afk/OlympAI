@@ -1,0 +1,21 @@
+{
+  "cf_id": "1017B",
+  "slug": "the-bits-1017b",
+  "name_en": "The Bits",
+  "name_ru": "Биты",
+  "rating": 1200,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1017/B",
+  "solved_count": 9740,
+  "has_official_ru": true
+}

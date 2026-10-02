@@ -1,0 +1,23 @@
+{
+  "cf_id": "300A",
+  "slug": "array-300a",
+  "name_en": "Array",
+  "name_ru": "Массив",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/300/A",
+  "solved_count": 28326,
+  "has_official_ru": true
+}

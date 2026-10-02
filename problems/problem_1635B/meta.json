@@ -1,0 +1,19 @@
+{
+  "cf_id": "1635B",
+  "slug": "avoid-local-maximums-1635b",
+  "name_en": "Avoid Local Maximums",
+  "name_ru": "Избегайте локальных максимумов",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1635/B",
+  "solved_count": 18590,
+  "has_official_ru": true
+}

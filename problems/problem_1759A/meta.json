@@ -1,0 +1,21 @@
+{
+  "cf_id": "1759A",
+  "slug": "yes-yes-1759a",
+  "name_en": "Yes-Yes?",
+  "name_ru": "Да-да?",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1759/A",
+  "solved_count": 33143,
+  "has_official_ru": true
+}

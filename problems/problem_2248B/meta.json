@@ -1,0 +1,21 @@
+{
+  "cf_id": "2248B",
+  "slug": "merge-to-match-2248b",
+  "name_en": "Merge to Match",
+  "name_ru": "Слияние для совпадения",
+  "rating": 1000,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2248/B",
+  "solved_count": 15120,
+  "has_official_ru": true
+}

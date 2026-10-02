@@ -1,0 +1,21 @@
+{
+  "cf_id": "2024A",
+  "slug": "profitable-interest-rate-2024a",
+  "name_en": "Profitable Interest Rate",
+  "name_ru": "Выгодный процент",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2024/A",
+  "solved_count": 23331,
+  "has_official_ru": true
+}

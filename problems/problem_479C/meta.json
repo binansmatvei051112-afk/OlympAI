@@ -1,0 +1,21 @@
+{
+  "cf_id": "479C",
+  "slug": "exams-479c",
+  "name_en": "Exams",
+  "name_ru": "Экзамены",
+  "rating": 1400,
+  "tags_en": [
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/479/C",
+  "solved_count": 34001,
+  "has_official_ru": true
+}

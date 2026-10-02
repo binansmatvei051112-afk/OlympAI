@@ -1,0 +1,23 @@
+{
+  "cf_id": "1566D1",
+  "slug": "seating-arrangements-easy-version-1566d1",
+  "name_en": "Seating Arrangements (easy version)",
+  "name_ru": "Рассадка в кинотеатре (простая версия)",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1566/D1",
+  "solved_count": 14813,
+  "has_official_ru": true
+}

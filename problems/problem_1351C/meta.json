@@ -1,0 +1,21 @@
+{
+  "cf_id": "1351C",
+  "slug": "skier-1351c",
+  "name_en": "Skier",
+  "name_ru": "Лыжник",
+  "rating": 1400,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1351/C",
+  "solved_count": 9418,
+  "has_official_ru": true
+}

@@ -1,0 +1,29 @@
+{
+  "cf_id": "1792D",
+  "slug": "fixed-prefix-permutations-1792d",
+  "name_en": "Fixed Prefix Permutations",
+  "name_ru": "Перестановки с неподвижным префиксом",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "data structures",
+    "hashing",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "структуры данных",
+    "хеширование",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1792/D",
+  "solved_count": 8502,
+  "has_official_ru": true
+}

@@ -1,0 +1,23 @@
+{
+  "cf_id": "344B",
+  "slug": "simple-molecules-344b",
+  "name_en": "Simple Molecules",
+  "name_ru": "Простые молекулы",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "graphs",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "графы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/344/B",
+  "solved_count": 9754,
+  "has_official_ru": true
+}

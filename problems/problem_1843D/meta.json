@@ -1,0 +1,27 @@
+{
+  "cf_id": "1843D",
+  "slug": "apple-tree-1843d",
+  "name_en": "Apple Tree",
+  "name_ru": "Яблоня",
+  "rating": 1200,
+  "tags_en": [
+    "combinatorics",
+    "dfs and similar",
+    "dp",
+    "math",
+    "trees"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "DFS и подобные",
+    "динамическое программирование",
+    "математика",
+    "деревья"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1843/D",
+  "solved_count": 22627,
+  "has_official_ru": true
+}

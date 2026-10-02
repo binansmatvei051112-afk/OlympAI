@@ -1,0 +1,21 @@
+{
+  "cf_id": "1093D",
+  "slug": "beautiful-graph-1093d",
+  "name_en": "Beautiful Graph",
+  "name_ru": "Красивый граф",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1093/D",
+  "solved_count": 12079,
+  "has_official_ru": true
+}

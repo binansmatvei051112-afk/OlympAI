@@ -1,0 +1,23 @@
+{
+  "cf_id": "1937B",
+  "slug": "binary-path-1937b",
+  "name_en": "Binary Path",
+  "name_ru": "Бинарный путь",
+  "rating": 1300,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1937/B",
+  "solved_count": 17704,
+  "has_official_ru": true
+}

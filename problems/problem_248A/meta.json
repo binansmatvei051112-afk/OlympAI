@@ -1,0 +1,19 @@
+{
+  "cf_id": "248A",
+  "slug": "cupboards-248a",
+  "name_en": "Cupboards",
+  "name_ru": "Шкафы",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/248/A",
+  "solved_count": 25628,
+  "has_official_ru": true
+}

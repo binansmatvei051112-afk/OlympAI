@@ -1,0 +1,19 @@
+{
+  "cf_id": "368A",
+  "slug": "sereja-and-coat-rack-368a",
+  "name_en": "Sereja and Coat Rack",
+  "name_ru": "Сережа и вешалка",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/368/A",
+  "solved_count": 8087,
+  "has_official_ru": true
+}

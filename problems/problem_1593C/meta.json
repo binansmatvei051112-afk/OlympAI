@@ -1,0 +1,21 @@
+{
+  "cf_id": "1593C",
+  "slug": "save-more-mice-1593c",
+  "name_en": "Save More Mice",
+  "name_ru": "Спасти больше мышек",
+  "rating": 1000,
+  "tags_en": [
+    "binary search",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 4000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1593/C",
+  "solved_count": 28477,
+  "has_official_ru": true
+}

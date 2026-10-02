@@ -1,0 +1,19 @@
+{
+  "cf_id": "373A",
+  "slug": "collecting-beats-is-fun-373a",
+  "name_en": "Collecting Beats is Fun",
+  "name_ru": "Весело нажимать на панели",
+  "rating": 900,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/373/A",
+  "solved_count": 11597,
+  "has_official_ru": true
+}

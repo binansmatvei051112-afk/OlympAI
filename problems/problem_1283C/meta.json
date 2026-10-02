@@ -1,0 +1,23 @@
+{
+  "cf_id": "1283C",
+  "slug": "friends-and-gifts-1283c",
+  "name_en": "Friends and Gifts",
+  "name_ru": "Друзья и подарки",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1283/C",
+  "solved_count": 14336,
+  "has_official_ru": true
+}

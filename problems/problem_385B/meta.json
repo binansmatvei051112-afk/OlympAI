@@ -1,0 +1,27 @@
+{
+  "cf_id": "385B",
+  "slug": "bear-and-strings-385b",
+  "name_en": "Bear and Strings",
+  "name_ru": "Медведь и строки",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/385/B",
+  "solved_count": 11002,
+  "has_official_ru": true
+}

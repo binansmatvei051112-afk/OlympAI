@@ -1,0 +1,19 @@
+{
+  "cf_id": "157A",
+  "slug": "game-outcome-157a",
+  "name_en": "Game Outcome",
+  "name_ru": "Результат игры",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/157/A",
+  "solved_count": 8813,
+  "has_official_ru": true
+}

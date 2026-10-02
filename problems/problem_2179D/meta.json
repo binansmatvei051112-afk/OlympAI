@@ -1,0 +1,25 @@
+{
+  "cf_id": "2179D",
+  "slug": "blackslex-and-penguin-civilization-2179d",
+  "name_en": "Blackslex and Penguin Civilization",
+  "name_ru": "Blackslex и цивилизация пингвинов",
+  "rating": 1300,
+  "tags_en": [
+    "bitmasks",
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2179/D",
+  "solved_count": 14454,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "404A",
+  "slug": "valera-and-x-404a",
+  "name_en": "Valera and X",
+  "name_ru": "Валера и X",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/404/A",
+  "solved_count": 26571,
+  "has_official_ru": true
+}

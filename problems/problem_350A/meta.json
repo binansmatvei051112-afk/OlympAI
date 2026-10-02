@@ -1,0 +1,23 @@
+{
+  "cf_id": "350A",
+  "slug": "tl-350a",
+  "name_en": "TL",
+  "name_ru": "TL",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/350/A",
+  "solved_count": 17729,
+  "has_official_ru": true
+}

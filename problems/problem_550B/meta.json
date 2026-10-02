@@ -1,0 +1,21 @@
+{
+  "cf_id": "550B",
+  "slug": "preparing-olympiad-550b",
+  "name_en": "Preparing Olympiad",
+  "name_ru": "Подготовка олимпиады",
+  "rating": 1400,
+  "tags_en": [
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/550/B",
+  "solved_count": 29416,
+  "has_official_ru": true
+}

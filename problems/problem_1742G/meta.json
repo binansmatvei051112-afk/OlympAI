@@ -1,0 +1,27 @@
+{
+  "cf_id": "1742G",
+  "slug": "orray-1742g",
+  "name_en": "Orray",
+  "name_ru": "Оррэй",
+  "rating": 1500,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1742/G",
+  "solved_count": 13954,
+  "has_official_ru": true
+}

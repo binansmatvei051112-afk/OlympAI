@@ -1,0 +1,21 @@
+{
+  "cf_id": "1762C",
+  "slug": "binary-strings-are-fun-1762c",
+  "name_en": "Binary Strings are Fun",
+  "name_ru": "Бинарные строки это весело",
+  "rating": 1400,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1762/C",
+  "solved_count": 10281,
+  "has_official_ru": true
+}

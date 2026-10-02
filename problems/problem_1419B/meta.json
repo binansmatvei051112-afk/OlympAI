@@ -1,0 +1,27 @@
+{
+  "cf_id": "1419B",
+  "slug": "stairs-1419b",
+  "name_en": "Stairs",
+  "name_ru": "Лесенки",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1419/B",
+  "solved_count": 17150,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "1187A",
+  "slug": "stickers-and-toys-1187a",
+  "name_en": "Stickers and Toys",
+  "name_ru": "Наклейки и игрушки",
+  "rating": 900,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1187/A",
+  "solved_count": 15723,
+  "has_official_ru": true
+}

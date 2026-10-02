@@ -1,0 +1,19 @@
+{
+  "cf_id": "1974E",
+  "slug": "money-buys-happiness-1974e",
+  "name_en": "Money Buys Happiness",
+  "name_ru": "Деньги покупают счастье",
+  "rating": 1800,
+  "tags_en": [
+    "dp"
+  ],
+  "tags_ru": [
+    "динамическое программирование"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1974/E",
+  "solved_count": 12170,
+  "has_official_ru": true
+}

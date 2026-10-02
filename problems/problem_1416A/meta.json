@@ -1,0 +1,25 @@
+{
+  "cf_id": "1416A",
+  "slug": "k-amazing-numbers-1416a",
+  "name_en": "k-Amazing Numbers",
+  "name_ru": "k-удивительные числа",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1416/A",
+  "solved_count": 17931,
+  "has_official_ru": true
+}

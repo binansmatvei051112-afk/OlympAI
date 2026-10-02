@@ -1,0 +1,31 @@
+{
+  "cf_id": "1833F",
+  "slug": "ira-and-flamenco-1833f",
+  "name_en": "Ira and Flamenco",
+  "name_ru": "Ира и фламенко",
+  "rating": 1700,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "data structures",
+    "implementation",
+    "math",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "реализация",
+    "математика",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1833/F",
+  "solved_count": 10841,
+  "has_official_ru": true
+}

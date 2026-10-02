@@ -1,0 +1,21 @@
+{
+  "cf_id": "990A",
+  "slug": "commentary-boxes-990a",
+  "name_en": "Commentary Boxes",
+  "name_ru": "Комментаторские кабинки",
+  "rating": 1000,
+  "tags_en": [
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/990/A",
+  "solved_count": 11337,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1325C",
+  "slug": "ehab-and-path-etic-mexs-1325c",
+  "name_en": "Ehab and Path-etic MEXs",
+  "name_ru": "Ехаб и неПутевые MEXы",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "dfs and similar",
+    "greedy",
+    "trees"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "DFS и подобные",
+    "жадные алгоритмы",
+    "деревья"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1325/C",
+  "solved_count": 18290,
+  "has_official_ru": true
+}

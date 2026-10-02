@@ -1,0 +1,23 @@
+{
+  "cf_id": "1452D",
+  "slug": "radio-towers-1452d",
+  "name_en": "Radio Towers",
+  "name_ru": "Радиовышки",
+  "rating": 1600,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1452/D",
+  "solved_count": 8824,
+  "has_official_ru": true
+}

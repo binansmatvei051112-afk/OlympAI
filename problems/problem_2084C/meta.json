@@ -1,0 +1,25 @@
+{
+  "cf_id": "2084C",
+  "slug": "you-soared-afar-with-grace-2084c",
+  "name_en": "You Soared Afar With Grace",
+  "name_ru": "Вы грациозно взмыли вдаль",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2084/C",
+  "solved_count": 12178,
+  "has_official_ru": true
+}

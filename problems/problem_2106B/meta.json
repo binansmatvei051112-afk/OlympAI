@@ -1,0 +1,23 @@
+{
+  "cf_id": "2106B",
+  "slug": "st-chroma-2106b",
+  "name_en": "St. Chroma",
+  "name_ru": "Св. Хрома",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2106/B",
+  "solved_count": 29179,
+  "has_official_ru": true
+}

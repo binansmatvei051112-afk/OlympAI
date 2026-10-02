@@ -1,0 +1,21 @@
+{
+  "cf_id": "1433C",
+  "slug": "dominant-piranha-1433c",
+  "name_en": "Dominant Piranha",
+  "name_ru": "Доминирующая пиранья",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1433/C",
+  "solved_count": 29037,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "427B",
+  "slug": "prison-transfer-427b",
+  "name_en": "Prison Transfer",
+  "name_ru": "Перевод заключенных",
+  "rating": 1100,
+  "tags_en": [
+    "data structures",
+    "implementation"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/427/B",
+  "solved_count": 15695,
+  "has_official_ru": true
+}

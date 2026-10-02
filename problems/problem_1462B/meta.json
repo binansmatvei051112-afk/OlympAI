@@ -1,0 +1,23 @@
+{
+  "cf_id": "1462B",
+  "slug": "last-year-s-substring-1462b",
+  "name_en": "Last Year's Substring",
+  "name_ru": "Прошлогодняя подстрока",
+  "rating": 800,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1462/B",
+  "solved_count": 29577,
+  "has_official_ru": true
+}

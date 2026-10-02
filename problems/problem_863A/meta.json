@@ -1,0 +1,21 @@
+{
+  "cf_id": "863A",
+  "slug": "quasi-palindrome-863a",
+  "name_en": "Quasi-palindrome",
+  "name_ru": "Квази-палиндром",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/863/A",
+  "solved_count": 11130,
+  "has_official_ru": true
+}

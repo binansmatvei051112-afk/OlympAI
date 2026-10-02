@@ -1,0 +1,23 @@
+{
+  "cf_id": "1371D",
+  "slug": "grid-00100-1371d",
+  "name_en": "Grid-00100",
+  "name_ru": "Таблица-00100",
+  "rating": 1600,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1371/D",
+  "solved_count": 13796,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "997A",
+  "slug": "convert-to-ones-997a",
+  "name_en": "Convert to Ones",
+  "name_ru": "Превратить в единицы",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/997/A",
+  "solved_count": 8712,
+  "has_official_ru": true
+}

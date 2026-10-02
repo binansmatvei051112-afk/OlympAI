@@ -1,0 +1,19 @@
+{
+  "cf_id": "1315A",
+  "slug": "dead-pixel-1315a",
+  "name_en": "Dead Pixel",
+  "name_ru": "Битый пиксель",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1315/A",
+  "solved_count": 13054,
+  "has_official_ru": true
+}

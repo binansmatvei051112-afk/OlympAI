@@ -1,0 +1,21 @@
+{
+  "cf_id": "688B",
+  "slug": "lovely-palindromes-688b",
+  "name_en": "Lovely Palindromes",
+  "name_ru": "Любимые палиндромы",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/688/B",
+  "solved_count": 36673,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1389C",
+  "slug": "good-string-1389c",
+  "name_en": "Good String",
+  "name_ru": "Хорошая строка",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1389/C",
+  "solved_count": 20907,
+  "has_official_ru": true
+}

@@ -1,0 +1,27 @@
+{
+  "cf_id": "1406B",
+  "slug": "maximum-product-1406b",
+  "name_en": "Maximum Product",
+  "name_ru": "Максимальное произведение",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1406/B",
+  "solved_count": 24938,
+  "has_official_ru": true
+}

@@ -1,0 +1,19 @@
+{
+  "cf_id": "2184B",
+  "slug": "hourglass-2184b",
+  "name_en": "Hourglass",
+  "name_ru": "Песочные часы",
+  "rating": 1100,
+  "tags_en": [
+    "math"
+  ],
+  "tags_ru": [
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2184/B",
+  "solved_count": 25906,
+  "has_official_ru": true
+}

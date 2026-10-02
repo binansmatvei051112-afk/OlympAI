@@ -1,0 +1,23 @@
+{
+  "cf_id": "2166A",
+  "slug": "same-difference-2166a",
+  "name_en": "Same Difference",
+  "name_ru": "Одинаковая разница",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2166/A",
+  "solved_count": 24108,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1093B",
+  "slug": "letters-rearranging-1093b",
+  "name_en": "Letters Rearranging",
+  "name_ru": "Перестановка букв",
+  "rating": 900,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1093/B",
+  "solved_count": 17917,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1771B",
+  "slug": "hossam-and-friends-1771b",
+  "name_en": "Hossam and Friends",
+  "name_ru": "Хоссам и друзья",
+  "rating": 1400,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1771/B",
+  "solved_count": 23327,
+  "has_official_ru": true
+}

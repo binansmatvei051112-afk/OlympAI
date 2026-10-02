@@ -1,0 +1,25 @@
+{
+  "cf_id": "1395C",
+  "slug": "boboniu-and-bit-operations-1395c",
+  "name_en": "Boboniu and Bit Operations",
+  "name_ru": "Boboniu и битовые операции",
+  "rating": 1600,
+  "tags_en": [
+    "bitmasks",
+    "brute force",
+    "dp",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1395/C",
+  "solved_count": 15504,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "1692H",
+  "slug": "gambling-1692h",
+  "name_en": "Gambling",
+  "name_ru": "Азартные игры",
+  "rating": 1700,
+  "tags_en": [
+    "data structures",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1692/H",
+  "solved_count": 10207,
+  "has_official_ru": true
+}

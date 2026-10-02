@@ -1,0 +1,19 @@
+{
+  "cf_id": "1985C",
+  "slug": "good-prefixes-1985c",
+  "name_en": "Good Prefixes",
+  "name_ru": "Хорошие префиксы",
+  "rating": 1000,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1985/C",
+  "solved_count": 41538,
+  "has_official_ru": true
+}

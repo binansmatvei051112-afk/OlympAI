@@ -1,0 +1,25 @@
+{
+  "cf_id": "1426D",
+  "slug": "non-zero-segments-1426d",
+  "name_en": "Non-zero Segments",
+  "name_ru": "Ненулевые отрезки",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1426/D",
+  "solved_count": 17920,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1618E",
+  "slug": "singers-tour-1618e",
+  "name_en": "Singers' Tour",
+  "name_ru": "Турне певцов",
+  "rating": 1700,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1618/E",
+  "solved_count": 7884,
+  "has_official_ru": true
+}

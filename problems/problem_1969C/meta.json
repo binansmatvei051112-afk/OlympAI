@@ -1,0 +1,21 @@
+{
+  "cf_id": "1969C",
+  "slug": "minimizing-the-sum-1969c",
+  "name_en": "Minimizing the Sum",
+  "name_ru": "Минимизация суммы",
+  "rating": 1700,
+  "tags_en": [
+    "dp",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1969/C",
+  "solved_count": 12133,
+  "has_official_ru": true
+}

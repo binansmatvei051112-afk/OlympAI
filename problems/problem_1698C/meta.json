@@ -1,0 +1,21 @@
+{
+  "cf_id": "1698C",
+  "slug": "3sum-closure-1698c",
+  "name_en": "3SUM Closure",
+  "name_ru": "3SUM-замыкание",
+  "rating": 1300,
+  "tags_en": [
+    "brute force",
+    "data structures"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1698/C",
+  "solved_count": 20024,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "2153B",
+  "slug": "bitwise-reversion-2153b",
+  "name_en": "Bitwise Reversion",
+  "name_ru": "Битовое восстановление",
+  "rating": 800,
+  "tags_en": [
+    "bitmasks",
+    "greedy"
+  ],
+  "tags_ru": [
+    "битовые маски",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2153/B",
+  "solved_count": 23471,
+  "has_official_ru": true
+}

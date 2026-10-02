@@ -1,0 +1,23 @@
+{
+  "cf_id": "1165E",
+  "slug": "two-arrays-and-sum-of-functions-1165e",
+  "name_en": "Two Arrays and Sum of Functions",
+  "name_ru": "Два массива и сумма функций",
+  "rating": 1600,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1165/E",
+  "solved_count": 10556,
+  "has_official_ru": true
+}

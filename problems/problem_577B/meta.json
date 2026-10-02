@@ -1,0 +1,25 @@
+{
+  "cf_id": "577B",
+  "slug": "modulo-sum-577b",
+  "name_en": "Modulo Sum",
+  "name_ru": "Сумма по модулю",
+  "rating": 1900,
+  "tags_en": [
+    "combinatorics",
+    "data structures",
+    "dp",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "структуры данных",
+    "динамическое программирование",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/577/B",
+  "solved_count": 16044,
+  "has_official_ru": true
+}

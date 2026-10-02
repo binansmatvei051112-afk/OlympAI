@@ -1,0 +1,23 @@
+{
+  "cf_id": "1742F",
+  "slug": "smaller-1742f",
+  "name_en": "Smaller",
+  "name_ru": "Меньше",
+  "rating": 1500,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1742/F",
+  "solved_count": 14495,
+  "has_official_ru": true
+}

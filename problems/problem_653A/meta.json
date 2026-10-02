@@ -1,0 +1,23 @@
+{
+  "cf_id": "653A",
+  "slug": "bear-and-three-balls-653a",
+  "name_en": "Bear and Three Balls",
+  "name_ru": "Медвежонок и три мячика",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/653/A",
+  "solved_count": 9415,
+  "has_official_ru": true
+}

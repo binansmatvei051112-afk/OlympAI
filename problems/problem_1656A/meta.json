@@ -1,0 +1,21 @@
+{
+  "cf_id": "1656A",
+  "slug": "good-pairs-1656a",
+  "name_en": "Good Pairs",
+  "name_ru": "Хорошие пары",
+  "rating": 800,
+  "tags_en": [
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1656/A",
+  "solved_count": 20549,
+  "has_official_ru": true
+}

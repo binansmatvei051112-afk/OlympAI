@@ -1,0 +1,23 @@
+{
+  "cf_id": "2094D",
+  "slug": "tung-tung-sahur-2094d",
+  "name_en": "Tung Tung Sahur",
+  "name_ru": "Тунг Тунг Сахур",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2094/D",
+  "solved_count": 24903,
+  "has_official_ru": true
+}

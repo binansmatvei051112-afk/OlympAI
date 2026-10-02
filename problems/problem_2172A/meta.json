@@ -1,0 +1,19 @@
+{
+  "cf_id": "2172A",
+  "slug": "ascii-art-contest-2172a",
+  "name_en": "ASCII Art Contest",
+  "name_ru": null,
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2172/A",
+  "solved_count": 15617,
+  "has_official_ru": false
+}

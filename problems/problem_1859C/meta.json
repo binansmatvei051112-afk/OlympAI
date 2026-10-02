@@ -1,0 +1,25 @@
+{
+  "cf_id": "1859C",
+  "slug": "another-permutation-problem-1859c",
+  "name_en": "Another Permutation Problem",
+  "name_ru": "Ещё одна задача про перестановки",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "dp",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1859/C",
+  "solved_count": 18991,
+  "has_official_ru": true
+}

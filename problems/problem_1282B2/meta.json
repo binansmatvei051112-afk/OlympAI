@@ -1,0 +1,23 @@
+{
+  "cf_id": "1282B2",
+  "slug": "k-for-the-price-of-one-hard-version-1282b2",
+  "name_en": "K for the Price of One (Hard Version)",
+  "name_ru": "K по цене одного (усложнённая версия)",
+  "rating": 1600,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1282/B2",
+  "solved_count": 11212,
+  "has_official_ru": true
+}

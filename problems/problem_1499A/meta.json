@@ -1,0 +1,23 @@
+{
+  "cf_id": "1499A",
+  "slug": "domino-on-windowsill-1499a",
+  "name_en": "Domino on Windowsill",
+  "name_ru": "Домино на подоконнике",
+  "rating": 800,
+  "tags_en": [
+    "combinatorics",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1499/A",
+  "solved_count": 22108,
+  "has_official_ru": true
+}

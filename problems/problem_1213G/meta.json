@@ -1,0 +1,27 @@
+{
+  "cf_id": "1213G",
+  "slug": "path-queries-1213g",
+  "name_en": "Path Queries",
+  "name_ru": "Запросы на пути",
+  "rating": 1800,
+  "tags_en": [
+    "divide and conquer",
+    "dsu",
+    "graphs",
+    "sortings",
+    "trees"
+  ],
+  "tags_ru": [
+    "разделяй и властвуй",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "сортировки",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1213/G",
+  "solved_count": 10394,
+  "has_official_ru": true
+}

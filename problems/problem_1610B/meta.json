@@ -1,0 +1,21 @@
+{
+  "cf_id": "1610B",
+  "slug": "kalindrome-array-1610b",
+  "name_en": "Kalindrome Array",
+  "name_ru": "Калиндромный массив",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1610/B",
+  "solved_count": 25809,
+  "has_official_ru": true
+}

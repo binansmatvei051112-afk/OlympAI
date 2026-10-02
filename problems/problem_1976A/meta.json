@@ -1,0 +1,23 @@
+{
+  "cf_id": "1976A",
+  "slug": "verify-password-1976a",
+  "name_en": "Verify Password",
+  "name_ru": "Проверка пароля",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "sortings",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1976/A",
+  "solved_count": 33054,
+  "has_official_ru": true
+}

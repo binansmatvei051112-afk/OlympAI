@@ -1,0 +1,25 @@
+{
+  "cf_id": "1975B",
+  "slug": "378qaq-and-mocha-s-array-1975b",
+  "name_en": "378QAQ and Mocha's Array",
+  "name_ru": "Массив 378QAQ и Мокки",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1975/B",
+  "solved_count": 21411,
+  "has_official_ru": true
+}

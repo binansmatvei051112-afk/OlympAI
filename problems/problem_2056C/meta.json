@@ -1,0 +1,23 @@
+{
+  "cf_id": "2056C",
+  "slug": "palindromic-subsequences-2056c",
+  "name_en": "Palindromic Subsequences",
+  "name_ru": "Палиндромные подпоследовательности",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2056/C",
+  "solved_count": 19978,
+  "has_official_ru": true
+}

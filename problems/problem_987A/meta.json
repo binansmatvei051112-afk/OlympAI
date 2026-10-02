@@ -1,0 +1,19 @@
+{
+  "cf_id": "987A",
+  "slug": "infinity-gauntlet-987a",
+  "name_en": "Infinity Gauntlet",
+  "name_ru": "Перчатка бесконечности",
+  "rating": 800,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/987/A",
+  "solved_count": 17734,
+  "has_official_ru": true
+}

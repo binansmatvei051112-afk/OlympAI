@@ -1,0 +1,21 @@
+{
+  "cf_id": "2020B",
+  "slug": "brightness-begins-2020b",
+  "name_en": "Brightness Begins",
+  "name_ru": "Да будет свет!",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "math"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2020/B",
+  "solved_count": 22416,
+  "has_official_ru": true
+}

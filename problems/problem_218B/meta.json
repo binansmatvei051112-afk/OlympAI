@@ -1,0 +1,19 @@
+{
+  "cf_id": "218B",
+  "slug": "airport-218b",
+  "name_en": "Airport",
+  "name_ru": "Аэропорт",
+  "rating": 1100,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/218/B",
+  "solved_count": 18783,
+  "has_official_ru": true
+}

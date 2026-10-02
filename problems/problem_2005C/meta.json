@@ -1,0 +1,23 @@
+{
+  "cf_id": "2005C",
+  "slug": "lazy-narek-2005c",
+  "name_en": "Lazy Narek",
+  "name_ru": "Лентяй Нарек",
+  "rating": 1800,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2005/C",
+  "solved_count": 8936,
+  "has_official_ru": true
+}

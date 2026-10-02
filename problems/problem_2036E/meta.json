@@ -1,0 +1,25 @@
+{
+  "cf_id": "2036E",
+  "slug": "reverse-the-rivers-2036e",
+  "name_en": "Reverse the Rivers",
+  "name_ru": "Пустить реки вспять",
+  "rating": 1600,
+  "tags_en": [
+    "binary search",
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2036/E",
+  "solved_count": 9946,
+  "has_official_ru": true
+}

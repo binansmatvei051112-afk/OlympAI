@@ -1,0 +1,23 @@
+{
+  "cf_id": "2189B",
+  "slug": "the-curse-of-the-frog-2189b",
+  "name_en": "The Curse of the Frog",
+  "name_ru": "Проклятие лягушки",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2189/B",
+  "solved_count": 16628,
+  "has_official_ru": true
+}

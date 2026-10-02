@@ -1,0 +1,23 @@
+{
+  "cf_id": "1283D",
+  "slug": "christmas-trees-1283d",
+  "name_en": "Christmas Trees",
+  "name_ru": "Рождественские деревья",
+  "rating": 1800,
+  "tags_en": [
+    "graphs",
+    "greedy",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "графы",
+    "жадные алгоритмы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1283/D",
+  "solved_count": 10265,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "2025A",
+  "slug": "two-screens-2025a",
+  "name_en": "Two Screens",
+  "name_ru": "Два экрана",
+  "rating": 800,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "strings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "строки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2025/A",
+  "solved_count": 29593,
+  "has_official_ru": true
+}

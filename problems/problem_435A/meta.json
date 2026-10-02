@@ -1,0 +1,19 @@
+{
+  "cf_id": "435A",
+  "slug": "queue-on-bus-stop-435a",
+  "name_en": "Queue on Bus Stop",
+  "name_ru": "Очередь на остановке",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/435/A",
+  "solved_count": 11284,
+  "has_official_ru": true
+}

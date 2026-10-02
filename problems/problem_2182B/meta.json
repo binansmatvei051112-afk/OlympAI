@@ -1,0 +1,19 @@
+{
+  "cf_id": "2182B",
+  "slug": "new-year-cake-2182b",
+  "name_en": "New Year Cake",
+  "name_ru": "Новогодний торт",
+  "rating": 800,
+  "tags_en": [
+    "brute force"
+  ],
+  "tags_ru": [
+    "перебор"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2182/B",
+  "solved_count": 24552,
+  "has_official_ru": true
+}

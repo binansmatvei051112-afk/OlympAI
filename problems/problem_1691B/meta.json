@@ -1,0 +1,25 @@
+{
+  "cf_id": "1691B",
+  "slug": "shoe-shuffling-1691b",
+  "name_en": "Shoe Shuffling",
+  "name_ru": "Обмен обувью",
+  "rating": 1000,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "два указателя"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1691/B",
+  "solved_count": 39076,
+  "has_official_ru": true
+}

@@ -1,0 +1,21 @@
+{
+  "cf_id": "1421B",
+  "slug": "putting-bricks-in-the-wall-1421b",
+  "name_en": "Putting Bricks in the Wall",
+  "name_ru": "Кирпичи в стене",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "implementation"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1421/B",
+  "solved_count": 13532,
+  "has_official_ru": true
+}

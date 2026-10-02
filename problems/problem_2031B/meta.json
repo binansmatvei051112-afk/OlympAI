@@ -1,0 +1,23 @@
+{
+  "cf_id": "2031B",
+  "slug": "penchick-and-satay-sticks-2031b",
+  "name_en": "Penchick and Satay Sticks",
+  "name_ru": "Пенчик и палочки для сатэ",
+  "rating": 900,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 1500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2031/B",
+  "solved_count": 21395,
+  "has_official_ru": true
+}

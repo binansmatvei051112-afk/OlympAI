@@ -1,0 +1,23 @@
+{
+  "cf_id": "2156A",
+  "slug": "pizza-time-2156a",
+  "name_en": "Pizza Time",
+  "name_ru": "Время пиццы",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2156/A",
+  "solved_count": 27975,
+  "has_official_ru": true
+}

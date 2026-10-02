@@ -1,0 +1,19 @@
+{
+  "cf_id": "1766B",
+  "slug": "notepad-1766b",
+  "name_en": "Notepad#",
+  "name_ru": "Notepad#",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1766/B",
+  "solved_count": 24225,
+  "has_official_ru": true
+}

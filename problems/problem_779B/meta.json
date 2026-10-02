@@ -1,0 +1,21 @@
+{
+  "cf_id": "779B",
+  "slug": "weird-rounding-779b",
+  "name_en": "Weird Rounding",
+  "name_ru": "Странное округление",
+  "rating": 1100,
+  "tags_en": [
+    "brute force",
+    "greedy"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/779/B",
+  "solved_count": 10797,
+  "has_official_ru": true
+}

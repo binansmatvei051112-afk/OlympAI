@@ -1,0 +1,23 @@
+{
+  "cf_id": "1327E",
+  "slug": "count-the-blocks-1327e",
+  "name_en": "Count The Blocks",
+  "name_ru": "Посчитайте блоки",
+  "rating": 1800,
+  "tags_en": [
+    "combinatorics",
+    "dp",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "динамическое программирование",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1327/E",
+  "solved_count": 9851,
+  "has_official_ru": true
+}

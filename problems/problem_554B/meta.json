@@ -1,0 +1,23 @@
+{
+  "cf_id": "554B",
+  "slug": "ohana-cleans-up-554b",
+  "name_en": "Ohana Cleans Up",
+  "name_ru": "Охана прибирается в комнате",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/554/B",
+  "solved_count": 11190,
+  "has_official_ru": true
+}

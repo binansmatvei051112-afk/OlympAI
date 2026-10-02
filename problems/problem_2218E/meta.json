@@ -1,0 +1,23 @@
+{
+  "cf_id": "2218E",
+  "slug": "the-67th-xor-problem-2218e",
+  "name_en": "The 67th XOR Problem",
+  "name_ru": "67-я задача про XOR",
+  "rating": 1200,
+  "tags_en": [
+    "binary search",
+    "bitmasks",
+    "brute force"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "битовые маски",
+    "перебор"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2218/E",
+  "solved_count": 18220,
+  "has_official_ru": true
+}

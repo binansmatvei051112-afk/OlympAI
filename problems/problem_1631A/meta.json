@@ -1,0 +1,19 @@
+{
+  "cf_id": "1631A",
+  "slug": "min-max-swap-1631a",
+  "name_en": "Min Max Swap",
+  "name_ru": "Мин-макс замены",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1631/A",
+  "solved_count": 31550,
+  "has_official_ru": true
+}

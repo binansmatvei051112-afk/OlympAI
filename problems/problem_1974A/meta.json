@@ -1,0 +1,21 @@
+{
+  "cf_id": "1974A",
+  "slug": "phone-desktop-1974a",
+  "name_en": "Phone Desktop",
+  "name_ru": "Рабочий стол телефона",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1974/A",
+  "solved_count": 38527,
+  "has_official_ru": true
+}

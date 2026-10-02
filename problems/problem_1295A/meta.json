@@ -1,0 +1,19 @@
+{
+  "cf_id": "1295A",
+  "slug": "display-the-number-1295a",
+  "name_en": "Display The Number",
+  "name_ru": "Отобрази число",
+  "rating": 900,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1295/A",
+  "solved_count": 24541,
+  "has_official_ru": true
+}

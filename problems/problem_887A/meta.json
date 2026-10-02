@@ -1,0 +1,19 @@
+{
+  "cf_id": "887A",
+  "slug": "div-64-887a",
+  "name_en": "Div. 64",
+  "name_ru": "Div. 64",
+  "rating": 1000,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/887/A",
+  "solved_count": 12077,
+  "has_official_ru": true
+}

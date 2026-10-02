@@ -1,0 +1,21 @@
+{
+  "cf_id": "2082A",
+  "slug": "binary-matrix-2082a",
+  "name_en": "Binary Matrix",
+  "name_ru": "Бинарная матрица",
+  "rating": 800,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2082/A",
+  "solved_count": 11382,
+  "has_official_ru": true
+}

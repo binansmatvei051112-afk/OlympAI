@@ -1,0 +1,23 @@
+{
+  "cf_id": "580B",
+  "slug": "kefa-and-company-580b",
+  "name_en": "Kefa and Company",
+  "name_ru": "Кефа и компания",
+  "rating": 1500,
+  "tags_en": [
+    "binary search",
+    "sortings",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "сортировки",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/580/B",
+  "solved_count": 33775,
+  "has_official_ru": true
+}

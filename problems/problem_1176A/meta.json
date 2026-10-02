@@ -1,0 +1,23 @@
+{
+  "cf_id": "1176A",
+  "slug": "divide-it-1176a",
+  "name_en": "Divide it!",
+  "name_ru": "Дели!",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1176/A",
+  "solved_count": 25464,
+  "has_official_ru": true
+}

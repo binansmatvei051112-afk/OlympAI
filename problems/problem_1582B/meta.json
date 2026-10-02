@@ -1,0 +1,21 @@
+{
+  "cf_id": "1582B",
+  "slug": "luntik-and-subsequences-1582b",
+  "name_en": "Luntik and Subsequences",
+  "name_ru": "Лунтик и подпоследовательности",
+  "rating": 900,
+  "tags_en": [
+    "combinatorics",
+    "math"
+  ],
+  "tags_ru": [
+    "комбинаторика",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1582/B",
+  "solved_count": 37241,
+  "has_official_ru": true
+}

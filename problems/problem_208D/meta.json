@@ -1,0 +1,19 @@
+{
+  "cf_id": "208D",
+  "slug": "prizes-prizes-more-prizes-208d",
+  "name_en": "Prizes, Prizes, more Prizes",
+  "name_ru": "Призы, призы и еще раз призы",
+  "rating": 1200,
+  "tags_en": [
+    "implementation"
+  ],
+  "tags_ru": [
+    "реализация"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/208/D",
+  "solved_count": 8128,
+  "has_official_ru": true
+}

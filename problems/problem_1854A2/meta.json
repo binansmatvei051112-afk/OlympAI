@@ -1,0 +1,21 @@
+{
+  "cf_id": "1854A2",
+  "slug": "dual-hard-version-1854a2",
+  "name_en": "Dual (Hard Version)",
+  "name_ru": "Dual (сложная версия)",
+  "rating": 1900,
+  "tags_en": [
+    "constructive algorithms",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1854/A2",
+  "solved_count": 8146,
+  "has_official_ru": true
+}

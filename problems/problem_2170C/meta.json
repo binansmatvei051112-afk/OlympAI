@@ -1,0 +1,23 @@
+{
+  "cf_id": "2170C",
+  "slug": "quotient-and-remainder-2170c",
+  "name_en": "Quotient and Remainder",
+  "name_ru": "Частное и остаток",
+  "rating": 1300,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "two pointers"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "два указателя"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2170/C",
+  "solved_count": 12203,
+  "has_official_ru": true
+}

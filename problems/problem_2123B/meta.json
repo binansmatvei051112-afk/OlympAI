@@ -1,0 +1,19 @@
+{
+  "cf_id": "2123B",
+  "slug": "tournament-2123b",
+  "name_en": "Tournament",
+  "name_ru": "Турнир",
+  "rating": 800,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2123/B",
+  "solved_count": 35724,
+  "has_official_ru": true
+}

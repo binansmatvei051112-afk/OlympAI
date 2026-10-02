@@ -1,0 +1,27 @@
+{
+  "cf_id": "1200E",
+  "slug": "compress-words-1200e",
+  "name_en": "Compress Words",
+  "name_ru": "Склеивание слов",
+  "rating": 2000,
+  "tags_en": [
+    "brute force",
+    "hashing",
+    "implementation",
+    "string suffix structures",
+    "strings"
+  ],
+  "tags_ru": [
+    "перебор",
+    "хеширование",
+    "реализация",
+    "суффиксные структуры",
+    "строки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1200/E",
+  "solved_count": 10153,
+  "has_official_ru": true
+}

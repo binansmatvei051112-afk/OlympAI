@@ -1,0 +1,21 @@
+{
+  "cf_id": "1836B",
+  "slug": "astrophysicists-1836b",
+  "name_en": "Astrophysicists",
+  "name_ru": "Астрофизики",
+  "rating": 1100,
+  "tags_en": [
+    "greedy",
+    "math"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1836/B",
+  "solved_count": 13758,
+  "has_official_ru": true
+}

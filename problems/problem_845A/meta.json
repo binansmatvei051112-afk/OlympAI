@@ -1,0 +1,21 @@
+{
+  "cf_id": "845A",
+  "slug": "chess-tourney-845a",
+  "name_en": "Chess Tourney",
+  "name_ru": "Шахматный турнир",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/845/A",
+  "solved_count": 8558,
+  "has_official_ru": true
+}

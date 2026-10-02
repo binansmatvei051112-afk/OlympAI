@@ -1,0 +1,21 @@
+{
+  "cf_id": "1084A",
+  "slug": "the-fair-nut-and-elevator-1084a",
+  "name_en": "The Fair Nut and Elevator",
+  "name_ru": "Орехус и лифт",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "implementation"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1084/A",
+  "solved_count": 8351,
+  "has_official_ru": true
+}

@@ -1,0 +1,25 @@
+{
+  "cf_id": "734B",
+  "slug": "anton-and-digits-734b",
+  "name_en": "Anton and Digits",
+  "name_ru": "Антон и цифры",
+  "rating": 800,
+  "tags_en": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/734/B",
+  "solved_count": 32454,
+  "has_official_ru": true
+}

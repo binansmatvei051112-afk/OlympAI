@@ -1,0 +1,19 @@
+{
+  "cf_id": "682B",
+  "slug": "alyona-and-mex-682b",
+  "name_en": "Alyona and Mex",
+  "name_ru": "Алёна и mex",
+  "rating": 1200,
+  "tags_en": [
+    "sortings"
+  ],
+  "tags_ru": [
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/682/B",
+  "solved_count": 12873,
+  "has_official_ru": true
+}

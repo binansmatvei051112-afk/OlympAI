@@ -1,0 +1,25 @@
+{
+  "cf_id": "1833E",
+  "slug": "round-dance-1833e",
+  "name_en": "Round Dance",
+  "name_ru": "Хороводы",
+  "rating": 1600,
+  "tags_en": [
+    "dfs and similar",
+    "dsu",
+    "graphs",
+    "shortest paths"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "СНМ (система непересекающихся множеств)",
+    "графы",
+    "кратчайшие пути"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1833/E",
+  "solved_count": 20066,
+  "has_official_ru": true
+}

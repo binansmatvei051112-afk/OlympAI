@@ -1,0 +1,25 @@
+{
+  "cf_id": "219D",
+  "slug": "choosing-capital-for-treeland-219d",
+  "name_en": "Choosing Capital for Treeland",
+  "name_ru": "Выбор столицы Древляндии",
+  "rating": 1700,
+  "tags_en": [
+    "dfs and similar",
+    "dp",
+    "graphs",
+    "trees"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "динамическое программирование",
+    "графы",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/219/D",
+  "solved_count": 13509,
+  "has_official_ru": true
+}

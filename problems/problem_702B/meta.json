@@ -1,0 +1,25 @@
+{
+  "cf_id": "702B",
+  "slug": "powers-of-two-702b",
+  "name_en": "Powers of Two",
+  "name_ru": "Степени двойки",
+  "rating": 1500,
+  "tags_en": [
+    "brute force",
+    "data structures",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/702/B",
+  "solved_count": 14118,
+  "has_official_ru": true
+}

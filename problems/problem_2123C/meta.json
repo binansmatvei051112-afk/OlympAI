@@ -1,0 +1,21 @@
+{
+  "cf_id": "2123C",
+  "slug": "prefix-min-and-suffix-max-2123c",
+  "name_en": "Prefix Min and Suffix Max",
+  "name_ru": "Минимум префикса и максимум суффикса",
+  "rating": 1000,
+  "tags_en": [
+    "brute force",
+    "data structures"
+  ],
+  "tags_ru": [
+    "перебор",
+    "структуры данных"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2123/C",
+  "solved_count": 32195,
+  "has_official_ru": true
+}

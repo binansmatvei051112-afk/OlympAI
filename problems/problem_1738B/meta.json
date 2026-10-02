@@ -1,0 +1,25 @@
+{
+  "cf_id": "1738B",
+  "slug": "prefix-sum-addicts-1738b",
+  "name_en": "Prefix Sum Addicts",
+  "name_ru": "Упоротые префиксные суммы",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 512,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1738/B",
+  "solved_count": 19305,
+  "has_official_ru": true
+}

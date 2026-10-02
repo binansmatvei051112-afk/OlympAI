@@ -1,0 +1,25 @@
+{
+  "cf_id": "1714G",
+  "slug": "path-prefixes-1714g",
+  "name_en": "Path Prefixes",
+  "name_ru": "Префиксы путей",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "data structures",
+    "dfs and similar",
+    "trees"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "структуры данных",
+    "DFS и подобные",
+    "деревья"
+  ],
+  "time_limit_ms": 3000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1714/G",
+  "solved_count": 9953,
+  "has_official_ru": true
+}

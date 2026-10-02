@@ -1,0 +1,21 @@
+{
+  "cf_id": "1325B",
+  "slug": "copycopycopycopycopy-1325b",
+  "name_en": "CopyCopyCopyCopyCopy",
+  "name_ru": "КопияКопияКопияКопияКопия",
+  "rating": 800,
+  "tags_en": [
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1325/B",
+  "solved_count": 39328,
+  "has_official_ru": true
+}

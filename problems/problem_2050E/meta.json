@@ -1,0 +1,23 @@
+{
+  "cf_id": "2050E",
+  "slug": "three-strings-2050e",
+  "name_en": "Three Strings",
+  "name_ru": "Три строки",
+  "rating": 1500,
+  "tags_en": [
+    "dp",
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2050/E",
+  "solved_count": 15317,
+  "has_official_ru": true
+}

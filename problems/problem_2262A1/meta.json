@@ -1,0 +1,21 @@
+{
+  "cf_id": "2262A1",
+  "slug": "floor-of-mex-easy-version-2262a1",
+  "name_en": "Floor of MEX (Easy Version)",
+  "name_ru": "Округление MEX вниз (простая версия)",
+  "rating": 1200,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2262/A1",
+  "solved_count": 9573,
+  "has_official_ru": true
+}

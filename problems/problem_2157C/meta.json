@@ -1,0 +1,25 @@
+{
+  "cf_id": "2157C",
+  "slug": "meximum-array-2-2157c",
+  "name_en": "Meximum Array 2",
+  "name_ru": "Мексимальный массив 2",
+  "rating": 1400,
+  "tags_en": [
+    "constructive algorithms",
+    "greedy",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "жадные алгоритмы",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2157/C",
+  "solved_count": 12016,
+  "has_official_ru": true
+}

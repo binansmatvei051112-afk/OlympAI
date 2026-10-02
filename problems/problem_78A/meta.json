@@ -1,0 +1,21 @@
+{
+  "cf_id": "78A",
+  "slug": "haiku-78a",
+  "name_en": "Haiku",
+  "name_ru": "Хайку",
+  "rating": 800,
+  "tags_en": [
+    "implementation",
+    "strings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "строки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/78/A",
+  "solved_count": 15783,
+  "has_official_ru": true
+}

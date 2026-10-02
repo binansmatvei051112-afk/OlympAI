@@ -1,0 +1,23 @@
+{
+  "cf_id": "166C",
+  "slug": "median-166c",
+  "name_en": "Median",
+  "name_ru": "Медиана",
+  "rating": 1500,
+  "tags_en": [
+    "greedy",
+    "math",
+    "sortings"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы",
+    "математика",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/166/C",
+  "solved_count": 7660,
+  "has_official_ru": true
+}

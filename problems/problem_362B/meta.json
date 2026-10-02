@@ -1,0 +1,21 @@
+{
+  "cf_id": "362B",
+  "slug": "petya-and-staircases-362b",
+  "name_en": "Petya and Staircases",
+  "name_ru": "Петя и лестницы",
+  "rating": 1100,
+  "tags_en": [
+    "implementation",
+    "sortings"
+  ],
+  "tags_ru": [
+    "реализация",
+    "сортировки"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/362/B",
+  "solved_count": 14872,
+  "has_official_ru": true
+}

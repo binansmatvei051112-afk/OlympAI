@@ -1,0 +1,23 @@
+{
+  "cf_id": "1783C",
+  "slug": "yet-another-tournament-1783c",
+  "name_en": "Yet Another Tournament",
+  "name_ru": "Очередной Турнир",
+  "rating": 1700,
+  "tags_en": [
+    "binary search",
+    "greedy",
+    "sortings"
+  ],
+  "tags_ru": [
+    "бинарный поиск",
+    "жадные алгоритмы",
+    "сортировки"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1783/C",
+  "solved_count": 11156,
+  "has_official_ru": true
+}

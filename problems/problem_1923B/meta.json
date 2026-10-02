@@ -1,0 +1,23 @@
+{
+  "cf_id": "1923B",
+  "slug": "monsters-attack-1923b",
+  "name_en": "Monsters Attack!",
+  "name_ru": "Монстры атакуют!",
+  "rating": 1100,
+  "tags_en": [
+    "dp",
+    "greedy",
+    "implementation"
+  ],
+  "tags_ru": [
+    "динамическое программирование",
+    "жадные алгоритмы",
+    "реализация"
+  ],
+  "time_limit_ms": 2500,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1923/B",
+  "solved_count": 20182,
+  "has_official_ru": true
+}

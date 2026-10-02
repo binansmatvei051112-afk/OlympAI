@@ -1,0 +1,23 @@
+{
+  "cf_id": "1355A",
+  "slug": "sequence-with-digits-1355a",
+  "name_en": "Sequence with Digits",
+  "name_ru": "Последовательность с цифрами",
+  "rating": 1200,
+  "tags_en": [
+    "brute force",
+    "implementation",
+    "math"
+  ],
+  "tags_ru": [
+    "перебор",
+    "реализация",
+    "математика"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1355/A",
+  "solved_count": 29329,
+  "has_official_ru": true
+}

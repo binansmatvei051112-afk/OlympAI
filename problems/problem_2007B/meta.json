@@ -1,0 +1,21 @@
+{
+  "cf_id": "2007B",
+  "slug": "index-and-maximum-value-2007b",
+  "name_en": "Index and Maximum Value",
+  "name_ru": "Индекс и максимальное значение",
+  "rating": 900,
+  "tags_en": [
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/2007/B",
+  "solved_count": 26199,
+  "has_official_ru": true
+}

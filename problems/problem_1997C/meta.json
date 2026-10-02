@@ -1,0 +1,23 @@
+{
+  "cf_id": "1997C",
+  "slug": "even-positions-1997c",
+  "name_en": "Even Positions",
+  "name_ru": "Четные позиции",
+  "rating": 1100,
+  "tags_en": [
+    "constructive algorithms",
+    "data structures",
+    "greedy"
+  ],
+  "tags_ru": [
+    "конструктивные алгоритмы",
+    "структуры данных",
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/1997/C",
+  "solved_count": 25932,
+  "has_official_ru": true
+}

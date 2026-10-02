@@ -1,0 +1,19 @@
+{
+  "cf_id": "835B",
+  "slug": "the-number-on-the-board-835b",
+  "name_en": "The number on the board",
+  "name_ru": "Число на доске",
+  "rating": 1100,
+  "tags_en": [
+    "greedy"
+  ],
+  "tags_ru": [
+    "жадные алгоритмы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/835/B",
+  "solved_count": 11473,
+  "has_official_ru": true
+}

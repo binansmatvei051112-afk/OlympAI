@@ -1,0 +1,21 @@
+{
+  "cf_id": "320B",
+  "slug": "ping-pong-easy-version-320b",
+  "name_en": "Ping-Pong (Easy Version)",
+  "name_ru": "Пинг-Понг (упрощенная версия)",
+  "rating": 1500,
+  "tags_en": [
+    "dfs and similar",
+    "graphs"
+  ],
+  "tags_ru": [
+    "DFS и подобные",
+    "графы"
+  ],
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "source": "codeforces",
+  "url": "https://codeforces.com/problemset/problem/320/B",
+  "solved_count": 7907,
+  "has_official_ru": true
+}
