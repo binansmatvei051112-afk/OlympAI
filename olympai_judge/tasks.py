@@ -1,5 +1,6 @@
 import os
 import sys
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -7,7 +8,6 @@ if CURRENT_DIR not in sys.path:
     sys.path.insert(0, CURRENT_DIR)
 
 import glob
-import shutil
 import traceback
 
 import psycopg2
@@ -24,6 +24,33 @@ def get_db_connection():
 def update_submission_status(submission_id: int, query: str, params: tuple):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(query, params)
+        conn.commit()
+
+def update_user_streak(user_id: int):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("SELECT current_streak, last_solved_date FROM users WHERE id = %s", (user_id,))
+        user = cursor.fetchone()
+        
+        if not user:
+            return
+
+        streak, last_date = user
+        today = datetime.now(UTC).date()
+
+        if last_date is None:
+            new_streak = 1
+        elif last_date == today:
+            return
+        elif last_date == today - timedelta(days=1):
+            new_streak = streak + 1
+        else:
+            new_streak = 1
+
+        cursor.execute(
+            "UPDATE users SET current_streak = %s, last_solved_date = %s WHERE id = %s",
+            (new_streak, today, user_id)
+        )
+        
         conn.commit()
 
 def judge_task(submission_id: int, source_code: str, problem_id: str, language: str = "cpp"):
@@ -43,7 +70,12 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
     )
 
     run_dir = make_tmp_dir(prefix=f"sub_{submission_id}_")
-
+    
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("SELECT user_id FROM submissions WHERE id = %s", (submission_id,))
+        row = cursor.fetchone()
+        user_id = row[0] if row else None
+    
     try:
         ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
         src_path = os.path.join(run_dir, f"solution{ext}")
@@ -107,6 +139,12 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
                 submission_id,
             )
         )
+        
+        if res.get("verdict") == "OK":
+            update_user_streak(user_id)
+        
+        if res.get("verdict") == "OK":
+            update_user_streak()
 
         return {
             'status': 'done',
@@ -128,6 +166,3 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
             traceback.print_exc()
 
         return {"status": "done", "verdict": "SE"}
-
-    #finally:
-        #shutil.rmtree(run_dir, ignore_errors=True)

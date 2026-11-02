@@ -163,7 +163,7 @@ def compare_output(actual_path: str, expected_path: str, strict: bool =
 def determine_verdict(meta: dict, output_matches: bool) -> str:
     if not meta:
         return "SE"
-        
+
     if meta.get("cg-oom-killed") == "1" or meta.get("oom-killed") == "1":
         return "MLE"
 
@@ -237,7 +237,7 @@ def judge_submission(
 
                 output_matches = compare_output(stdout_path, expected_output_path)
                 verdict = determine_verdict(meta, output_matches)
-                
+
                 if verdict != "OK":
                     import shutil as _sh
                     debug_dir = "/tmp/olympai_debug"

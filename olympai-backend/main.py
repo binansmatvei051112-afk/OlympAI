@@ -1,6 +1,6 @@
 import os
-import sys
 import re
+import sys
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -12,6 +12,7 @@ if JUDGE_DIR not in sys.path:
 
 from contextlib import asynccontextmanager
 
+import httpx
 import psycopg2
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, status
@@ -20,9 +21,9 @@ from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
 from rq import Queue
-import httpx
 
 from init_db import init_db
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -101,6 +102,10 @@ class ProblemsListResponse(BaseModel):
     page: int
     per_page: int
 
+class UserRegisterRequest(BaseModel):
+    telegram_id: int
+    username: str | None = None
+
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
@@ -141,7 +146,7 @@ def _db_get_random_problem(rating_min, rating_max):
             params,
         )
         return cursor.fetchone()
-    
+
 def _db_list_problems(rating_min, rating_max, tag, page, per_page):
     where = ["is_public = TRUE"]
     params = []
@@ -188,7 +193,6 @@ def _db_get_problem(cf_id: str):
         )
         return cursor.fetchone()
 
-
 def _read_statements(cf_id: str) -> tuple[str | None, str | None]:
     problem_dir = os.path.join(PROBLEMS_DIR, f"problem_{cf_id}")
     result = []
@@ -200,7 +204,7 @@ def _read_statements(cf_id: str) -> tuple[str | None, str | None]:
         else:
             result.append(None)
     return result[0], result[1]
-    
+
 def validate_cf_id(cf_id: str) -> str:
     if not isinstance(cf_id, str) or not CF_ID_PATTERN.match(cf_id):
         raise HTTPException(
@@ -208,7 +212,7 @@ def validate_cf_id(cf_id: str) -> str:
             detail=f"Неверный формат cf_id: '{cf_id}'. Ожидается вид '4A', '158A', '1234B2'."
         )
     return cf_id
-    
+
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(data: SubmitRequest):
     validate_cf_id(cf_id=data.problem_id)
@@ -423,7 +427,6 @@ async def list_problems(
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
 
-
 @app.get("/problems/{cf_id}", response_model=ProblemFull)
 async def get_problem(cf_id: str):
     validate_cf_id(cf_id)
@@ -447,3 +450,88 @@ async def get_problem(cf_id: str):
         import traceback
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
+
+def _db_register_user(telegram_id: int, username: str | None):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+
+        cursor.execute("SELECT id FROM users WHERE telegram_id = %s", (telegram_id,))
+        user = cursor.fetchone()
+
+        if user:
+
+            return user[0]
+
+        cursor.execute(
+            "INSERT INTO users (telegram_id, username) VALUES (%s, %s) RETURNING id",
+            (telegram_id, username)
+        )
+        return cursor.fetchone()[0]
+
+def _db_get_user_stats(telegram_id: int):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+
+        cursor.execute("SELECT id, current_streak FROM users WHERE telegram_id = %s", (telegram_id,))
+        user = cursor.fetchone()
+
+        if not user:
+            return {"streak": 0, "solved": 0, "rank": "Новичок"}
+
+        internal_id = user[0]
+        streak = user[1]
+
+        cursor.execute(
+            "SELECT COUNT(*) FROM submissions WHERE user_id = %s AND verdict = 'OK'",
+            (internal_id,)
+        )
+        solved_count = cursor.fetchone()[0]
+
+        return {
+            "streak": streak,
+            "solved": solved_count,
+            "rank": "Новичок" if solved_count < 10 else "Любитель" if solved_count < 50 else "Профи"
+        }
+
+@app.get("/users/{telegram_id}/stats")
+async def get_user_stats(telegram_id: int):
+    try:
+        stats = await run_in_threadpool(_db_get_user_stats, telegram_id)
+        return stats
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+def _db_check_user_exists(telegram_id: int):
+        with get_db_connection() as conn, conn.cursor() as cursor:
+            cursor.execute("SELECT id, username FROM users WHERE telegram_id = %s", (telegram_id,))
+            return cursor.fetchone()
+
+@app.get("/users/{telegram_id}/check")
+async def check_user(telegram_id: int):
+    user = await run_in_threadpool(_db_check_user_exists, telegram_id)
+    if user:
+        return {"exists": True, "internal_id": user[0], "username": user[1]}
+    return {"exists": False}
+
+def _db_register_with_username(telegram_id: int, username: str):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("SELECT id FROM users WHERE telegram_id = %s", (telegram_id,))
+        if cursor.fetchone():
+            return {"status": "error", "message": "Ты уже зарегистрирован! Нажми /start."}
+
+        cursor.execute("SELECT id FROM users WHERE username = %s", (username,))
+        if cursor.fetchone():
+            return {"status": "error", "message": "Этот никнейм уже занят. Придумай другой."}
+
+        cursor.execute(
+            "INSERT INTO users (telegram_id, username) VALUES (%s, %s) RETURNING id",
+            (telegram_id, username)
+        )
+        return {"status": "success", "internal_id": cursor.fetchone()[0]}
+
+@app.post("/users/register")
+async def register_user(data: UserRegisterRequest):
+    if not data.username:
+         raise HTTPException(status_code=400, detail="Username is required")
+    res = await run_in_threadpool(_db_register_with_username, data.telegram_id, data.username)
+    if res["status"] == "error":
+        raise HTTPException(status_code=400, detail=res["message"])
+    return res

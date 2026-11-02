@@ -1,11 +1,3 @@
-"""
-Заливка задач из problems/*/meta.json в PostgreSQL.
-
-Использование:
-    python scripts/db_writer.py --stats
-    python scripts/db_writer.py --dry-run
-    python scripts/db_writer.py
-"""
 
 import argparse
 import json
@@ -24,7 +16,6 @@ DB_CONFIG = os.getenv("DB_CONFIG")
 PROBLEMS_DIR = PROJECT_ROOT / "problems"
 
 def load_all_meta() -> list[dict]:
-    """Читает все meta.json из problems/*/."""
     if not PROBLEMS_DIR.exists():
         raise RuntimeError(f"Папка {PROBLEMS_DIR} не найдена")
 

@@ -1,8 +1,8 @@
 
 import argparse
+import re
 import sys
 import time
-import re
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -92,7 +92,7 @@ def main():
     ]
     to_process = filtered[: args.limit]
     print(f"⏭️  Пропущено уже существующих: {len(filtered) - len(to_process) + len(to_process) - len(to_process)}")
-    
+
     print(f"\n🚀 К обработке: {len(to_process)} задач (из {len(filtered)} подходящих)")
 
     if args.dry_run:
