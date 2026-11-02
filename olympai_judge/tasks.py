@@ -1,5 +1,6 @@
 import os
 import sys
+from pathlib import Path
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
@@ -14,7 +15,7 @@ from dotenv import load_dotenv
 from run_judge import compile_source, judge_submission, make_tmp_dir
 
 load_dotenv()
-
+PROBLEMS_DIR_HOST = Path(os.getenv("PROBLEMS_DIR_HOST"))
 DB_CONFIG = os.getenv("DB_CONFIG")
 
 def get_db_connection():
@@ -64,8 +65,21 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
 
             binary_path = compile_res
 
-        problem_dir = f"/home/matvei051112/Project/OlympAI/problems/problem_{problem_id}"
+        problem_dir = PROBLEMS_DIR_HOST / f"problem_{problem_id}"
         count_tests = len(glob.glob(os.path.join(problem_dir, "tests", "*.in")))
+        if count_tests <= 0:
+            update_submission_status(
+                submission_id,
+                "UPDATE submissions SET status='done', verdict='SE' WHERE id=%s;",
+                (submission_id,)
+            )
+            return {
+                'status': "done",
+                'verdict': "SE",
+                'failed_test': 0,
+                'max_time': None,
+                'max_memory_kb': None
+            }
 
         res = judge_submission(
             binary_path=binary_path,
@@ -115,5 +129,5 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
 
         return {"status": "done", "verdict": "SE"}
 
-    finally:
-        shutil.rmtree(run_dir, ignore_errors=True)
+    #finally:
+        #shutil.rmtree(run_dir, ignore_errors=True)

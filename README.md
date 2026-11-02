@@ -138,7 +138,7 @@ graph TD
 ### Backend
 - **Python 3.13+** + **FastAPI** — асинхронный веб-фреймворк
 - **PostgreSQL 16** — реляционная БД (пользователи, задачи, посылки)
-- **Redis 7** + **RQ (Redis Queue)** — брокер задач и кэш
+- **Valkey 7** + **RQ (Redis Queue)** — брокер задач и кэш
 - **psycopg2-binary** — работа с PostgreSQL
 
 ### Судейское ядро

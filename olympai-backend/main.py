@@ -1,5 +1,6 @@
 import os
 import sys
+import re
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -19,16 +20,15 @@ from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
 from rq import Queue
+import httpx
 
 from init_db import init_db
-
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await run_in_threadpool(init_db)
     yield
 
-PROBLEMS_DIR = "/app/problems"
 ALLOWED_LANGUAGES = {"cpp", "c++", "python", "py"}
 MAX_CODE_SIZE_BYTES = 256 * 1024
 
@@ -36,11 +36,19 @@ load_dotenv()
 
 app = FastAPI(title="OlympAI Backend API", lifespan=lifespan)
 
+_proxy_url = os.getenv("OPENROUTER_PROXY", "http://127.0.0.1:2080")
+
 ai_client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=os.getenv("OPENROUTER_API_KEY")
+    api_key=os.getenv("OPENROUTER_API_KEY"),
+    http_client=httpx.Client(
+        proxy=_proxy_url,
+        timeout=30.0,
+    ),
 )
 
+CF_ID_PATTERN = re.compile(r"^[0-9]{1,5}[A-Z][0-9]?$")
+PROBLEMS_DIR = os.getenv("PROBLEMS_DIR")
 DB_CONFIG = os.getenv("DB_CONFIG")
 REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
 REDIS_PORT = int(os.getenv("REDIS_PORT", 6379))
@@ -92,8 +100,6 @@ class ProblemsListResponse(BaseModel):
     total: int
     page: int
     per_page: int
-    
-    
 
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
@@ -136,8 +142,76 @@ def _db_get_random_problem(rating_min, rating_max):
         )
         return cursor.fetchone()
     
+def _db_list_problems(rating_min, rating_max, tag, page, per_page):
+    where = ["is_public = TRUE"]
+    params = []
+
+    if rating_min is not None:
+        where.append("rating >= %s")
+        params.append(rating_min)
+    if rating_max is not None:
+        where.append("rating <= %s")
+        params.append(rating_max)
+    if tag:
+        where.append("%s = ANY(tags_ru)")
+        params.append(tag)
+
+    where_sql = " AND ".join(where)
+    offset = (page - 1) * per_page
+
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(f"SELECT COUNT(*) FROM problems WHERE {where_sql}", params)
+        total = cursor.fetchone()[0]
+
+        cursor.execute(
+            f"""
+            SELECT cf_id, slug, name_en, name_ru, rating, tags_ru, tests_count
+            FROM problems
+            WHERE {where_sql}
+            ORDER BY rating NULLS LAST, cf_id
+            LIMIT %s OFFSET %s
+            """,
+            params + [per_page, offset],
+        )
+        return cursor.fetchall(), total
+
+def _db_get_problem(cf_id: str):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            """
+            SELECT cf_id, slug, name_en, name_ru, rating, tags_ru, tests_count,
+                   time_limit_ms, memory_limit_mb, source
+            FROM problems
+            WHERE cf_id = %s AND is_public = TRUE
+            """,
+            (cf_id,),
+        )
+        return cursor.fetchone()
+
+
+def _read_statements(cf_id: str) -> tuple[str | None, str | None]:
+    problem_dir = os.path.join(PROBLEMS_DIR, f"problem_{cf_id}")
+    result = []
+    for lang in ("ru", "en"):
+        path = os.path.join(problem_dir, f"statement_{lang}.md")
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                result.append(f.read())
+        else:
+            result.append(None)
+    return result[0], result[1]
+    
+def validate_cf_id(cf_id: str) -> str:
+    if not isinstance(cf_id, str) or not CF_ID_PATTERN.match(cf_id):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=f"Неверный формат cf_id: '{cf_id}'. Ожидается вид '4A', '158A', '1234B2'."
+        )
+    return cf_id
+    
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(data: SubmitRequest):
+    validate_cf_id(cf_id=data.problem_id)
     problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id}")
     limits_path = os.path.join(problem_path, "meta.json")
 
@@ -308,6 +382,65 @@ async def get_random_problem(
             "cf_id": row[0], "slug": row[1], "name_en": row[2], "name_ru": row[3],
             "rating": row[4], "tags_ru": row[5] or [], "tests_count": row[6],
         }
+    except HTTPException:
+        raise
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/problems", response_model=ProblemsListResponse)
+async def list_problems(
+    rating_min: int | None = None,
+    rating_max: int | None = None,
+    tag: str | None = None,
+    page: int = 1,
+    per_page: int = 20,
+):
+    if page < 1:
+        raise HTTPException(status_code=400, detail="page должен быть >= 1")
+    if not (1 <= per_page <= 100):
+        raise HTTPException(status_code=400, detail="per_page должен быть в диапазоне 1..100")
+
+    try:
+        rows, total = await run_in_threadpool(
+            _db_list_problems, rating_min, rating_max, tag, page, per_page
+        )
+        problems = [
+            ProblemBrief(
+                cf_id=r[0], slug=r[1], name_en=r[2], name_ru=r[3],
+                rating=r[4], tags_ru=r[5] or [], tests_count=r[6],
+            )
+            for r in rows
+        ]
+        return ProblemsListResponse(
+            problems=problems, total=total, page=page, per_page=per_page,
+        )
+    except HTTPException:
+        raise
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.get("/problems/{cf_id}", response_model=ProblemFull)
+async def get_problem(cf_id: str):
+    validate_cf_id(cf_id)
+
+    try:
+        row = await run_in_threadpool(_db_get_problem, cf_id)
+        if not row:
+            raise HTTPException(status_code=404, detail=f"Задача {cf_id} не найдена")
+
+        statement_ru, statement_en = await run_in_threadpool(_read_statements, cf_id)
+
+        return ProblemFull(
+            cf_id=row[0], slug=row[1], name_en=row[2], name_ru=row[3],
+            rating=row[4], tags_ru=row[5] or [], tests_count=row[6],
+            time_limit_ms=row[7], memory_limit_mb=row[8], source=row[9],
+            statement_ru=statement_ru, statement_en=statement_en,
+        )
     except HTTPException:
         raise
     except Exception as e:

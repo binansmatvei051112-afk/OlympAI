@@ -2,6 +2,7 @@
 import argparse
 import sys
 import time
+import re
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -13,7 +14,6 @@ from scripts.tags_ru import translate_tags
 
 
 def parse_cf_id(cf_id: str) -> tuple[int, str]:
-    import re
     m = re.match(r"^(\d+)([A-Z]\d*)$", cf_id)
     if not m:
         raise ValueError(f"Неверный CF ID: {cf_id}")

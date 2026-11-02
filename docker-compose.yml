@@ -24,8 +24,7 @@ services:
     env_file:
       - .env
     environment:
-
-      - DB_CONFIG=dbname=olympai_db user=olympai password=matvei_051112 host=127.0.0.1 port=5432
+      - DB_CONFIG=${DB_CONFIG}
       - REDIS_HOST=127.0.0.1
       - REDIS_PORT=6379
     volumes:

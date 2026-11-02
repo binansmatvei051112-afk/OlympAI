@@ -18,7 +18,8 @@ CYRILLIC_LOOKALIKE = {
     "к": "k", "К": "K",
     "м": "m", "М": "M",
     "т": "t", "Т": "T",
-    "в": "B", "н": "H",
+    "в": "b", "В": "B",
+    "н": "h", "Н": "H"
 }
 
 def normalize_code(code: str) -> str:

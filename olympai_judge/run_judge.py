@@ -45,6 +45,7 @@ def run_single_test(
     subprocess.run([
         "isolate", "-b", f"{box_id}",
         "-t", f"{time_limit}",
+        "-w", f"{time_limit*2}",
         "-i", f"{input_name}",
         "--cg", "--cg-mem", f"{memory_limit_kb}",
         f"-p{count_prosess}",
@@ -160,6 +161,9 @@ def compare_output(actual_path: str, expected_path: str, strict: bool =
             return f_act_list == f_exp_list
 
 def determine_verdict(meta: dict, output_matches: bool) -> str:
+    if not meta:
+        return "SE"
+        
     if meta.get("cg-oom-killed") == "1" or meta.get("oom-killed") == "1":
         return "MLE"
 
@@ -169,7 +173,7 @@ def determine_verdict(meta: dict, output_matches: bool) -> str:
     if status:
         if status == "TO":
             return "TLE"
-        if status in ("SG", "RE"):
+        if status in ("SG", "RE", "NZ"):
             return "RE"
         if status == "XX":
             return "SE"
@@ -233,6 +237,12 @@ def judge_submission(
 
                 output_matches = compare_output(stdout_path, expected_output_path)
                 verdict = determine_verdict(meta, output_matches)
+                
+                if verdict != "OK":
+                    import shutil as _sh
+                    debug_dir = "/tmp/olympai_debug"
+                    os.makedirs(debug_dir, exist_ok=True)
+                    _sh.copy(f"{tmp_dir}/meta.txt", f"{debug_dir}/meta_test_{i+1}_{verdict}.txt")
 
                 max_time = max(float(meta.get("time-wall", 0)), max_time)
                 max_memory = max(int(meta.get("cg-mem", 0)), max_memory)
@@ -252,7 +262,6 @@ def judge_submission(
                             "max_memory_kb": max_memory,
                         }
             finally:
-
                 shutil.rmtree(tmp_dir, ignore_errors=True)
 
         safe_remove(binary_path)
