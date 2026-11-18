@@ -1,5 +1,5 @@
 from aiogram import F, Router, types
-from aiogram.filters import CommandStart, Command
+from aiogram.filters import Command, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from api_client import check_user, register_user

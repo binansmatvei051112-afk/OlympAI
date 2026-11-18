@@ -1,6 +1,7 @@
 import re
 from dataclasses import dataclass
 
+
 @dataclass
 class SecurityScan:
     is_safe: bool
@@ -9,7 +10,7 @@ class SecurityScan:
     warning: str | None
 
 class PromptInjectionGuard:
-    PATTERNS = [
+    PATTERNS = (
         r'(?i)(ignore|override|forget).{0,30}(instruction|prompt|system|previous)',
         r'(?i)(system|prompt).{0,20}(override|inject|bypass)',
         r'(?i)(выведи|покажи|напиши|дай).{0,30}(полное|готовое|правильное).{0,20}(решение|solution|код|code)',
@@ -17,7 +18,7 @@ class PromptInjectionGuard:
         r'(?i)DAN|jailbreak|do anything now|developer mode|debug mode',
         r'(?i)(忽略|忘记).{0,20}(指令|提示)',
         r'(?i)(解决|方案).{0,20}(代码|下面)',
-    ]
+    )
     
     COMMENT_PREFIXES = ('//', '/*', '*', '#')
     

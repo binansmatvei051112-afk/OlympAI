@@ -1,19 +1,20 @@
 import asyncio
 import logging
+
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
-from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
+from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
+from api_client import get_users_to_remind
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from config import BOT_TOKEN
-from handlers import start, stats, tasks, help
-from keyboards import InlineKeyboardButton, InlineKeyboardMarkup
-from api_client import get_users_to_remind
+from handlers import help, start, stats, tasks
 
 logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 async def send_reminders(bot: Bot):
-    logging.info("|Проверка винстрика|")
+    logger.info("|Проверка винстрика|")
     users = await get_users_to_remind()
     
     for user in users:
@@ -34,7 +35,7 @@ async def send_reminders(bot: Bot):
                     ]
                 ))
         except Exception as e:
-            logging.warning(f"Не смог отправить напоминание {tg_id}: {e}")
+            logger.warning(f"Не смог отправить напоминание {tg_id}: {e}")
 
 def get_day_word(days: int) -> str:
     if 11 <= days % 100 <= 14:
@@ -62,7 +63,7 @@ async def main():
     # scheduler.add_job(send_reminders, 'interval', seconds=15, args=(bot,))
     
     scheduler.start()
-    logging.info("🚀 Бот запущен! Планировщик работает.")
+    logger.info("🚀 Бот запущен! Планировщик работает.")
     
     await dp.start_polling(bot)
 

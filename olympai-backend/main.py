@@ -1,7 +1,8 @@
 import os
 import re
 import sys
-from datetime import date
+from datetime import UTC, datetime
+
 from olympai_judge.security import PromptInjectionGuard
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -551,7 +552,7 @@ async def register_user(data: UserRegisterRequest):
 
 def _db_get_users_to_remind():
     
-    today = date.today()
+    today = datetime.now(tz=UTC).date()
     
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute("""
