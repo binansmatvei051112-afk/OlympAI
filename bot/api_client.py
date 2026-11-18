@@ -1,6 +1,7 @@
 import httpx
 from config import API_BASE_URL, BOT_API_SECRET
 
+
 def _auth_headers(telegram_id: int | None = None) -> dict[str, str]:
     headers = {"X-Bot-Secret": BOT_API_SECRET}
     if telegram_id is not None:

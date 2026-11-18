@@ -12,6 +12,7 @@ from scripts.cf_scraper import parse_problem_bilingual
 from scripts.problem_builder import save_problem
 from scripts.tags_ru import translate_tags
 
+
 def parse_cf_id(cf_id: str) -> tuple[int, str]:
     m = re.match(r"^(\d+)([A-Z]\d*)$", cf_id)
     if not m:

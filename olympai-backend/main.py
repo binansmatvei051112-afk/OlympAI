@@ -2,10 +2,11 @@ import os
 import re
 import sys
 from datetime import UTC, datetime
-from olympai_judge.tasks import judge_task
-from auth import get_current_user_id, Depends
+
+from auth import get_current_user_id
 
 from olympai_judge.security import PromptInjectionGuard
+from olympai_judge.tasks import judge_task
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -20,7 +21,7 @@ from contextlib import asynccontextmanager
 import httpx
 import psycopg2
 from dotenv import load_dotenv
-from fastapi import Depends, Header, HTTPException, status, FastAPI
+from fastapi import Depends, FastAPI, Header, HTTPException, status
 from fastapi.concurrency import run_in_threadpool
 from openai import OpenAI
 from pydantic import BaseModel, field_validator
@@ -28,6 +29,7 @@ from redis import Redis
 from rq import Queue
 
 from init_db import init_db
+
 
 def verify_bot_secret(x_bot_secret: str | None = Header(default=None)):
     if x_bot_secret != os.getenv("BOT_API_SECRET"):
@@ -280,8 +282,6 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
         if not row:
             raise HTTPException(status_code=404, detail="Посылка не найдена")
-
-        source_code, verdict, compile_error, language, problem_id, user_id = row
 
         source_code, verdict, compile_error, language, problem_id, owner_id = row
         if owner_id != current_user_id:

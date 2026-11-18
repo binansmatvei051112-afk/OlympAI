@@ -1,9 +1,11 @@
 import os
 from datetime import UTC, datetime, timedelta
+from typing import Annotated
+
 import jwt
 from fastapi import Depends, Header, HTTPException, status
-from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from fastapi.concurrency import run_in_threadpool
+from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 JWT_SECRET = os.getenv("JWT_SECRET_KEY")
 BOT_SECRET = os.getenv("BOT_API_SECRET")
@@ -28,9 +30,9 @@ def _get_user_id_by_tg(telegram_id: int, db_conn_factory) -> int | None:
         return row[0] if row else None
 
 async def get_current_user_id(
-    creds: HTTPAuthorizationCredentials | None = Depends(bearer_scheme),
-    x_bot_secret: str | None = Header(default=None),
-    x_telegram_id: int | None = Header(default=None),
+    creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
+    x_bot_secret: Annotated[str | None, Header()] = None,
+    x_telegram_id: Annotated[int | None, Header()] = None,
 ) -> int:
 
     if x_bot_secret is not None:
