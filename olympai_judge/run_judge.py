@@ -6,7 +6,6 @@ import tempfile
 import traceback
 from pathlib import Path
 
-
 def make_tmp_dir(prefix="run_n_", dir="/tmp/Isolate_run/"):
 
     os.makedirs(dir, exist_ok=True)
@@ -57,7 +56,7 @@ def run_single_test(
     ] + cmd_args)
 
     box_output = os.path.join(box_dir, "output.txt")
-    
+
     if os.path.exists(box_output):
         shutil.copy(box_output, os.path.join(run_dir, "output.txt"))
     else:

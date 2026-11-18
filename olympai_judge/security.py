@@ -1,7 +1,6 @@
 import re
 from dataclasses import dataclass
 
-
 @dataclass
 class SecurityScan:
     is_safe: bool
@@ -19,19 +18,19 @@ class PromptInjectionGuard:
         r'(?i)(忽略|忘记).{0,20}(指令|提示)',
         r'(?i)(解决|方案).{0,20}(代码|下面)',
     )
-    
+
     COMMENT_PREFIXES = ('//', '/*', '*', '#')
-    
+
     @classmethod
     def scan(cls, code: str) -> SecurityScan:
         threats = []
         lines = code.split('\n')
         cleaned = []
-        
+
         for i, line in enumerate(lines, 1):
             stripped = line.strip()
             is_comment = stripped.startswith(cls.COMMENT_PREFIXES)
-            
+
             if is_comment:
                 for pattern in cls.PATTERNS:
                     if re.search(pattern, line):
@@ -43,11 +42,11 @@ class PromptInjectionGuard:
                             line = ' ' * indent + '// [фильтровано]'
                         break
             cleaned.append(line)
-        
+
         warning = None
         if threats:
             warning = f"⚠️ Обнаружено {len(threats)} подозрительных комментариев. Попытки обхода фиксируются."
-        
+
         return SecurityScan(
             is_safe=len(threats) == 0,
             sanitized_code='\n'.join(cleaned),

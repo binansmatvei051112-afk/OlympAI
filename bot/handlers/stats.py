@@ -15,8 +15,7 @@ async def show_stats(message: types.Message):
         return
 
     streak = stats.get('streak', 0)
-    
-    # Красивые эмодзи в зависимости от длины стрика
+
     if streak == 0:
         fire = "🪵"
         motivation = "пора начинать! Реши задачку, чтобы зажечь огонь."

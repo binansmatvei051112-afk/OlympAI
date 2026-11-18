@@ -30,7 +30,7 @@ def update_user_streak(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute("SELECT current_streak, last_solved_date FROM users WHERE id = %s", (user_id,))
         user = cursor.fetchone()
-        
+
         if not user:
             return
 
@@ -50,7 +50,7 @@ def update_user_streak(user_id: int):
             "UPDATE users SET current_streak = %s, last_solved_date = %s WHERE id = %s",
             (new_streak, today, user_id)
         )
-        
+
         conn.commit()
 
 def judge_task(submission_id: int, source_code: str, problem_id: str, language: str = "cpp"):
@@ -70,16 +70,16 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
     )
 
     run_dir = make_tmp_dir(prefix=f"sub_{submission_id}_")
-    
+
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute("SELECT user_id FROM submissions WHERE id = %s", (submission_id,))
         row = cursor.fetchone()
         user_id = row[0] if row else None
-    
+
     try:
         ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
         src_path = os.path.join(run_dir, f"solution{ext}")
-        
+
         with open(src_path, "w", encoding="utf-8") as f:
             f.write(source_code)
 
@@ -139,7 +139,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
                 submission_id,
             )
         )
-        
+
         if res.get("verdict") == "OK":
             update_user_streak(user_id)
 

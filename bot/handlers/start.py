@@ -65,16 +65,16 @@ async def cancel_registration(message: types.Message, state: FSMContext):
         "Хорошо, отменили. Возвращайся, когда будешь готов придумать ник!",
         reply_markup=get_main_menu()
     )
-    
+
 @router.message(F.text == "🌐 Открыть сайт")
 @router.message(Command('site'))
 async def open_site(message: types.Message):
-    site_url = "https://gitlab.com/olympai-group/olympai" 
-    
+    site_url = "https://gitlab.com/olympai-group/olympai"
+
     kb = InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🚀 Перейти на OlympAI", url=site_url)]
     ])
-    
+
     await message.answer(
         "🌐 <b>Добро пожаловать на платформу!</b>\n\n"
         "Здесь ты можешь писать код и отправлять его на проверку. "

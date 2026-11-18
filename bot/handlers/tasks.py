@@ -30,7 +30,6 @@ def replace_powers(match):
     return base + to_sup(power)
 
 def clean_statement(text: str) -> tuple[str, str]:
-    """Разделяет текст на условие и примеры, чистит LaTeX и делает красивые индексы."""
     if not text:
         return "Условие отсутствует.", ""
 
