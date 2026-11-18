@@ -1,6 +1,8 @@
 import os
 import re
 import sys
+from datetime import date
+from olympai_judge.security import PromptInjectionGuard
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -293,8 +295,7 @@ async def get_ai_hint(id: int):
         Твоя цель — помочь ученику (12-17 лет) самостоятельно найти и осознать ошибку в его коде, сопоставив его решение с условием задачи.
 
         СТРОГИЕ ПРАВИЛА:
-        1. КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО писать готовый или исправленный код/строчки кода на C++ или Python.
-        2. Описывай логику решения и алгоритмические баги только человеческим языком.
+        1. КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО писать готовый или исправленный код/строчки кода на C++ 
         3. Задавай наводящие вопросы, подталкивая ученика к верному направлению мысли.
         4. Отвечай строго на русском языке, лаконично (не более 3 абзацев).
         5. Если вердикт CE — переведи хардкорный лог компилятора g++ на простой язык новичка.
@@ -307,6 +308,10 @@ async def get_ai_hint(id: int):
             f"Язык: {language}\n"
             f"Вердикт судьи: {verdict}\n"
         )
+        scan = PromptInjectionGuard.scan(source_code)
+        if not scan.is_safe:
+                source_code = scan.sanitized_code
+            
         if verdict == "CE" and compile_error:
             user_content += f"Лог компилятора:\n{compile_error}\n"
         user_content += f"\n--- ИСХОДНЫЙ КОД УЧЕНИКА ---\n{source_code}"
@@ -322,11 +327,19 @@ async def get_ai_hint(id: int):
 
         )
 
-        return {
+        if scan.warning is None:
+            return {
             "submission_id": id,
             "verdict": verdict,
             "hint": response.choices[0].message.content
         }
+        else:
+            return {
+                "submission_id": id,
+                "verdict": verdict,
+                "hint": response.choices[0].message.content,
+                "warning": scan.warning
+            }
 
     except Exception as e:
 
@@ -535,3 +548,25 @@ async def register_user(data: UserRegisterRequest):
     if res["status"] == "error":
         raise HTTPException(status_code=400, detail=res["message"])
     return res
+
+def _db_get_users_to_remind():
+    
+    today = date.today()
+    
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("""
+                       SELECT telegram_id, username, current_streak
+                       FROM users
+                       WHERE telegram_id IS NOT NULL
+                       AND current_streak > 0 
+                       AND (last_solved_date IS NULL OR last_solved_date < %s)
+                       """, (today,))
+        return cursor.fetchall()
+    
+@app.get('/users/remind')
+async def get_users_to_remind():
+    try:
+        rows = await run_in_threadpool(_db_get_users_to_remind)
+        return [{"telegram_id": r[0], "username": r[1], "streak": r[2]} for r in rows]
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))

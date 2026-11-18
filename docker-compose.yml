@@ -33,5 +33,19 @@ services:
 
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --app-dir olympai-backend
 
+  bot:
+    build: 
+      context: .
+    container_name: olympai_bot
+    restart: always
+    network_mode: host
+    env_file:
+      - .env
+    command: python bot/main.py
+    volumes:
+      - ./bot/bot.log:/app/bot.log
+    depends_on:
+      - backend
+
 volumes:
   postgres_data:

@@ -42,6 +42,8 @@ def run_single_test(
     else:
         cmd_args = [f"./{binary_name}"]
 
+    os.remove(os.path.join(box_dir, "output.txt"))
+
     subprocess.run([
         "isolate", "-b", f"{box_id}",
         "-t", f"{time_limit}",
@@ -55,6 +57,7 @@ def run_single_test(
     ] + cmd_args)
 
     box_output = os.path.join(box_dir, "output.txt")
+    
     if os.path.exists(box_output):
         shutil.copy(box_output, os.path.join(run_dir, "output.txt"))
     else:
@@ -244,7 +247,7 @@ def judge_submission(
                     os.makedirs(debug_dir, exist_ok=True)
                     _sh.copy(f"{tmp_dir}/meta.txt", f"{debug_dir}/meta_test_{i+1}_{verdict}.txt")
 
-                max_time = max(float(meta.get("time-wall", 0)), max_time)
+                max_time = max(float(meta.get("time", 0)), max_time)
                 max_memory = max(int(meta.get("cg-mem", 0)), max_memory)
 
                 if verdict != "OK":

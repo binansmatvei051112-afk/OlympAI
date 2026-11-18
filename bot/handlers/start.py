@@ -1,5 +1,5 @@
 from aiogram import F, Router, types
-from aiogram.filters import CommandStart
+from aiogram.filters import CommandStart, Command
 from aiogram.fsm.context import FSMContext
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from api_client import check_user, register_user
@@ -67,8 +67,9 @@ async def cancel_registration(message: types.Message, state: FSMContext):
     )
     
 @router.message(F.text == "🌐 Открыть сайт")
+@router.message(Command('site'))
 async def open_site(message: types.Message):
-    site_url = "https://olympai.ru" 
+    site_url = "https://gitlab.com/olympai-group/olympai" 
     
     kb = InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🚀 Перейти на OlympAI", url=site_url)]

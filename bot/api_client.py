@@ -43,3 +43,14 @@ async def get_random_problem() -> dict:
     except Exception as e:
         print(f"Ошибка API: {e}")
         return {"error": "Не удалось связаться с сервером"}
+
+async def get_users_to_remind() -> list:
+    try:
+        async with httpx.AsyncClient() as client:
+            response = await client.get(f"{API_BASE_URL}/users/remind", timeout=5.0)
+            if response.status_code == 200:
+                return response.json()
+            return []
+    except Exception as e:
+        print(f"Ошибка получения списка для напоминаний: {e}")
+        return []

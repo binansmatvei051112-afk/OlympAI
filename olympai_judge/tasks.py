@@ -2,6 +2,7 @@ import os
 import sys
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from security import PromptInjectionGuard
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
@@ -79,7 +80,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
     try:
         ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
         src_path = os.path.join(run_dir, f"solution{ext}")
-
+        
         with open(src_path, "w", encoding="utf-8") as f:
             f.write(source_code)
 
@@ -142,9 +143,6 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
         
         if res.get("verdict") == "OK":
             update_user_streak(user_id)
-        
-        if res.get("verdict") == "OK":
-            update_user_streak()
 
         return {
             'status': 'done',
