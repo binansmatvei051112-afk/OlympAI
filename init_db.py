@@ -8,6 +8,20 @@ load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 
 DB_CONFIG = os.getenv("DB_CONFIG")
 
+CREATE_USERS_SQL = """
+CREATE TABLE IF NOT EXISTS users (
+    id SERIAL PRIMARY KEY,
+    telegram_id BIGINT UNIQUE,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    current_streak INT NOT NULL DEFAULT 0,
+    last_solved_date DATE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    password_hash TEXT
+);
+
+ALTER TABLE users ADD COLUMN IF NOT EXISTS password_hash TEXT;
+"""
+
 CREATE_SUBMISSIONS_SQL = """
 CREATE TABLE IF NOT EXISTS submissions (
     id SERIAL PRIMARY KEY,
@@ -72,11 +86,12 @@ def init_db():
     try:
         conn = psycopg2.connect(DB_CONFIG)
         with conn, conn.cursor() as cursor:
+            cursor.execute(CREATE_USERS_SQL)
             cursor.execute(CREATE_SUBMISSIONS_SQL)
             cursor.execute(CREATE_PROBLEMS_SQL)
         conn.close()
         print("[INIT DB] Таблицы успешно созданы/проверены!")
-        print("[INIT DB] Создано: submissions, problems (+индексы)")
+        print("[INIT DB] Создано: users, submissions, problems (+индексы)")
     except Exception as e:
         print(f"[INIT DB ERROR] Не удалось инициализировать БД: {e}")
 

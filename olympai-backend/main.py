@@ -1,12 +1,13 @@
+import hmac
 import os
 import re
 import sys
+from contextlib import asynccontextmanager
 from datetime import UTC, datetime
 
-from auth import get_current_user_id
+from dotenv import load_dotenv
 
-from olympai_judge.security import PromptInjectionGuard
-from olympai_judge.tasks import judge_task
+load_dotenv()
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if PROJECT_ROOT not in sys.path:
@@ -16,24 +17,32 @@ JUDGE_DIR = os.path.join(PROJECT_ROOT, "olympai_judge")
 if JUDGE_DIR not in sys.path:
     sys.path.insert(0, JUDGE_DIR)
 
-from contextlib import asynccontextmanager
-
 import httpx
 import psycopg2
-from dotenv import load_dotenv
-from fastapi import Depends, FastAPI, Header, HTTPException, status
+from auth import (
+    create_access_token,
+    generate_one_time_code,
+    get_current_user_id,
+    hash_password,
+    verify_password,
+)
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.concurrency import run_in_threadpool
+from fastapi.middleware.cors import CORSMiddleware
 from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
 from rq import Queue
 
 from init_db import init_db
+from olympai_judge.security import PromptInjectionGuard
+from olympai_judge.tasks import judge_task
 
 
 def verify_bot_secret(x_bot_secret: str | None = Header(default=None)):
-    if x_bot_secret != os.getenv("BOT_API_SECRET"):
-        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Доступ только для бота")
+    secret = os.getenv("BOT_API_SECRET")
+    if not x_bot_secret or not secret or not hmac.compare_digest(x_bot_secret, secret):
+        raise HTTPException(status_code=401, detail="Доступ только для бота")
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -41,17 +50,31 @@ async def lifespan(app: FastAPI):
     try:
         yield
     finally:
-        ai_client.close()
+        ai_client.http_client.close()
 
 ALLOWED_LANGUAGES = {"cpp", "c++", "python", "py"}
 MAX_CODE_SIZE_BYTES = 256 * 1024
-
-load_dotenv()
+USERNAME_PATTERN = re.compile(r"^[A-Za-z0-9_]{3,20}$")
+AUTH_CODE_TTL_SEC = 300
+AUTH_FAIL_LIMIT = 10
+AUTH_FAIL_WINDOW_SEC = 300
+HINT_DAILY_LIMIT = 20
+HINT_LIMIT_TTL_SEC = 86400
 
 app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     docs_url=None,
     redoc_url=None,
     openapi_url=None,)
+
+_cors_origins_raw = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
+_cors_origins = [origin.strip() for origin in _cors_origins_raw.split(",") if origin.strip()]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_cors_origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 _proxy_url = os.getenv("OPENROUTER_PROXY", "http://127.0.0.1:2080")
 
@@ -121,10 +144,41 @@ class UserRegisterRequest(BaseModel):
     telegram_id: int
     username: str | None = None
 
+class CodeLoginRequest(BaseModel):
+    code: str
+
+class WebRegisterRequest(BaseModel):
+    username: str
+    password: str
+
+    @field_validator("username")
+    @classmethod
+    def validate_username(cls, v: str) -> str:
+        v_clean = v.strip()
+        if not USERNAME_PATTERN.match(v_clean):
+            raise ValueError("Никнейм должен содержать 3–20 символов: английские буквы, цифры или _")
+        return v_clean
+
+    @field_validator("password")
+    @classmethod
+    def validate_password(cls, v: str) -> str:
+        if len(v) < 6:
+            raise ValueError("Пароль должен быть не короче 6 символов")
+        if len(v) > 128:
+            raise ValueError("Пароль слишком длинный")
+        return v
+
+class WebLoginRequest(BaseModel):
+    username: str
+    password: str
+
+class LinkTelegramRequest(BaseModel):
+    code: str
+
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
-def _db_submit_solution(data: SubmitRequest):
+def _db_submit_solution(user_id: int, data: SubmitRequest):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
             """
@@ -132,7 +186,7 @@ def _db_submit_solution(data: SubmitRequest):
             VALUES (%s, %s, %s, %s, 'queued', 'PD')
             RETURNING id;
             """,
-            (data.user_id, data.problem_id, data.language, data.code)
+            (user_id, data.problem_id, data.language, data.code)
         )
         return cursor.fetchone()[0]
 
@@ -297,6 +351,16 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
                 "hint": "🏆 Твой код полностью верный и успешно прошёл все тесты задачи! Ты отличный программист. Помощь ИИ-наставника здесь не требуется — смело переходи к следующей задаче!"
             }
 
+        hint_key = f"hint_limit:{current_user_id}:{problem_id}"
+        hint_count = redis_conn.incr(hint_key)
+        if hint_count == 1:
+            redis_conn.expire(hint_key, HINT_LIMIT_TTL_SEC)
+        if hint_count > HINT_DAILY_LIMIT:
+            raise HTTPException(
+                status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+                detail=f"Достигнут лимит {HINT_DAILY_LIMIT} подсказок ИИ по этой задаче за сутки.",
+            )
+
         problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id}")
         statement_path = os.path.join(problem_path, "statement_ru.md")
 
@@ -379,13 +443,13 @@ def _db_get_submission(submission_id: int):
         return cursor.fetchone()
 
 @app.get("/submission/{id}")
-async def get_submission(id: int):
+async def get_submission(id: int, current_user_id: int = Depends(get_current_user_id)):
+    row = await run_in_threadpool(_db_get_submission, id)
+    if not row:
+        raise HTTPException(status_code=404, detail="Посылка не найдена")
+    if row[1] != current_user_id:
+        raise HTTPException(status_code=403, detail="Нет доступа")
     try:
-        row = await run_in_threadpool(_db_get_submission, id)
-
-        if not row:
-            raise HTTPException(status_code=404, detail="Посылка не найдена")
-
         return {
             "id": row[0],
             "user_id": row[1],
@@ -498,10 +562,10 @@ def _db_register_user(telegram_id: int, username: str | None):
         )
         return cursor.fetchone()[0]
 
-def _db_get_user_stats(telegram_id: int):
+def _db_get_user_stats(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
 
-        cursor.execute("SELECT id, current_streak FROM users WHERE telegram_id = %s", (telegram_id,))
+        cursor.execute("SELECT id, current_streak FROM users WHERE id = %s", (user_id,))
         user = cursor.fetchone()
 
         if not user:
@@ -511,7 +575,7 @@ def _db_get_user_stats(telegram_id: int):
         streak = user[1]
 
         cursor.execute(
-            "SELECT COUNT(*) FROM submissions WHERE user_id = %s AND verdict = 'OK'",
+            "SELECT COUNT(DISTINCT problem_id) FROM submissions WHERE user_id = %s AND verdict = 'OK'",
             (internal_id,)
         )
         solved_count = cursor.fetchone()[0]
@@ -522,10 +586,10 @@ def _db_get_user_stats(telegram_id: int):
             "rank": "Новичок" if solved_count < 10 else "Любитель" if solved_count < 50 else "Профи"
         }
 
-@app.get("/users/{telegram_id}/stats")
-async def get_user_stats(telegram_id: int):
+@app.get("/users/me/stats")
+async def get_my_stats(current_user_id: int = Depends(get_current_user_id)):
     try:
-        stats = await run_in_threadpool(_db_get_user_stats, telegram_id)
+        stats = await run_in_threadpool(_db_get_user_stats, current_user_id)
         return stats
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
@@ -535,7 +599,7 @@ def _db_check_user_exists(telegram_id: int):
             cursor.execute("SELECT id, username FROM users WHERE telegram_id = %s", (telegram_id,))
             return cursor.fetchone()
 
-@app.get("/users/{telegram_id}/check")
+@app.get("/users/{telegram_id}/check", dependencies=[Depends(verify_bot_secret)])
 async def check_user(telegram_id: int):
     user = await run_in_threadpool(_db_check_user_exists, telegram_id)
     if user:
@@ -588,3 +652,184 @@ async def get_users_to_remind():
         return [{"telegram_id": r[0], "username": r[1], "streak": r[2]} for r in rows]
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+
+def _check_auth_rate_limit(client_ip: str):
+    key = f"auth_fail:{client_ip}"
+    fails = redis_conn.get(key)
+    if fails and int(fails) >= AUTH_FAIL_LIMIT:
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail="Слишком много неудачных попыток входа. Попробуй через 5 минут.",
+        )
+
+
+def _record_auth_fail(client_ip: str):
+    key = f"auth_fail:{client_ip}"
+    count = redis_conn.incr(key)
+    if count == 1 or redis_conn.ttl(key) == -1:
+        redis_conn.expire(key, AUTH_FAIL_WINDOW_SEC)
+
+
+def _db_get_user_brief(user_id: int):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "SELECT id, username, telegram_id FROM users WHERE id = %s",
+            (user_id,),
+        )
+        return cursor.fetchone()
+
+
+def _db_register_web_user(username: str, password_hash: str):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("SELECT id FROM users WHERE username = %s", (username,))
+        if cursor.fetchone():
+            return None
+        cursor.execute(
+            "INSERT INTO users (username, password_hash) VALUES (%s, %s) RETURNING id, username",
+            (username, password_hash),
+        )
+        return cursor.fetchone()
+
+
+def _db_get_user_by_username(username: str):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "SELECT id, username, password_hash, telegram_id FROM users WHERE username = %s",
+            (username,),
+        )
+        return cursor.fetchone()
+
+
+def _db_link_telegram(user_id: int, telegram_id: int):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "SELECT id FROM users WHERE telegram_id = %s AND id != %s",
+            (telegram_id, user_id),
+        )
+        if cursor.fetchone():
+            return {"status": "error", "detail": "Этот Telegram уже привязан к другому аккаунту."}
+
+        cursor.execute(
+            "UPDATE users SET telegram_id = %s WHERE id = %s RETURNING username",
+            (telegram_id, user_id),
+        )
+        row = cursor.fetchone()
+        if not row:
+            return {"status": "error", "detail": "Аккаунт не найден."}
+        return {"status": "success", "username": row[0]}
+
+
+@app.get("/users/me")
+async def get_me(current_user_id: int = Depends(get_current_user_id)):
+    row = await run_in_threadpool(_db_get_user_brief, current_user_id)
+    if not row:
+        raise HTTPException(status_code=404, detail="Пользователь не найден")
+    return {
+        "user_id": row[0],
+        "username": row[1],
+        "has_telegram": row[2] is not None,
+    }
+
+
+@app.post("/auth/bot-code", dependencies=[Depends(verify_bot_secret)])
+async def create_bot_login_code(current_user_id: int = Depends(get_current_user_id)):
+    code = generate_one_time_code()
+    redis_conn.set(f"auth_code:{code}", str(current_user_id), ex=AUTH_CODE_TTL_SEC)
+    return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
+
+
+@app.post("/auth/login-code")
+async def login_with_code(data: CodeLoginRequest, request: Request):
+    client_ip = request.client.host if request.client else "unknown"
+    _check_auth_rate_limit(client_ip)
+
+    code = data.code.strip()
+    if not (len(code) == 6 and code.isdigit()):
+        _record_auth_fail(client_ip)
+        raise HTTPException(status_code=401, detail="Неверный или просроченный код")
+
+    key = f"auth_code:{code}"
+    raw_user_id = redis_conn.getdel(key)
+    if not raw_user_id:
+        _record_auth_fail(client_ip)
+        raise HTTPException(status_code=401, detail="Неверный или просроченный код")
+
+    user_id = int(raw_user_id)
+    row = await run_in_threadpool(_db_get_user_brief, user_id)
+    if not row:
+        raise HTTPException(status_code=404, detail="Пользователь не найден")
+
+    token = create_access_token(user_id)
+    return {
+        "access_token": token,
+        "token_type": "bearer",
+        "user_id": row[0],
+        "username": row[1],
+        "has_telegram": row[2] is not None,
+    }
+
+
+@app.post("/auth/register", status_code=status.HTTP_201_CREATED)
+async def register_web_user(data: WebRegisterRequest):
+    pw_hash = hash_password(data.password)
+    row = await run_in_threadpool(_db_register_web_user, data.username, pw_hash)
+    if not row:
+        raise HTTPException(status_code=400, detail="Этот никнейм уже занят. Придумай другой.")
+
+    user_id, username = row
+    token = create_access_token(user_id)
+    return {
+        "access_token": token,
+        "token_type": "bearer",
+        "user_id": user_id,
+        "username": username,
+        "has_telegram": False,
+    }
+
+
+@app.post("/auth/login")
+async def login_web_user(data: WebLoginRequest, request: Request):
+    client_ip = request.client.host if request.client else "unknown"
+    _check_auth_rate_limit(client_ip)
+
+    row = await run_in_threadpool(_db_get_user_by_username, data.username.strip())
+    if not row or not verify_password(data.password, row[2]):
+        _record_auth_fail(client_ip)
+        raise HTTPException(status_code=401, detail="Неверный никнейм или пароль")
+
+    user_id, username, _, telegram_id = row
+    token = create_access_token(user_id)
+    return {
+        "access_token": token,
+        "token_type": "bearer",
+        "user_id": user_id,
+        "username": username,
+        "has_telegram": telegram_id is not None,
+    }
+
+
+@app.post("/auth/link-telegram-code")
+async def create_link_telegram_code(current_user_id: int = Depends(get_current_user_id)):
+    code = generate_one_time_code()
+    redis_conn.set(f"tg_link:{code}", str(current_user_id), ex=AUTH_CODE_TTL_SEC)
+    return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
+
+
+@app.post("/auth/link-telegram", dependencies=[Depends(verify_bot_secret)])
+async def link_telegram_account(
+    data: LinkTelegramRequest,
+    x_telegram_id: int = Header(...),
+):
+    code = data.code.strip()
+    if not (len(code) == 6 and code.isdigit()):
+        raise HTTPException(status_code=401, detail="Неверный или просроченный код")
+
+    raw_user_id = redis_conn.getdel(f"tg_link:{code}")
+    if not raw_user_id:
+        raise HTTPException(status_code=401, detail="Неверный или просроченный код")
+
+    res = await run_in_threadpool(_db_link_telegram, int(raw_user_id), x_telegram_id)
+    if res["status"] == "error":
+        raise HTTPException(status_code=400, detail=res["detail"])
+    return res

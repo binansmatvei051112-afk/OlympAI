@@ -6,7 +6,7 @@ services:
     restart: always
     environment:
       POSTGRES_USER: olympai
-      POSTGRES_PASSWORD: matvei_051112
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: olympai_db
     ports:
       - "5432:5432"

@@ -1,8 +1,8 @@
 from aiogram import F, Router, types
-from aiogram.filters import Command, CommandStart
+from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
-from api_client import check_user, register_user
+from api_client import check_user, link_telegram_by_code, register_user, request_login_code
 from keyboards import get_cancel_kb, get_main_menu
 from states import Registration
 
@@ -45,7 +45,7 @@ async def process_username(message: types.Message, state: FSMContext):
 
     res = await register_user(message.from_user.id, username)
 
-    if res["status"] == "success":
+    if res.get("status") == "success":
         await state.clear()
         await message.answer(
             f"✅ Отлично! Твой никнейм <b>{username}</b> успешно зарегистрирован.\n\n"
@@ -54,7 +54,8 @@ async def process_username(message: types.Message, state: FSMContext):
             parse_mode="HTML"
         )
     else:
-        await message.answer(f"❌ {res['message']}\n\nПридумай другой никнейм:")
+        error_msg = res.get("detail") or res.get("message") or "Ошибка регистрации."
+        await message.answer(f"❌ {error_msg}\n\nПридумай другой никнейм:")
 
 @router.message(F.text == "❌ Отмена")
 async def cancel_registration(message: types.Message, state: FSMContext):
@@ -83,3 +84,43 @@ async def open_site(message: types.Message):
         reply_markup=kb,
         parse_mode="HTML"
     )
+
+
+@router.message(Command("login"))
+async def cmd_login(message: types.Message):
+    res = await request_login_code(message.from_user.id)
+    if res.get("status") == "success":
+        code = res["code"]
+        await message.answer(
+            f"🔑 <b>Твой код для входа на сайт:</b> <code>{code}</code>\n\n"
+            f"Введи его на сайте OlympAI. Код одноразовый и действует <b>5 минут</b>.",
+            parse_mode="HTML",
+        )
+    else:
+        detail = res.get("detail", "Ошибка создания кода")
+        await message.answer(f"❌ {detail}\nЕсли ты ещё не зарегистрирован, нажми /start.")
+
+
+@router.message(Command("link"))
+async def cmd_link(message: types.Message, command: CommandObject):
+    code = (command.args or "").strip()
+    if not (len(code) == 6 and code.isdigit()):
+        await message.answer(
+            "🔗 Чтобы привязать аккаунт с сайта, получи 6-значный код в профиле на сайте "
+            "и отправь команду в формате:\n<code>/link 123456</code>",
+            parse_mode="HTML",
+        )
+        return
+
+    res = await link_telegram_by_code(message.from_user.id, code)
+    if res.get("status") == "success":
+        username = res.get("username", "")
+        await message.answer(
+            f"✅ Telegram успешно привязан к аккаунту <b>{username}</b>!\n"
+            f"Теперь твой прогресс на сайте и в боте синхронизирован.",
+            reply_markup=get_main_menu(),
+            parse_mode="HTML",
+        )
+    else:
+        detail = res.get("detail", "Не удалось привязать аккаунт")
+        await message.answer(f"❌ {detail}")

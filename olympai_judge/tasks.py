@@ -8,6 +8,7 @@ if CURRENT_DIR not in sys.path:
     sys.path.insert(0, CURRENT_DIR)
 
 import glob
+import shutil
 import traceback
 
 import psycopg2
@@ -71,12 +72,12 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
 
     run_dir = make_tmp_dir(prefix=f"sub_{submission_id}_")
 
-    with get_db_connection() as conn, conn.cursor() as cursor:
-        cursor.execute("SELECT user_id FROM submissions WHERE id = %s", (submission_id,))
-        row = cursor.fetchone()
-        user_id = row[0] if row else None
-
     try:
+        with get_db_connection() as conn, conn.cursor() as cursor:
+            cursor.execute("SELECT user_id FROM submissions WHERE id = %s", (submission_id,))
+            row = cursor.fetchone()
+            user_id = row[0] if row else None
+
         ext = ".cpp" if language.lower() in ("cpp", "c++") else ".py"
         src_path = os.path.join(run_dir, f"solution{ext}")
 
@@ -163,3 +164,5 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
             traceback.print_exc()
 
         return {"status": "done", "verdict": "SE"}
+    finally:
+        shutil.rmtree(run_dir, ignore_errors=True)

@@ -25,7 +25,7 @@ async def get_user_stats(telegram_id: int) -> dict:
     try:
         async with httpx.AsyncClient(timeout=5.0) as client:
             response = await client.get(
-                f"{API_BASE_URL}/users/{telegram_id}/stats",
+                f"{API_BASE_URL}/users/me/stats",
                 headers=_auth_headers(telegram_id),
             )
             if response.status_code == 200:
@@ -67,3 +67,36 @@ async def get_users_to_remind() -> list:
     except Exception as e:
         print(f"Ошибка получения списка для напоминаний: {e}")
         return []
+
+
+async def request_login_code(telegram_id: int) -> dict:
+    try:
+        async with httpx.AsyncClient(timeout=5.0) as client:
+            response = await client.post(
+                f"{API_BASE_URL}/auth/bot-code",
+                headers=_auth_headers(telegram_id),
+            )
+            data = response.json()
+            if response.status_code == 200:
+                return {"status": "success", **data}
+            return {"status": "error", "detail": data.get("detail", "Не удалось создать код")}
+    except Exception as e:
+        print(f"Ошибка генерации кода входа: {e}")
+        return {"status": "error", "detail": "Не удалось связаться с сервером"}
+
+
+async def link_telegram_by_code(telegram_id: int, code: str) -> dict:
+    try:
+        async with httpx.AsyncClient(timeout=5.0) as client:
+            response = await client.post(
+                f"{API_BASE_URL}/auth/link-telegram",
+                json={"code": code},
+                headers=_auth_headers(telegram_id),
+            )
+            data = response.json()
+            if response.status_code == 200:
+                return data
+            return {"status": "error", "detail": data.get("detail", "Не удалось привязать аккаунт")}
+    except Exception as e:
+        print(f"Ошибка привязки Telegram: {e}")
+        return {"status": "error", "detail": "Не удалось связаться с сервером"}
