@@ -8,28 +8,47 @@ import {
 } from './Icons';
 
 export function Navbar({
+  screen,
   user,
   stats,
+  onGoHome,
+  onGoCatalog,
   onAuthClick,
-  onStartClick,
   onProfileClick,
   onLogout,
 }) {
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <a href="#top" className="brand-link">
+        <button type="button" className="brand-link brand-btn" onClick={onGoHome}>
           <BrandLogo size={34} />
           <div className="brand-text">
             <span className="brand-name">OlympAI</span>
             <span className="brand-tag">beta</span>
           </div>
-        </a>
+        </button>
 
         <nav className="nav-links" aria-label="Основная навигация">
-          <a href="#features">Возможности</a>
-          <a href="#workflow">Как работает</a>
-          <a href="#architecture">Песочница</a>
+          <button
+            type="button"
+            className={`nav-link-btn ${screen === 'landing' ? 'nav-link-active' : ''}`}
+            onClick={onGoHome}
+          >
+            Главная
+          </button>
+          <button
+            type="button"
+            className={`nav-link-btn ${screen === 'problems' ? 'nav-link-active' : ''}`}
+            onClick={onGoCatalog}
+          >
+            Каталог задач
+          </button>
+          {screen === 'landing' && (
+            <>
+              <a href="#features">Возможности</a>
+              <a href="#workflow">Как работает</a>
+            </>
+          )}
         </nav>
 
         <div className="nav-actions">
@@ -68,10 +87,12 @@ export function Navbar({
               <button type="button" className="btn btn-ghost" onClick={onAuthClick}>
                 Войти
               </button>
-              <button type="button" className="btn btn-primary" onClick={onStartClick}>
-                <span>К задачам</span>
-                <IconArrowRight size={15} />
-              </button>
+              {screen !== 'problems' && (
+                <button type="button" className="btn btn-primary" onClick={onGoCatalog}>
+                  <span>К задачам</span>
+                  <IconArrowRight size={15} />
+                </button>
+              )}
             </>
           )}
         </div>

@@ -123,10 +123,11 @@ export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag 
   return apiRequest(`/problems?${params.toString()}`, { auth: false });
 }
 
-export function getRandomProblem({ ratingMin, ratingMax } = {}) {
+export function getRandomProblem({ ratingMin, ratingMax, tag } = {}) {
   const params = new URLSearchParams();
   if (ratingMin !== undefined && ratingMin !== '') params.set('rating_min', String(ratingMin));
   if (ratingMax !== undefined && ratingMax !== '') params.set('rating_max', String(ratingMax));
+  if (tag) params.set('tag', tag);
   const query = params.toString();
   return apiRequest(`/problems/random${query ? `?${query}` : ''}`, { auth: false });
 }

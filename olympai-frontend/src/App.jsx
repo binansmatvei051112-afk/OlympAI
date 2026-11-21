@@ -5,9 +5,11 @@ import { AuthModal } from './components/AuthModal';
 import { IconClose } from './components/Icons';
 import { Landing } from './components/Landing';
 import { Navbar } from './components/Navbar';
+import { ProblemList } from './components/ProblemList';
 import { ProfileModal } from './components/ProfileModal';
 
 function App() {
+  const [screen, setScreen] = useState('landing');
   const [user, setUser] = useState(null);
   const [stats, setStats] = useState(null);
   const [authModalOpen, setAuthModalOpen] = useState(false);
@@ -80,25 +82,44 @@ function App() {
     setNotice('Ты вышел из аккаунта.');
   };
 
-  const handleStartClick = () => {
-    setNotice('Каталог из 3 500 задач и редактор решений подключим на следующем шаге (Фазы 4–5).');
+  const goToHome = () => {
+    setScreen('landing');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const goToCatalog = () => {
+    setScreen('problems');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleSelectProblem = (problem) => {
+    const title = problem.name_ru || problem.name_en;
+    setNotice(
+      `Выбрана задача ${problem.cf_id} «${title}». Экран решения и ИИ-наставник подключим на Фазе 5.`,
+    );
   };
 
   return (
     <>
       <Navbar
+        screen={screen}
         user={user}
         stats={stats}
+        onGoHome={goToHome}
+        onGoCatalog={goToCatalog}
         onAuthClick={() => setAuthModalOpen(true)}
-        onStartClick={handleStartClick}
         onProfileClick={() => setProfileModalOpen(true)}
         onLogout={handleLogout}
       />
 
-      <Landing
-        onAuthClick={() => (user ? setProfileModalOpen(true) : setAuthModalOpen(true))}
-        onStartClick={handleStartClick}
-      />
+      {screen === 'landing' ? (
+        <Landing
+          onAuthClick={() => (user ? setProfileModalOpen(true) : setAuthModalOpen(true))}
+          onStartClick={goToCatalog}
+        />
+      ) : (
+        <ProblemList onSelectProblem={handleSelectProblem} />
+      )}
 
       {authModalOpen && (
         <AuthModal

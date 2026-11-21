@@ -223,3 +223,39 @@ export function IconRefresh({ size = 15 }) {
     </svg>
   );
 }
+
+export function IconShuffle({ size = 16 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M16 4H20V8" />
+      <path d="M4 19L20 4" />
+      <path d="M20 16V20H16" />
+      <path d="M14.5 14.5L20 20" />
+      <path d="M4 5L9.5 10.5" />
+    </svg>
+  );
+}
+
+export function IconFilter({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M3 5H21L14 13.2V19L10 21V13.2L3 5Z" />
+    </svg>
+  );
+}
+
+export function IconChevronLeft({ size = 16 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M15 6L9 12L15 18" />
+    </svg>
+  );
+}
+
+export function IconChevronRight({ size = 16 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M9 6L15 12L9 18" />
+    </svg>
+  );
+}

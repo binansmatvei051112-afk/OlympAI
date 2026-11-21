@@ -196,7 +196,7 @@ def _db_submit_solution(user_id: int, data: SubmitRequest):
         )
         return cursor.fetchone()[0]
 
-def _db_get_random_problem(rating_min, rating_max):
+def _db_get_random_problem(rating_min, rating_max, tag=None):
     where = ["is_public = TRUE"]
     params = []
 
@@ -206,6 +206,9 @@ def _db_get_random_problem(rating_min, rating_max):
     if rating_max is not None:
         where.append("rating <= %s")
         params.append(rating_max)
+    if tag:
+        where.append("%s = ANY(tags_ru)")
+        params.append(tag)
 
     where_sql = " AND ".join(where)
 
@@ -476,9 +479,10 @@ async def get_submission(id: int, current_user_id: int = Depends(get_current_use
 async def get_random_problem(
     rating_min: int | None = None,
     rating_max: int | None = None,
+    tag: str | None = None,
 ):
     try:
-        row = await run_in_threadpool(_db_get_random_problem, rating_min, rating_max)
+        row = await run_in_threadpool(_db_get_random_problem, rating_min, rating_max, tag)
         if not row:
             raise HTTPException(status_code=404, detail="Задач по фильтру не найдено")
         return {
