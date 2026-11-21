@@ -70,6 +70,78 @@ def run_single_test(
 
     return parse_meta_file(f"{run_dir}/meta.txt"), f"{run_dir}/output.txt"
 
+
+def run_custom_test(
+    box_id: int,
+    binary_path: str,
+    input_file: str,
+    time_limit: float,
+    memory_limit_kb: int,
+    run_dir: str,
+    max_output_bytes: int = 16384,
+    count_prosess: int = 3,
+) -> dict:
+    subprocess.run(
+        ["isolate", "-b", f"{box_id}", "--cg", "--cleanup"],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        ["isolate", "-b", f"{box_id}", "--cg", "--init"],
+        stdout=subprocess.DEVNULL,
+        check=True,
+    )
+
+    box_dir = f"/var/local/lib/isolate/{box_id}/box"
+    binary_name = os.path.basename(binary_path)
+    input_name = os.path.basename(input_file)
+
+    try:
+        shutil.copy2(binary_path, os.path.join(box_dir, binary_name))
+        shutil.copy2(input_file, os.path.join(box_dir, input_name))
+
+        if binary_name.endswith(".py"):
+            cmd_args = ["/usr/bin/python3", binary_name]
+        else:
+            cmd_args = [f"./{binary_name}"]
+
+        subprocess.run([
+            "isolate", "-b", f"{box_id}",
+            "-t", f"{time_limit}",
+            "-w", f"{max(time_limit * 2, 2.0)}",
+            "-i", f"{input_name}",
+            "--cg", "--cg-mem", f"{memory_limit_kb}",
+            f"-p{count_prosess}",
+            "-o", "output.txt",
+            "-r", "stderr.txt",
+            "-M", f"{run_dir}/meta.txt",
+            "--run", "--",
+        ] + cmd_args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+        def _read_capped(path: str) -> str:
+            if not os.path.exists(path):
+                return ""
+            with open(path, "r", encoding="utf-8", errors="replace") as f:
+                data = f.read(max_output_bytes + 1)
+            if len(data) > max_output_bytes:
+                return data[:max_output_bytes] + "\n...[вывод обрезан]"
+            return data
+
+        stdout_text = _read_capped(os.path.join(box_dir, "output.txt"))
+        stderr_text = _read_capped(os.path.join(box_dir, "stderr.txt"))
+        meta = parse_meta_file(f"{run_dir}/meta.txt")
+        return {
+            "meta": meta,
+            "stdout": stdout_text,
+            "stderr": stderr_text,
+        }
+    finally:
+        subprocess.run(
+            ["isolate", "-b", f"{box_id}", "--cg", "--cleanup"],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
 def is_box_active(box_id: int, cgroup_base: str = "/sys/fs/cgroup/isolate") -> bool:
     cgroup_procs_path = os.path.join(cgroup_base, f"b{box_id}", "cgroup.procs")
 

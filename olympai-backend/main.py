@@ -1,6 +1,8 @@
 import hmac
+import json
 import os
 import re
+import secrets
 import sys
 import traceback
 from contextlib import asynccontextmanager
@@ -34,10 +36,12 @@ from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
 from rq import Queue
+from rq.exceptions import NoSuchJobError
+from rq.job import Job
 
 from init_db import init_db
 from olympai_judge.security import PromptInjectionGuard
-from olympai_judge.tasks import judge_task
+from olympai_judge.tasks import custom_run_task, judge_task
 
 
 def verify_bot_secret(x_bot_secret: str | None = Header(default=None)):
@@ -55,7 +59,9 @@ async def lifespan(app: FastAPI):
 
 ALLOWED_LANGUAGES = {"cpp", "c++", "python", "py"}
 MAX_CODE_SIZE_BYTES = 256 * 1024
+MAX_CUSTOM_INPUT_BYTES = 64 * 1024
 USERNAME_PATTERN = re.compile(r"^[A-Za-z0-9_]{3,20}$")
+RUN_ID_PATTERN = re.compile(r"^[0-9a-f]{16}$")
 AUTH_CODE_TTL_SEC = 300
 AUTH_FAIL_LIMIT = 10
 AUTH_FAIL_WINDOW_SEC = 300
@@ -63,6 +69,8 @@ REGISTER_HOURLY_LIMIT = 5
 REGISTER_LIMIT_TTL_SEC = 3600
 SUBMIT_MINUTE_LIMIT = 15
 SUBMIT_LIMIT_TTL_SEC = 60
+CUSTOM_RUN_MINUTE_LIMIT = 20
+CUSTOM_RUN_LIMIT_TTL_SEC = 60
 HINT_DAILY_LIMIT = 20
 HINT_LIMIT_TTL_SEC = 86400
 INTERNAL_ERROR_DETAIL = "Внутренняя ошибка сервера"
@@ -124,6 +132,36 @@ class SubmitRequest(BaseModel):
             raise ValueError("Размер исходного кода превышает лимит 256 КБ.")
         return v
 
+class CustomRunRequest(BaseModel):
+    language: str
+    code: str
+    stdin: str = ""
+    problem_id: str | None = None
+
+    @field_validator("language")
+    @classmethod
+    def validate_language(cls, v: str) -> str:
+        v_clean = v.strip().lower()
+        if v_clean not in ALLOWED_LANGUAGES:
+            raise ValueError(f"Неподдерживаемый язык: '{v}'. Разрешены: {', '.join(sorted(ALLOWED_LANGUAGES))}")
+        return v_clean
+
+    @field_validator("code")
+    @classmethod
+    def validate_code(cls, v: str) -> str:
+        if not v.strip():
+            raise ValueError("Исходный код не может быть пустым.")
+        if len(v.encode("utf-8")) > MAX_CODE_SIZE_BYTES:
+            raise ValueError("Размер исходного кода превышает лимит 256 КБ.")
+        return v
+
+    @field_validator("stdin")
+    @classmethod
+    def validate_stdin(cls, v: str) -> str:
+        if len(v.encode("utf-8")) > MAX_CUSTOM_INPUT_BYTES:
+            raise ValueError("Размер входных данных превышает лимит 64 КБ.")
+        return v
+
 class ProblemBrief(BaseModel):
     cf_id: str
     slug: str
@@ -149,6 +187,16 @@ class ProblemsListResponse(BaseModel):
 class UserRegisterRequest(BaseModel):
     telegram_id: int
     username: str | None = None
+
+    @field_validator("username")
+    @classmethod
+    def validate_bot_username(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        v_clean = v.strip()
+        if not USERNAME_PATTERN.match(v_clean):
+            raise ValueError("Никнейм должен содержать 3–20 символов: английские буквы, цифры или _")
+        return v_clean
 
 class CodeLoginRequest(BaseModel):
     code: str
@@ -225,7 +273,7 @@ def _db_get_random_problem(rating_min, rating_max, tag=None):
         )
         return cursor.fetchone()
 
-def _db_list_problems(rating_min, rating_max, tag, page, per_page):
+def _db_list_problems(rating_min, rating_max, tag, page, per_page, search=None):
     where = ["is_public = TRUE"]
     params = []
 
@@ -239,6 +287,19 @@ def _db_list_problems(rating_min, rating_max, tag, page, per_page):
         where.append("%s = ANY(tags_ru)")
         params.append(tag)
 
+    search_clean = search.strip() if isinstance(search, str) else ""
+    order_sql = "rating NULLS LAST, cf_id"
+    order_params = []
+    if search_clean:
+        like_val = f"%{search_clean}%"
+        where.append("(cf_id ILIKE %s OR name_ru ILIKE %s OR name_en ILIKE %s)")
+        params.extend([like_val, like_val, like_val])
+        order_sql = (
+            "CASE WHEN UPPER(cf_id) = UPPER(%s) THEN 0 "
+            "WHEN cf_id ILIKE %s THEN 1 ELSE 2 END, rating NULLS LAST, cf_id"
+        )
+        order_params = [search_clean, f"{search_clean}%"]
+
     where_sql = " AND ".join(where)
     offset = (page - 1) * per_page
 
@@ -251,10 +312,10 @@ def _db_list_problems(rating_min, rating_max, tag, page, per_page):
             SELECT cf_id, slug, name_en, name_ru, rating, tags_ru, tests_count
             FROM problems
             WHERE {where_sql}
-            ORDER BY rating NULLS LAST, cf_id
+            ORDER BY {order_sql}
             LIMIT %s OFFSET %s
             """,
-            params + [per_page, offset],
+            params + order_params + [per_page, offset],
         )
         return cursor.fetchall(), total
 
@@ -331,6 +392,87 @@ async def submit_solution(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.post("/run", status_code=status.HTTP_201_CREATED)
+async def create_custom_run(
+    data: CustomRunRequest,
+    current_user_id: int = Depends(get_current_user_id),
+):
+    _enforce_rate_limit(
+        f"custom_run_limit:{current_user_id}",
+        CUSTOM_RUN_MINUTE_LIMIT,
+        CUSTOM_RUN_LIMIT_TTL_SEC,
+        "Слишком много запусков. Подожди минуту и попробуй снова.",
+    )
+
+    time_limit = 2.0
+    memory_limit_mb = 256
+    if data.problem_id:
+        validate_cf_id(data.problem_id)
+        meta_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id}", "meta.json")
+        if os.path.exists(meta_path):
+            try:
+                with open(meta_path, "r", encoding="utf-8") as f:
+                    meta = json.load(f)
+                time_limit = min(float(meta.get("time_limit_ms", 2000)) / 1000.0, 3.0)
+                memory_limit_mb = min(int(meta.get("memory_limit_mb", 256)), 256)
+            except (OSError, ValueError):
+                traceback.print_exc()
+
+    try:
+        run_id = secrets.token_hex(8)
+        queue.enqueue(
+            custom_run_task,
+            source_code=data.code,
+            language=data.language,
+            stdin_data=data.stdin,
+            time_limit=time_limit,
+            memory_limit_mb=memory_limit_mb,
+            job_id=f"run_{run_id}",
+            result_ttl=120,
+            meta={"owner_id": current_user_id},
+        )
+        return {"run_id": run_id}
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.get("/run/{run_id}")
+async def get_custom_run(run_id: str, current_user_id: int = Depends(get_current_user_id)):
+    if not RUN_ID_PATTERN.match(run_id):
+        raise HTTPException(status_code=404, detail="Запуск не найден")
+
+    try:
+        job = Job.fetch(f"run_{run_id}", connection=redis_conn)
+    except NoSuchJobError:
+        raise HTTPException(status_code=404, detail="Запуск не найден")
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+    if job.meta.get("owner_id") != current_user_id:
+        raise HTTPException(status_code=404, detail="Запуск не найден")
+
+    job_status = job.get_status()
+    if job_status == "finished" and isinstance(job.result, dict):
+        return {"run_id": run_id, **job.result}
+    if job_status == "failed":
+        return {
+            "run_id": run_id,
+            "status": "done",
+            "verdict": "SE",
+            "stdout": "",
+            "stderr": "Системная ошибка при запуске в песочнице.",
+            "time": 0.0,
+            "memory_kb": 0,
+        }
+    if job_status == "started":
+        return {"run_id": run_id, "status": "running"}
+    return {"run_id": run_id, "status": "queued"}
 
 def _db_get_hint_data(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -500,6 +642,7 @@ async def list_problems(
     rating_min: int | None = None,
     rating_max: int | None = None,
     tag: str | None = None,
+    search: str | None = None,
     page: int = 1,
     per_page: int = 20,
 ):
@@ -510,7 +653,7 @@ async def list_problems(
 
     try:
         rows, total = await run_in_threadpool(
-            _db_list_problems, rating_min, rating_max, tag, page, per_page
+            _db_list_problems, rating_min, rating_max, tag, page, per_page, search
         )
         problems = [
             ProblemBrief(

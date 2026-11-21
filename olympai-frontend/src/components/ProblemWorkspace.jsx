@@ -1,0 +1,1054 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  getCustomRun,
+  getHint,
+  getProblem,
+  getSubmission,
+  runCustomCode,
+  submitSolution,
+} from '../api';
+import { parseStatement, splitMathParagraph } from '../utils/formatStatement';
+import {
+  IconAlert,
+  IconCheckCircle,
+  IconChevronLeft,
+  IconClock,
+  IconClose,
+  IconCopy,
+  IconLoader,
+  IconMemory,
+  IconMentor,
+  IconPlay,
+  IconRefresh,
+  IconTerminal,
+  IconUpload,
+} from './Icons';
+
+const STARTER_CODE = {
+  cpp: `#include <iostream>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    return 0;
+}
+`,
+  python: `import sys
+
+def solve():
+    data = sys.stdin.read().split()
+    if not data:
+        return
+
+if __name__ == "__main__":
+    solve()
+`,
+};
+
+const VERDICT_META = {
+  OK: { label: 'Полное решение', tone: 'ok' },
+  WA: { label: 'Неверный ответ', tone: 'fail' },
+  TLE: { label: 'Превышен лимит времени', tone: 'warn' },
+  MLE: { label: 'Превышен лимит памяти', tone: 'warn' },
+  RE: { label: 'Ошибка выполнения', tone: 'fail' },
+  CE: { label: 'Ошибка компиляции', tone: 'warn' },
+  SE: { label: 'Системная ошибка', tone: 'fail' },
+};
+
+const POLL_INTERVAL_MS = 1200;
+const MAX_POLL_ATTEMPTS = 60;
+const MAX_CODE_BYTES = 256 * 1024;
+
+function renderFormattedParagraph(paragraph, keyPrefix) {
+  const segments = splitMathParagraph(paragraph);
+  return (
+    <p key={keyPrefix} className="stmt-paragraph">
+      {segments.map((seg, i) => {
+        if (seg.type === 'text') {
+          return <span key={`${keyPrefix}-t-${i}`}>{seg.value}</span>;
+        }
+        return (
+          <span key={`${keyPrefix}-m-${i}`} className="math-inline">
+            {seg.tokens.map((tok, j) => {
+              if (tok.type === 'sub') return <sub key={j}>{tok.value}</sub>;
+              if (tok.type === 'sup') return <sup key={j}>{tok.value}</sup>;
+              return <span key={j}>{tok.value}</span>;
+            })}
+          </span>
+        );
+      })}
+    </p>
+  );
+}
+
+function renderHintContent(text) {
+  if (!text) return null;
+  const paragraphs = text
+    .replace(/\r\n/g, '\n')
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+
+  return paragraphs.map((paragraph, pIdx) => {
+    const parts = paragraph.split(/(`[^`]+`)/g);
+    return (
+      <p key={pIdx} className="mentor-paragraph">
+        {parts.map((part, idx) => {
+          if (part.startsWith('`') && part.endsWith('`') && part.length > 2) {
+            return <code key={idx}>{part.slice(1, -1)}</code>;
+          }
+          return <span key={idx}>{part}</span>;
+        })}
+      </p>
+    );
+  });
+}
+
+function formatMemoryKb(kb) {
+  if (kb === null || kb === undefined) return '—';
+  if (kb >= 1024) return `${(kb / 1024).toFixed(1)} МБ`;
+  return `${kb} КБ`;
+}
+
+function formatSeconds(sec) {
+  if (sec === null || sec === undefined) return '—';
+  return `${Number(sec).toFixed(3)} с`;
+}
+
+export function ProblemWorkspace({
+  cfId,
+  user,
+  onBack,
+  onRequireAuth,
+  onSolved,
+  onUnauthorized,
+}) {
+  const [reloadNonce, setReloadNonce] = useState(0);
+  const requestKey = `${cfId}|${reloadNonce}`;
+
+  const [problemState, setProblemState] = useState({
+    key: '',
+    data: null,
+    error: '',
+  });
+
+  const [stmtLang, setStmtLang] = useState('ru');
+  const [language, setLanguage] = useState('cpp');
+  const [codeByLang, setCodeByLang] = useState({
+    cpp: STARTER_CODE.cpp,
+    python: STARTER_CODE.python,
+  });
+
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [submission, setSubmission] = useState(null);
+
+  const [hintLoading, setHintLoading] = useState(false);
+  const [hintData, setHintData] = useState(null);
+  const [hintError, setHintError] = useState('');
+
+  const [copiedSampleIdx, setCopiedSampleIdx] = useState(null);
+  const [uploadedFileName, setUploadedFileName] = useState('');
+  const [isDragOver, setIsDragOver] = useState(false);
+
+  const [customOpen, setCustomOpen] = useState(false);
+  const [customInput, setCustomInput] = useState('');
+  const [customRunning, setCustomRunning] = useState(false);
+  const [customError, setCustomError] = useState('');
+  const [customResult, setCustomResult] = useState(null);
+
+  const fileInputRef = useRef(null);
+  const pollTimerRef = useRef(null);
+  const customPollRef = useRef(null);
+  const solvedNotifiedRef = useRef(null);
+
+  const isLoading = problemState.key !== requestKey;
+  const problem = problemState.key === requestKey ? problemState.data : null;
+  const problemError = problemState.key === requestKey ? problemState.error : '';
+
+  const clearPollTimer = () => {
+    if (pollTimerRef.current) {
+      clearTimeout(pollTimerRef.current);
+      pollTimerRef.current = null;
+    }
+  };
+
+  const clearCustomPollTimer = () => {
+    if (customPollRef.current) {
+      clearTimeout(customPollRef.current);
+      customPollRef.current = null;
+    }
+  };
+
+  useEffect(() => {
+    let cancelled = false;
+
+    getProblem(cfId)
+      .then((data) => {
+        if (!cancelled) {
+          setProblemState({ key: requestKey, data, error: '' });
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setProblemState({
+            key: requestKey,
+            data: null,
+            error: err.message || 'Не удалось загрузить условие задачи.',
+          });
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [cfId, requestKey]);
+
+  useEffect(() => {
+    return () => {
+      clearPollTimer();
+      clearCustomPollTimer();
+    };
+  }, []);
+
+  const activeStmtLang = useMemo(() => {
+    if (!problem) return stmtLang;
+    if (stmtLang === 'ru' && problem.statement_ru) return 'ru';
+    if (stmtLang === 'en' && problem.statement_en) return 'en';
+    return problem.statement_ru ? 'ru' : 'en';
+  }, [problem, stmtLang]);
+
+  const parsedStatement = useMemo(() => {
+    if (!problem) return null;
+    const raw = activeStmtLang === 'ru' ? problem.statement_ru : problem.statement_en;
+    return parseStatement(raw);
+  }, [problem, activeStmtLang]);
+
+  const currentCode = codeByLang[language] ?? '';
+  const codeBytes = useMemo(() => new TextEncoder().encode(currentCode).length, [currentCode]);
+
+  const setCurrentCode = (nextValue) => {
+    setCodeByLang((prev) => ({ ...prev, [language]: nextValue }));
+  };
+
+  const loadSolutionFile = async (file) => {
+    if (!file) return;
+    setSubmitError('');
+
+    const lowerName = file.name.toLowerCase();
+    const isPy = lowerName.endsWith('.py');
+    const isCpp =
+      lowerName.endsWith('.cpp') ||
+      lowerName.endsWith('.cc') ||
+      lowerName.endsWith('.cxx') ||
+      lowerName.endsWith('.c++');
+
+    if (!isPy && !isCpp) {
+      setSubmitError('Поддерживаются файлы исходного кода: .cpp, .cc, .cxx, .py.');
+      return;
+    }
+
+    if (file.size > MAX_CODE_BYTES) {
+      setSubmitError('Размер файла превышает лимит 256 КБ.');
+      return;
+    }
+
+    try {
+      const content = await file.text();
+      if (!content.trim()) {
+        setSubmitError('Выбранный файл пуст.');
+        return;
+      }
+      const detectedLang = isPy ? 'python' : 'cpp';
+      setLanguage(detectedLang);
+      setCodeByLang((prev) => ({ ...prev, [detectedLang]: content }));
+      setUploadedFileName(file.name);
+    } catch {
+      setSubmitError('Не удалось прочитать выбранный файл.');
+    }
+  };
+
+  const handleFileChange = async (e) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    await loadSolutionFile(file);
+  };
+
+  const handleEditorDrop = async (e) => {
+    e.preventDefault();
+    setIsDragOver(false);
+    if (isChecking) return;
+    const file = e.dataTransfer.files?.[0];
+    await loadSolutionFile(file);
+  };
+
+  const handleCodeKeyDown = (e) => {
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      const target = e.target;
+      const start = target.selectionStart;
+      const end = target.selectionEnd;
+      const next = `${currentCode.slice(0, start)}    ${currentCode.slice(end)}`;
+      setCurrentCode(next);
+      requestAnimationFrame(() => {
+        target.selectionStart = start + 4;
+        target.selectionEnd = start + 4;
+      });
+    } else if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+      e.preventDefault();
+      handleSubmit();
+    }
+  };
+
+  const pollSubmission = (submissionId, attempt = 0) => {
+    clearPollTimer();
+
+    pollTimerRef.current = setTimeout(async () => {
+      try {
+        const sub = await getSubmission(submissionId);
+        setSubmission(sub);
+
+        if (sub.status === 'done') {
+          if (sub.verdict === 'OK' && solvedNotifiedRef.current !== submissionId) {
+            solvedNotifiedRef.current = submissionId;
+            onSolved();
+          }
+          return;
+        }
+
+        if (attempt + 1 < MAX_POLL_ATTEMPTS) {
+          pollSubmission(submissionId, attempt + 1);
+        } else {
+          setSubmitError(
+            'Проверка занимает слишком много времени. Убедись, что RQ-воркеры судьи запущены.',
+          );
+        }
+      } catch (err) {
+        if (err.status === 401) {
+          onUnauthorized();
+          return;
+        }
+        setSubmitError(err.message || 'Не удалось получить статус проверки.');
+      }
+    }, POLL_INTERVAL_MS);
+  };
+
+  const handleSubmit = async () => {
+    if (!user) {
+      onRequireAuth();
+      return;
+    }
+
+    if (!currentCode.trim()) {
+      setSubmitError('Напиши или вставь код решения перед отправкой.');
+      return;
+    }
+
+    if (codeBytes > MAX_CODE_BYTES) {
+      setSubmitError('Размер кода превышает лимит 256 КБ.');
+      return;
+    }
+
+    clearPollTimer();
+    setSubmitError('');
+    setHintData(null);
+    setHintError('');
+    setSubmitting(true);
+
+    try {
+      const res = await submitSolution({
+        problemId: cfId,
+        language,
+        code: currentCode,
+      });
+
+      const submissionId = res.submission_id;
+      setSubmission({
+        id: submissionId,
+        problem_id: cfId,
+        language,
+        status: 'queued',
+        verdict: 'PD',
+      });
+      pollSubmission(submissionId, 0);
+    } catch (err) {
+      if (err.status === 401) {
+        onUnauthorized();
+      } else {
+        setSubmitError(err.message || 'Ошибка при отправке решения.');
+      }
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const handleAskHint = async () => {
+    if (!submission?.id) return;
+    setHintError('');
+    setHintLoading(true);
+    try {
+      const res = await getHint(submission.id);
+      if (res.status === 'waiting') {
+        setHintError(res.message || 'Посылка ещё проверяется.');
+      } else {
+        setHintData(res);
+      }
+    } catch (err) {
+      if (err.status === 401) {
+        onUnauthorized();
+      } else {
+        setHintError(err.message || 'Не удалось получить подсказку от ИИ-наставника.');
+      }
+    } finally {
+      setHintLoading(false);
+    }
+  };
+
+  const handleCopySample = async (text, idx) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedSampleIdx(idx);
+      setTimeout(() => setCopiedSampleIdx(null), 1600);
+    } catch {
+      /* ignore clipboard fallback */
+    }
+  };
+
+  const handleUseSampleInput = (sampleInput) => {
+    setCustomInput(sampleInput);
+    setCustomOpen(true);
+    setCustomError('');
+  };
+
+  const pollCustomRun = (runId, attempt = 0) => {
+    clearCustomPollTimer();
+    customPollRef.current = setTimeout(async () => {
+      try {
+        const res = await getCustomRun(runId);
+        setCustomResult(res);
+
+        if (res.status === 'done') return;
+
+        if (attempt + 1 < MAX_POLL_ATTEMPTS) {
+          pollCustomRun(runId, attempt + 1);
+        } else {
+          setCustomError(
+            'Запуск занимает слишком много времени. Убедись, что RQ-воркеры перезапущены и работают.',
+          );
+        }
+      } catch (err) {
+        if (err.status === 401) {
+          onUnauthorized();
+          return;
+        }
+        setCustomError(err.message || 'Не удалось получить результат запуска.');
+      }
+    }, 800);
+  };
+
+  const handleCustomRun = async () => {
+    if (!user) {
+      onRequireAuth();
+      return;
+    }
+
+    if (!currentCode.trim()) {
+      setCustomError('Напиши или загрузи код решения перед запуском.');
+      setCustomOpen(true);
+      return;
+    }
+
+    if (codeBytes > MAX_CODE_BYTES) {
+      setCustomError('Размер кода превышает лимит 256 КБ.');
+      setCustomOpen(true);
+      return;
+    }
+
+    clearCustomPollTimer();
+    setCustomOpen(true);
+    setCustomError('');
+    setCustomRunning(true);
+
+    try {
+      const { run_id: runId } = await runCustomCode({
+        language,
+        code: currentCode,
+        stdin: customInput,
+        problemId: cfId,
+      });
+      setCustomResult({ run_id: runId, status: 'queued' });
+      pollCustomRun(runId, 0);
+    } catch (err) {
+      if (err.status === 401) {
+        onUnauthorized();
+      } else {
+        setCustomError(err.message || 'Ошибка при запуске кода.');
+      }
+    } finally {
+      setCustomRunning(false);
+    }
+  };
+
+  const isChecking =
+    submitting || (submission && submission.status !== 'done');
+  const isCustomBusy =
+    customRunning || (customResult && customResult.status !== 'done');
+  const verdictInfo = submission?.verdict ? VERDICT_META[submission.verdict] : null;
+  const customVerdictInfo = customResult?.verdict ? VERDICT_META[customResult.verdict] : null;
+  const canRequestHint =
+    submission && submission.status === 'done' && submission.verdict && submission.verdict !== 'OK';
+
+  return (
+    <main className="workspace-page">
+      <div className="container workspace-container">
+        <div className="workspace-topbar">
+          <button type="button" className="btn btn-ghost btn-sm" onClick={onBack}>
+            <IconChevronLeft size={16} />
+            <span>К каталогу задач</span>
+          </button>
+
+          {problem && (
+            <div className="workspace-limits">
+              <span className="limit-chip">
+                <IconClock size={14} />
+                <span>{(problem.time_limit_ms / 1000).toFixed(1)} с</span>
+              </span>
+              <span className="limit-chip">
+                <IconMemory size={14} />
+                <span>{problem.memory_limit_mb} МБ</span>
+              </span>
+              <span className="limit-chip">
+                <span>Тестов: {problem.tests_count}</span>
+              </span>
+            </div>
+          )}
+        </div>
+
+        {problemError ? (
+          <div className="catalog-card">
+            <div className="catalog-empty">
+              <div className="catalog-empty-icon">
+                <IconAlert size={22} />
+              </div>
+              <h3>Не удалось загрузить задачу {cfId}</h3>
+              <p>{problemError}</p>
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={() => setReloadNonce((n) => n + 1)}
+              >
+                <IconRefresh size={15} />
+                <span>Повторить</span>
+              </button>
+            </div>
+          </div>
+        ) : isLoading ? (
+          <div className="workspace-grid">
+            <div className="workspace-panel skeleton-panel" aria-busy="true">
+              <span className="skeleton-block skeleton-title" />
+              <span className="skeleton-block" style={{ width: '92%' }} />
+              <span className="skeleton-block" style={{ width: '85%' }} />
+              <span className="skeleton-block" style={{ width: '78%' }} />
+            </div>
+            <div className="workspace-panel skeleton-panel" aria-busy="true">
+              <span className="skeleton-block skeleton-title" />
+              <span className="skeleton-block" style={{ height: '240px', width: '100%' }} />
+            </div>
+          </div>
+        ) : (
+          <div className="workspace-grid">
+            {/* ===== LEFT: STATEMENT ===== */}
+            <section className="workspace-panel statement-panel" aria-label="Условие задачи">
+              <div className="statement-head">
+                <div>
+                  <div className="statement-id-row">
+                    <span className="problem-cf-id">{problem.cf_id}</span>
+                    {problem.rating && (
+                      <span className="rating-badge rating-expert">{problem.rating}</span>
+                    )}
+                  </div>
+                  <h1 className="statement-title">
+                    {activeStmtLang === 'ru'
+                      ? problem.name_ru || problem.name_en
+                      : problem.name_en || problem.name_ru}
+                  </h1>
+                </div>
+
+                {problem.statement_ru && problem.statement_en && (
+                  <div className="lang-switcher" role="group" aria-label="Язык условия">
+                    <button
+                      type="button"
+                      className={`lang-switch-btn ${activeStmtLang === 'ru' ? 'lang-switch-active' : ''}`}
+                      onClick={() => setStmtLang('ru')}
+                    >
+                      RU
+                    </button>
+                    <button
+                      type="button"
+                      className={`lang-switch-btn ${activeStmtLang === 'en' ? 'lang-switch-active' : ''}`}
+                      onClick={() => setStmtLang('en')}
+                    >
+                      EN
+                    </button>
+                  </div>
+                )}
+              </div>
+
+              {problem.tags_ru?.length > 0 && (
+                <div className="statement-tags">
+                  {problem.tags_ru.map((tag) => (
+                    <span key={tag} className="tag-pill tag-pill-more">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              )}
+
+              <div className="statement-body">
+                {parsedStatement?.body.length > 0 ? (
+                  parsedStatement.body.map((p, idx) => renderFormattedParagraph(p, `body-${idx}`))
+                ) : (
+                  <p className="stmt-paragraph stmt-muted">Условие задачи отсутствует.</p>
+                )}
+
+                {parsedStatement?.inputSpec.length > 0 && (
+                  <div className="stmt-section">
+                    <h3>{activeStmtLang === 'ru' ? 'Входные данные' : 'Input'}</h3>
+                    {parsedStatement.inputSpec.map((p, idx) =>
+                      renderFormattedParagraph(p, `in-${idx}`),
+                    )}
+                  </div>
+                )}
+
+                {parsedStatement?.outputSpec.length > 0 && (
+                  <div className="stmt-section">
+                    <h3>{activeStmtLang === 'ru' ? 'Выходные данные' : 'Output'}</h3>
+                    {parsedStatement.outputSpec.map((p, idx) =>
+                      renderFormattedParagraph(p, `out-${idx}`),
+                    )}
+                  </div>
+                )}
+
+                {parsedStatement?.samples.length > 0 && (
+                  <div className="stmt-section">
+                    <h3>{activeStmtLang === 'ru' ? 'Примеры' : 'Examples'}</h3>
+                    <div className="samples-list">
+                      {parsedStatement.samples.map((sample, idx) => (
+                        <div key={idx} className="sample-card">
+                          <div className="sample-col">
+                            <div className="sample-col-head">
+                              <span>
+                                {activeStmtLang === 'ru' ? 'Вход' : 'Input'} #{idx + 1}
+                              </span>
+                              <div className="sample-col-actions">
+                                <button
+                                  type="button"
+                                  className="sample-copy-btn"
+                                  onClick={() => handleUseSampleInput(sample.input)}
+                                >
+                                  <IconTerminal size={12} />
+                                  <span>В тест</span>
+                                </button>
+                                <button
+                                  type="button"
+                                  className="sample-copy-btn"
+                                  onClick={() => handleCopySample(sample.input, idx)}
+                                >
+                                  <IconCopy size={13} />
+                                  <span>{copiedSampleIdx === idx ? 'Скопировано' : 'Копировать'}</span>
+                                </button>
+                              </div>
+                            </div>
+                            <pre className="sample-pre">{sample.input}</pre>
+                          </div>
+                          <div className="sample-col">
+                            <div className="sample-col-head">
+                              <span>
+                                {activeStmtLang === 'ru' ? 'Выход' : 'Output'} #{idx + 1}
+                              </span>
+                            </div>
+                            <pre className="sample-pre">{sample.output}</pre>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {parsedStatement?.note.length > 0 && (
+                  <div className="stmt-section">
+                    <h3>{activeStmtLang === 'ru' ? 'Примечание' : 'Note'}</h3>
+                    {parsedStatement.note.map((p, idx) =>
+                      renderFormattedParagraph(p, `note-${idx}`),
+                    )}
+                  </div>
+                )}
+              </div>
+            </section>
+
+            {/* ===== RIGHT: EDITOR, VERDICT & AI MENTOR ===== */}
+            <section className="editor-column" aria-label="Редактор решения и проверка">
+              <div
+                className={`workspace-panel editor-panel ${isDragOver ? 'editor-panel-drag' : ''}`}
+                onDragOver={(e) => {
+                  e.preventDefault();
+                  if (!isChecking) setIsDragOver(true);
+                }}
+                onDragLeave={() => setIsDragOver(false)}
+                onDrop={handleEditorDrop}
+              >
+                <div className="editor-toolbar">
+                  <div className="editor-lang-group">
+                    <label htmlFor="workspace-lang" className="sr-only">
+                      Язык программирования
+                    </label>
+                    <select
+                      id="workspace-lang"
+                      className="input input-compact editor-lang-select"
+                      value={language}
+                      onChange={(e) => setLanguage(e.target.value)}
+                      disabled={isChecking}
+                    >
+                      <option value="cpp">C++20 (g++ -O2)</option>
+                      <option value="python">Python 3</option>
+                    </select>
+                    <input
+                      ref={fileInputRef}
+                      type="file"
+                      accept=".cpp,.cc,.cxx,.c++,.py"
+                      className="sr-only"
+                      onChange={handleFileChange}
+                    />
+                    <button
+                      type="button"
+                      className="btn btn-secondary btn-sm"
+                      onClick={() => fileInputRef.current?.click()}
+                      disabled={isChecking}
+                    >
+                      <IconUpload size={14} />
+                      <span>Загрузить файл</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-ghost btn-sm"
+                      onClick={() => {
+                        setCurrentCode(STARTER_CODE[language]);
+                        setUploadedFileName('');
+                      }}
+                      disabled={isChecking}
+                    >
+                      Шаблон
+                    </button>
+                  </div>
+
+                  <span className="code-size-info">
+                    {codeBytes.toLocaleString('ru-RU')} Б
+                  </span>
+                </div>
+
+                {uploadedFileName && (
+                  <div className="uploaded-file-bar">
+                    <span>
+                      Загружен файл: <code>{uploadedFileName}</code>
+                    </span>
+                    <button
+                      type="button"
+                      className="uploaded-file-clear"
+                      onClick={() => setUploadedFileName('')}
+                      aria-label="Скрыть имя файла"
+                    >
+                      <IconClose size={13} />
+                    </button>
+                  </div>
+                )}
+
+                <textarea
+                  className="code-editor"
+                  value={currentCode}
+                  onChange={(e) => setCurrentCode(e.target.value)}
+                  onKeyDown={handleCodeKeyDown}
+                  spellCheck={false}
+                  autoCapitalize="off"
+                  autoCorrect="off"
+                  placeholder="Напиши решение здесь или перетащи файл .cpp / .py..."
+                  aria-label="Исходный код решения"
+                />
+
+                {submitError && (
+                  <div className="alert-error editor-alert" role="alert">
+                    <IconAlert size={16} />
+                    <span>{submitError}</span>
+                  </div>
+                )}
+
+                <div className="editor-footer">
+                  <button
+                    type="button"
+                    className={`btn btn-sm ${customOpen ? 'btn-secondary' : 'btn-ghost'}`}
+                    onClick={() => setCustomOpen((prev) => !prev)}
+                  >
+                    <IconTerminal size={14} />
+                    <span>{customOpen ? 'Скрыть свой тест' : 'Свой тест'}</span>
+                  </button>
+
+                  <div className="editor-footer-actions">
+                    <button
+                      type="button"
+                      className="btn btn-secondary"
+                      onClick={handleCustomRun}
+                      disabled={isCustomBusy}
+                    >
+                      {isCustomBusy ? <IconLoader size={14} /> : <IconTerminal size={14} />}
+                      <span>{isCustomBusy ? 'Запуск...' : 'Запустить'}</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-primary"
+                      onClick={handleSubmit}
+                      disabled={isChecking}
+                    >
+                      {isChecking ? <IconLoader size={15} /> : <IconPlay size={14} />}
+                      <span>
+                        {submitting
+                          ? 'Отправляем...'
+                          : submission && submission.status !== 'done'
+                            ? 'Проверяется...'
+                            : user
+                              ? 'Отправить на проверку'
+                              : 'Войти и отправить'}
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* ===== CUSTOM RUN PANEL ===== */}
+              {customOpen && (
+                <div className="workspace-panel custom-run-card">
+                  <div className="custom-run-head">
+                    <div className="custom-run-title">
+                      <IconTerminal size={15} />
+                      <span>Запуск на своих данных (isolate)</span>
+                    </div>
+                    {parsedStatement?.samples?.[0]?.input && (
+                      <button
+                        type="button"
+                        className="btn btn-ghost btn-sm"
+                        onClick={() => setCustomInput(parsedStatement.samples[0].input)}
+                      >
+                        Вставить Пример #1
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="field">
+                    <label htmlFor="custom-stdin">Входные данные (stdin)</label>
+                    <textarea
+                      id="custom-stdin"
+                      className="custom-stdin-input"
+                      rows={4}
+                      value={customInput}
+                      onChange={(e) => setCustomInput(e.target.value)}
+                      spellCheck={false}
+                      placeholder="Вставь входные данные для проверки программы..."
+                    />
+                  </div>
+
+                  {customError && (
+                    <div className="alert-error" role="alert">
+                      <IconAlert size={16} />
+                      <span>{customError}</span>
+                    </div>
+                  )}
+
+                  {customResult && (
+                    <div className="custom-output-box">
+                      <div className="custom-output-head">
+                        <span
+                          className={`custom-status-badge ${
+                            customResult.status !== 'done'
+                              ? 'custom-status-pending'
+                              : customVerdictInfo
+                                ? `custom-status-${customVerdictInfo.tone}`
+                                : ''
+                          }`}
+                        >
+                          {customResult.status !== 'done' ? (
+                            <>
+                              <IconLoader size={13} />
+                              <span>
+                                {customResult.status === 'running'
+                                  ? 'Выполняется...'
+                                  : 'В очереди...'}
+                              </span>
+                            </>
+                          ) : (
+                            <>
+                              <span>{customResult.verdict}</span>
+                              <span>·</span>
+                              <span>
+                                {customResult.verdict === 'OK'
+                                  ? 'Успешно выполнено'
+                                  : customVerdictInfo?.label || 'Готово'}
+                              </span>
+                            </>
+                          )}
+                        </span>
+
+                        {customResult.status === 'done' && (
+                          <span className="verdict-stats-row">
+                            <span>{formatSeconds(customResult.time)}</span>
+                            <span className="meta-sep">/</span>
+                            <span>{formatMemoryKb(customResult.memory_kb)}</span>
+                          </span>
+                        )}
+                      </div>
+
+                      {customResult.status === 'done' && (
+                        <>
+                          {customResult.compile_error ? (
+                            <div className="compile-log-wrap">
+                              <div className="compile-log-label">Ошибка компиляции</div>
+                              <pre className="compile-log">{customResult.compile_error}</pre>
+                            </div>
+                          ) : (
+                            <div className="custom-io-block">
+                              <div className="compile-log-label">Выходные данные (stdout)</div>
+                              <pre className="custom-stdout">
+                                {customResult.stdout || '(пустой вывод)'}
+                              </pre>
+                            </div>
+                          )}
+
+                          {customResult.stderr && (
+                            <div className="compile-log-wrap">
+                              <div className="compile-log-label">Поток ошибок (stderr)</div>
+                              <pre className="compile-log">{customResult.stderr}</pre>
+                            </div>
+                          )}
+                        </>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* ===== VERDICT CARD ===== */}
+              {submission && (
+                <div
+                  className={`workspace-panel verdict-card ${
+                    submission.status !== 'done'
+                      ? 'verdict-card-pending'
+                      : verdictInfo
+                        ? `verdict-card-${verdictInfo.tone}`
+                        : ''
+                  }`}
+                >
+                  <div className="verdict-card-head">
+                    <div className="verdict-card-title">
+                      {submission.status !== 'done' ? (
+                        <>
+                          <IconLoader size={16} />
+                          <span>
+                            {submission.status === 'running'
+                              ? 'Компиляция и прогон тестов в isolate...'
+                              : 'Посылка в очереди на проверку...'}
+                          </span>
+                        </>
+                      ) : (
+                        <>
+                          {submission.verdict === 'OK' ? (
+                            <IconCheckCircle size={18} />
+                          ) : (
+                            <IconAlert size={18} />
+                          )}
+                          <span className="verdict-code">{submission.verdict}</span>
+                          <span className="verdict-desc">
+                            {verdictInfo?.label || 'Проверка завершена'}
+                          </span>
+                        </>
+                      )}
+                    </div>
+                    <span className="submission-id-tag">#{submission.id}</span>
+                  </div>
+
+                  {submission.status === 'done' && (
+                    <div className="verdict-stats-row">
+                      <span>Время: {formatSeconds(submission.max_time)}</span>
+                      <span className="meta-sep">/</span>
+                      <span>Память: {formatMemoryKb(submission.max_memory_kb)}</span>
+                      {submission.failed_test && (
+                        <>
+                          <span className="meta-sep">/</span>
+                          <span>Тест #{submission.failed_test}</span>
+                        </>
+                      )}
+                    </div>
+                  )}
+
+                  {submission.compile_error && (
+                    <div className="compile-log-wrap">
+                      <div className="compile-log-label">Лог компилятора</div>
+                      <pre className="compile-log">{submission.compile_error}</pre>
+                    </div>
+                  )}
+
+                  {canRequestHint && !hintData && (
+                    <div className="verdict-hint-action">
+                      <button
+                        type="button"
+                        className="btn btn-secondary btn-full"
+                        onClick={handleAskHint}
+                        disabled={hintLoading}
+                      >
+                        {hintLoading ? <IconLoader size={15} /> : <IconMentor size={16} />}
+                        <span>
+                          {hintLoading
+                            ? 'ИИ-наставник анализирует код...'
+                            : 'Получить подсказку ИИ-наставника'}
+                        </span>
+                      </button>
+                    </div>
+                  )}
+
+                  {hintError && (
+                    <div className="alert-error" role="alert">
+                      <IconAlert size={16} />
+                      <span>{hintError}</span>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* ===== AI MENTOR RESPONSE CARD ===== */}
+              {hintData && (
+                <div className="workspace-panel mentor-card">
+                  <div className="mentor-card-head">
+                    <div className="mentor-header">
+                      <span className="mentor-icon">
+                        <IconMentor size={16} />
+                      </span>
+                      <span className="mentor-label">Разбор от ИИ-наставника</span>
+                    </div>
+                    <span className="mentor-badge">Без готового кода</span>
+                  </div>
+
+                  {hintData.warning && (
+                    <div className="alert-warning" role="status">
+                      <IconAlert size={15} />
+                      <span>{hintData.warning}</span>
+                    </div>
+                  )}
+
+                  <div className="mentor-body">{renderHintContent(hintData.hint)}</div>
+                </div>
+              )}
+            </section>
+          </div>
+        )}
+      </div>
+    </main>
+  );
+}

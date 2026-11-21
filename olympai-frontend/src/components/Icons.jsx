@@ -259,3 +259,56 @@ export function IconChevronRight({ size = 16 }) {
     </svg>
   );
 }
+
+export function IconPlay({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7 5.2L19 12L7 18.8V5.2Z" />
+    </svg>
+  );
+}
+
+export function IconClock({ size = 14 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7.5V12L15 13.8" />
+    </svg>
+  );
+}
+
+export function IconMemory({ size = 14 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="6" y="6" width="12" height="12" rx="2" />
+      <path d="M9 3V6M15 3V6M9 18V21M15 18V21M3 9H6M3 15H6M18 9H21M18 15H21" />
+    </svg>
+  );
+}
+
+export function IconLoader({ size = 16 }) {
+  return (
+    <svg className="spin-icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+      <path d="M12 3A9 9 0 1 0 21 12" />
+    </svg>
+  );
+}
+
+export function IconSearch({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M20 20L16.2 16.2" />
+    </svg>
+  );
+}
+
+export function IconUpload({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 16V4" />
+      <path d="M7.5 8.5L12 4L16.5 8.5" />
+      <path d="M4 17.5V19C4 19.8 4.7 20.5 5.5 20.5H18.5C19.3 20.5 20 19.8 20 19V17.5" />
+    </svg>
+  );
+}

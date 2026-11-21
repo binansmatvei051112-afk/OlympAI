@@ -84,6 +84,7 @@ function getRatingTier(rating) {
 }
 
 export function ProblemList({ onSelectProblem }) {
+  const [draftSearch, setDraftSearch] = useState('');
   const [draftMin, setDraftMin] = useState('');
   const [draftMax, setDraftMax] = useState('');
   const [draftTag, setDraftTag] = useState('');
@@ -91,13 +92,14 @@ export function ProblemList({ onSelectProblem }) {
 
   const [query, setQuery] = useState({
     page: 1,
+    search: '',
     ratingMin: '',
     ratingMax: '',
     tag: '',
     nonce: 0,
   });
 
-  const requestKey = `${query.page}|${query.ratingMin}|${query.ratingMax}|${query.tag}|${query.nonce}`;
+  const requestKey = `${query.page}|${query.search}|${query.ratingMin}|${query.ratingMax}|${query.tag}|${query.nonce}`;
 
   const [fetchState, setFetchState] = useState({
     key: '',
@@ -117,6 +119,7 @@ export function ProblemList({ onSelectProblem }) {
     getProblems({
       page: query.page,
       perPage: PER_PAGE,
+      search: query.search,
       ratingMin: query.ratingMin,
       ratingMax: query.ratingMax,
       tag: query.tag,
@@ -145,17 +148,18 @@ export function ProblemList({ onSelectProblem }) {
     return () => {
       cancelled = true;
     };
-  }, [query.page, query.ratingMin, query.ratingMax, query.tag, requestKey]);
+  }, [query.page, query.search, query.ratingMin, query.ratingMax, query.tag, requestKey]);
 
   const totalPages = Math.max(1, Math.ceil(fetchState.total / PER_PAGE));
-  const hasActiveFilters = Boolean(query.ratingMin || query.ratingMax || query.tag);
+  const hasActiveFilters = Boolean(query.search || query.ratingMin || query.ratingMax || query.tag);
 
-  const applyFilters = (nextMin, nextMax, nextTag) => {
+  const applyFilters = (nextMin, nextMax, nextTag, nextSearch = draftSearch) => {
     setValidationError('');
     setRandomError('');
 
     const minStr = String(nextMin).trim();
     const maxStr = String(nextMax).trim();
+    const searchStr = String(nextSearch).trim();
 
     if (minStr && maxStr && Number(minStr) > Number(maxStr)) {
       setValidationError('Минимальный рейтинг не может быть больше максимального.');
@@ -164,6 +168,7 @@ export function ProblemList({ onSelectProblem }) {
 
     setQuery((prev) => ({
       page: 1,
+      search: searchStr,
       ratingMin: minStr,
       ratingMax: maxStr,
       tag: nextTag,
@@ -173,22 +178,23 @@ export function ProblemList({ onSelectProblem }) {
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
-    applyFilters(draftMin, draftMax, draftTag);
+    applyFilters(draftMin, draftMax, draftTag, draftSearch);
   };
 
   const handlePresetClick = (preset) => {
     setDraftMin(preset.min);
     setDraftMax(preset.max);
-    applyFilters(preset.min, preset.max, draftTag);
+    applyFilters(preset.min, preset.max, draftTag, draftSearch);
   };
 
   const handleTagToggle = (tagValue) => {
     const nextTag = query.tag === tagValue ? '' : tagValue;
     setDraftTag(nextTag);
-    applyFilters(draftMin, draftMax, nextTag);
+    applyFilters(draftMin, draftMax, nextTag, draftSearch);
   };
 
   const handleReset = () => {
+    setDraftSearch('');
     setDraftMin('');
     setDraftMax('');
     setDraftTag('');
@@ -196,6 +202,7 @@ export function ProblemList({ onSelectProblem }) {
     setRandomError('');
     setQuery((prev) => ({
       page: 1,
+      search: '',
       ratingMin: '',
       ratingMax: '',
       tag: '',
@@ -263,6 +270,20 @@ export function ProblemList({ onSelectProblem }) {
         {/* ===== FILTERS PANEL ===== */}
         <section className="filter-panel" aria-label="Фильтры каталога">
           <form className="filter-row" onSubmit={handleFormSubmit}>
+            <div className="filter-group filter-group-search">
+              <label htmlFor="problem-search">Поиск по ID или названию</label>
+              <div className="input-icon-wrap">
+                <input
+                  id="problem-search"
+                  type="text"
+                  placeholder="Например, 4A, 158A или арбуз..."
+                  className="input input-compact input-with-icon"
+                  value={draftSearch}
+                  onChange={(e) => setDraftSearch(e.target.value)}
+                />
+              </div>
+            </div>
+
             <div className="filter-group">
               <label htmlFor="rating-min">Рейтинг от</label>
               <input

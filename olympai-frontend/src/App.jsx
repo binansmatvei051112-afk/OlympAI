@@ -6,15 +6,26 @@ import { IconClose } from './components/Icons';
 import { Landing } from './components/Landing';
 import { Navbar } from './components/Navbar';
 import { ProblemList } from './components/ProblemList';
+import { ProblemWorkspace } from './components/ProblemWorkspace';
 import { ProfileModal } from './components/ProfileModal';
 
 function App() {
   const [screen, setScreen] = useState('landing');
+  const [selectedProblemId, setSelectedProblemId] = useState(null);
   const [user, setUser] = useState(null);
   const [stats, setStats] = useState(null);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [profileModalOpen, setProfileModalOpen] = useState(false);
   const [notice, setNotice] = useState(null);
+
+  const handleUnauthorized = useCallback(() => {
+    clearToken();
+    setUser(null);
+    setStats(null);
+    setProfileModalOpen(false);
+    setAuthModalOpen(true);
+    setNotice('Сессия истекла — войди в аккаунт снова.');
+  }, []);
 
   const refreshSession = useCallback(async () => {
     if (!getToken()) {
@@ -29,13 +40,10 @@ function App() {
       setStats(statsData);
     } catch (err) {
       if (err.status === 401) {
-        clearToken();
-        setUser(null);
-        setStats(null);
-        setNotice('Сессия истекла — войди в аккаунт снова.');
+        handleUnauthorized();
       }
     }
-  }, []);
+  }, [handleUnauthorized]);
 
   useEffect(() => {
     if (!getToken()) return undefined;
@@ -93,10 +101,10 @@ function App() {
   };
 
   const handleSelectProblem = (problem) => {
-    const title = problem.name_ru || problem.name_en;
-    setNotice(
-      `Выбрана задача ${problem.cf_id} «${title}». Экран решения и ИИ-наставник подключим на Фазе 5.`,
-    );
+    setSelectedProblemId(problem.cf_id);
+    setScreen('workspace');
+    setNotice(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
@@ -112,13 +120,25 @@ function App() {
         onLogout={handleLogout}
       />
 
-      {screen === 'landing' ? (
+      {screen === 'landing' && (
         <Landing
           onAuthClick={() => (user ? setProfileModalOpen(true) : setAuthModalOpen(true))}
           onStartClick={goToCatalog}
         />
-      ) : (
-        <ProblemList onSelectProblem={handleSelectProblem} />
+      )}
+
+      {screen === 'problems' && <ProblemList onSelectProblem={handleSelectProblem} />}
+
+      {screen === 'workspace' && selectedProblemId && (
+        <ProblemWorkspace
+          key={selectedProblemId}
+          cfId={selectedProblemId}
+          user={user}
+          onBack={goToCatalog}
+          onRequireAuth={() => setAuthModalOpen(true)}
+          onSolved={refreshSession}
+          onUnauthorized={handleUnauthorized}
+        />
       )}
 
       {authModalOpen && (

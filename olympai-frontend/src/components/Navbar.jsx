@@ -38,7 +38,7 @@ export function Navbar({
           </button>
           <button
             type="button"
-            className={`nav-link-btn ${screen === 'problems' ? 'nav-link-active' : ''}`}
+            className={`nav-link-btn ${screen === 'problems' || screen === 'workspace' ? 'nav-link-active' : ''}`}
             onClick={onGoCatalog}
           >
             Каталог задач

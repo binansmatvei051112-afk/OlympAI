@@ -113,13 +113,14 @@ export function getMyStats() {
 }
 
 /* ===== PROBLEMS ===== */
-export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag } = {}) {
+export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag, search } = {}) {
   const params = new URLSearchParams();
   params.set('page', String(page));
   params.set('per_page', String(perPage));
   if (ratingMin !== undefined && ratingMin !== '') params.set('rating_min', String(ratingMin));
   if (ratingMax !== undefined && ratingMax !== '') params.set('rating_max', String(ratingMax));
   if (tag) params.set('tag', tag);
+  if (search && search.trim()) params.set('search', search.trim());
   return apiRequest(`/problems?${params.toString()}`, { auth: false });
 }
 
@@ -152,4 +153,20 @@ export function getHint(submissionId) {
   return apiRequest(`/submission/${submissionId}/hint`, {
     method: 'POST',
   });
+}
+
+export function runCustomCode({ language, code, stdin = '', problemId } = {}) {
+  return apiRequest('/run', {
+    method: 'POST',
+    body: {
+      language,
+      code,
+      stdin,
+      problem_id: problemId || null,
+    },
+  });
+}
+
+export function getCustomRun(runId) {
+  return apiRequest(`/run/${encodeURIComponent(runId)}`);
 }

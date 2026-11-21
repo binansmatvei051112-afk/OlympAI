@@ -13,7 +13,13 @@ import traceback
 
 import psycopg2
 from dotenv import load_dotenv
-from run_judge import compile_source, judge_submission, make_tmp_dir
+from run_judge import (
+    compile_source,
+    determine_verdict,
+    judge_submission,
+    make_tmp_dir,
+    run_custom_test,
+)
 
 load_dotenv()
 PROBLEMS_DIR_HOST = Path(os.getenv("PROBLEMS_DIR_HOST"))
@@ -164,5 +170,81 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
             traceback.print_exc()
 
         return {"status": "done", "verdict": "SE"}
+    finally:
+        shutil.rmtree(run_dir, ignore_errors=True)
+
+
+def custom_run_task(
+    source_code: str,
+    language: str = "cpp",
+    stdin_data: str = "",
+    time_limit: float = 2.0,
+    memory_limit_mb: int = 256,
+) -> dict:
+    if "BOX_ID" not in os.environ:
+        raise KeyError("CRITICAL: Environment variable BOX_ID is missing!")
+
+    box_id = int(os.environ["BOX_ID"])
+    run_dir = make_tmp_dir(prefix="custom_")
+
+    try:
+        safe_time = max(0.5, min(float(time_limit), 3.0))
+        safe_mem_kb = max(32, min(int(memory_limit_mb), 256)) * 1024
+
+        is_cpp = language.lower() in ("cpp", "c++")
+        ext = ".cpp" if is_cpp else ".py"
+        src_path = os.path.join(run_dir, f"solution{ext}")
+
+        with open(src_path, "w", encoding="utf-8") as f:
+            f.write(source_code)
+
+        binary_path = src_path
+        if is_cpp:
+            ok, compile_res = compile_source(box_id, src_path, language, run_dir)
+            if not ok:
+                return {
+                    "status": "done",
+                    "verdict": "CE",
+                    "compile_error": compile_res,
+                    "stdout": "",
+                    "stderr": "",
+                    "time": 0.0,
+                    "memory_kb": 0,
+                }
+            binary_path = compile_res
+
+        input_path = os.path.join(run_dir, "input.txt")
+        with open(input_path, "w", encoding="utf-8") as f:
+            f.write(stdin_data or "")
+
+        res = run_custom_test(
+            box_id=box_id,
+            binary_path=binary_path,
+            input_file=input_path,
+            time_limit=safe_time,
+            memory_limit_kb=safe_mem_kb,
+            run_dir=run_dir,
+        )
+        meta = res["meta"]
+        verdict = determine_verdict(meta, True)
+
+        return {
+            "status": "done",
+            "verdict": verdict,
+            "stdout": res["stdout"],
+            "stderr": res["stderr"],
+            "time": float(meta.get("time", 0)),
+            "memory_kb": int(meta.get("cg-mem", 0)),
+        }
+    except Exception:
+        traceback.print_exc()
+        return {
+            "status": "done",
+            "verdict": "SE",
+            "stdout": "",
+            "stderr": "Системная ошибка при запуске в песочнице.",
+            "time": 0.0,
+            "memory_kb": 0,
+        }
     finally:
         shutil.rmtree(run_dir, ignore_errors=True)
