@@ -2,6 +2,7 @@ import hmac
 import os
 import re
 import sys
+import traceback
 from contextlib import asynccontextmanager
 from datetime import UTC, datetime
 
@@ -58,8 +59,13 @@ USERNAME_PATTERN = re.compile(r"^[A-Za-z0-9_]{3,20}$")
 AUTH_CODE_TTL_SEC = 300
 AUTH_FAIL_LIMIT = 10
 AUTH_FAIL_WINDOW_SEC = 300
+REGISTER_HOURLY_LIMIT = 5
+REGISTER_LIMIT_TTL_SEC = 3600
+SUBMIT_MINUTE_LIMIT = 15
+SUBMIT_LIMIT_TTL_SEC = 60
 HINT_DAILY_LIMIT = 20
 HINT_LIMIT_TTL_SEC = 86400
+INTERNAL_ERROR_DETAIL = "Внутренняя ошибка сервера"
 
 app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     docs_url=None,
@@ -72,8 +78,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=_cors_origins,
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Authorization", "Content-Type"],
 )
 
 _proxy_url = os.getenv("OPENROUTER_PROXY", "http://127.0.0.1:2080")
@@ -287,13 +293,19 @@ async def submit_solution(
     data: SubmitRequest,
     current_user_id: int = Depends(get_current_user_id),):
     validate_cf_id(cf_id=data.problem_id)
+    _enforce_rate_limit(
+        f"submit_limit:{current_user_id}",
+        SUBMIT_MINUTE_LIMIT,
+        SUBMIT_LIMIT_TTL_SEC,
+        "Слишком много отправок. Подожди минуту и попробуй снова.",
+    )
     problem_path = os.path.join(PROBLEMS_DIR, f"problem_{data.problem_id}")
     limits_path = os.path.join(problem_path, "meta.json")
 
     if not os.path.exists(limits_path):
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
-            detail=f"Задача #{data.problem_id} не найдена или не имеет meta.json"
+            detail=f"Задача {data.problem_id} не найдена"
         )
 
     try:
@@ -311,11 +323,11 @@ async def submit_solution(
 
         return {"submission_id": submission_id}
 
-    except Exception as e:
-
-        import traceback
+    except HTTPException:
+        raise
+    except Exception:
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 def _db_get_hint_data(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -334,12 +346,10 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
     try:
         row = await run_in_threadpool(_db_get_hint_data, id)
 
-        if not row:
+        if not row or row[5] != current_user_id:
             raise HTTPException(status_code=404, detail="Посылка не найдена")
 
-        source_code, verdict, compile_error, language, problem_id, owner_id = row
-        if owner_id != current_user_id:
-            raise HTTPException(status_code=403, detail="Нет доступа к чужой посылке")
+        source_code, verdict, compile_error, language, problem_id, _owner_id = row
 
         if verdict in ("PD", "queued", "running") or not verdict:
             return {"status": "waiting", "message": "Посылка еще тестируется. Пожалуйста, подождите."}
@@ -348,18 +358,15 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
             return {
                 "submission_id": id,
                 "verdict": "OK",
-                "hint": "🏆 Твой код полностью верный и успешно прошёл все тесты задачи! Ты отличный программист. Помощь ИИ-наставника здесь не требуется — смело переходи к следующей задаче!"
+                "hint": "Твой код полностью верный и успешно прошёл все тесты задачи! Помощь ИИ-наставника здесь не требуется — смело переходи к следующей задаче."
             }
 
-        hint_key = f"hint_limit:{current_user_id}:{problem_id}"
-        hint_count = redis_conn.incr(hint_key)
-        if hint_count == 1:
-            redis_conn.expire(hint_key, HINT_LIMIT_TTL_SEC)
-        if hint_count > HINT_DAILY_LIMIT:
-            raise HTTPException(
-                status_code=status.HTTP_429_TOO_MANY_REQUESTS,
-                detail=f"Достигнут лимит {HINT_DAILY_LIMIT} подсказок ИИ по этой задаче за сутки.",
-            )
+        _enforce_rate_limit(
+            f"hint_limit:{current_user_id}:{problem_id}",
+            HINT_DAILY_LIMIT,
+            HINT_LIMIT_TTL_SEC,
+            f"Достигнут лимит {HINT_DAILY_LIMIT} подсказок ИИ по этой задаче за сутки.",
+        )
 
         problem_path = os.path.join(PROBLEMS_DIR, f"problem_{problem_id}")
         statement_path = os.path.join(problem_path, "statement_ru.md")
@@ -424,10 +431,9 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
     except HTTPException:
         raise
-    except Exception as e:
-        import traceback
+    except Exception:
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 def _db_get_submission(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -444,12 +450,10 @@ def _db_get_submission(submission_id: int):
 
 @app.get("/submission/{id}")
 async def get_submission(id: int, current_user_id: int = Depends(get_current_user_id)):
-    row = await run_in_threadpool(_db_get_submission, id)
-    if not row:
-        raise HTTPException(status_code=404, detail="Посылка не найдена")
-    if row[1] != current_user_id:
-        raise HTTPException(status_code=403, detail="Нет доступа")
     try:
+        row = await run_in_threadpool(_db_get_submission, id)
+        if not row or row[1] != current_user_id:
+            raise HTTPException(status_code=404, detail="Посылка не найдена")
         return {
             "id": row[0],
             "user_id": row[1],
@@ -462,11 +466,11 @@ async def get_submission(id: int, current_user_id: int = Depends(get_current_use
             "max_memory_kb": row[8],
             "compile_error": row[9]
         }
-
-    except Exception as e:
-        if isinstance(e, HTTPException):
-            raise e
-        raise HTTPException(status_code=500, detail=str(e))
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 @app.get("/problems/random", response_model=ProblemBrief)
 async def get_random_problem(
@@ -483,10 +487,9 @@ async def get_random_problem(
         }
     except HTTPException:
         raise
-    except Exception as e:
-        import traceback
+    except Exception:
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 @app.get("/problems", response_model=ProblemsListResponse)
 async def list_problems(
@@ -517,10 +520,9 @@ async def list_problems(
         )
     except HTTPException:
         raise
-    except Exception as e:
-        import traceback
+    except Exception:
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 @app.get("/problems/{cf_id}", response_model=ProblemFull)
 async def get_problem(cf_id: str):
@@ -541,10 +543,9 @@ async def get_problem(cf_id: str):
         )
     except HTTPException:
         raise
-    except Exception as e:
-        import traceback
+    except Exception:
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 def _db_register_user(telegram_id: int, username: str | None):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -591,8 +592,9 @@ async def get_my_stats(current_user_id: int = Depends(get_current_user_id)):
     try:
         stats = await run_in_threadpool(_db_get_user_stats, current_user_id)
         return stats
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 def _db_check_user_exists(telegram_id: int):
         with get_db_connection() as conn, conn.cursor() as cursor:
@@ -650,8 +652,32 @@ async def get_users_to_remind():
     try:
         rows = await run_in_threadpool(_db_get_users_to_remind)
         return [{"telegram_id": r[0], "username": r[1], "streak": r[2]} for r in rows]
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+def _get_client_ip(request: Request) -> str:
+    cf_ip = request.headers.get("cf-connecting-ip")
+    if cf_ip:
+        return cf_ip.strip()
+    return request.client.host if request.client else "unknown"
+
+
+def _enforce_rate_limit(key: str, limit: int, ttl_sec: int, detail: str):
+    count = redis_conn.incr(key)
+    if count == 1 or redis_conn.ttl(key) == -1:
+        redis_conn.expire(key, ttl_sec)
+    if count > limit:
+        raise HTTPException(status_code=status.HTTP_429_TOO_MANY_REQUESTS, detail=detail)
+
+
+def _store_unique_code(prefix: str, value: str, ttl_sec: int) -> str:
+    for _ in range(5):
+        code = generate_one_time_code()
+        if redis_conn.set(f"{prefix}:{code}", value, ex=ttl_sec, nx=True):
+            return code
+    raise HTTPException(status_code=503, detail="Не удалось создать код. Попробуй еще раз.")
 
 
 def _check_auth_rate_limit(client_ip: str):
@@ -734,14 +760,13 @@ async def get_me(current_user_id: int = Depends(get_current_user_id)):
 
 @app.post("/auth/bot-code", dependencies=[Depends(verify_bot_secret)])
 async def create_bot_login_code(current_user_id: int = Depends(get_current_user_id)):
-    code = generate_one_time_code()
-    redis_conn.set(f"auth_code:{code}", str(current_user_id), ex=AUTH_CODE_TTL_SEC)
+    code = _store_unique_code("auth_code", str(current_user_id), AUTH_CODE_TTL_SEC)
     return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
 
 
 @app.post("/auth/login-code")
 async def login_with_code(data: CodeLoginRequest, request: Request):
-    client_ip = request.client.host if request.client else "unknown"
+    client_ip = _get_client_ip(request)
     _check_auth_rate_limit(client_ip)
 
     code = data.code.strip()
@@ -771,7 +796,14 @@ async def login_with_code(data: CodeLoginRequest, request: Request):
 
 
 @app.post("/auth/register", status_code=status.HTTP_201_CREATED)
-async def register_web_user(data: WebRegisterRequest):
+async def register_web_user(data: WebRegisterRequest, request: Request):
+    client_ip = _get_client_ip(request)
+    _enforce_rate_limit(
+        f"register_limit:{client_ip}",
+        REGISTER_HOURLY_LIMIT,
+        REGISTER_LIMIT_TTL_SEC,
+        "Слишком много регистраций. Попробуй позже.",
+    )
     pw_hash = hash_password(data.password)
     row = await run_in_threadpool(_db_register_web_user, data.username, pw_hash)
     if not row:
@@ -790,7 +822,7 @@ async def register_web_user(data: WebRegisterRequest):
 
 @app.post("/auth/login")
 async def login_web_user(data: WebLoginRequest, request: Request):
-    client_ip = request.client.host if request.client else "unknown"
+    client_ip = _get_client_ip(request)
     _check_auth_rate_limit(client_ip)
 
     row = await run_in_threadpool(_db_get_user_by_username, data.username.strip())
@@ -811,8 +843,7 @@ async def login_web_user(data: WebLoginRequest, request: Request):
 
 @app.post("/auth/link-telegram-code")
 async def create_link_telegram_code(current_user_id: int = Depends(get_current_user_id)):
-    code = generate_one_time_code()
-    redis_conn.set(f"tg_link:{code}", str(current_user_id), ex=AUTH_CODE_TTL_SEC)
+    code = _store_unique_code("tg_link", str(current_user_id), AUTH_CODE_TTL_SEC)
     return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
 
 

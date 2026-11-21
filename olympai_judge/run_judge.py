@@ -110,7 +110,6 @@ def compile_source(
                     "-p100",
                     "--env=PATH=/usr/bin",
                     "-d", "/usr",
-                    "-d", "/etc",
                     "-d", "/lib=/usr/lib",
                     "-d", "/lib64=/usr/lib",
                     "-t", "15",
@@ -138,8 +137,10 @@ def compile_source(
 
         error_text = "Compilation failed."
         if os.path.exists(err_log_in_box):
-            with open(err_log_in_box, "r", encoding="utf-8") as f:
-                error_text = f.read()
+            with open(err_log_in_box, "r", encoding="utf-8", errors="replace") as f:
+                error_text = f.read(2001)
+                if len(error_text) > 2000:
+                    error_text = error_text[:2000] + "\n...[вывод компилятора обрезан]"
 
         subprocess.run(
             ["isolate", "-b", f"{box_id}", "--cg", "--cleanup"],

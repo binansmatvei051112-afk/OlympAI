@@ -32,21 +32,22 @@ class PromptInjectionGuard:
             stripped = line.strip()
             is_comment = stripped.startswith(cls.COMMENT_PREFIXES)
 
-            if is_comment:
-                for pattern in cls.PATTERNS:
-                    if re.search(pattern, line):
-                        threats.append(f"L{i}: {stripped[:60]}...")
+            for pattern in cls.PATTERNS:
+                if re.search(pattern, line):
+                    threats.append(f"L{i}: {stripped[:60]}...")
+                    if is_comment:
                         indent = len(line) - len(line.lstrip())
                         if stripped.startswith('#'):
                             line = ' ' * indent + '# [фильтровано]'
                         else:
                             line = ' ' * indent + '// [фильтровано]'
                         break
+                    line = re.sub(pattern, '[фильтровано]', line)
             cleaned.append(line)
 
         warning = None
         if threats:
-            warning = f"⚠️ Обнаружено {len(threats)} подозрительных комментариев. Попытки обхода фиксируются."
+            warning = f"Обнаружено подозрительных фрагментов: {len(threats)}. Попытки обхода фиксируются."
 
         return SecurityScan(
             is_safe=len(threats) == 0,
