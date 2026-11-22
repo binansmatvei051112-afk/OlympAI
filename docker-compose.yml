@@ -34,19 +34,6 @@ services:
 
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --app-dir olympai-backend
 
-  cloudflared:
-    image: cloudflare/cloudflared:latest
-    container_name: olympai_tunnel
-    profiles: ["tunnel"]
-    restart: always
-    network_mode: host
-    # Быстрый HTTPS-туннель без домена (ссылку смотри в: docker logs olympai_tunnel)
-    command: tunnel --no-autoupdate --url http://127.0.0.1:8000
-    # Когда подключишь свой домен в Cloudflare Zero Trust, замени command выше на:
-    # command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
-    depends_on:
-      - backend
-
   bot:
     build:
       context: .
