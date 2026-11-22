@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   getCustomRun,
   getHint,
+  getMySubmissions,
   getProblem,
   getSubmission,
   runCustomCode,
@@ -69,6 +70,16 @@ function renderFormattedParagraph(paragraph, keyPrefix) {
         if (seg.type === 'text') {
           return <span key={`${keyPrefix}-t-${i}`}>{seg.value}</span>;
         }
+        if (seg.type === 'bold') {
+          return <strong key={`${keyPrefix}-b-${i}`}>{seg.value}</strong>;
+        }
+        if (seg.type === 'italic') {
+          return (
+            <em key={`${keyPrefix}-i-${i}`} className="stmt-var">
+              {seg.value}
+            </em>
+          );
+        }
         return (
           <span key={`${keyPrefix}-m-${i}`} className="math-inline">
             {seg.tokens.map((tok, j) => {
@@ -117,9 +128,22 @@ function formatSeconds(sec) {
   return `${Number(sec).toFixed(3)} с`;
 }
 
+function formatShortTime(iso) {
+  if (!iso) return '';
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return '';
+  return date.toLocaleString('ru-RU', {
+    day: '2-digit',
+    month: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+}
+
 export function ProblemWorkspace({
   cfId,
   user,
+  isSolved = false,
   onBack,
   onRequireAuth,
   onSolved,
@@ -158,6 +182,9 @@ export function ProblemWorkspace({
   const [customRunning, setCustomRunning] = useState(false);
   const [customError, setCustomError] = useState('');
   const [customResult, setCustomResult] = useState(null);
+
+  const [historyNonce, setHistoryNonce] = useState(0);
+  const [historyItems, setHistoryItems] = useState([]);
 
   const fileInputRef = useRef(null);
   const pollTimerRef = useRef(null);
@@ -212,6 +239,25 @@ export function ProblemWorkspace({
       clearCustomPollTimer();
     };
   }, []);
+
+  useEffect(() => {
+    if (!user) return undefined;
+    let cancelled = false;
+
+    getMySubmissions({ problemId: cfId, limit: 8 })
+      .then((data) => {
+        if (!cancelled) {
+          setHistoryItems(data.submissions || []);
+        }
+      })
+      .catch(() => {
+        /* non-blocking history fetch */
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [cfId, user, historyNonce]);
 
   const activeStmtLang = useMemo(() => {
     if (!problem) return stmtLang;
@@ -311,6 +357,7 @@ export function ProblemWorkspace({
         setSubmission(sub);
 
         if (sub.status === 'done') {
+          setHistoryNonce((n) => n + 1);
           if (sub.verdict === 'OK' && solvedNotifiedRef.current !== submissionId) {
             solvedNotifiedRef.current = submissionId;
             onSolved();
@@ -567,6 +614,12 @@ export function ProblemWorkspace({
                     <span className="problem-cf-id">{problem.cf_id}</span>
                     {problem.rating && (
                       <span className="rating-badge rating-expert">{problem.rating}</span>
+                    )}
+                    {isSolved && (
+                      <span className="solved-pill">
+                        <IconCheckCircle size={13} />
+                        <span>Решено</span>
+                      </span>
                     )}
                   </div>
                   <h1 className="statement-title">
@@ -1032,7 +1085,11 @@ export function ProblemWorkspace({
                       </span>
                       <span className="mentor-label">Разбор от ИИ-наставника</span>
                     </div>
-                    <span className="mentor-badge">Без готового кода</span>
+                    <span className="mentor-badge">
+                      {hintData.hints_used && hintData.hints_limit
+                        ? `Подсказка ${hintData.hints_used} / ${hintData.hints_limit}`
+                        : 'Без готового кода'}
+                    </span>
                   </div>
 
                   {hintData.warning && (
@@ -1043,6 +1100,33 @@ export function ProblemWorkspace({
                   )}
 
                   <div className="mentor-body">{renderHintContent(hintData.hint)}</div>
+                </div>
+              )}
+
+              {/* ===== SUBMISSION HISTORY ===== */}
+              {user && historyItems.length > 0 && (
+                <div className="workspace-panel history-card">
+                  <div className="history-head">
+                    <span>Твои посылки по задаче</span>
+                    <span className="history-count">{historyItems.length}</span>
+                  </div>
+                  <div className="history-list">
+                    {historyItems.map((item) => {
+                      const tone = VERDICT_META[item.verdict]?.tone || 'pending';
+                      return (
+                        <div key={item.id} className="history-row">
+                          <span className={`history-verdict history-verdict-${tone}`}>
+                            {item.verdict || item.status}
+                          </span>
+                          <span className="history-lang">{item.language}</span>
+                          <span className="history-metrics">
+                            {formatSeconds(item.max_time)} · {formatMemoryKb(item.max_memory_kb)}
+                          </span>
+                          <span className="history-date">{formatShortTime(item.created_at)}</span>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               )}
             </section>

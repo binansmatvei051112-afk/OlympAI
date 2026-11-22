@@ -112,6 +112,17 @@ export function getMyStats() {
   return apiRequest('/users/me/stats');
 }
 
+export function getMySolved() {
+  return apiRequest('/users/me/solved');
+}
+
+export function getMySubmissions({ problemId, limit = 15 } = {}) {
+  const params = new URLSearchParams();
+  params.set('limit', String(limit));
+  if (problemId) params.set('problem_id', problemId);
+  return apiRequest(`/users/me/submissions?${params.toString()}`);
+}
+
 /* ===== PROBLEMS ===== */
 export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag, search } = {}) {
   const params = new URLSearchParams();

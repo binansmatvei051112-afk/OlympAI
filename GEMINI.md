@@ -12,13 +12,14 @@
 - **Линтер и CI:** перед завершением правок в Python обязательно проверять `.venv/bin/ruff check .` (должно быть 0 ошибок, иначе упадёт GitLab CI).
 
 ## 3. Структура репозитория
-- `olympai-backend/main.py` — FastAPI API (задачи, посылки, ИИ-подсказки, пользователи, авторизация, CORS, rate limit).
+- `olympai-backend/main.py` — FastAPI API (задачи с поиском `search`, посылки, Custom Run `/run`, история `/users/me/submissions`, решённые `/users/me/solved`, ИИ-подсказки с `hints_used`/`hints_limit`, авторизация, CORS, rate limit).
 - `olympai-backend/auth.py` — гибридная авторизация (`JWT Bearer` + `X-Bot-Secret`/`X-Telegram-Id`), хеширование паролей (`scrypt`), генерация одноразовых кодов.
-- `olympai_judge/run_judge.py` — компиляция C++ и запуск решений в `isolate` (`cgroups v2`), парсинг `meta.txt`, вердикты.
-- `olympai_judge/tasks.py` — RQ-воркер (`judge_task`), обновление вердиктов и `current_streak` в PostgreSQL.
-- `olympai_judge/security.py` — `PromptInjectionGuard` (фильтрация промпт-инъекций в коде и логах компилятора).
-- `bot/` — Telegram-бот (`aiogram 3` + `APScheduler` для напоминаний о стрике в 20:00 `Asia/Irkutsk`).
-- `olympai-frontend/` — веб-интерфейс (React 19 + Vite 8).
+- `olympai_judge/run_judge.py` — компиляция C++ и запуск решений/Custom Run в `isolate` (`cgroups v2`), парсинг `meta.txt`, вердикты.
+- `olympai_judge/tasks.py` — RQ-задачи (`judge_task`, `custom_run_task`), обновление вердиктов и `current_streak` в PostgreSQL.
+- `olympai_judge/worker.py` — устойчивый раннер RQ-воркеров (`socket_keepalive`, `health_check_interval=30`, автопереподключение при разрыве Valkey).
+- `olympai_judge/security.py` — `PromptInjectionGuard` (фильтрация промпт-инъекций в комментариях, строковых литералах кода и логах компилятора).
+- `bot/` — Telegram-бот (`aiogram 3` + `APScheduler` для напоминаний о стрике в 20:00 `Asia/Irkutsk`; команды `/start`, `/login`, `/link`, `/stats`, `/task`).
+- `olympai-frontend/` — веб-интерфейс (React 19 + Vite 8, hash-роутинг `#/`, `#/problems`, `#/problem/<cf_id>`, без эмодзи, собственный SVG-логотип).
 - `scripts/` — парсер Codeforces и импортёр в БД (`writer_db.py`).
 - `problems/` — 3 500 задач (`problem_<cf_id>/meta.json`, `statement_ru.md`, `statement_en.md`, `tests/*.in|out`).
 - `init_db.py` — инициализация таблиц PostgreSQL (`users`, `submissions`, `problems`).

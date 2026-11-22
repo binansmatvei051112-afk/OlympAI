@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { requestLinkTelegramCode } from '../api';
+import { getMySubmissions, requestLinkTelegramCode } from '../api';
 import {
   IconAlert,
+  IconArrowRight,
   IconCheckCircle,
   IconClose,
   IconCopy,
@@ -12,19 +13,41 @@ import {
   IconUser,
 } from './Icons';
 
+function getVerdictTone(verdict) {
+  if (verdict === 'OK') return 'ok';
+  if (verdict === 'TLE' || verdict === 'MLE' || verdict === 'CE') return 'warn';
+  if (verdict === 'WA' || verdict === 'RE' || verdict === 'SE') return 'fail';
+  return 'pending';
+}
+
 function formatTimer(seconds) {
   const mins = Math.floor(seconds / 60);
   const secs = seconds % 60;
   return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
-export function ProfileModal({ user, stats, onClose, onRefresh, onLogout }) {
+export function ProfileModal({ user, stats, onClose, onRefresh, onOpenProblem, onLogout }) {
   const [linkCode, setLinkCode] = useState(null);
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [loadingCode, setLoadingCode] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState('');
+  const [recentSubs, setRecentSubs] = useState([]);
+
+  useEffect(() => {
+    let cancelled = false;
+    getMySubmissions({ limit: 6 })
+      .then((data) => {
+        if (!cancelled) setRecentSubs(data.submissions || []);
+      })
+      .catch(() => {
+        /* ignore non-blocking history error */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -202,6 +225,29 @@ export function ProfileModal({ user, stats, onClose, onRefresh, onLogout }) {
           <div className="alert-error" role="alert">
             <IconAlert size={16} />
             <span>{error}</span>
+          </div>
+        )}
+
+        {recentSubs.length > 0 && (
+          <div className="profile-history">
+            <div className="profile-history-title">Последние посылки</div>
+            <div className="history-list">
+              {recentSubs.map((sub) => (
+                <button
+                  key={sub.id}
+                  type="button"
+                  className="history-row history-row-btn"
+                  onClick={() => onOpenProblem?.(sub.problem_id)}
+                >
+                  <span className={`history-verdict history-verdict-${getVerdictTone(sub.verdict)}`}>
+                    {sub.verdict || sub.status}
+                  </span>
+                  <span className="history-problem-id">{sub.problem_id}</span>
+                  <span className="history-problem-name">{sub.problem_name}</span>
+                  <IconArrowRight size={14} />
+                </button>
+              ))}
+            </div>
           </div>
         )}
 

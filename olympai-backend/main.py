@@ -506,7 +506,7 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
                 "hint": "Твой код полностью верный и успешно прошёл все тесты задачи! Помощь ИИ-наставника здесь не требуется — смело переходи к следующей задаче."
             }
 
-        _enforce_rate_limit(
+        hints_used = _enforce_rate_limit(
             f"hint_limit:{current_user_id}:{problem_id}",
             HINT_DAILY_LIMIT,
             HINT_LIMIT_TTL_SEC,
@@ -560,19 +560,16 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
         )
 
-        if scan.warning is None:
-            return {
+        result = {
             "submission_id": id,
             "verdict": verdict,
-            "hint": response.choices[0].message.content
+            "hint": response.choices[0].message.content,
+            "hints_used": hints_used,
+            "hints_limit": HINT_DAILY_LIMIT,
         }
-        else:
-            return {
-                "submission_id": id,
-                "verdict": verdict,
-                "hint": response.choices[0].message.content,
-                "warning": scan.warning
-            }
+        if scan.warning is not None:
+            result["warning"] = scan.warning
+        return result
 
     except HTTPException:
         raise
@@ -811,12 +808,13 @@ def _get_client_ip(request: Request) -> str:
     return request.client.host if request.client else "unknown"
 
 
-def _enforce_rate_limit(key: str, limit: int, ttl_sec: int, detail: str):
+def _enforce_rate_limit(key: str, limit: int, ttl_sec: int, detail: str) -> int:
     count = redis_conn.incr(key)
     if count == 1 or redis_conn.ttl(key) == -1:
         redis_conn.expire(key, ttl_sec)
     if count > limit:
         raise HTTPException(status_code=status.HTTP_429_TOO_MANY_REQUESTS, detail=detail)
+    return int(count)
 
 
 def _store_unique_code(prefix: str, value: str, ttl_sec: int) -> str:
@@ -903,6 +901,95 @@ async def get_me(current_user_id: int = Depends(get_current_user_id)):
         "username": row[1],
         "has_telegram": row[2] is not None,
     }
+
+
+def _db_get_solved_ids(user_id: int) -> list[str]:
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "SELECT DISTINCT problem_id FROM submissions WHERE user_id = %s AND verdict = 'OK'",
+            (user_id,),
+        )
+        return [row[0] for row in cursor.fetchall()]
+
+
+def _db_get_user_submissions(user_id: int, problem_id: str | None, limit: int):
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        if problem_id:
+            cursor.execute(
+                """
+                SELECT s.id, s.problem_id, COALESCE(p.name_ru, p.name_en, s.problem_id),
+                       s.language, s.status, s.verdict, s.failed_test,
+                       s.max_time, s.max_memory_kb, s.created_at
+                FROM submissions s
+                LEFT JOIN problems p ON p.cf_id = s.problem_id
+                WHERE s.user_id = %s AND s.problem_id = %s
+                ORDER BY s.created_at DESC
+                LIMIT %s
+                """,
+                (user_id, problem_id, limit),
+            )
+        else:
+            cursor.execute(
+                """
+                SELECT s.id, s.problem_id, COALESCE(p.name_ru, p.name_en, s.problem_id),
+                       s.language, s.status, s.verdict, s.failed_test,
+                       s.max_time, s.max_memory_kb, s.created_at
+                FROM submissions s
+                LEFT JOIN problems p ON p.cf_id = s.problem_id
+                WHERE s.user_id = %s
+                ORDER BY s.created_at DESC
+                LIMIT %s
+                """,
+                (user_id, limit),
+            )
+        return cursor.fetchall()
+
+
+@app.get("/users/me/solved")
+async def get_my_solved(current_user_id: int = Depends(get_current_user_id)):
+    try:
+        solved_ids = await run_in_threadpool(_db_get_solved_ids, current_user_id)
+        return {"solved_ids": solved_ids}
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.get("/users/me/submissions")
+async def get_my_submissions(
+    problem_id: str | None = None,
+    limit: int = 20,
+    current_user_id: int = Depends(get_current_user_id),
+):
+    if problem_id:
+        validate_cf_id(problem_id)
+    safe_limit = max(1, min(limit, 50))
+    try:
+        rows = await run_in_threadpool(
+            _db_get_user_submissions, current_user_id, problem_id, safe_limit
+        )
+        return {
+            "submissions": [
+                {
+                    "id": r[0],
+                    "problem_id": r[1],
+                    "problem_name": r[2],
+                    "language": r[3],
+                    "status": r[4],
+                    "verdict": r[5],
+                    "failed_test": r[6],
+                    "max_time": r[7],
+                    "max_memory_kb": r[8],
+                    "created_at": r[9].isoformat() if r[9] else None,
+                }
+                for r in rows
+            ]
+        }
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 
 @app.post("/auth/bot-code", dependencies=[Depends(verify_bot_secret)])

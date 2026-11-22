@@ -87,7 +87,35 @@ export function tokenizeMath(rawMath) {
 }
 
 /**
- * Splits a paragraph string into plain text and inline math ($$$...$$$) segments.
+ * Splits plain text into text, bold (**...**), and italic/variable (*...*) segments.
+ */
+function splitInlineMarkdown(text) {
+  const parts = [];
+  const regex = /\*\*([^*\n]+?)\*\*|\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*/g;
+  let lastIndex = 0;
+  let match;
+
+  while ((match = regex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push({ type: 'text', value: text.slice(lastIndex, match.index) });
+    }
+    if (match[1] !== undefined) {
+      parts.push({ type: 'bold', value: match[1] });
+    } else if (match[2] !== undefined) {
+      parts.push({ type: 'italic', value: match[2] });
+    }
+    lastIndex = regex.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push({ type: 'text', value: text.slice(lastIndex) });
+  }
+
+  return parts;
+}
+
+/**
+ * Splits a paragraph string into plain text, markdown emphasis, and inline math ($$$...$$$).
  */
 export function splitMathParagraph(paragraph) {
   const parts = [];
@@ -97,14 +125,14 @@ export function splitMathParagraph(paragraph) {
 
   while ((match = regex.exec(paragraph)) !== null) {
     if (match.index > lastIndex) {
-      parts.push({ type: 'text', value: paragraph.slice(lastIndex, match.index) });
+      parts.push(...splitInlineMarkdown(paragraph.slice(lastIndex, match.index)));
     }
     parts.push({ type: 'math', tokens: tokenizeMath(match[1]) });
     lastIndex = regex.lastIndex;
   }
 
   if (lastIndex < paragraph.length) {
-    parts.push({ type: 'text', value: paragraph.slice(lastIndex) });
+    parts.push(...splitInlineMarkdown(paragraph.slice(lastIndex)));
   }
 
   return parts;

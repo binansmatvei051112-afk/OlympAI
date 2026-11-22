@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useState } from 'react';
-import { clearToken, getMe, getMyStats, getToken } from './api';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { clearToken, getMe, getMySolved, getMyStats, getToken } from './api';
 import './App.css';
 import { AuthModal } from './components/AuthModal';
 import { IconClose } from './components/Icons';
@@ -9,19 +9,36 @@ import { ProblemList } from './components/ProblemList';
 import { ProblemWorkspace } from './components/ProblemWorkspace';
 import { ProfileModal } from './components/ProfileModal';
 
+function parseHashRoute() {
+  const raw = window.location.hash.replace(/^#/, '') || '/';
+  if (raw === '/problems') {
+    return { screen: 'problems', problemId: null };
+  }
+  const problemMatch = raw.match(/^\/problem\/([0-9]{1,5}[A-Za-z][0-9]?)$/);
+  if (problemMatch) {
+    return { screen: 'workspace', problemId: problemMatch[1].toUpperCase() };
+  }
+  return { screen: 'landing', problemId: null };
+}
+
 function App() {
-  const [screen, setScreen] = useState('landing');
-  const [selectedProblemId, setSelectedProblemId] = useState(null);
+  const [route, setRoute] = useState(() => parseHashRoute());
+  const screen = route.screen;
+  const selectedProblemId = route.problemId;
   const [user, setUser] = useState(null);
   const [stats, setStats] = useState(null);
+  const [solvedIds, setSolvedIds] = useState([]);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [profileModalOpen, setProfileModalOpen] = useState(false);
   const [notice, setNotice] = useState(null);
+
+  const solvedSet = useMemo(() => new Set(solvedIds), [solvedIds]);
 
   const handleUnauthorized = useCallback(() => {
     clearToken();
     setUser(null);
     setStats(null);
+    setSolvedIds([]);
     setProfileModalOpen(false);
     setAuthModalOpen(true);
     setNotice('Сессия истекла — войди в аккаунт снова.');
@@ -31,13 +48,19 @@ function App() {
     if (!getToken()) {
       setUser(null);
       setStats(null);
+      setSolvedIds([]);
       return;
     }
 
     try {
-      const [meData, statsData] = await Promise.all([getMe(), getMyStats()]);
+      const [meData, statsData, solvedData] = await Promise.all([
+        getMe(),
+        getMyStats(),
+        getMySolved().catch(() => ({ solved_ids: [] })),
+      ]);
       setUser(meData);
       setStats(statsData);
+      setSolvedIds(solvedData.solved_ids || []);
     } catch (err) {
       if (err.status === 401) {
         handleUnauthorized();
@@ -49,11 +72,16 @@ function App() {
     if (!getToken()) return undefined;
     let cancelled = false;
 
-    Promise.all([getMe(), getMyStats()])
-      .then(([meData, statsData]) => {
+    Promise.all([
+      getMe(),
+      getMyStats(),
+      getMySolved().catch(() => ({ solved_ids: [] })),
+    ])
+      .then(([meData, statsData, solvedData]) => {
         if (!cancelled) {
           setUser(meData);
           setStats(statsData);
+          setSolvedIds(solvedData.solved_ids || []);
         }
       })
       .catch((err) => {
@@ -61,6 +89,7 @@ function App() {
           clearToken();
           setUser(null);
           setStats(null);
+          setSolvedIds([]);
           setNotice('Сессия истекла — войди в аккаунт снова.');
         }
       });
@@ -75,10 +104,15 @@ function App() {
     setAuthModalOpen(false);
     setNotice(`Добро пожаловать, ${userData.username}.`);
     try {
-      const statsData = await getMyStats();
+      const [statsData, solvedData] = await Promise.all([
+        getMyStats(),
+        getMySolved().catch(() => ({ solved_ids: [] })),
+      ]);
       setStats(statsData);
+      setSolvedIds(solvedData.solved_ids || []);
     } catch {
       setStats({ streak: 0, solved: 0, rank: 'Новичок' });
+      setSolvedIds([]);
     }
   };
 
@@ -86,25 +120,39 @@ function App() {
     clearToken();
     setUser(null);
     setStats(null);
+    setSolvedIds([]);
     setProfileModalOpen(false);
     setNotice('Ты вышел из аккаунта.');
   };
 
-  const goToHome = () => {
-    setScreen('landing');
+  useEffect(() => {
+    const onHashChange = () => {
+      setRoute(parseHashRoute());
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const navigateHash = (nextHash) => {
+    if (window.location.hash !== nextHash) {
+      window.location.hash = nextHash;
+    } else {
+      setRoute(parseHashRoute());
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const goToHome = () => {
+    navigateHash('#/');
   };
 
   const goToCatalog = () => {
-    setScreen('problems');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    navigateHash('#/problems');
   };
 
   const handleSelectProblem = (problem) => {
-    setSelectedProblemId(problem.cf_id);
-    setScreen('workspace');
     setNotice(null);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    navigateHash(`#/problem/${problem.cf_id}`);
   };
 
   return (
@@ -127,13 +175,16 @@ function App() {
         />
       )}
 
-      {screen === 'problems' && <ProblemList onSelectProblem={handleSelectProblem} />}
+      {screen === 'problems' && (
+        <ProblemList solvedSet={solvedSet} onSelectProblem={handleSelectProblem} />
+      )}
 
       {screen === 'workspace' && selectedProblemId && (
         <ProblemWorkspace
           key={selectedProblemId}
           cfId={selectedProblemId}
           user={user}
+          isSolved={solvedSet.has(selectedProblemId)}
           onBack={goToCatalog}
           onRequireAuth={() => setAuthModalOpen(true)}
           onSolved={refreshSession}
@@ -154,6 +205,10 @@ function App() {
           stats={stats}
           onClose={() => setProfileModalOpen(false)}
           onRefresh={refreshSession}
+          onOpenProblem={(cfId) => {
+            setProfileModalOpen(false);
+            handleSelectProblem({ cf_id: cfId });
+          }}
           onLogout={handleLogout}
         />
       )}

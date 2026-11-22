@@ -3,6 +3,7 @@ import { getProblems, getRandomProblem } from '../api';
 import {
   IconAlert,
   IconArrowRight,
+  IconCheckCircle,
   IconChevronLeft,
   IconChevronRight,
   IconClose,
@@ -83,7 +84,7 @@ function getRatingTier(rating) {
   return 'rating-master';
 }
 
-export function ProblemList({ onSelectProblem }) {
+export function ProblemList({ solvedSet, onSelectProblem }) {
   const [draftSearch, setDraftSearch] = useState('');
   const [draftMin, setDraftMin] = useState('');
   const [draftMax, setDraftMax] = useState('');
@@ -444,13 +445,14 @@ export function ProblemList({ onSelectProblem }) {
                   const showSubEn = problem.name_ru && problem.name_en && problem.name_ru !== problem.name_en;
                   const visibleTags = (problem.tags_ru || []).slice(0, 3);
                   const hiddenTagsCount = Math.max(0, (problem.tags_ru || []).length - 3);
+                  const isSolved = solvedSet?.has(problem.cf_id);
 
                   return (
                     <div
                       key={problem.cf_id}
                       role="button"
                       tabIndex={0}
-                      className="problem-row"
+                      className={`problem-row ${isSolved ? 'problem-row-solved' : ''}`}
                       onClick={() => onSelectProblem(problem)}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
@@ -459,7 +461,14 @@ export function ProblemList({ onSelectProblem }) {
                         }
                       }}
                     >
-                      <span className="problem-cf-id">{problem.cf_id}</span>
+                      <span className="problem-cf-id">
+                        {isSolved && (
+                          <span className="solved-dot" title="Задача решена">
+                            <IconCheckCircle size={14} />
+                          </span>
+                        )}
+                        <span>{problem.cf_id}</span>
+                      </span>
 
                       <div className="problem-name-cell">
                         <span className="problem-name-ru">{title}</span>
