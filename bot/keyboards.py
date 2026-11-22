@@ -4,6 +4,7 @@ from aiogram.types import (
     KeyboardButton,
     ReplyKeyboardMarkup,
 )
+from config import SITE_URL
 
 
 def get_main_menu():
@@ -16,7 +17,7 @@ def get_main_menu():
     )
 
 def get_site_button(cf_id: str):
-    url = f"https://olympai.ru/problem/{cf_id}"
+    url = f"{SITE_URL}/#/problem/{cf_id}"
     return InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🚀 Решить на сайте", url=url)]
     ])

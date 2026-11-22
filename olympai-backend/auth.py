@@ -91,3 +91,16 @@ async def get_current_user_id(
             raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Невалидный токен")
 
     raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Требуется авторизация")
+
+
+async def get_optional_user_id(
+    creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
+    x_bot_secret: Annotated[str | None, Header()] = None,
+    x_telegram_id: Annotated[int | None, Header()] = None,
+) -> int | None:
+    if creds is None and x_bot_secret is None:
+        return None
+    try:
+        return await get_current_user_id(creds, x_bot_secret, x_telegram_id)
+    except HTTPException:
+        return None

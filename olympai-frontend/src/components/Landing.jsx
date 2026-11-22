@@ -3,6 +3,7 @@ import {
   IconActivity,
   IconAlert,
   IconArrowRight,
+  IconChart,
   IconLayers,
   IconMentor,
   IconSandbox,
@@ -79,7 +80,7 @@ const STEPS = [
   },
 ];
 
-export function Landing({ onAuthClick, onStartClick }) {
+export function Landing({ user, onAuthClick, onStartClick, onProgressClick }) {
   return (
     <main id="top" className="landing">
       {/* ===== HERO ===== */}
@@ -104,18 +105,31 @@ export function Landing({ onAuthClick, onStartClick }) {
 
             <div className="hero-actions">
               <button type="button" className="btn btn-primary btn-lg" onClick={onStartClick}>
-                <span>Начать решать</span>
+                <span>{user ? 'Продолжить решать' : 'Начать решать'}</span>
                 <IconArrowRight size={17} />
               </button>
-              <button type="button" className="btn btn-secondary btn-lg" onClick={onAuthClick}>
-                <IconTelegram size={17} />
-                <span>Войти в аккаунт</span>
-              </button>
+              {user ? (
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-lg"
+                  onClick={onProgressClick}
+                >
+                  <IconChart size={17} />
+                  <span>Мой прогресс</span>
+                </button>
+              ) : (
+                <button type="button" className="btn btn-secondary btn-lg" onClick={onAuthClick}>
+                  <IconTelegram size={17} />
+                  <span>Войти в аккаунт</span>
+                </button>
+              )}
             </div>
 
-            <p className="hero-footnote">
-              Поддержка входа через Telegram-бота и отдельной регистрации на сайте.
-            </p>
+            {!user && (
+              <p className="hero-footnote">
+                Поддержка входа через Telegram-бота и отдельной регистрации на сайте.
+              </p>
+            )}
           </div>
 
           {/* ===== IDE & MENTOR PREVIEW ===== */}

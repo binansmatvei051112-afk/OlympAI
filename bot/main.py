@@ -7,7 +7,7 @@ from aiogram.enums import ParseMode
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from api_client import get_users_to_remind
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
-from config import BOT_TOKEN
+from config import BOT_TOKEN, SITE_URL
 from handlers import help, start, stats, tasks
 
 logging.basicConfig(level=logging.INFO)
@@ -31,7 +31,7 @@ async def send_reminders(bot: Bot):
         try:
             await bot.send_message(tg_id, text, parse_mode="HTML", reply_markup=InlineKeyboardMarkup(
                     inline_keyboard=[
-                        [InlineKeyboardButton(text="🌐 Открыть сайт", url="https://gitlab.com/olympai-group/olympai")]
+                        [InlineKeyboardButton(text="🌐 Открыть сайт", url=SITE_URL)]
                     ]
                 ))
         except Exception as e:

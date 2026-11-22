@@ -312,3 +312,14 @@ export function IconUpload({ size = 15 }) {
     </svg>
   );
 }
+
+export function IconChart({ size = 16 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 20H20" />
+      <rect x="6" y="12" width="3" height="8" rx="1" />
+      <rect x="11" y="7" width="3" height="13" rx="1" />
+      <rect x="16" y="4" width="3" height="16" rx="1" />
+    </svg>
+  );
+}

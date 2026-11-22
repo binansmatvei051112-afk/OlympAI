@@ -13,6 +13,7 @@ export function Navbar({
   stats,
   onGoHome,
   onGoCatalog,
+  onGoProgress,
   onAuthClick,
   onProfileClick,
   onLogout,
@@ -43,12 +44,13 @@ export function Navbar({
           >
             Каталог задач
           </button>
-          {screen === 'landing' && (
-            <>
-              <a href="#features">Возможности</a>
-              <a href="#workflow">Как работает</a>
-            </>
-          )}
+          <button
+            type="button"
+            className={`nav-link-btn ${screen === 'progress' ? 'nav-link-active' : ''}`}
+            onClick={onGoProgress}
+          >
+            Прогресс
+          </button>
         </nav>
 
         <div className="nav-actions">
@@ -97,6 +99,31 @@ export function Navbar({
           )}
         </div>
       </div>
+
+      {/* Mobile compact navigation */}
+      <nav className="mobile-nav" aria-label="Мобильная навигация">
+        <button
+          type="button"
+          className={`mobile-nav-btn ${screen === 'landing' ? 'mobile-nav-active' : ''}`}
+          onClick={onGoHome}
+        >
+          Главная
+        </button>
+        <button
+          type="button"
+          className={`mobile-nav-btn ${screen === 'problems' || screen === 'workspace' ? 'mobile-nav-active' : ''}`}
+          onClick={onGoCatalog}
+        >
+          Задачи
+        </button>
+        <button
+          type="button"
+          className={`mobile-nav-btn ${screen === 'progress' ? 'mobile-nav-active' : ''}`}
+          onClick={onGoProgress}
+        >
+          Прогресс
+        </button>
+      </nav>
     </header>
   );
 }

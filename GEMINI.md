@@ -27,9 +27,9 @@
 - `olympai_audit (2).md` — проектный аудит и история архитектурных решений.
 
 ## 4. Гибридная инфраструктура
-- **Docker Compose (`network_mode: host`):** PostgreSQL (`5432`), FastAPI (`8000`), Telegram-бот.
-- **Хост CachyOS:** Valkey/Redis (`127.0.0.1:6379`), 4 RQ-воркера (`BOX_ID=1..4`), `isolate` + `isolate-cg-keeper` (`cgroups v2`).
-- **Доступ извне:** Cloudflare Tunnels (`cloudflared`).
+- **Docker Compose (`network_mode: host`):** PostgreSQL (`5432`), FastAPI (`8000`, также раздаёт прод-сборку `olympai-frontend/dist`), Telegram-бот.
+- **Хост CachyOS:** Valkey/Redis (`127.0.0.1:6379`), 4 RQ-воркера (`BOX_ID=1..4` через `worker.py`), `isolate` + `isolate-cg-keeper` (`cgroups v2`).
+- **Доступ извне:** минимальный РФ-VPS (`Caddy` для автоматического HTTPS + свой домен `.ru`) + обратный SSH-туннель (`autossh`) на `127.0.0.1:8000` домашнего ПК. *(От Cloudflare Tunnels отказались из-за блокировки порта `7844` и edge-серверов Cloudflare в РФ; `cloudflared` оставлен в `docker-compose.yml` под `profiles: ["tunnel"]`.)*
 
 ## 5. Схема PostgreSQL
 - `users`: `id`, `telegram_id BIGINT UNIQUE` (nullable), `username VARCHAR(50) UNIQUE NOT NULL`, `current_streak INT DEFAULT 0`, `last_solved_date DATE`, `created_at TIMESTAMP`, `password_hash TEXT` (nullable).

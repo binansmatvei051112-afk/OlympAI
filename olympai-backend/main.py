@@ -6,7 +6,7 @@ import secrets
 import sys
 import traceback
 from contextlib import asynccontextmanager
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 from dotenv import load_dotenv
 
@@ -26,12 +26,15 @@ from auth import (
     create_access_token,
     generate_one_time_code,
     get_current_user_id,
+    get_optional_user_id,
     hash_password,
     verify_password,
 )
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
@@ -273,7 +276,16 @@ def _db_get_random_problem(rating_min, rating_max, tag=None):
         )
         return cursor.fetchone()
 
-def _db_list_problems(rating_min, rating_max, tag, page, per_page, search=None):
+def _db_list_problems(
+    rating_min,
+    rating_max,
+    tag,
+    page,
+    per_page,
+    search=None,
+    solve_status=None,
+    user_id=None,
+):
     where = ["is_public = TRUE"]
     params = []
 
@@ -287,16 +299,33 @@ def _db_list_problems(rating_min, rating_max, tag, page, per_page, search=None):
         where.append("%s = ANY(tags_ru)")
         params.append(tag)
 
+    if solve_status == "solved" and user_id is not None:
+        where.append(
+            "EXISTS (SELECT 1 FROM submissions s WHERE s.user_id = %s "
+            "AND s.problem_id = problems.cf_id AND s.verdict = 'OK')"
+        )
+        params.append(user_id)
+    elif solve_status == "unsolved" and user_id is not None:
+        where.append(
+            "NOT EXISTS (SELECT 1 FROM submissions s WHERE s.user_id = %s "
+            "AND s.problem_id = problems.cf_id AND s.verdict = 'OK')"
+        )
+        params.append(user_id)
+
     search_clean = search.strip() if isinstance(search, str) else ""
-    order_sql = "rating NULLS LAST, cf_id"
+    numeric_order = (
+        "rating NULLS LAST, "
+        "NULLIF(regexp_replace(cf_id, '[^0-9]', '', 'g'), '')::int NULLS LAST, cf_id"
+    )
+    order_sql = numeric_order
     order_params = []
     if search_clean:
         like_val = f"%{search_clean}%"
         where.append("(cf_id ILIKE %s OR name_ru ILIKE %s OR name_en ILIKE %s)")
         params.extend([like_val, like_val, like_val])
         order_sql = (
-            "CASE WHEN UPPER(cf_id) = UPPER(%s) THEN 0 "
-            "WHEN cf_id ILIKE %s THEN 1 ELSE 2 END, rating NULLS LAST, cf_id"
+            f"CASE WHEN UPPER(cf_id) = UPPER(%s) THEN 0 "
+            f"WHEN cf_id ILIKE %s THEN 1 ELSE 2 END, {numeric_order}"
         )
         order_params = [search_clean, f"{search_clean}%"]
 
@@ -582,7 +611,7 @@ def _db_get_submission(submission_id: int):
         cursor.execute(
             """
                 SELECT id, user_id, problem_id, language, status, verdict,
-                       failed_test, max_time, max_memory_kb, compile_error
+                       failed_test, max_time, max_memory_kb, compile_error, source_code
                 FROM submissions
                 WHERE id = %s;
                 """,
@@ -606,7 +635,8 @@ async def get_submission(id: int, current_user_id: int = Depends(get_current_use
             "failed_test": row[6],
             "max_time": row[7],
             "max_memory_kb": row[8],
-            "compile_error": row[9]
+            "compile_error": row[9],
+            "source_code": row[10],
         }
     except HTTPException:
         raise
@@ -640,17 +670,29 @@ async def list_problems(
     rating_max: int | None = None,
     tag: str | None = None,
     search: str | None = None,
+    solve_status: str | None = None,
     page: int = 1,
     per_page: int = 20,
+    current_user_id: int | None = Depends(get_optional_user_id),
 ):
     if page < 1:
         raise HTTPException(status_code=400, detail="page должен быть >= 1")
     if not (1 <= per_page <= 100):
         raise HTTPException(status_code=400, detail="per_page должен быть в диапазоне 1..100")
+    if solve_status not in (None, "", "all", "solved", "unsolved"):
+        raise HTTPException(status_code=400, detail="Некорректный фильтр статуса")
 
     try:
         rows, total = await run_in_threadpool(
-            _db_list_problems, rating_min, rating_max, tag, page, per_page, search
+            _db_list_problems,
+            rating_min,
+            rating_max,
+            tag,
+            page,
+            per_page,
+            search,
+            solve_status,
+            current_user_id,
         )
         problems = [
             ProblemBrief(
@@ -955,6 +997,169 @@ async def get_my_solved(current_user_id: int = Depends(get_current_user_id)):
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 
+def _db_get_user_analytics(user_id: int) -> dict:
+    today = datetime.now(tz=UTC).date()
+    start_day = today - timedelta(days=13)
+
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute("SELECT current_streak FROM users WHERE id = %s", (user_id,))
+        u_row = cursor.fetchone()
+        streak = u_row[0] if u_row else 0
+
+        cursor.execute(
+            """
+            SELECT verdict, COUNT(*)
+            FROM submissions
+            WHERE user_id = %s AND status = 'done' AND verdict IS NOT NULL
+            GROUP BY verdict
+            """,
+            (user_id,),
+        )
+        verdict_counts = {row[0]: int(row[1]) for row in cursor.fetchall()}
+
+        total_submissions = sum(verdict_counts.values())
+        accepted_submissions = verdict_counts.get("OK", 0)
+        accuracy_pct = (
+            round((accepted_submissions / total_submissions) * 100)
+            if total_submissions > 0
+            else 0
+        )
+
+        cursor.execute(
+            """
+            SELECT DISTINCT s.problem_id, p.rating
+            FROM submissions s
+            LEFT JOIN problems p ON p.cf_id = s.problem_id
+            WHERE s.user_id = %s AND s.verdict = 'OK'
+            """,
+            (user_id,),
+        )
+        solved_rows = cursor.fetchall()
+        solved_count = len(solved_rows)
+        solved_ratings = [r[1] for r in solved_rows if r[1] is not None]
+        avg_rating = round(sum(solved_ratings) / len(solved_ratings)) if solved_ratings else 0
+        max_rating = max(solved_ratings) if solved_ratings else 0
+
+        buckets = {
+            "800–1000": 0,
+            "1100–1300": 0,
+            "1400–1600": 0,
+            "1700–1900": 0,
+            "2000+": 0,
+        }
+        for r in solved_ratings:
+            if r <= 1000:
+                buckets["800–1000"] += 1
+            elif r <= 1300:
+                buckets["1100–1300"] += 1
+            elif r <= 1600:
+                buckets["1400–1600"] += 1
+            elif r <= 1900:
+                buckets["1700–1900"] += 1
+            else:
+                buckets["2000+"] += 1
+
+        cursor.execute(
+            """
+            SELECT DATE(created_at) AS d,
+                   COUNT(*) AS total_cnt,
+                   COUNT(DISTINCT CASE WHEN verdict = 'OK' THEN problem_id END) AS solved_cnt
+            FROM submissions
+            WHERE user_id = %s AND DATE(created_at) >= %s
+            GROUP BY DATE(created_at)
+            ORDER BY d ASC
+            """,
+            (user_id, start_day),
+        )
+        day_map = {r[0]: (int(r[1]), int(r[2])) for r in cursor.fetchall()}
+        activity_14d = []
+        for offset in range(14):
+            day = start_day + timedelta(days=offset)
+            sub_cnt, ok_cnt = day_map.get(day, (0, 0))
+            activity_14d.append({
+                "date": day.isoformat(),
+                "label": day.strftime("%d.%m"),
+                "submissions": sub_cnt,
+                "solved": ok_cnt,
+            })
+
+        cursor.execute(
+            """
+            SELECT tag,
+                   COUNT(*) AS attempts,
+                   COUNT(*) FILTER (WHERE s.verdict = 'OK') AS ok_attempts,
+                   COUNT(DISTINCT CASE WHEN s.verdict = 'OK' THEN s.problem_id END) AS solved_problems
+            FROM submissions s
+            JOIN problems p ON p.cf_id = s.problem_id
+            CROSS JOIN LATERAL UNNEST(p.tags_ru) AS tag
+            WHERE s.user_id = %s AND s.status = 'done'
+            GROUP BY tag
+            """,
+            (user_id,),
+        )
+        topic_stats = []
+        for tag_name, attempts, ok_attempts, solved_problems in cursor.fetchall():
+            att = int(attempts)
+            ok_att = int(ok_attempts)
+            topic_stats.append({
+                "tag": tag_name,
+                "attempts": att,
+                "solved": int(solved_problems),
+                "accuracy": round((ok_att / att) * 100) if att > 0 else 0,
+            })
+
+        strong_topics = sorted(
+            [t for t in topic_stats if t["solved"] > 0],
+            key=lambda x: (-x["solved"], -x["accuracy"], x["tag"]),
+        )[:6]
+        weak_topics = sorted(
+            [t for t in topic_stats if t["attempts"] >= 1 and t["accuracy"] < 100],
+            key=lambda x: (x["accuracy"], -x["attempts"], x["tag"]),
+        )[:5]
+
+        verdict_order = ["OK", "WA", "CE", "TLE", "MLE", "RE", "SE"]
+        verdicts = [
+            {"verdict": v, "count": verdict_counts[v]}
+            for v in verdict_order
+            if verdict_counts.get(v, 0) > 0
+        ]
+
+        rank = (
+            "Новичок"
+            if solved_count < 10
+            else "Любитель"
+            if solved_count < 50
+            else "Профи"
+        )
+
+        return {
+            "summary": {
+                "streak": streak,
+                "solved": solved_count,
+                "total_submissions": total_submissions,
+                "accepted_submissions": accepted_submissions,
+                "accuracy_pct": accuracy_pct,
+                "avg_solved_rating": avg_rating,
+                "max_solved_rating": max_rating,
+                "rank": rank,
+            },
+            "activity_14d": activity_14d,
+            "verdicts": verdicts,
+            "rating_buckets": [{"label": k, "count": v} for k, v in buckets.items()],
+            "strong_topics": strong_topics,
+            "weak_topics": weak_topics,
+        }
+
+
+@app.get("/users/me/analytics")
+async def get_my_analytics(current_user_id: int = Depends(get_current_user_id)):
+    try:
+        return await run_in_threadpool(_db_get_user_analytics, current_user_id)
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
 @app.get("/users/me/submissions")
 async def get_my_submissions(
     problem_id: str | None = None,
@@ -1098,3 +1303,26 @@ async def link_telegram_account(
     if res["status"] == "error":
         raise HTTPException(status_code=400, detail=res["detail"])
     return res
+
+
+FRONTEND_DIST_DIR = os.path.join(PROJECT_ROOT, "olympai-frontend", "dist")
+FRONTEND_ASSETS_DIR = os.path.join(FRONTEND_DIST_DIR, "assets")
+
+if os.path.isdir(FRONTEND_ASSETS_DIR):
+    app.mount("/assets", StaticFiles(directory=FRONTEND_ASSETS_DIR), name="assets")
+
+
+@app.get("/favicon.svg", include_in_schema=False)
+async def serve_favicon():
+    favicon_path = os.path.join(FRONTEND_DIST_DIR, "favicon.svg")
+    if os.path.isfile(favicon_path):
+        return FileResponse(favicon_path, media_type="image/svg+xml")
+    raise HTTPException(status_code=404, detail="Not found")
+
+
+@app.get("/", include_in_schema=False)
+async def serve_frontend():
+    index_path = os.path.join(FRONTEND_DIST_DIR, "index.html")
+    if os.path.isfile(index_path):
+        return FileResponse(index_path)
+    return {"service": "OlympAI Backend API", "status": "ok"}

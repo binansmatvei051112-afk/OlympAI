@@ -8,17 +8,28 @@ import { Navbar } from './components/Navbar';
 import { ProblemList } from './components/ProblemList';
 import { ProblemWorkspace } from './components/ProblemWorkspace';
 import { ProfileModal } from './components/ProfileModal';
+import { ProgressDashboard } from './components/ProgressDashboard';
 
 function parseHashRoute() {
   const raw = window.location.hash.replace(/^#/, '') || '/';
-  if (raw === '/problems') {
-    return { screen: 'problems', problemId: null };
+  const [pathPart, queryPart] = raw.split('?');
+  const searchParams = new URLSearchParams(queryPart || '');
+
+  if (pathPart === '/problems') {
+    return {
+      screen: 'problems',
+      problemId: null,
+      tag: searchParams.get('tag') || '',
+    };
   }
-  const problemMatch = raw.match(/^\/problem\/([0-9]{1,5}[A-Za-z][0-9]?)$/);
+  if (pathPart === '/progress') {
+    return { screen: 'progress', problemId: null, tag: '' };
+  }
+  const problemMatch = pathPart.match(/^\/problem\/([0-9]{1,5}[A-Za-z][0-9]?)$/);
   if (problemMatch) {
-    return { screen: 'workspace', problemId: problemMatch[1].toUpperCase() };
+    return { screen: 'workspace', problemId: problemMatch[1].toUpperCase(), tag: '' };
   }
-  return { screen: 'landing', problemId: null };
+  return { screen: 'landing', problemId: null, tag: '' };
 }
 
 function App() {
@@ -142,12 +153,12 @@ function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const goToHome = () => {
-    navigateHash('#/');
-  };
+  const goToHome = () => navigateHash('#/');
+  const goToCatalog = () => navigateHash('#/problems');
+  const goToProgress = () => navigateHash('#/progress');
 
-  const goToCatalog = () => {
-    navigateHash('#/problems');
+  const handleTrainTopic = (tag) => {
+    navigateHash(`#/problems?tag=${encodeURIComponent(tag)}`);
   };
 
   const handleSelectProblem = (problem) => {
@@ -163,6 +174,7 @@ function App() {
         stats={stats}
         onGoHome={goToHome}
         onGoCatalog={goToCatalog}
+        onGoProgress={goToProgress}
         onAuthClick={() => setAuthModalOpen(true)}
         onProfileClick={() => setProfileModalOpen(true)}
         onLogout={handleLogout}
@@ -170,13 +182,30 @@ function App() {
 
       {screen === 'landing' && (
         <Landing
+          user={user}
           onAuthClick={() => (user ? setProfileModalOpen(true) : setAuthModalOpen(true))}
           onStartClick={goToCatalog}
+          onProgressClick={goToProgress}
         />
       )}
 
       {screen === 'problems' && (
-        <ProblemList solvedSet={solvedSet} onSelectProblem={handleSelectProblem} />
+        <ProblemList
+          key={route.tag || 'all-tags'}
+          user={user}
+          initialTag={route.tag}
+          solvedSet={solvedSet}
+          onSelectProblem={handleSelectProblem}
+        />
+      )}
+
+      {screen === 'progress' && (
+        <ProgressDashboard
+          user={user}
+          onRequireAuth={() => setAuthModalOpen(true)}
+          onTrainTopic={handleTrainTopic}
+          onGoCatalog={goToCatalog}
+        />
       )}
 
       {screen === 'workspace' && selectedProblemId && (

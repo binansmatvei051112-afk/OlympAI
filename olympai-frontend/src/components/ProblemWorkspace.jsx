@@ -185,8 +185,10 @@ export function ProblemWorkspace({
 
   const [historyNonce, setHistoryNonce] = useState(0);
   const [historyItems, setHistoryItems] = useState([]);
+  const [loadingSubId, setLoadingSubId] = useState(null);
 
   const fileInputRef = useRef(null);
+  const gutterRef = useRef(null);
   const pollTimerRef = useRef(null);
   const customPollRef = useRef(null);
   const solvedNotifiedRef = useRef(null);
@@ -274,9 +276,43 @@ export function ProblemWorkspace({
 
   const currentCode = codeByLang[language] ?? '';
   const codeBytes = useMemo(() => new TextEncoder().encode(currentCode).length, [currentCode]);
+  const lineCount = useMemo(() => Math.max(12, currentCode.split('\n').length), [currentCode]);
 
   const setCurrentCode = (nextValue) => {
     setCodeByLang((prev) => ({ ...prev, [language]: nextValue }));
+  };
+
+  const handleEditorScroll = (e) => {
+    if (gutterRef.current) {
+      gutterRef.current.scrollTop = e.target.scrollTop;
+    }
+  };
+
+  const handleSelectHistorySubmission = async (subId) => {
+    setLoadingSubId(subId);
+    setSubmitError('');
+    setHintData(null);
+    setHintError('');
+    try {
+      const fullSub = await getSubmission(subId);
+      setSubmission(fullSub);
+    } catch (err) {
+      if (err.status === 401) {
+        onUnauthorized();
+      } else {
+        setSubmitError(err.message || 'Не удалось загрузить детали посылки.');
+      }
+    } finally {
+      setLoadingSubId(null);
+    }
+  };
+
+  const handleLoadSubmissionCode = () => {
+    if (!submission?.source_code) return;
+    const subLang = submission.language === 'python' || submission.language === 'py' ? 'python' : 'cpp';
+    setLanguage(subLang);
+    setCodeByLang((prev) => ({ ...prev, [subLang]: submission.source_code }));
+    setUploadedFileName('');
   };
 
   const loadSolutionFile = async (file) => {
@@ -546,6 +582,10 @@ export function ProblemWorkspace({
   const customVerdictInfo = customResult?.verdict ? VERDICT_META[customResult.verdict] : null;
   const canRequestHint =
     submission && submission.status === 'done' && submission.verdict && submission.verdict !== 'OK';
+  const latestFailedHistory = useMemo(
+    () => historyItems.find((item) => item.status === 'done' && item.verdict && item.verdict !== 'OK'),
+    [historyItems],
+  );
 
   return (
     <main className="workspace-page">
@@ -817,17 +857,27 @@ export function ProblemWorkspace({
                   </div>
                 )}
 
-                <textarea
-                  className="code-editor"
-                  value={currentCode}
-                  onChange={(e) => setCurrentCode(e.target.value)}
-                  onKeyDown={handleCodeKeyDown}
-                  spellCheck={false}
-                  autoCapitalize="off"
-                  autoCorrect="off"
-                  placeholder="Напиши решение здесь или перетащи файл .cpp / .py..."
-                  aria-label="Исходный код решения"
-                />
+                <div className="code-editor-shell">
+                  <div className="code-gutter" ref={gutterRef} aria-hidden="true">
+                    {Array.from({ length: lineCount }, (_, idx) => (
+                      <span key={idx + 1}>{idx + 1}</span>
+                    ))}
+                  </div>
+                  <textarea
+                    id="code-editor-input"
+                    name="source_code"
+                    className="code-editor"
+                    value={currentCode}
+                    onChange={(e) => setCurrentCode(e.target.value)}
+                    onKeyDown={handleCodeKeyDown}
+                    onScroll={handleEditorScroll}
+                    spellCheck={false}
+                    autoCapitalize="off"
+                    autoCorrect="off"
+                    placeholder="Напиши решение здесь или перетащи файл .cpp / .py..."
+                    aria-label="Исходный код решения"
+                  />
+                </div>
 
                 {submitError && (
                   <div className="alert-error editor-alert" role="alert">
@@ -1038,6 +1088,15 @@ export function ProblemWorkspace({
                           <span>Тест #{submission.failed_test}</span>
                         </>
                       )}
+                      {submission.source_code && (
+                        <button
+                          type="button"
+                          className="btn btn-ghost btn-sm verdict-load-code"
+                          onClick={handleLoadSubmissionCode}
+                        >
+                          Загрузить код в редактор
+                        </button>
+                      )}
                     </div>
                   )}
 
@@ -1103,18 +1162,56 @@ export function ProblemWorkspace({
                 </div>
               )}
 
+              {/* ===== AI MENTOR READY TEASER ===== */}
+              {!submission && !hintData && (
+                <div className="workspace-panel mentor-ready-card">
+                  <div className="mentor-ready-left">
+                    <span className="mentor-icon">
+                      <IconMentor size={16} />
+                    </span>
+                    <div>
+                      <div className="mentor-label">ИИ-наставник готов помочь</div>
+                      <p className="mentor-ready-sub">
+                        {latestFailedHistory
+                          ? `В истории есть посылка #${latestFailedHistory.id} (${latestFailedHistory.verdict}) — можно разобрать ошибку прямо сейчас.`
+                          : 'Отправь решение в isolate. Если будет ошибка, наставник укажет причину без готового кода.'}
+                      </p>
+                    </div>
+                  </div>
+                  {latestFailedHistory && (
+                    <button
+                      type="button"
+                      className="btn btn-secondary btn-sm"
+                      onClick={() => handleSelectHistorySubmission(latestFailedHistory.id)}
+                      disabled={loadingSubId === latestFailedHistory.id}
+                    >
+                      {loadingSubId === latestFailedHistory.id
+                        ? 'Открываем...'
+                        : `Открыть #${latestFailedHistory.id}`}
+                    </button>
+                  )}
+                </div>
+              )}
+
               {/* ===== SUBMISSION HISTORY ===== */}
               {user && historyItems.length > 0 && (
                 <div className="workspace-panel history-card">
                   <div className="history-head">
                     <span>Твои посылки по задаче</span>
-                    <span className="history-count">{historyItems.length}</span>
+                    <span className="history-count">нажми для разбора · {historyItems.length}</span>
                   </div>
                   <div className="history-list">
                     {historyItems.map((item) => {
                       const tone = VERDICT_META[item.verdict]?.tone || 'pending';
+                      const isActive = submission?.id === item.id;
                       return (
-                        <div key={item.id} className="history-row">
+                        <button
+                          key={item.id}
+                          type="button"
+                          className={`history-row history-row-btn ${isActive ? 'history-row-active' : ''}`}
+                          onClick={() => handleSelectHistorySubmission(item.id)}
+                          disabled={loadingSubId === item.id}
+                        >
                           <span className={`history-verdict history-verdict-${tone}`}>
                             {item.verdict || item.status}
                           </span>
@@ -1122,8 +1219,10 @@ export function ProblemWorkspace({
                           <span className="history-metrics">
                             {formatSeconds(item.max_time)} · {formatMemoryKb(item.max_memory_kb)}
                           </span>
-                          <span className="history-date">{formatShortTime(item.created_at)}</span>
-                        </div>
+                          <span className="history-date">
+                            {loadingSubId === item.id ? '...' : formatShortTime(item.created_at)}
+                          </span>
+                        </button>
                       );
                     })}
                   </div>

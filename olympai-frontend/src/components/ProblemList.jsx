@@ -84,11 +84,17 @@ function getRatingTier(rating) {
   return 'rating-master';
 }
 
-export function ProblemList({ solvedSet, onSelectProblem }) {
+const STATUS_OPTIONS = [
+  { id: 'all', label: 'Все' },
+  { id: 'unsolved', label: 'Нерешённые' },
+  { id: 'solved', label: 'Решённые' },
+];
+
+export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem }) {
   const [draftSearch, setDraftSearch] = useState('');
   const [draftMin, setDraftMin] = useState('');
   const [draftMax, setDraftMax] = useState('');
-  const [draftTag, setDraftTag] = useState('');
+  const [draftTag, setDraftTag] = useState(initialTag);
   const [validationError, setValidationError] = useState('');
 
   const [query, setQuery] = useState({
@@ -96,11 +102,12 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
     search: '',
     ratingMin: '',
     ratingMax: '',
-    tag: '',
+    tag: initialTag,
+    solveStatus: 'all',
     nonce: 0,
   });
 
-  const requestKey = `${query.page}|${query.search}|${query.ratingMin}|${query.ratingMax}|${query.tag}|${query.nonce}`;
+  const requestKey = `${query.page}|${query.search}|${query.ratingMin}|${query.ratingMax}|${query.tag}|${query.solveStatus}|${query.nonce}`;
 
   const [fetchState, setFetchState] = useState({
     key: '',
@@ -124,6 +131,7 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
       ratingMin: query.ratingMin,
       ratingMax: query.ratingMax,
       tag: query.tag,
+      solveStatus: user ? query.solveStatus : 'all',
     })
       .then((data) => {
         if (!cancelled) {
@@ -149,12 +157,20 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
     return () => {
       cancelled = true;
     };
-  }, [query.page, query.search, query.ratingMin, query.ratingMax, query.tag, requestKey]);
+  }, [query.page, query.search, query.ratingMin, query.ratingMax, query.tag, query.solveStatus, user, requestKey]);
 
   const totalPages = Math.max(1, Math.ceil(fetchState.total / PER_PAGE));
-  const hasActiveFilters = Boolean(query.search || query.ratingMin || query.ratingMax || query.tag);
+  const hasActiveFilters = Boolean(
+    query.search || query.ratingMin || query.ratingMax || query.tag || query.solveStatus !== 'all',
+  );
 
-  const applyFilters = (nextMin, nextMax, nextTag, nextSearch = draftSearch) => {
+  const applyFilters = (
+    nextMin,
+    nextMax,
+    nextTag,
+    nextSearch = draftSearch,
+    nextStatus = query.solveStatus,
+  ) => {
     setValidationError('');
     setRandomError('');
 
@@ -173,25 +189,30 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
       ratingMin: minStr,
       ratingMax: maxStr,
       tag: nextTag,
+      solveStatus: nextStatus,
       nonce: prev.nonce + 1,
     }));
   };
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
-    applyFilters(draftMin, draftMax, draftTag, draftSearch);
+    applyFilters(draftMin, draftMax, draftTag, draftSearch, query.solveStatus);
   };
 
   const handlePresetClick = (preset) => {
     setDraftMin(preset.min);
     setDraftMax(preset.max);
-    applyFilters(preset.min, preset.max, draftTag, draftSearch);
+    applyFilters(preset.min, preset.max, draftTag, draftSearch, query.solveStatus);
   };
 
   const handleTagToggle = (tagValue) => {
     const nextTag = query.tag === tagValue ? '' : tagValue;
     setDraftTag(nextTag);
-    applyFilters(draftMin, draftMax, nextTag, draftSearch);
+    applyFilters(draftMin, draftMax, nextTag, draftSearch, query.solveStatus);
+  };
+
+  const handleStatusChange = (nextStatus) => {
+    applyFilters(draftMin, draftMax, draftTag, draftSearch, nextStatus);
   };
 
   const handleReset = () => {
@@ -207,6 +228,7 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
       ratingMin: '',
       ratingMax: '',
       tag: '',
+      solveStatus: 'all',
       nonce: prev.nonce + 1,
     }));
   };
@@ -368,6 +390,24 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
                 );
               })}
             </div>
+
+            {user && (
+              <div className="status-filter-wrap">
+                <span className="preset-label">Статус:</span>
+                <div className="chip-list">
+                  {STATUS_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      className={`filter-chip ${query.solveStatus === opt.id ? 'filter-chip-active' : ''}`}
+                      onClick={() => handleStatusChange(opt.id)}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           <div className="preset-bar">
@@ -450,30 +490,33 @@ export function ProblemList({ solvedSet, onSelectProblem }) {
                   return (
                     <div
                       key={problem.cf_id}
-                      role="button"
-                      tabIndex={0}
                       className={`problem-row ${isSolved ? 'problem-row-solved' : ''}`}
-                      onClick={() => onSelectProblem(problem)}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                          e.preventDefault();
-                          onSelectProblem(problem);
-                        }
+                      onClick={(e) => {
+                        if (e.target.closest('button')) return;
+                        onSelectProblem(problem);
                       }}
                     >
-                      <span className="problem-cf-id">
+                      <button
+                        type="button"
+                        className="problem-cf-id problem-link-btn"
+                        onClick={() => onSelectProblem(problem)}
+                      >
                         {isSolved && (
                           <span className="solved-dot" title="Задача решена">
                             <IconCheckCircle size={14} />
                           </span>
                         )}
                         <span>{problem.cf_id}</span>
-                      </span>
+                      </button>
 
-                      <div className="problem-name-cell">
+                      <button
+                        type="button"
+                        className="problem-name-cell problem-link-btn"
+                        onClick={() => onSelectProblem(problem)}
+                      >
                         <span className="problem-name-ru">{title}</span>
                         {showSubEn && <span className="problem-name-en">{problem.name_en}</span>}
-                      </div>
+                      </button>
 
                       <div className="problem-tags-cell">
                         {visibleTags.map((t) => (

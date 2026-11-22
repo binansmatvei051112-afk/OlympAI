@@ -5,6 +5,7 @@ from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from api_client import check_user, link_telegram_by_code, register_user, request_login_code
+from config import SITE_URL
 from keyboards import get_cancel_kb, get_main_menu
 from states import Registration
 
@@ -125,10 +126,8 @@ async def process_username(message: types.Message, state: FSMContext):
 @router.message(F.text == "🌐 Открыть сайт")
 @router.message(Command('site'))
 async def open_site(message: types.Message):
-    site_url = "https://gitlab.com/olympai-group/olympai"
-
     kb = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="🚀 Перейти на OlympAI", url=site_url)]
+        [InlineKeyboardButton(text="🚀 Перейти на OlympAI", url=SITE_URL)]
     ])
 
     await message.answer(

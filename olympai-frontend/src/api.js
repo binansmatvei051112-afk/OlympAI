@@ -1,5 +1,7 @@
 const TOKEN_KEY = 'olympai_token';
-const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const API_BASE = (
+  import.meta.env.VITE_API_URL ?? (import.meta.env.DEV ? '/api' : '')
+).replace(/\/$/, '');
 
 export function getToken() {
   return localStorage.getItem(TOKEN_KEY);
@@ -123,8 +125,20 @@ export function getMySubmissions({ problemId, limit = 15 } = {}) {
   return apiRequest(`/users/me/submissions?${params.toString()}`);
 }
 
+export function getMyAnalytics() {
+  return apiRequest('/users/me/analytics');
+}
+
 /* ===== PROBLEMS ===== */
-export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag, search } = {}) {
+export function getProblems({
+  page = 1,
+  perPage = 20,
+  ratingMin,
+  ratingMax,
+  tag,
+  search,
+  solveStatus,
+} = {}) {
   const params = new URLSearchParams();
   params.set('page', String(page));
   params.set('per_page', String(perPage));
@@ -132,7 +146,8 @@ export function getProblems({ page = 1, perPage = 20, ratingMin, ratingMax, tag,
   if (ratingMax !== undefined && ratingMax !== '') params.set('rating_max', String(ratingMax));
   if (tag) params.set('tag', tag);
   if (search && search.trim()) params.set('search', search.trim());
-  return apiRequest(`/problems?${params.toString()}`, { auth: false });
+  if (solveStatus && solveStatus !== 'all') params.set('solve_status', solveStatus);
+  return apiRequest(`/problems?${params.toString()}`, { auth: Boolean(solveStatus && solveStatus !== 'all') });
 }
 
 export function getRandomProblem({ ratingMin, ratingMax, tag } = {}) {
