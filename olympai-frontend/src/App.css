@@ -1943,7 +1943,7 @@ select.input option {
   border-right: 1px solid var(--border);
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.88rem;
   line-height: 1.6;
   text-align: right;
   user-select: none;
@@ -1953,20 +1953,105 @@ select.input option {
   flex-direction: column;
 }
 
-.code-editor {
-  display: block;
-  width: 100%;
+.code-editor-stage {
+  position: relative;
   min-height: 360px;
+  max-height: 520px;
+  overflow: hidden;
+}
+
+.code-highlight,
+.code-editor {
+  margin: 0;
   padding: 16px 14px;
-  border: none;
-  resize: vertical;
-  background: transparent;
-  color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: 0.88rem;
   line-height: 1.6;
   tab-size: 4;
+  white-space: pre;
+  word-wrap: normal;
+  letter-spacing: 0;
+  font-variant-ligatures: none;
+}
+
+.code-highlight {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--text-primary);
+  z-index: 0;
+}
+
+.code-editor {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  max-height: 520px;
+  border: none;
+  resize: vertical;
+  background: transparent;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  caret-color: var(--text-primary);
+  overflow: auto;
   outline: none;
+}
+
+.code-editor::placeholder {
+  color: var(--text-muted);
+  -webkit-text-fill-color: var(--text-muted);
+}
+
+.code-editor::selection {
+  background: rgba(79, 142, 247, 0.34);
+}
+
+.tok-kw {
+  color: #c792ea;
+  font-weight: 500;
+}
+
+.tok-type {
+  color: #66b2ff;
+}
+
+.tok-preproc {
+  color: #4fcf8e;
+}
+
+.tok-string {
+  color: #a5e075;
+}
+
+.tok-number {
+  color: #f7b267;
+}
+
+.tok-comment {
+  color: #6c7793;
+  font-style: italic;
+}
+
+.tg-bot-link {
+  justify-content: center;
+  text-decoration: none;
+}
+
+.brand-logo-img {
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.link-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .verdict-load-code {

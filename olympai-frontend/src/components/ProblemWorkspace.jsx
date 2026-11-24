@@ -9,6 +9,7 @@ import {
   submitSolution,
 } from '../api';
 import { parseStatement, splitMathParagraph } from '../utils/formatStatement';
+import { tokenizeCode } from '../utils/highlightCode';
 import {
   IconAlert,
   IconCheckCircle,
@@ -168,6 +169,7 @@ export function ProblemWorkspace({
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
   const [submission, setSubmission] = useState(null);
+  const [pollStopped, setPollStopped] = useState(false);
 
   const [hintLoading, setHintLoading] = useState(false);
   const [hintData, setHintData] = useState(null);
@@ -182,6 +184,7 @@ export function ProblemWorkspace({
   const [customRunning, setCustomRunning] = useState(false);
   const [customError, setCustomError] = useState('');
   const [customResult, setCustomResult] = useState(null);
+  const [customPollStopped, setCustomPollStopped] = useState(false);
 
   const [historyNonce, setHistoryNonce] = useState(0);
   const [historyItems, setHistoryItems] = useState([]);
@@ -189,6 +192,7 @@ export function ProblemWorkspace({
 
   const fileInputRef = useRef(null);
   const gutterRef = useRef(null);
+  const highlightRef = useRef(null);
   const pollTimerRef = useRef(null);
   const customPollRef = useRef(null);
   const solvedNotifiedRef = useRef(null);
@@ -277,6 +281,10 @@ export function ProblemWorkspace({
   const currentCode = codeByLang[language] ?? '';
   const codeBytes = useMemo(() => new TextEncoder().encode(currentCode).length, [currentCode]);
   const lineCount = useMemo(() => Math.max(12, currentCode.split('\n').length), [currentCode]);
+  const highlightedTokens = useMemo(
+    () => tokenizeCode(currentCode, language),
+    [currentCode, language],
+  );
 
   const setCurrentCode = (nextValue) => {
     setCodeByLang((prev) => ({ ...prev, [language]: nextValue }));
@@ -285,6 +293,10 @@ export function ProblemWorkspace({
   const handleEditorScroll = (e) => {
     if (gutterRef.current) {
       gutterRef.current.scrollTop = e.target.scrollTop;
+    }
+    if (highlightRef.current) {
+      highlightRef.current.scrollTop = e.target.scrollTop;
+      highlightRef.current.scrollLeft = e.target.scrollLeft;
     }
   };
 
@@ -384,13 +396,16 @@ export function ProblemWorkspace({
     }
   };
 
-  const pollSubmission = (submissionId, attempt = 0) => {
+  const pollSubmission = (submissionId, attempt = 0, errorStreak = 0) => {
     clearPollTimer();
+    setPollStopped(false);
 
+    const delayMs = errorStreak > 0 ? 2000 : POLL_INTERVAL_MS;
     pollTimerRef.current = setTimeout(async () => {
       try {
         const sub = await getSubmission(submissionId);
         setSubmission(sub);
+        setSubmitError('');
 
         if (sub.status === 'done') {
           setHistoryNonce((n) => n + 1);
@@ -402,20 +417,34 @@ export function ProblemWorkspace({
         }
 
         if (attempt + 1 < MAX_POLL_ATTEMPTS) {
-          pollSubmission(submissionId, attempt + 1);
+          pollSubmission(submissionId, attempt + 1, 0);
         } else {
+          setPollStopped(true);
           setSubmitError(
-            'Проверка занимает слишком много времени. Убедись, что RQ-воркеры судьи запущены.',
+            'Проверка занимает слишком много времени. Нажми «Обновить статус» или проверь работу воркеров.',
           );
         }
       } catch (err) {
         if (err.status === 401) {
+          setPollStopped(true);
           onUnauthorized();
           return;
         }
+        if (errorStreak < 5) {
+          setSubmitError('Связь с сервером прервалась — повторяем проверку статуса...');
+          pollSubmission(submissionId, attempt, errorStreak + 1);
+          return;
+        }
+        setPollStopped(true);
         setSubmitError(err.message || 'Не удалось получить статус проверки.');
       }
-    }, POLL_INTERVAL_MS);
+    }, delayMs);
+  };
+
+  const handleResumeStatusCheck = () => {
+    if (!submission?.id) return;
+    setSubmitError('');
+    pollSubmission(submission.id, 0, 0);
   };
 
   const handleSubmit = async () => {
@@ -505,30 +534,42 @@ export function ProblemWorkspace({
     setCustomError('');
   };
 
-  const pollCustomRun = (runId, attempt = 0) => {
+  const pollCustomRun = (runId, attempt = 0, errorStreak = 0) => {
     clearCustomPollTimer();
+    setCustomPollStopped(false);
+
+    const delayMs = errorStreak > 0 ? 1800 : 800;
     customPollRef.current = setTimeout(async () => {
       try {
         const res = await getCustomRun(runId);
         setCustomResult(res);
+        setCustomError('');
 
         if (res.status === 'done') return;
 
         if (attempt + 1 < MAX_POLL_ATTEMPTS) {
-          pollCustomRun(runId, attempt + 1);
+          pollCustomRun(runId, attempt + 1, 0);
         } else {
+          setCustomPollStopped(true);
           setCustomError(
-            'Запуск занимает слишком много времени. Убедись, что RQ-воркеры перезапущены и работают.',
+            'Запуск занимает слишком много времени. Попробуй запустить ещё раз.',
           );
         }
       } catch (err) {
         if (err.status === 401) {
+          setCustomPollStopped(true);
           onUnauthorized();
           return;
         }
+        if (errorStreak < 4) {
+          setCustomError('Связь прервалась — повторяем получение результата...');
+          pollCustomRun(runId, attempt, errorStreak + 1);
+          return;
+        }
+        setCustomPollStopped(true);
         setCustomError(err.message || 'Не удалось получить результат запуска.');
       }
-    }, 800);
+    }, delayMs);
   };
 
   const handleCustomRun = async () => {
@@ -575,9 +616,9 @@ export function ProblemWorkspace({
   };
 
   const isChecking =
-    submitting || (submission && submission.status !== 'done');
+    submitting || (!pollStopped && submission && submission.status !== 'done');
   const isCustomBusy =
-    customRunning || (customResult && customResult.status !== 'done');
+    customRunning || (!customPollStopped && customResult && customResult.status !== 'done');
   const verdictInfo = submission?.verdict ? VERDICT_META[submission.verdict] : null;
   const customVerdictInfo = customResult?.verdict ? VERDICT_META[customResult.verdict] : null;
   const canRequestHint =
@@ -863,26 +904,51 @@ export function ProblemWorkspace({
                       <span key={idx + 1}>{idx + 1}</span>
                     ))}
                   </div>
-                  <textarea
-                    id="code-editor-input"
-                    name="source_code"
-                    className="code-editor"
-                    value={currentCode}
-                    onChange={(e) => setCurrentCode(e.target.value)}
-                    onKeyDown={handleCodeKeyDown}
-                    onScroll={handleEditorScroll}
-                    spellCheck={false}
-                    autoCapitalize="off"
-                    autoCorrect="off"
-                    placeholder="Напиши решение здесь или перетащи файл .cpp / .py..."
-                    aria-label="Исходный код решения"
-                  />
+                  <div className="code-editor-stage">
+                    <pre className="code-highlight" ref={highlightRef} aria-hidden="true">
+                      {highlightedTokens.map((tok, idx) =>
+                        tok.type === 'plain' ? (
+                          <span key={idx}>{tok.value}</span>
+                        ) : (
+                          <span key={idx} className={`tok-${tok.type}`}>
+                            {tok.value}
+                          </span>
+                        ),
+                      )}
+                      {'\n'}
+                    </pre>
+                    <textarea
+                      id="code-editor-input"
+                      name="source_code"
+                      className="code-editor"
+                      value={currentCode}
+                      onChange={(e) => setCurrentCode(e.target.value)}
+                      onKeyDown={handleCodeKeyDown}
+                      onScroll={handleEditorScroll}
+                      spellCheck={false}
+                      autoCapitalize="off"
+                      autoCorrect="off"
+                      wrap="off"
+                      placeholder="Напиши решение здесь или перетащи файл .cpp / .py..."
+                      aria-label="Исходный код решения"
+                    />
+                  </div>
                 </div>
 
                 {submitError && (
                   <div className="alert-error editor-alert" role="alert">
                     <IconAlert size={16} />
                     <span>{submitError}</span>
+                    {pollStopped && submission && submission.status !== 'done' && (
+                      <button
+                        type="button"
+                        className="btn btn-secondary btn-sm verdict-load-code"
+                        onClick={handleResumeStatusCheck}
+                      >
+                        <IconRefresh size={13} />
+                        <span>Обновить статус</span>
+                      </button>
+                    )}
                   </div>
                 )}
 
@@ -916,7 +982,7 @@ export function ProblemWorkspace({
                       <span>
                         {submitting
                           ? 'Отправляем...'
-                          : submission && submission.status !== 'done'
+                          : isChecking
                             ? 'Проверяется...'
                             : user
                               ? 'Отправить на проверку'

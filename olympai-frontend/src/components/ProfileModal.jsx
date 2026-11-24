@@ -13,6 +13,9 @@ import {
   IconUser,
 } from './Icons';
 
+const TG_BOT_USERNAME = (import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'OlympAI_tutor_bot').replace(/^@/, '');
+const TG_BOT_URL = `https://t.me/${TG_BOT_USERNAME}`;
+
 function getVerdictTone(verdict) {
   if (verdict === 'OK') return 'ok';
   if (verdict === 'TLE' || verdict === 'MLE' || verdict === 'CE') return 'warn';
@@ -192,32 +195,54 @@ export function ProfileModal({ user, stats, onClose, onRefresh, onOpenProblem, o
                   <span>{copied ? 'Скопировано' : 'Копировать'}</span>
                 </button>
               </div>
-              <button
-                type="button"
-                className="btn btn-ghost btn-sm"
-                onClick={handleRefresh}
-                disabled={refreshing}
-              >
-                <IconRefresh size={14} />
-                <span>{refreshing ? 'Обновляем...' : 'Я отправил команду — обновить статус'}</span>
-              </button>
+              <div className="link-actions-row">
+                <a
+                  href={TG_BOT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary btn-sm"
+                >
+                  <IconTelegram size={14} />
+                  <span>Открыть @{TG_BOT_USERNAME}</span>
+                </a>
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  onClick={handleRefresh}
+                  disabled={refreshing}
+                >
+                  <IconRefresh size={14} />
+                  <span>{refreshing ? 'Обновляем...' : 'Обновить статус'}</span>
+                </button>
+              </div>
             </div>
           ) : (
-            <button
-              type="button"
-              className="btn btn-secondary"
-              onClick={handleGenerateCode}
-              disabled={loadingCode}
-            >
-              <IconLink size={15} />
-              <span>
-                {loadingCode
-                  ? 'Создаем код...'
-                  : user.has_telegram
-                    ? 'Перепривязать Telegram'
-                    : 'Получить код для Telegram'}
-              </span>
-            </button>
+            <div className="link-actions-row">
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={handleGenerateCode}
+                disabled={loadingCode}
+              >
+                <IconLink size={15} />
+                <span>
+                  {loadingCode
+                    ? 'Создаем код...'
+                    : user.has_telegram
+                      ? 'Перепривязать Telegram'
+                      : 'Получить код для Telegram'}
+                </span>
+              </button>
+              <a
+                href={TG_BOT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost"
+              >
+                <IconTelegram size={15} />
+                <span>Открыть бота</span>
+              </a>
+            </div>
           )}
         </div>
 

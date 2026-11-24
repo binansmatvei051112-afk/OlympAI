@@ -148,7 +148,11 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
         )
 
         if res.get("verdict") == "OK":
-            update_user_streak(user_id)
+            try:
+                update_user_streak(user_id)
+            except Exception:
+                # Never overwrite an already-committed OK verdict with SE
+                traceback.print_exc()
 
         return {
             'status': 'done',

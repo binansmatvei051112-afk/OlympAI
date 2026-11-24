@@ -304,6 +304,14 @@ export function Landing({ user, onAuthClick, onStartClick, onProgressClick }) {
           </div>
           <div className="footer-links">
             <a
+              href={`https://t.me/${(import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'OlympAI_tutor_bot').replace(/^@/, '')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Telegram-бот
+            </a>
+            <span className="footer-dot" aria-hidden="true" />
+            <a
               href="https://gitlab.com/olympai-group/olympai"
               target="_blank"
               rel="noreferrer"

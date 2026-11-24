@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react';
 import { loginWeb, loginWithCode, registerWeb, setToken } from '../api';
-import { BrandLogo, IconAlert, IconClose, IconTelegram } from './Icons';
+import { BrandLogo, IconAlert, IconArrowRight, IconClose, IconTelegram } from './Icons';
 
-export function AuthModal({ initialTab = 'telegram', onClose, onAuthSuccess }) {
+const TG_BOT_USERNAME = (import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'OlympAI_tutor_bot').replace(/^@/, '');
+const TG_BOT_URL = `https://t.me/${TG_BOT_USERNAME}`;
+
+export function AuthModal({ initialTab = 'login', onClose, onAuthSuccess }) {
   const [tab, setTab] = useState(initialTab);
   const [code, setCode] = useState('');
   const [username, setUsername] = useState('');
@@ -99,16 +102,6 @@ export function AuthModal({ initialTab = 'telegram', onClose, onAuthSuccess }) {
           <button
             type="button"
             role="tab"
-            aria-selected={tab === 'telegram'}
-            className={`tab-btn ${tab === 'telegram' ? 'tab-btn-active' : ''}`}
-            onClick={() => switchTab('telegram')}
-          >
-            <IconTelegram size={14} />
-            <span>Код из TG</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
             aria-selected={tab === 'login'}
             className={`tab-btn ${tab === 'login' ? 'tab-btn-active' : ''}`}
             onClick={() => switchTab('login')}
@@ -124,6 +117,16 @@ export function AuthModal({ initialTab = 'telegram', onClose, onAuthSuccess }) {
           >
             Регистрация
           </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === 'telegram'}
+            className={`tab-btn ${tab === 'telegram' ? 'tab-btn-active' : ''}`}
+            onClick={() => switchTab('telegram')}
+          >
+            <IconTelegram size={14} />
+            <span>Код из TG</span>
+          </button>
         </div>
 
         <form className="modal-form" onSubmit={handleSubmit}>
@@ -134,6 +137,17 @@ export function AuthModal({ initialTab = 'telegram', onClose, onAuthSuccess }) {
                 <div>2. Отправь команду <code>/login</code>, чтобы получить код</div>
                 <div>3. Введи 6-значный код ниже (действует 5 минут)</div>
               </div>
+
+              <a
+                href={TG_BOT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-secondary btn-full tg-bot-link"
+              >
+                <IconTelegram size={16} />
+                <span>Открыть @{TG_BOT_USERNAME}</span>
+                <IconArrowRight size={14} />
+              </a>
 
               <div className="field">
                 <label htmlFor="tg-code-input">Одноразовый код</label>

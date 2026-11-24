@@ -36,12 +36,18 @@ async def get_user_stats(telegram_id: int) -> dict:
         return {"error": "Не удалось связаться с сервером"}
 
 async def check_user(telegram_id: int) -> dict:
-    async with httpx.AsyncClient(timeout=5.0) as client:
-        response = await client.get(
-            f"{API_BASE_URL}/users/{telegram_id}/check",
-            headers=_auth_headers(telegram_id),
-        )
-        return response.json()
+    try:
+        async with httpx.AsyncClient(timeout=5.0, follow_redirects=True) as client:
+            response = await client.get(
+                f"{API_BASE_URL}/users/{telegram_id}/check",
+                headers=_auth_headers(telegram_id),
+            )
+            if response.status_code == 200:
+                return response.json()
+            return {"exists": False, "error": f"HTTP {response.status_code}"}
+    except Exception as e:
+        print(f"Ошибка проверки пользователя: {e}")
+        return {"exists": False, "error": "Не удалось связаться с сервером"}
 
 async def get_random_problem() -> dict:
     try:

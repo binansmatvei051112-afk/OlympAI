@@ -1,63 +1,15 @@
+import olympaiMark from '../assets/olympai-mark.png';
+
 export function BrandLogo({ size = 32 }) {
   return (
-    <svg
+    <img
+      src={olympaiMark}
+      alt=""
       width={size}
       height={size}
-      viewBox="0 0 64 64"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
+      className="brand-logo-img"
       aria-hidden="true"
-    >
-      <defs>
-        <linearGradient
-          id="brand-hex-grad"
-          x1="8"
-          y1="8"
-          x2="56"
-          y2="56"
-          gradientUnits="userSpaceOnUse"
-        >
-          <stop offset="0%" stopColor="#4f8ef7" />
-          <stop offset="100%" stopColor="#4fcf8e" />
-        </linearGradient>
-        <linearGradient
-          id="brand-prism-fill"
-          x1="18"
-          y1="46"
-          x2="46"
-          y2="18"
-          gradientUnits="userSpaceOnUse"
-        >
-          <stop offset="0%" stopColor="#4f8ef7" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#4fcf8e" stopOpacity="0.72" />
-        </linearGradient>
-      </defs>
-      <rect width="64" height="64" rx="16" fill="#131420" />
-      <rect
-        x="1.5"
-        y="1.5"
-        width="61"
-        height="61"
-        rx="14.5"
-        stroke="url(#brand-hex-grad)"
-        strokeOpacity="0.38"
-        strokeWidth="1.5"
-      />
-      <path
-        d="M32 11L50 21.5V42.5L32 53L14 42.5V21.5L32 11Z"
-        stroke="url(#brand-hex-grad)"
-        strokeWidth="2.75"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M32 19.5L43 39H21L32 19.5Z"
-        fill="url(#brand-prism-fill)"
-        stroke="url(#brand-hex-grad)"
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <circle cx="32" cy="33" r="3" fill="#f0f0f5" />
-    </svg>
+    />
   );
 }
 
