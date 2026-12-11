@@ -1,10 +1,11 @@
-# 🏆 OlympAI
+# OlympAI
 
-### AI-наставник по олимпиадному программированию
+### Платформа для олимпиадного программирования с песочницей `isolate` и ИИ-наставником без готовых решений
 
 [![Python](https://img.shields.io/badge/Python-3.13+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
 [![Valkey](https://img.shields.io/badge/Valkey-6379-1E90FF?style=for-the-badge)](https://valkey.io)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Linux](https://img.shields.io/badge/Linux-CachyOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://cachyos.org)
@@ -12,485 +13,262 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Pipeline Status](https://gitlab.com/olympai-group/olympai/badges/main/pipeline.svg)](https://gitlab.com/olympai-group/olympai/-/pipelines)
 
-> **OlympAI** — экосистема (сайт + Telegram-бот) с единым аккаунтом, где начинающие олимпиадные программисты решают задачи и получают **персонализированную помощь от ИИ-наставника**, который **не решает задачи за пользователя**, а направляет его к решению.
+> **Живой сайт:** https://olympai-edu.duckdns.org/
+>
+> **OlympAI** — веб-платформа и Telegram-бот с единым аккаунтом для школьников 12–17 лет, изучающих спортивное программирование. Пользователь решает задачи на **C++20** и **Python 3**, проверяет код в Linux-песочнице `isolate` и получает наводящие подсказки от ИИ-наставника, **который никогда не выдаёт готовое решение**.
 
 ---
 
-## 📖 Содержание
+## Содержание
 
-- [О проекте](#-о-проекте)
-- [Проблема и решение](#-проблема-и-решение)
-- [Ключевые возможности](#-ключевые-возможности)
-- [Архитектура](#-архитектура)
-- [Технологический стек](#-технологический-стек)
-- [Судейское ядро (Judge Core)](#-судейское-ядро-judge-core)
-- [Безопасность](#-безопасность)
-- [Структура проекта](#-структура-проекта)
-- [Быстрый старт](#-быстрый-старт)
-- [Roadmap](#-roadmap)
-- [Социальная значимость](#-социальная-значимость)
-- [Автор](#-автор)
-- [Лицензия](#-лицензия)
-
----
-
-## 🎯 О проекте
-
-**OlympAI** — это попытка закрыть разрыв между школьниками из регионов и качественной подготовкой к олимпиадам по спортивному программированию. Вместо дорогих репетиторов и недоступных кружков — **AI-наставник, доступный 24/7**, который:
-
-- 🧠 объясняет, **почему** код не проходит (WA, TLE, RE, CE, MLE);
-- 🎯 указывает на **конкретную строку** с ошибкой;
-- 💡 предлагает **направление мысли**, но **никогда не выдаёт готовое решение**.
-
-> *«Codeforces говорит тебе "WA на тесте 5" и уходит пить чай. OlympAI остаётся и объясняет, что ты забыл обработать крайний случай.»*
+- [О проекте](#о-проекте)
+- [Ключевые возможности](#ключевые-возможности)
+- [Архитектура](#архитектура)
+- [Технологический стек](#технологический-стек)
+- [Судейское ядро (Judge Core)](#судейское-ядро-judge-core)
+- [Безопасность и защита ИИ](#безопасность-и-защита-ии)
+- [REST API и авторизация](#rest-api-и-авторизация)
+- [Структура репозитория](#структура-репозитория)
+- [Быстрый старт](#быстрый-старт)
+- [CI/CD и качество кода](#cicd-и-качество-кода)
+- [Планы развития](#планы-развития)
+- [Автор и лицензия](#автор-и-лицензия)
 
 ---
 
-## 🔥 Проблема и решение
+## О проекте
 
-### Проблема
+Классические тестирующие системы (Codeforces, ACMP) ограничиваются сухим вердиктом вроде «WA на тесте 5» — начинающий школьник из региона без тренера застревает и бросает. Обычные чат-боты с LLM, наоборот, сразу выдают готовый код, убивая обучение.
 
-| Боль | Последствие |
-|------|-------------|
-| Нет репетиторов в регионах | Школьник учится вслепую |
-| Codeforces/ACMP не объясняют ошибки | «WA на тесте 5» → тупик → бросает |
-| Платные курсы от 5000 ₽/мес | Недоступны большинству семей |
-| Нет персонального плана | Учит всё подряд, не знает слабых тем |
-
-### Решение
-
-**OlympAI** — 24/7 персональный AI-наставник, который видит твой код, анализирует вердикт и объясняет ошибку человеческим языком.
+**OlympAI** соединяет реальную проверку кода и методического ИИ-наставника:
+- запускает решения в низкоуровневой песочнице `isolate` (`cgroups v2`, `namespaces`, `pivot_root`);
+- видит полный контекст: условие задачи, язык, вердикт, номер упавшего теста, лог компилятора и код ученика;
+- объясняет ошибку человеческим языком и задаёт наводящие вопросы **без готового кода** (запрет подкреплён серверным валидатором ответа LLM).
 
 ---
 
-## ✨ Ключевые возможности
+## Ключевые возможности
 
-| Фича | Описание |
-|------|----------|
-| 📚 **База задач** | 3500 задач с Codeforces (рейтинг 800–2400), разбитых по темам — сортировки, графы, ДП, бинарный поиск, жадные алгоритмы и другие |
-| 🎓 **Два режима** | «Обучение по темам» и «Случайная задача подходящей сложности» |
-| ⚙️ **Изолированная компиляция** | Код пользователя запускается в песочнице `isolate` с лимитами CPU/памяти/PIDs |
-| 🤖 **AI-анализ ошибок** | LLM анализирует вердикт и даёт подсказку, не раскрывая решение |
-| 📊 **Личный кабинет** | Прогресс, статистика, слабые темы, рекомендации |
-| 💬 **Telegram-бот** | Быстрый доступ: выбрать задачу → отправить код → получить подсказку |
-| 🔗 **Единый аккаунт** | Прогресс на сайте = прогресс в боте |
+| Возможность | Описание |
+| :--- | :--- |
+| **База из 3 500 задач** | Задачи с Codeforces (рейтинг 800–2400) с условиями `RU + EN`, формулами, примерами, поиском по ID/названию, фильтрами по сложности, темам и статусу решения. |
+| **Рабочее пространство IDE** | Подсветка синтаксиса `C++20` / `Python 3`, нумерация строк, загрузка файла drag-and-drop, автосохранение черновиков кода в `localStorage`, кликабельная история посылок. |
+| **Custom Run («Свой тест»)** | Быстрый запуск кода на произвольном `stdin` в песочнице `isolate` с выводом `stdout`, `stderr`, времени и памяти. |
+| **ИИ-наставник без спойлеров** | Разбор `WA / TLE / MLE / RE / CE` через OpenRouter (`deepseek/deepseek-chat`), входной фильтр `PromptInjectionGuard`, серверный валидатор ответа LLM и честная квота `20/сутки` (не списывается при сбоях API). |
+| **Аналитика и слабые темы** | Вкладка «Прогресс»: серия дней (streak), точность, распределение вердиктов и сложности, список слабых тем с быстрым переходом к тренировке. |
+| **Единый аккаунт: Сайт + Telegram** | 4 сценария авторизации: вход на сайт по 6-значному коду `/login` из бота, самостоятельная регистрация на сайте (`scrypt`), привязка Telegram по `/link <код>`, отзыв JWT при выходе. |
+| **Telegram-бот (`aiogram 3`)** | Команды `/start`, `/login`, `/link`, `/stats`, `/task` (Задача дня) и вечерние напоминания о серии в 20:00 (`Asia/Irkutsk`) через `APScheduler`. |
 
 ---
 
-## 🏗️ Архитектура
+## Архитектура
 
 ```mermaid
 graph TD
-    User[Пользователь<br/>Telegram / React-сайт] -->|HTTP / WS| FastAPI
+    User["Пользователь (Веб-сайт / Telegram)"] -->|HTTPS| Caddy["РФ-VPS: Caddy (TLS + Security Headers)"]
+    Caddy -->|Обратный SSH-туннель| FastAPI["FastAPI Backend + статика React (Docker, :8000)"]
+    User -->|Telegram API| Bot["Telegram-бот aiogram 3 (Docker)"]
+    Bot -->|X-Bot-Secret + X-Telegram-Id| FastAPI
 
-    subgraph Docker [🐳 Docker Compose · network_mode: host]
-        FastAPI[FastAPI Backend]
-        Postgres[(PostgreSQL 16)]
-        Redis[(Redis<br/>порт 6380)]
-        FastAPI -->|INSERT submissions| Postgres
-        FastAPI -->|queue.enqueue| Redis
-        FastAPI -->|POST /hint| OpenRouter[OpenRouter API<br/>DeepSeek / Mistral]
+    subgraph Docker["Docker Compose (network_mode: host)"]
+        FastAPI
+        Bot
+        Postgres[("PostgreSQL 15 (:5432)")]
+        FastAPI -->|psycopg2 SQL| Postgres
     end
 
-    subgraph Host [🖥️ Хост-система CachyOS · Linux]
-        Worker1[RQ Worker 1 · BOX_ID=1]
-        Worker2[RQ Worker 2 · BOX_ID=2]
-        Worker3[RQ Worker 3 · BOX_ID=3]
-        Worker4[RQ Worker 4 · BOX_ID=4]
-        Isolate[Песочница isolate<br/>cgroups v2 · namespaces · pivot_root]
-        Judge[run_judge.py<br/>Judge Core]
-        Worker1 & Worker2 & Worker3 & Worker4 -->|polling| Redis
-        Worker1 & Worker2 & Worker3 & Worker4 --> Isolate
-        Isolate --> Judge
-        Worker1 & Worker2 & Worker3 & Worker4 -->|UPDATE verdict| Postgres
+    FastAPI -->|POST /hint + валидатор| OpenRouter["OpenRouter API (deepseek/deepseek-chat)"]
+    FastAPI -->|Очереди submissions / custom_run + лимиты + JWT blacklist| Valkey[("Valkey / Redis (Хост, :6379)")]
+
+    subgraph Host["Хост CachyOS Linux (cgroups v2)"]
+        Valkey
+        Workers["4 x RQ Worker (worker.py, BOX_ID=1..4)"]
+        Isolate["Песочница isolate (cgroups v2, namespaces, pivot_root)"]
+        Judge["Судейское ядро (run_judge.py + tasks.py)"]
+        Valkey -->|Приоритет: submissions -> custom_run| Workers
+        Workers --> Judge
+        Judge --> Isolate
+        Workers -->|UPDATE verdict + streak| Postgres
     end
-
-    Cloudflare[☁️ Cloudflare Tunnel] -.->|HTTPS| FastAPI
-    User -.->|через cloudflared| Cloudflare
 ```
 
-### Гибридная схема размещения
+### Почему выбрана гибридная схема (Docker + хост CachyOS)
 
-**Почему судья работает на хосте, а не в Docker?**
-
-| Контур | Что внутри | Почему |
-|--------|-----------|--------|
-| 🐳 **Docker** | PostgreSQL, Redis, FastAPI | Изоляция сервисов, удобство деплоя, готовые образы |
-| 🖥️ **Хост CachyOS** | RQ Workers, Isolate, Judge | Прямой доступ к `cgroups v2` — **честный замер CPU time** без накладных расходов Docker-in-Docker |
+- **В Docker:** `PostgreSQL 15`, `FastAPI` (также раздаёт прод-сборку `olympai-frontend/dist`) и `Telegram-бот` — быстрое развёртывание и единая конфигурация.
+- **На хосте Linux:** `Valkey`, `isolate` (`isolate.service`) и 4 RQ-воркера (`BOX_ID=1..4`) — прямой доступ к `cgroups v2` даёт честный замер CPU-времени (`time`) без накладных расходов Docker-in-Docker.
+- **Публикация в сеть:** РФ-VPS с `Caddy` (автоматический Let's Encrypt HTTPS, лимит тела запроса и заголовки безопасности, см. [Caddyfile.example](Caddyfile.example)) + обратный SSH-туннель до `127.0.0.1:8000`.
 
 ---
 
-### 🔌 REST API
+## Технологический стек
 
-| Метод | Endpoint | Описание |
-|-------|----------|----------|
-| `POST` | `/submit` | Отправка кода на проверку |
-| `GET` | `/submission/{id}` | Статус и вердикт посылки |
-| `POST` | `/submission/{id}/hint` | AI-подсказка по ошибке (не выдаёт решение) |
-| `GET` | `/problems` | Список задач с фильтрами (rating, теги, пагинация) |
-| `GET` | `/problems/random` | Случайная задача |
-| `GET` | `/problems/{cf_id}` | Задача с условием (EN + RU) |
-
-Интерактивная документация: `http://localhost:8000/docs` (Swagger UI)
-
-## 🛠️ Технологический стек
-
-### Backend
-- **Python 3.13+** + **FastAPI** — асинхронный веб-фреймворк
-- **PostgreSQL 16** — реляционная БД (пользователи, задачи, посылки)
-- **Valkey 7** + **RQ (Redis Queue)** — брокер задач и кэш
-- **psycopg2-binary** — работа с PostgreSQL
-
-### Судейское ядро
-- **isolate** — низкоуровневая песочница (используется на Codeforces)
-- **cgroups v2** — лимиты CPU / памяти / PIDs
-- **Linux namespaces** — `CLONE_NEWNET`, `CLONE_NEWPID`, `CLONE_NEWNS`, `CLONE_NEWUTS`
-- **pivot_root** — безопасная изоляция файловой системы
-
-### AI
-- **Сейчас:** OpenRouter API (DeepSeek-Coder / Mistral)
-- **Ноябрь 2026:** Локальный LLM на **RTX 5060 Ti 16GB** через **Ollama**
-- **Fine-tune:** LoRA-адаптер (Unsloth / PEFT) в Google Colab
-
-### Инфраструктура
-- **Docker + Docker Compose** — контейнеризация
-- **Cloudflare Tunnels** — безопасный доступ без белого IP
-- **CachyOS** (Arch-based) — хост-система
+- **Backend:** Python 3.13, FastAPI, `psycopg2-binary` (чистые параметризованные SQL-запросы без ORM), `PyJWT`, `hashlib.scrypt`, `httpx`, `openai` SDK.
+- **База данных:** PostgreSQL 15 (таблицы `users`, `problems` с GIN-индексами по тегам, `submissions`).
+- **Очереди и кэш:** Valkey (порт `6379`) + RQ `2.12` с разделением приоритетных очередей `submissions` и `custom_run`.
+- **Судейское ядро:** `isolate` 2.7 (`cgroups v2`, `CLONE_NEWNET`, `CLONE_NEWPID`, `CLONE_NEWNS`, `pivot_root`), `g++ -std=c++20 -O2`, Python 3.
+- **Frontend:** React 19, Vite 8, чистый CSS, стандартный `fetch`, hash-роутинг (`#/`, `#/problems`, `#/problem/<cf_id>`, `#/progress`).
+- **Telegram-бот:** `aiogram 3.30` + `APScheduler`.
+- **ИИ-наставник:** OpenRouter API (`deepseek/deepseek-chat` через `OPENROUTER_PROXY`).
 
 ---
 
-## ⚖️ Судейское ядро (Judge Core)
+## Судейское ядро (Judge Core)
 
-### Поддерживаемые вердикты
+Поддерживаются 7 стандартных вердиктов: `OK`, `WA`, `TLE`, `MLE`, `RE`, `CE`, `SE`.
 
-| Вердикт | Значение | Триггер в `meta.txt` |
-|---------|----------|----------------------|
-| ✅ **OK** | Accepted | `exitcode: 0` + совпадение вывода |
-| ❌ **WA** | Wrong Answer | `exitcode: 0` + несовпадение вывода |
-| ⏱️ **TLE** | Time Limit Exceeded | `status: TO` |
-| 💾 **MLE** | Memory Limit Exceeded | `cg-oom-killed: 1` или `oom-killed: 1` |
-| 💥 **RE** | Runtime Error | `status: SG` / `status: NZ` |
-| 🔧 **CE** | Compilation Error | Ошибка `g++` на этапе компиляции |
+### Конвейер проверки посылки (`olympai_judge/run_judge.py`, `tasks.py`)
 
-### Конвейер проверки посылки
+1. Воркер с фиксированным `BOX_ID` (`1..4`, по числу потоков CPU) берёт задачу из приоритетной очереди `submissions` (или `custom_run`).
+2. Для C++20 выполняется изолированная компиляция `g++ -std=c++20 -O2 -Wall -Wextra` в `isolate` с лимитами `-t 15` (CPU), `-w 30` (wall-time), `-f 65536` (64 МБ на диск), `--cg-mem=524288` (512 МБ RAM), без проброса `/etc`.
+3. На каждом тесте создаётся чистый бокс (`--init`), решение запускается с лимитами задачи из `meta.json` (`time_limit_ms`, `memory_limit_mb`, `-f 65536`, `-p3`), а очистка (`--cleanup`) гарантированно выполняется в `finally` даже при исключении.
+4. Ответ копируется из бокса с ограничением `16 МБ` и проверяется через `compare_output` (по умолчанию токенное сравнение, устойчивое к лишним пробелам/переносам, плюс безопасное декодирование `errors="replace"`).
+5. Итоговый вердикт, `failed_test`, `max_time` и `max_memory_kb` записываются в PostgreSQL; при `OK` обновляется ежедневный `current_streak`.
+
+---
+
+## Безопасность и защита ИИ
+
+### Безопасность песочницы `isolate`
+- **Сетевая и ФС-изоляция:** отключённая сеть (`CLONE_NEWNET`), `pivot_root`, отсутствие доступа к `/etc` и хостовым директориям.
+- **Защита от симлинков и FIFO-блокировки:** чтение файлов из бокса (`output.txt`, `stderr.txt`, `test`, `compile_error.txt`) идёт через `_open_box_regular_file` с `os.path.islink`, флагами ядра `O_NOFOLLOW | O_NONBLOCK`, проверкой `stat.S_ISREG` и верификацией `realpath` внутри директории бокса. Атаки `symlink -> /etc/passwd` и `mkfifo output.txt` блокируются мгновенно.
+- **Защита от DoS:** лимит записи на диск `-f 65536`, wall-time на компиляцию `-w 30`, лимит памяти через `cgroups v2` (детект OOM → `MLE`), лимит процессов `-p`, лимит чтения вывода `16 МБ` (и `16 КБ` для `Custom Run`).
+
+### Двухэшелонная защита ИИ-наставника
+1. **Вход (до LLM):** `PromptInjectionGuard` (`olympai_judge/security.py`) фильтрует промпт-инъекции в комментариях, строковых литералах кода и логах компилятора; системный промпт `HINT_SYSTEM_PROMPT` запрещает выдавать готовый код и блоки `` ``` `` на любых языках (C++20, Python 3 и др.).
+2. **Выход (после LLM):** серверный валидатор `_validate_ai_hint` проверяет ответ модели на пустоту, длину (до `2000` символов) и утечки кода (` ``` `, `#include`, `int main`, `def ...`, `import`, `for/while`, многострочные операторы). При срабатывании выполняется 1 автоматический retry с требованием переписать ответ словами; при повторном нарушении ответ отклоняется (`503`).
+3. **Честная квота:** лимит `20` подсказок в сутки на задачу проверяется до вызова OpenRouter, а списывается только после получения валидной подсказки (таймаут API или сбой не сжигают попытку).
+
+### Защита API и периметра
+- Swagger/ReDoc закрыты в продакшене, все SQL-запросы параметризованы, `cf_id` валидируется строгим regex.
+- IDOR закрыт единым `404`; при недоступности Valkey возвращается `503 Service Unavailable` вместо `500`.
+- Rate limiting в Valkey на посылки (`15/мин`), Custom Run (`20/мин`), подсказки (`20/сутки`), ошибки входа (`10/5 мин` по IP) и регистрации (`5/час` по IP).
+- JWT с уникальным `jti` и отзывом при выходе (`POST /auth/logout` → `jwt_blacklist:<jti>` в Valkey до окончания `exp`).
+- Конфигурация периметра на VPS: [Caddyfile.example](Caddyfile.example) (`request_body` до `512KB`, `HSTS`, `CSP`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`).
+
+---
+
+## REST API и авторизация
+
+| Группа | Эндпоинты |
+| :--- | :--- |
+| **Задачи** | `GET /problems` (поиск, рейтинг, тег, статус, пагинация), `GET /problems/random`, `GET /problems/{cf_id}` |
+| **Проверка и ИИ** | `POST /submit`, `GET /submission/{id}`, `POST /submission/{id}/hint`, `POST /run`, `GET /run/{run_id}` |
+| **Авторизация (4 сценария)** | `POST /auth/register`, `POST /auth/login`, `POST /auth/logout`, `POST /auth/bot-code`, `POST /auth/login-code`, `POST /auth/link-telegram-code`, `POST /auth/link-telegram` |
+| **Профиль и аналитика** | `GET /users/me`, `GET /users/me/stats`, `GET /users/me/solved`, `GET /users/me/submissions`, `GET /users/me/analytics` |
+| **Сервисные (бот)** | `GET /users/{telegram_id}/check`, `POST /users/register`, `GET /users/remind` |
+
+---
+
+## Структура репозитория
 
 ```text
-[Исходник C++]
-    ↓
-g++ -O2 (изолированно, лимит 10 сек, 512 МБ)
-    ↓
-[Бинарник в песочнице]
-    ↓
-isolate --cg --init         → создаёт box
-shutil.copy2                → копирует бинарник и тест внутрь
-isolate --cg --cg-mem 256M --run -- ./binary < input.txt
-    ↓
-[meta.txt с метриками]
-    ↓
-parse_meta_file()           → словарь метрик
-compare_output()            → нестрогое/строгое сравнение
-determine_verdict()         → финальный вердикт
-    ↓
-isolate --cg --cleanup      → очистка бокса
-    ↓
-UPDATE submissions SET status='done', verdict='OK' WHERE id=$1
-```
-
-### Управление пулом воркеров
-
-На текущем железе (**Intel Core i3-6100: 2 ядра / 4 потока**) запущено **4 воркера**, каждый привязан к своему `box_id` через `os.environ`:
-
-```python
-box_id = int(os.environ["BOX_ID"])  # 1, 2, 3 или 4
-```
-
-**Почему не «box_id = user_id»?** См. раздел «Архитектурные решения» — 10 000 пользователей = 10 000 простаивающих директорий + race condition на параллельных посылках.
-
----
-
-## 🔒 Безопасность
-
-### Изоляция кода пользователя
-
-- 🚫 **Нет сети** — `CLONE_NEWNET` отрезает сетевой стек полностью
-- 🚫 **Нет доступа к хосту** — `pivot_root` заменяет корень ФС
-- ⏱️ **Лимит CPU time** — честный `time` из `meta.txt`, отдельный `wall-time`
-- 💾 **Лимит памяти** — `memory.max` в cgroups v2, OOM-killer → MLE
-- 🔢 **Лимит PIDs** — защита от fork-бомбы
-- 📁 **Временные директории** — `tempfile.mkdtemp()` + гарантированная `shutil.rmtree` через `try/finally`
-
-### AI-этика
-
-- ❌ LLM **никогда** не выдаёт готовый код решения
-- ✅ Объясняет ошибку, указывает на проблемную строку, направляет
-- 🔒 **Rate limiting:** не более 20 сообщений на одну задачу
-- 🧹 **Сброс истории** при смене задачи (нельзя накопить подсказки)
-
----
-
-## 📁 Структура проекта
-
-```text
-olympai/
-├── backend/                     # FastAPI-приложение
-│   ├── main.py                  # эндпоинты /submit, /result, /hint
-│   ├── db.py                    # psycopg2 + пул соединений
-│   ├── models.py                # схемы Pydantic
-│   └── Dockerfile
-├── judge/                       # Судейское ядро (хост CachyOS)
-│   ├── run_judge.py             # точка входа
-│   ├── tasks.py                 # judge_submission(), compile_source()
-│   ├── isolate_wrapper.py       # обёртка над isolate
-│   ├── compare.py               # compare_output(), determine_verdict()
-│   └── meta_parser.py           # parse_meta_file()
-├── worker/                      # RQ-воркер
-│   └── worker.py                # читает BOX_ID, крутит очередь
-├── problems/                    # База задач
-│   └── problem_001/
-│       ├── statement.md
-│       ├── limits.json          # {"time": 1.0, "memory": 262144}
-│       └── tests/
-│           ├── 01.in
-│           ├── 01.out
-│           └── ...
-├── bot/                         # Telegram-бот (aiogram)
-│   └── bot.py
-├── frontend/                    # React-сайт
-│   └── ...
-├── docker-compose.yml
-├── .env.example
-└── README.md
+OlympAI/
+├── olympai-backend/
+│   ├── main.py                  # FastAPI API, валидатор ИИ, очереди RQ, раздача фронта
+│   └── auth.py                  # JWT (с jti и blacklist), scrypt, гибридная авторизация
+├── olympai_judge/
+│   ├── run_judge.py             # Компиляция C++ и запуск в isolate, защита от symlink/FIFO
+│   ├── tasks.py                 # RQ-задачи judge_task и custom_run_task, обновление стриков
+│   ├── worker.py                # Устойчивый RQ-воркер (очереди submissions -> custom_run)
+│   ├── security.py              # PromptInjectionGuard
+│   └── run_tmux_workers.sh      # Запуск 4 воркеров (BOX_ID=1..4) в tmux
+├── bot/
+│   ├── main.py                  # aiogram 3 + APScheduler (напоминания в 20:00)
+│   ├── api_client.py            # HTTP-клиент к FastAPI
+│   └── handlers/                # /start, /login, /link, /stats, /task, /help
+├── olympai-frontend/
+│   └── src/                     # React 19 + Vite 8 (Landing, ProblemList, ProblemWorkspace, ProgressDashboard)
+├── scripts/
+│   ├── start_olympai.sh         # Единый лаунчер всего стека (start/build/dev/workers/status/stop)
+│   ├── run_parser.py            # Парсер задач Codeforces
+│   └── writer_db.py             # Импорт задач в PostgreSQL
+├── problems/                    # 3 500 задач (meta.json, statement_ru/en.md; тесты не публикуются)
+├── init_db.py                   # Инициализация схемы PostgreSQL
+├── docker-compose.yml           # PostgreSQL, FastAPI backend, Telegram-бот
+├── Caddyfile.example            # Пример конфига Caddy для VPS с security headers
+├── .env.example                 # Шаблон переменных окружения
+└── .gitlab-ci.yml               # GitLab CI: ruff lint + docker compose build
 ```
 
 ---
 
-## 🚀 Быстрый старт
+## Быстрый старт
 
 ### Требования
 
-- Linux (рекомендуется Arch-based: **CachyOS**, **EndeavourOS**, **Manjaro**)
-- **Python 3.13+**
-- **Docker** + **Docker Compose**
-- **isolate** (из AUR: `yay -S isolate`)
-- **cgroups v2** (проверить: `mount | grep cgroup2`)
+- Linux с `cgroups v2` (проверено на Arch / **CachyOS**)
+- Python `3.13+` и `uv` (или `venv` + `pip`)
+- Docker + Docker Compose
+- Node.js `20+` (для сборки фронтенда)
+- `isolate` (`yay -S isolate`, пользователь добавлен в группу `isolate`, включён `isolate.service`)
+- Valkey / Redis на хосте (`127.0.0.1:6379`) и `tmux`
 
-### 1. Установка isolate и настройка прав
-
-```bash
-# Установка
-yay -S isolate
-
-# Добавить себя в группу isolate
-sudo usermod -aG isolate $USER
-newgrp isolate
-
-# Включить сервис-хранитель (для cgroups v2)
-sudo systemctl enable --now isolate.service
-```
-
-### 2. Клонирование и настройка
+### 1. Настройка окружения
 
 ```bash
 git clone https://gitlab.com/olympai-group/olympai.git
 cd olympai
 cp .env.example .env
-# Отредактируй .env: DB_PASSWORD, OPENROUTER_API_KEY, TELEGRAM_BOT_TOKEN
+# Заполни .env: POSTGRES_PASSWORD, DB_CONFIG, JWT_SECRET_KEY, BOT_API_SECRET,
+# BOT_TOKEN, OPENROUTER_API_KEY, OPENROUTER_PROXY, SITE_URL, PROBLEMS_DIR_HOST
 ```
 
-### 3. Запуск инфраструктуры
+### 2. Установка зависимостей и сборка фронтенда
 
 ```bash
-docker compose up -d postgres redis
+uv venv .venv
+uv pip install --python .venv/bin/python -r requirements.txt
+
+cd olympai-frontend && npm install && npm run build && cd ..
 ```
 
-### 4. Установка Python-зависимостей
+### 3. Запуск всего проекта одной командой
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+./scripts/start_olympai.sh
 ```
 
-### 5. Запуск воркеров (на хосте, не в Docker!)
+Скрипт сам проверяет системные сервисы (`docker`, `valkey`, `isolate`), поднимает контейнеры (`db`, `backend`, `bot`) и запускает 4 RQ-воркера в `tmux`-сессии `olympai_workers`.
 
-Открой **4 терминала** и в каждом:
-
-```bash
-# Терминал 1
-env PYTHONPATH=olympai_judge BOX_ID=1 rq worker --url redis://localhost:6379
-
-# Терминал 2
-env PYTHONPATH=olympai_judge BOX_ID=2 rq worker --url redis://localhost:6379
-
-# Терминал 3
-env PYTHONPATH=olympai_judge BOX_ID=3 rq worker --url redis://localhost:6379
-
-# Терминал 4
-env PYTHONPATH=olympai_judge BOX_ID=4 rq worker --url redis://localhost:6379
+Для `fish` удобно повесить постоянный алиас:
+```fish
+alias -s olympai '/home/matvei051112/Project/OlympAI/scripts/start_olympai.sh'
 ```
 
-> **Про Redis/Valkey:** проект использует Valkey (современный форк Redis) на порту `6379`. Если у тебя на хосте уже работает Redis/Valkey — просто убедись, что порт совпадает с `.env`.
-
-### 6. Запуск FastAPI
-
-```bash
-docker compose up -d backend
-# или локально:
-uvicorn backend.main:app --reload --port 8000
-```
-
-### 7. Проверка работоспособности
-
-```bash
-# Отправка решения
-curl -X POST http://localhost:8000/submit \
-  -F "problem_id=1" \
-  -F "code=@solution.cpp" \
-  -F "language=cpp"
-
-# Проверка статуса
-curl http://localhost:8000/result/1
-```
-
-Ожидаемый ответ:
-
-```json
-{
-  "submission_id": 1,
-  "status": "done",
-  "verdict": "OK",
-  "max_time": 0.021,
-  "max_memory_kb": 3540
-}
-```
+Доступные команды:
+- `olympai` — запустить весь стек (`http://127.0.0.1:8000`)
+- `olympai workers` — открыть 4 воркера в `tmux`
+- `olympai dev` — поднять стек + Vite dev-сервер (`http://localhost:5173`)
+- `olympai build` — пересобрать фронт, Docker-образы и перезапустить воркеров
+- `olympai status` / `olympai logs` / `olympai stop` — статус, логи и остановка
 
 ---
 
-## 🗺️ Roadmap
+## CI/CD и качество кода
 
-### ✅ Сентябрь 2026 — Судейское ядро готово
-
-- [x] Изучение `isolate`, Linux namespaces, cgroups v2
-- [x] Парсер `meta.txt`, нестрогое сравнение вывода
-- [x] Все 6 вердиктов работают (OK / WA / TLE / MLE / RE / CE)
-- [x] Интеграция с Redis + RQ + PostgreSQL
-- [x] Пул из 4 воркеров, устойчивый к гонкам
-- [x] Компиляция C++ с лимитами в песочнице
-
-### 🚧 Октябрь 2026 — MVP для пользователей
-
-- [ ] Telegram-бот на `aiogram`
-- [ ] React-фронтенд с личным кабинетом
-- [ ] 50 базовых задач с Codeforces
-- [ ] AI-подсказки через OpenRouter (системный промпт: «не выдавай решение»)
-- [ ] Развёртывание через Cloudflare Tunnel
-
-### 🔮 Ноябрь 2026 — Локальный LLM
-
-- [ ] Покупка RTX 5060 Ti 16GB
-- [ ] Разворачивание Ollama + Mistral 7B
-- [ ] Fine-tune LoRA-адаптера на 500–1000 диалогах
-- [ ] Полный переход на локальный инференс (бесплатно, приватно, offline)
-
-### 📈 Декабрь 2026 — Январь 2027
-
-- [ ] Расширение базы до 1000+ задач
-- [ ] Система рекомендаций по слабым темам
-- [ ] Адаптивный тренировочный план
-
-### 🎓 Февраль — Май 2027
-
-- [ ] Нагрузочное тестирование (100+ одновременных посылок)
-- [ ] Патентный поиск по методике AI-подсказок
-- [ ] Подготовка к **Большим вызовам**
+- **GitLab CI (`.gitlab-ci.yml`):** автоматический линтинг Python (`ruff==0.16.9`) и проверочная сборка Docker-образов (`docker compose build`).
+- **Локальная проверка перед коммитом:**
+  ```bash
+  .venv/bin/ruff check .
+  cd olympai-frontend && npm run lint && npm run build
+  ```
+- **Приватность тестов:** тестовые данные задач (`problems/*/tests/`) не публикуются в открытом репозитории, чтобы исключить хардкод ответов.
 
 ---
 
-## 🌍 Социальная значимость
+## Планы развития
 
-- 🎓 **Доступ к качественному образованию** для школьников из регионов без сильных кружков
-- 📉 **Снижение порога входа** в олимпиадное программирование
-- 💰 **Полностью бесплатно** для пользователей
-- 🧠 **Персонализация** вместо массовых курсов
-- 🇷🇺 **Помощь в подготовке** к ВсОШ, Большим вызовам, ICPC
-
-### Патентный потенциал
-
-1. Методика анализа ошибок в олимпиадном коде с генерацией **персонализированных подсказок**
-2. Алгоритм построения **адаптивного тренировочного плана** на основе истории ошибок пользователя
+- Потоковый импорт полных наборов скрытых тестов из открытого датасета `open-r1/codeforces` (CC-BY-4.0) с фильтрацией задач со Special Judge.
+- Режим тренировочных и общих раундов в формате ICPC (без ИИ во время раунда → дорешивание с ИИ после финиша, таблица Standings и Elo-рейтинг).
+- Обновление интерфейса по строгому инженерному минимализму и 365-дневная сетка активности в профиле.
+- Пилотная апробация на школьниках с замером педагогических метрик и сравнительный бенчмарк качества подсказок.
+- **Backlog:** локальный инференс открытых моделей через Ollama на выделенном GPU-сервере.
 
 ---
 
-## 👤 Автор
+## Автор и лицензия
 
-**Mao_Miro** — 13-летний школьник, отличник, олимпиадный программист.
+**Куприянов Матвей (`@Mao_Miro`)** — ученик 8 класса Лицея №1 г. Усолье-Сибирское, олимпиадный программист.
+GitLab: [olympai-group/olympai](https://gitlab.com/olympai-group/olympai)
 
-**Стек:** C++ · Python · JavaScript · Кибербезопасность · ML
-
-**Опыт:** ACMP, Codeforces, самостоятельное изучение Linux internals (namespaces, cgroups, pivot_root).
-
-**GitLab:** [@Mao_Miro](https://gitlab.com/Mao_Miro) · **Проект:** [olympai-group/olympai](https://gitlab.com/olympai-group/olympai)
-
-> *«Я делаю OlympAI потому что сам через это прошёл — когда сидишь над задачей, получаешь "WA на тесте 5" и не понимаешь, что не так, потому что рядом никого нет. Хочу, чтобы у других такой ситуации не было.»*
-
-### Благодарности
-
-- 🎓 Учителю — за финансирование OpenRouter API на старте
-- 👨‍💻 [Liz Rice](https://github.com/lizrice) — за доклад **«Containers from Scratch»**, который лёг в основу понимания песочниц
-- 🌍 Сообществу **Arch Linux / CachyOS** — за документацию по cgroups v2
-
----
-
-## 📄 Лицензия
-
-Этот проект распространяется под лицензией **MIT**. См. [LICENSE](LICENSE).
-
----
-
-## 🔒 Безопасность тестов
-
-Тесты задач (`problems/*/tests/`) **не публикуются** в этом репозитории. 
-Это защита от нечестных решений: если школьник видит входные и выходные 
-данные, он может написать `if (n == 8) print("YES")` вместо реального 
-алгоритма — и получить вердикт OK.
-
-Условия задач (`statement_en.md`, `statement_ru.md`) и метаданные 
-(`meta.json`) **открыты** — их можно читать и использовать. 
-Закрыты только тестовые данные.
-
-Если вы хотите развернуть OlympAI локально, тесты нужно сгенерировать 
-или запросить у автора проекта.
-
----
-
-## ⚙️ CI/CD
-
-Проект использует GitLab CI/CD для автоматической проверки:
-
-- **lint** — `ruff check .` (проверка стиля Python-кода)
-- **build** — `docker compose build` (проверка сборки образов)
-
-Секреты хранятся в **CI/CD Variables** (`Settings → CI/CD → Variables`):
-`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `OPENROUTER_API_KEY`.
-
-Для локального запуска см. `.env.example`.
-
-## 🙏 Contribution
-
-Проект открыт для идей и предложений!
-
-- 🐛 Нашёл баг? → [Issues](https://gitlab.com/olympai-group/olympai/-/issues)
-- 💡 Есть идея? → [Issues](https://gitlab.com/olympai-group/olympai/-/issues) с меткой `idea`
-- 🔧 Хочешь помочь? → Fork → Merge Request
-
----
-
-<div align="center">
-
-### ⭐ Если проект тебе интересен — поставь звезду!
-
-**Сделано с ❤️ на CachyOS**
-
-`isolate` · `cgroups v2` · `FastAPI` · `PostgreSQL` · `Redis` · `RQ` · `Docker`
-
-</div>
+Проект распространяется под лицензией **MIT** (см. [LICENSE](LICENSE)).
