@@ -1,15 +1,15 @@
+import glob
 import os
+import re
+import shutil
 import sys
+import traceback
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
     sys.path.insert(0, CURRENT_DIR)
-
-import glob
-import shutil
-import traceback
 
 import psycopg2
 from dotenv import load_dotenv
@@ -22,8 +22,12 @@ from run_judge import (
 )
 
 load_dotenv()
-PROBLEMS_DIR_HOST = Path(os.getenv("PROBLEMS_DIR_HOST"))
+_DEFAULT_PROBLEMS_DIR = Path(CURRENT_DIR).parent / "problems"
+PROBLEMS_DIR_HOST = Path(
+    os.getenv("PROBLEMS_DIR_HOST") or os.getenv("PROBLEMS_DIR") or _DEFAULT_PROBLEMS_DIR
+)
 DB_CONFIG = os.getenv("DB_CONFIG")
+CF_ID_PATTERN = re.compile(r"^[0-9]{1,5}[A-Z][0-9]?$")
 
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
@@ -103,6 +107,9 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
                 return {"status": "done", "verdict": "CE", "compile_error": compile_res}
 
             binary_path = compile_res
+
+        if not isinstance(problem_id, str) or not CF_ID_PATTERN.match(problem_id):
+            raise ValueError(f"Invalid problem_id: {problem_id!r}")
 
         problem_dir = PROBLEMS_DIR_HOST / f"problem_{problem_id}"
         count_tests = len(glob.glob(os.path.join(problem_dir, "tests", "*.in")))
