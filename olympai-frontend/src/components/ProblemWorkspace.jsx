@@ -62,6 +62,40 @@ const VERDICT_META = {
 const POLL_INTERVAL_MS = 1200;
 const MAX_POLL_ATTEMPTS = 60;
 const MAX_CODE_BYTES = 256 * 1024;
+const DRAFT_SAVE_DELAY_MS = 250;
+
+function getDraftKey(userKey, cfId, lang) {
+  return `draft:${userKey}:${cfId}:${lang}`;
+}
+
+function readDraft(userKey, cfId, lang) {
+  try {
+    const saved = localStorage.getItem(getDraftKey(userKey, cfId, lang));
+    return typeof saved === 'string' && saved.length > 0 ? saved : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeDraft(userKey, cfId, lang, value) {
+  try {
+    const key = getDraftKey(userKey, cfId, lang);
+    if (!value || value === STARTER_CODE[lang]) {
+      localStorage.removeItem(key);
+    } else {
+      localStorage.setItem(key, value);
+    }
+  } catch {
+    /* ignore storage quota / private mode errors */
+  }
+}
+
+function loadDraftsForProblem(userKey, cfId, fallbackDrafts = null) {
+  return {
+    cpp: readDraft(userKey, cfId, 'cpp') ?? fallbackDrafts?.cpp ?? STARTER_CODE.cpp,
+    python: readDraft(userKey, cfId, 'python') ?? fallbackDrafts?.python ?? STARTER_CODE.python,
+  };
+}
 
 function renderFormattedParagraph(paragraph, keyPrefix) {
   const segments = splitMathParagraph(paragraph);
@@ -159,12 +193,27 @@ export function ProblemWorkspace({
     error: '',
   });
 
+  const draftUserKey = user?.user_id ? String(user.user_id) : 'guest';
   const [stmtLang, setStmtLang] = useState('ru');
   const [language, setLanguage] = useState('cpp');
-  const [codeByLang, setCodeByLang] = useState({
-    cpp: STARTER_CODE.cpp,
-    python: STARTER_CODE.python,
-  });
+  const [codeByScope, setCodeByScope] = useState(() => ({
+    [draftUserKey]: loadDraftsForProblem(draftUserKey, cfId),
+  }));
+
+  const codeByLang = useMemo(() => {
+    if (codeByScope[draftUserKey]) return codeByScope[draftUserKey];
+    const guestFallback = draftUserKey !== 'guest' ? codeByScope.guest : null;
+    return loadDraftsForProblem(draftUserKey, cfId, guestFallback);
+  }, [codeByScope, draftUserKey, cfId]);
+
+  const setCodeByLang = (updater) => {
+    setCodeByScope((prev) => {
+      const guestFallback = draftUserKey !== 'guest' ? prev.guest : null;
+      const current = prev[draftUserKey] ?? loadDraftsForProblem(draftUserKey, cfId, guestFallback);
+      const next = typeof updater === 'function' ? updater(current) : updater;
+      return { ...prev, [draftUserKey]: next };
+    });
+  };
 
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
@@ -245,6 +294,14 @@ export function ProblemWorkspace({
       clearCustomPollTimer();
     };
   }, []);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      writeDraft(draftUserKey, cfId, 'cpp', codeByLang.cpp);
+      writeDraft(draftUserKey, cfId, 'python', codeByLang.python);
+    }, DRAFT_SAVE_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [draftUserKey, cfId, codeByLang.cpp, codeByLang.python]);
 
   useEffect(() => {
     if (!user) return undefined;
