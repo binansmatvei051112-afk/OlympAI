@@ -1,0 +1,27 @@
+# Пример защищённой конфигурации Caddy для VPS (скопировать в /etc/caddy/Caddyfile)
+# После правки на VPS выполнить: sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+
+olympai-edu.duckdns.org {
+	# Ограничение размера тела HTTP-запроса (код до 256 КБ + stdin до 64 КБ + метаданные)
+	request_body {
+		max_size 512KB
+	}
+
+	# Заголовки безопасности
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+		-Server
+	}
+
+	encode zstd gzip
+
+	# Проксирование в локальный FastAPI через обратный SSH-туннель
+	reverse_proxy 127.0.0.1:8000 {
+		header_up X-Real-IP {remote_host}
+	}
+}
