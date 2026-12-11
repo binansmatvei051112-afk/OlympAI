@@ -19,12 +19,19 @@ REDIS_HOST = os.getenv("REDIS_HOST", "127.0.0.1")
 REDIS_PORT = int(os.getenv("REDIS_PORT", "6379"))
 
 
+WORKER_QUEUES = ["submissions", "custom_run", "default"]
+
+
 def run_worker():
     if "BOX_ID" not in os.environ:
         raise RuntimeError("Не задана переменная BOX_ID (например: BOX_ID=1 python olympai_judge/worker.py)")
 
     box_id = os.environ["BOX_ID"]
-    print(f"[Worker BOX_ID={box_id}] Старт (Redis/Valkey {REDIS_HOST}:{REDIS_PORT})", flush=True)
+    queues_label = ", ".join(WORKER_QUEUES)
+    print(
+        f"[Worker BOX_ID={box_id}] Старт (очереди: {queues_label}; Redis/Valkey {REDIS_HOST}:{REDIS_PORT})",
+        flush=True,
+    )
 
     while True:
         try:
@@ -35,7 +42,7 @@ def run_worker():
                 health_check_interval=30,
                 retry_on_timeout=True,
             )
-            worker = Worker(["default"], connection=conn)
+            worker = Worker(WORKER_QUEUES, connection=conn)
             worker.work(with_scheduler=False)
             print(f"[Worker BOX_ID={box_id}] Воркер завершился, перезапуск через 2 с...", flush=True)
         except KeyboardInterrupt:

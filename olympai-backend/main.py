@@ -7,6 +7,7 @@ import sys
 import traceback
 from contextlib import asynccontextmanager
 from datetime import UTC, datetime, timedelta
+from typing import Annotated
 
 from dotenv import load_dotenv
 
@@ -23,21 +24,26 @@ if JUDGE_DIR not in sys.path:
 import httpx
 import psycopg2
 from auth import (
+    bearer_scheme,
     create_access_token,
     generate_one_time_code,
     get_current_user_id,
     get_optional_user_id,
     hash_password,
+    revoke_access_token,
+    set_redis_client,
     verify_password,
 )
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.security import HTTPAuthorizationCredentials
 from fastapi.staticfiles import StaticFiles
 from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
+from redis.exceptions import RedisError
 from rq import Queue
 from rq.exceptions import NoSuchJobError
 from rq.job import Job
@@ -80,6 +86,7 @@ HINT_MAX_CHARS = 2000
 HINT_MAX_TOKENS = 420
 HINT_MIN_CHARS = 15
 INTERNAL_ERROR_DETAIL = "Внутренняя ошибка сервера"
+REDIS_UNAVAILABLE_DETAIL = "Сервис очередей временно недоступен. Попробуй через пару секунд."
 
 HINT_SYSTEM_PROMPT = """
 Ты — опытный, поддерживающий и дружелюбный ИИ-наставник по олимпиадному программированию в проекте OlympAI.
@@ -215,6 +222,15 @@ app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     redoc_url=None,
     openapi_url=None,)
 
+
+@app.exception_handler(RedisError)
+async def redis_error_handler(_request: Request, _exc: RedisError):
+    traceback.print_exc()
+    return JSONResponse(
+        status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+        content={"detail": REDIS_UNAVAILABLE_DETAIL},
+    )
+
 _cors_origins_raw = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
 _cors_origins = [origin.strip() for origin in _cors_origins_raw.split(",") if origin.strip()]
 app.add_middleware(
@@ -243,7 +259,9 @@ REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
 REDIS_PORT = int(os.getenv("REDIS_PORT", 6379))
 
 redis_conn = Redis(host=REDIS_HOST, port=REDIS_PORT, socket_timeout=1.0)
-queue = Queue("default", connection=redis_conn)
+set_redis_client(redis_conn)
+submissions_queue = Queue("submissions", connection=redis_conn)
+custom_run_queue = Queue("custom_run", connection=redis_conn)
 
 class SubmitRequest(BaseModel):
     problem_id: str
@@ -513,6 +531,14 @@ def validate_cf_id(cf_id: str) -> str:
         )
     return cf_id
 
+def _db_mark_submission_se(submission_id: int) -> None:
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "UPDATE submissions SET status = 'done', verdict = 'SE' WHERE id = %s;",
+            (submission_id,),
+        )
+
+
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(
     data: SubmitRequest,
@@ -533,10 +559,11 @@ async def submit_solution(
             detail=f"Задача {data.problem_id} не найдена"
         )
 
+    submission_id = None
     try:
         submission_id = await run_in_threadpool(_db_submit_solution, current_user_id, data)
 
-        queue.enqueue(
+        submissions_queue.enqueue(
             judge_task,
             submission_id=submission_id,
             source_code=data.code,
@@ -550,6 +577,17 @@ async def submit_solution(
 
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        if submission_id is not None:
+            try:
+                await run_in_threadpool(_db_mark_submission_se, submission_id)
+            except Exception:
+                traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -583,7 +621,7 @@ async def create_custom_run(
 
     try:
         run_id = secrets.token_hex(8)
-        queue.enqueue(
+        custom_run_queue.enqueue(
             custom_run_task,
             source_code=data.code,
             language=data.language,
@@ -597,6 +635,12 @@ async def create_custom_run(
         return {"run_id": run_id}
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -611,6 +655,12 @@ async def get_custom_run(run_id: str, current_user_id: int = Depends(get_current
         job = Job.fetch(f"run_{run_id}", connection=redis_conn)
     except NoSuchJobError:
         raise HTTPException(status_code=404, detail="Запуск не найден")
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -737,6 +787,12 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -1426,6 +1482,16 @@ async def login_web_user(data: WebLoginRequest, request: Request):
         "username": username,
         "has_telegram": telegram_id is not None,
     }
+
+
+@app.post("/auth/logout")
+async def logout_web_user(
+    creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
+    _current_user_id: Annotated[int, Depends(get_current_user_id)] = 0,
+):
+    if creds is not None:
+        revoke_access_token(creds.credentials)
+    return {"status": "ok"}
 
 
 @app.post("/auth/link-telegram-code")

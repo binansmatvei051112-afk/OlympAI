@@ -99,6 +99,12 @@ export function loginWeb(username, password) {
   });
 }
 
+export function logoutWeb() {
+  return apiRequest('/auth/logout', {
+    method: 'POST',
+  });
+}
+
 export function requestLinkTelegramCode() {
   return apiRequest('/auth/link-telegram-code', {
     method: 'POST',

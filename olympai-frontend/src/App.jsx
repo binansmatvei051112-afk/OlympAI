@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { clearToken, getMe, getMySolved, getMyStats, getToken } from './api';
+import { clearToken, getMe, getMySolved, getMyStats, getToken, logoutWeb } from './api';
 import './App.css';
 import { AuthModal } from './components/AuthModal';
 import { IconClose } from './components/Icons';
@@ -128,6 +128,9 @@ function App() {
   };
 
   const handleLogout = () => {
+    if (getToken()) {
+      logoutWeb().catch(() => {});
+    }
     clearToken();
     setUser(null);
     setStats(null);
