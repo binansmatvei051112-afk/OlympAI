@@ -1,4 +1,3 @@
-"""Логика раундов (виртуальных и общих), ICPC Standings, Elo-рейтинга и блокировки ИИ."""
 
 import random
 from collections import defaultdict
@@ -43,7 +42,6 @@ DIVISIONS: dict[str, dict] = {
     },
 }
 
-
 def get_rating_info(rating: int | None) -> dict:
     if rating is None:
         return {"rating": None, "rank": "Без рейтинга", "tier": "unrated"}
@@ -60,23 +58,16 @@ def get_rating_info(rating: int | None) -> dict:
         return {"rating": r, "rank": "Кандидат в мастера", "tier": "cm"}
     return {"rating": r, "rank": "Мастер", "tier": "master"}
 
-
 def _ensure_utc(dt: datetime) -> datetime:
     if dt.tzinfo is None:
         return dt.replace(tzinfo=UTC)
     return dt.astimezone(UTC)
-
 
 def compute_participation_results(
     problem_ids: list[str],
     started_at: datetime,
     submissions: list[tuple],
 ) -> dict:
-    """Рассчитать ICPC-итог (solved_count, penalty_min и статусы задач A–E).
-
-    submissions: кортежи (problem_id, verdict, status, created_at), отсортированные по времени.
-    CE, SE и нерешённые задачи не штрафуются.
-    """
     started_utc = _ensure_utc(started_at)
     by_problem: dict[str, list[tuple]] = defaultdict(list)
     for row in submissions:
@@ -134,7 +125,6 @@ def compute_participation_results(
         "problems": problem_cells,
     }
 
-
 def compute_elo_delta(
     *,
     rating_before: int | None,
@@ -144,11 +134,6 @@ def compute_elo_delta(
     peer_scores: list[tuple[int, int, int]] | None = None,
     self_penalty: int = 0,
 ) -> tuple[int, int, int]:
-    """Расчёт Elo-рейтинга после завершения раунда.
-
-    peer_scores: список (other_rating, other_solved, other_penalty) для общих раундов.
-    Возвращает (rating_before_effective, rating_after, rating_delta).
-    """
     current_rating = rating_before if rating_before is not None else INITIAL_RATING
     k_factor = 64.0 if contests_played < 3 else 36.0
 
@@ -179,7 +164,6 @@ def compute_elo_delta(
     rating_after = max(MIN_RATING, current_rating + clamped_delta)
     actual_delta = rating_after - current_rating
     return current_rating, rating_after, actual_delta
-
 
 def _pick_contest_problems(
     cur,
@@ -217,7 +201,7 @@ def _pick_contest_problems(
         if not candidates:
             return None
         rng.shuffle(candidates)
-        # Предпочитаем задачи с новым главным тегом и большим числом тестов
+
         candidates.sort(
             key=lambda r: (
                 1 if (r[2] and r[2][0] in used_primary_tags) else 0,
@@ -260,9 +244,7 @@ def _pick_contest_problems(
 
     return chosen
 
-
 def _finalize_participation_locked(cur, part_row: tuple, finish_time: datetime) -> dict:
-    """Финализировать уже заблокированную (FOR UPDATE) запись contest_participations."""
     (
         part_id,
         contest_id,
@@ -392,7 +374,6 @@ def _finalize_participation_locked(cur, part_row: tuple, finish_time: datetime) 
         "finished_at": eff_finish.isoformat(),
     }
 
-
 def _auto_finalize_expired(cur, *, user_id: int | None = None, contest_id: int | None = None) -> int:
     where = ["status = 'active'", "ends_at <= NOW()"]
     params: list = []
@@ -420,7 +401,6 @@ def _auto_finalize_expired(cur, *, user_id: int | None = None, contest_id: int |
     for row in rows:
         _finalize_participation_locked(cur, row, now)
     return len(rows)
-
 
 def start_virtual_contest(conn_factory, user_id: int, division: str) -> dict:
     if division not in DIVISIONS:
@@ -501,7 +481,6 @@ def start_virtual_contest(conn_factory, user_id: int, division: str) -> dict:
             "problem_ids": problem_ids,
         }
 
-
 def create_scheduled_contest(
     conn_factory,
     *,
@@ -566,7 +545,6 @@ def create_scheduled_contest(
             "ends_at": ends_utc.isoformat(),
             "problem_ids": final_problems,
         }
-
 
 def join_scheduled_contest(conn_factory, contest_id: int, user_id: int) -> dict:
     with conn_factory() as conn, conn.cursor() as cur:
@@ -647,7 +625,6 @@ def join_scheduled_contest(conn_factory, contest_id: int, user_id: int) -> dict:
             "ends_at": part_ends.isoformat(),
         }
 
-
 def finish_contest_participation(conn_factory, contest_id: int, user_id: int) -> dict:
     with conn_factory() as conn, conn.cursor() as cur:
         _auto_finalize_expired(cur, contest_id=contest_id)
@@ -668,7 +645,6 @@ def finish_contest_participation(conn_factory, contest_id: int, user_id: int) ->
             raise HTTPException(status_code=404, detail="Участие в этом раунде не найдено.")
 
         return _finalize_participation_locked(cur, row, datetime.now(tz=UTC))
-
 
 def list_contests(conn_factory, user_id: int | None) -> dict:
     now = datetime.now(tz=UTC)
@@ -781,7 +757,6 @@ def list_contests(conn_factory, user_id: int | None) -> dict:
             "my_participations": my_participations,
         }
 
-
 def get_contest_detail(conn_factory, contest_id: int, user_id: int | None) -> dict:
     now = datetime.now(tz=UTC)
     with conn_factory() as conn, conn.cursor() as cur:
@@ -827,7 +802,6 @@ def get_contest_detail(conn_factory, contest_id: int, user_id: int | None) -> di
         else:
             phase = "finished"
 
-        # Не раскрываем задачи общего раунда до его старта
         can_see_problems = mode == "virtual" or phase != "upcoming"
         problems_payload: list[dict] = []
         participation_payload = None
@@ -863,7 +837,6 @@ def get_contest_detail(conn_factory, contest_id: int, user_id: int | None) -> di
             subs = cur.fetchall()
             scored = compute_participation_results(problem_ids, p_started, subs)
 
-            # Для режима дорешивания также отмечаем задачи, решённые после финиша раунда
             upsolved_set: set[str] = set()
             if p_status == "finished" and problem_ids:
                 cur.execute(
@@ -943,7 +916,6 @@ def get_contest_detail(conn_factory, contest_id: int, user_id: int | None) -> di
             "participation": participation_payload,
             "problems": problems_payload,
         }
-
 
 def get_contest_standings(conn_factory, contest_id: int, user_id: int | None) -> dict:
     with conn_factory() as conn, conn.cursor() as cur:
@@ -1031,7 +1003,6 @@ def get_contest_standings(conn_factory, contest_id: int, user_id: int | None) ->
             "standings": entries,
         }
 
-
 def user_can_access_contest_problem(conn_factory, user_id: int | None, cf_id: str) -> bool:
     if user_id is None:
         return False
@@ -1050,14 +1021,12 @@ def user_can_access_contest_problem(conn_factory, user_id: int | None, cf_id: st
         )
         return cur.fetchone() is not None
 
-
 def resolve_submission_participation(
     conn_factory,
     user_id: int,
     cf_id: str,
     requested_participation_id: int | None,
 ) -> int | None:
-    """Определить активное participation_id для посылки (или None для обычной/дорешивания)."""
     with conn_factory() as conn, conn.cursor() as cur:
         _auto_finalize_expired(cur, user_id=user_id)
 
@@ -1097,14 +1066,12 @@ def resolve_submission_participation(
         active = cur.fetchone()
         return int(active[0]) if active else None
 
-
 def is_ai_locked_for_submission(
     conn_factory,
     user_id: int,
     problem_id: str,
     participation_id: int | None,
 ) -> bool:
-    """Проверить, запрещён ли ИИ-наставник прямо сейчас (активный раунд)."""
     with conn_factory() as conn, conn.cursor() as cur:
         _auto_finalize_expired(cur, user_id=user_id)
 
@@ -1134,7 +1101,6 @@ def is_ai_locked_for_submission(
             (user_id, problem_id),
         )
         return cur.fetchone() is not None
-
 
 def get_user_rating_history(cur, user_id: int) -> list[dict]:
     cur.execute(

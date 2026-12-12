@@ -1682,7 +1682,6 @@ async def api_list_contests(
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 @app.post("/contests/virtual", status_code=status.HTTP_201_CREATED)
 async def api_start_virtual_contest(
     data: VirtualContestRequest,
@@ -1700,7 +1699,6 @@ async def api_start_virtual_contest(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 @app.post(
     "/contests/scheduled",
@@ -1727,7 +1725,6 @@ async def api_create_scheduled_contest(data: ScheduledContestRequest):
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 @app.post("/contests/{contest_id}/join")
 async def api_join_scheduled_contest(
     contest_id: int,
@@ -1745,7 +1742,6 @@ async def api_join_scheduled_contest(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 @app.get("/contests/{contest_id}")
 async def api_get_contest(
@@ -1765,7 +1761,6 @@ async def api_get_contest(
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 @app.post("/contests/{contest_id}/finish")
 async def api_finish_contest(
     contest_id: int,
@@ -1784,7 +1779,6 @@ async def api_finish_contest(
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 @app.get("/contests/{contest_id}/standings")
 async def api_get_contest_standings(
     contest_id: int,
@@ -1802,7 +1796,6 @@ async def api_get_contest_standings(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 FRONTEND_DIST_DIR = os.path.join(PROJECT_ROOT, "olympai-frontend", "dist")
 FRONTEND_ASSETS_DIR = os.path.join(FRONTEND_DIST_DIR, "assets")
