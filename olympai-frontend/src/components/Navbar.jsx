@@ -1,6 +1,5 @@
 import {
   BrandLogo,
-  IconArrowRight,
   IconCheckCircle,
   IconFlame,
   IconLogout,
@@ -18,14 +17,15 @@ export function Navbar({
   onProfileClick,
   onLogout,
 }) {
+  const isCatalog = screen === 'problems' || screen === 'workspace';
+
   return (
     <header className="navbar">
       <div className="container navbar-inner">
         <button type="button" className="brand-link brand-btn" onClick={onGoHome}>
-          <BrandLogo size={34} />
+          <BrandLogo size={28} />
           <div className="brand-text">
             <span className="brand-name">OlympAI</span>
-            <span className="brand-tag">beta</span>
           </div>
         </button>
 
@@ -33,20 +33,23 @@ export function Navbar({
           <button
             type="button"
             className={`nav-link-btn ${screen === 'landing' ? 'nav-link-active' : ''}`}
+            aria-current={screen === 'landing' ? 'page' : undefined}
             onClick={onGoHome}
           >
             Главная
           </button>
           <button
             type="button"
-            className={`nav-link-btn ${screen === 'problems' || screen === 'workspace' ? 'nav-link-active' : ''}`}
+            className={`nav-link-btn ${isCatalog ? 'nav-link-active' : ''}`}
+            aria-current={isCatalog ? 'page' : undefined}
             onClick={onGoCatalog}
           >
-            Каталог задач
+            Задачи
           </button>
           <button
             type="button"
             className={`nav-link-btn ${screen === 'progress' ? 'nav-link-active' : ''}`}
+            aria-current={screen === 'progress' ? 'page' : undefined}
             onClick={onGoProgress}
           >
             Прогресс
@@ -56,13 +59,13 @@ export function Navbar({
         <div className="nav-actions">
           {user ? (
             <>
-              <div className="nav-stats" title="Твоя статистика">
+              <div className="nav-stats tabular" title="Серия дней и решённые задачи">
                 <span className="stat-chip stat-chip-streak">
-                  <IconFlame size={14} />
+                  <IconFlame size={13} />
                   <span>{stats?.streak ?? 0}</span>
                 </span>
                 <span className="stat-chip stat-chip-solved">
-                  <IconCheckCircle size={14} />
+                  <IconCheckCircle size={13} />
                   <span>{stats?.solved ?? 0}</span>
                 </span>
               </div>
@@ -71,8 +74,8 @@ export function Navbar({
                 className="btn btn-secondary btn-profile"
                 onClick={onProfileClick}
               >
-                <IconUser size={15} />
-                <span>{user.username}</span>
+                <IconUser size={14} />
+                <span className="btn-profile-name">{user.username}</span>
               </button>
               <button
                 type="button"
@@ -81,18 +84,17 @@ export function Navbar({
                 title="Выйти"
                 aria-label="Выйти из аккаунта"
               >
-                <IconLogout size={16} />
+                <IconLogout size={15} />
               </button>
             </>
           ) : (
             <>
-              <button type="button" className="btn btn-ghost" onClick={onAuthClick}>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={onAuthClick}>
                 Войти
               </button>
               {screen !== 'problems' && (
-                <button type="button" className="btn btn-primary" onClick={onGoCatalog}>
-                  <span>К задачам</span>
-                  <IconArrowRight size={15} />
+                <button type="button" className="btn btn-primary btn-sm" onClick={onGoCatalog}>
+                  К задачам
                 </button>
               )}
             </>
@@ -100,18 +102,20 @@ export function Navbar({
         </div>
       </div>
 
-      {/* Mobile compact navigation */}
+      {/* Compact navigation on narrow viewports (320px-680px) */}
       <nav className="mobile-nav" aria-label="Мобильная навигация">
         <button
           type="button"
           className={`mobile-nav-btn ${screen === 'landing' ? 'mobile-nav-active' : ''}`}
+          aria-current={screen === 'landing' ? 'page' : undefined}
           onClick={onGoHome}
         >
           Главная
         </button>
         <button
           type="button"
-          className={`mobile-nav-btn ${screen === 'problems' || screen === 'workspace' ? 'mobile-nav-active' : ''}`}
+          className={`mobile-nav-btn ${isCatalog ? 'mobile-nav-active' : ''}`}
+          aria-current={isCatalog ? 'page' : undefined}
           onClick={onGoCatalog}
         >
           Задачи
@@ -119,6 +123,7 @@ export function Navbar({
         <button
           type="button"
           className={`mobile-nav-btn ${screen === 'progress' ? 'mobile-nav-active' : ''}`}
+          aria-current={screen === 'progress' ? 'page' : undefined}
           onClick={onGoProgress}
         >
           Прогресс

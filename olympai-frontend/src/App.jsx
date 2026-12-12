@@ -4,6 +4,7 @@ import './App.css';
 import { AuthModal } from './components/AuthModal';
 import { IconClose } from './components/Icons';
 import { Landing } from './components/Landing';
+import { LegalModal } from './components/LegalModal';
 import { Navbar } from './components/Navbar';
 import { ProblemList } from './components/ProblemList';
 import { ProblemWorkspace } from './components/ProblemWorkspace';
@@ -41,6 +42,7 @@ function App() {
   const [solvedIds, setSolvedIds] = useState([]);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [profileModalOpen, setProfileModalOpen] = useState(false);
+  const [legalDoc, setLegalDoc] = useState(null);
   const [notice, setNotice] = useState(null);
 
   const solvedSet = useMemo(() => new Set(solvedIds), [solvedIds]);
@@ -189,6 +191,7 @@ function App() {
           onAuthClick={() => (user ? setProfileModalOpen(true) : setAuthModalOpen(true))}
           onStartClick={goToCatalog}
           onProgressClick={goToProgress}
+          onOpenLegal={setLegalDoc}
         />
       )}
 
@@ -228,8 +231,11 @@ function App() {
         <AuthModal
           onClose={() => setAuthModalOpen(false)}
           onAuthSuccess={handleAuthSuccess}
+          onOpenLegal={setLegalDoc}
         />
       )}
+
+      {legalDoc && <LegalModal doc={legalDoc} onClose={() => setLegalDoc(null)} />}
 
       {profileModalOpen && user && (
         <ProfileModal

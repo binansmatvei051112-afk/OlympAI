@@ -5,7 +5,7 @@ import { BrandLogo, IconAlert, IconArrowRight, IconClose, IconTelegram } from '.
 const TG_BOT_USERNAME = (import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'OlympAI_tutor_bot').replace(/^@/, '');
 const TG_BOT_URL = `https://t.me/${TG_BOT_USERNAME}`;
 
-export function AuthModal({ initialTab = 'login', onClose, onAuthSuccess }) {
+export function AuthModal({ initialTab = 'login', onClose, onAuthSuccess, onOpenLegal }) {
   const [tab, setTab] = useState(initialTab);
   const [code, setCode] = useState('');
   const [username, setUsername] = useState('');
@@ -218,6 +218,26 @@ export function AuthModal({ initialTab = 'login', onClose, onAuthSuccess }) {
                   ? 'Войти в аккаунт'
                   : 'Создать аккаунт'}
           </button>
+
+          <p className="auth-legal-note">
+            Продолжая, ты принимаешь{' '}
+            <button
+              type="button"
+              className="legal-link-btn"
+              onClick={() => onOpenLegal?.('terms')}
+            >
+              пользовательское соглашение
+            </button>{' '}
+            и{' '}
+            <button
+              type="button"
+              className="legal-link-btn"
+              onClick={() => onOpenLegal?.('privacy')}
+            >
+              политику обработки данных
+            </button>
+            .
+          </p>
         </form>
       </div>
     </div>
