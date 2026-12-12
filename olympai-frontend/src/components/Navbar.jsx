@@ -12,12 +12,14 @@ export function Navbar({
   stats,
   onGoHome,
   onGoCatalog,
+  onGoContests,
   onGoProgress,
   onAuthClick,
   onProfileClick,
   onLogout,
 }) {
   const isCatalog = screen === 'problems' || screen === 'workspace';
+  const isContests = screen === 'contests' || screen === 'contest';
 
   return (
     <header className="navbar">
@@ -45,6 +47,14 @@ export function Navbar({
             onClick={onGoCatalog}
           >
             Задачи
+          </button>
+          <button
+            type="button"
+            className={`nav-link-btn ${isContests ? 'nav-link-active' : ''}`}
+            aria-current={isContests ? 'page' : undefined}
+            onClick={onGoContests}
+          >
+            Раунды
           </button>
           <button
             type="button"
@@ -119,6 +129,14 @@ export function Navbar({
           onClick={onGoCatalog}
         >
           Задачи
+        </button>
+        <button
+          type="button"
+          className={`mobile-nav-btn ${isContests ? 'mobile-nav-active' : ''}`}
+          aria-current={isContests ? 'page' : undefined}
+          onClick={onGoContests}
+        >
+          Раунды
         </button>
         <button
           type="button"

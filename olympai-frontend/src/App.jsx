@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { clearToken, getMe, getMySolved, getMyStats, getToken, logoutWeb } from './api';
 import './App.css';
 import { AuthModal } from './components/AuthModal';
+import { ContestRoom } from './components/ContestRoom';
+import { ContestsList } from './components/ContestsList';
 import { IconClose } from './components/Icons';
 import { Landing } from './components/Landing';
 import { LegalModal } from './components/LegalModal';
@@ -24,13 +26,30 @@ function parseHashRoute() {
     };
   }
   if (pathPart === '/progress') {
-    return { screen: 'progress', problemId: null, tag: '' };
+    return { screen: 'progress', problemId: null, contestId: null, tag: '' };
+  }
+  if (pathPart === '/contests') {
+    return { screen: 'contests', problemId: null, contestId: null, tag: '' };
+  }
+  const contestMatch = pathPart.match(/^\/contest\/([0-9]+)$/);
+  if (contestMatch) {
+    return {
+      screen: 'contest',
+      problemId: null,
+      contestId: Number(contestMatch[1]),
+      tag: '',
+    };
   }
   const problemMatch = pathPart.match(/^\/problem\/([0-9]{1,5}[A-Za-z][0-9]?)$/);
   if (problemMatch) {
-    return { screen: 'workspace', problemId: problemMatch[1].toUpperCase(), tag: '' };
+    return {
+      screen: 'workspace',
+      problemId: problemMatch[1].toUpperCase(),
+      contestId: null,
+      tag: '',
+    };
   }
-  return { screen: 'landing', problemId: null, tag: '' };
+  return { screen: 'landing', problemId: null, contestId: null, tag: '' };
 }
 
 function App() {
@@ -160,6 +179,11 @@ function App() {
 
   const goToHome = () => navigateHash('#/');
   const goToCatalog = () => navigateHash('#/problems');
+  const goToContests = () => navigateHash('#/contests');
+  const goToContest = (contestId) => {
+    setNotice(null);
+    navigateHash(`#/contest/${contestId}`);
+  };
   const goToProgress = () => navigateHash('#/progress');
 
   const handleTrainTopic = (tag) => {
@@ -179,6 +203,7 @@ function App() {
         stats={stats}
         onGoHome={goToHome}
         onGoCatalog={goToCatalog}
+        onGoContests={goToContests}
         onGoProgress={goToProgress}
         onAuthClick={() => setAuthModalOpen(true)}
         onProfileClick={() => setProfileModalOpen(true)}
@@ -202,6 +227,28 @@ function App() {
           initialTag={route.tag}
           solvedSet={solvedSet}
           onSelectProblem={handleSelectProblem}
+        />
+      )}
+
+      {screen === 'contests' && (
+        <ContestsList
+          user={user}
+          onRequireAuth={() => setAuthModalOpen(true)}
+          onOpenContest={goToContest}
+          onUnauthorized={handleUnauthorized}
+        />
+      )}
+
+      {screen === 'contest' && route.contestId && (
+        <ContestRoom
+          key={route.contestId}
+          contestId={route.contestId}
+          user={user}
+          solvedSet={solvedSet}
+          onBack={goToContests}
+          onRequireAuth={() => setAuthModalOpen(true)}
+          onSessionUpdated={refreshSession}
+          onUnauthorized={handleUnauthorized}
         />
       )}
 

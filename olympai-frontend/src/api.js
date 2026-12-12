@@ -163,13 +163,17 @@ export function getRandomProblem({ ratingMin, ratingMax, tag } = {}) {
 }
 
 export function getProblem(cfId) {
-  return apiRequest(`/problems/${encodeURIComponent(cfId)}`, { auth: false });
+  return apiRequest(`/problems/${encodeURIComponent(cfId)}`);
 }
 
-export function submitSolution({ problemId, language, code }) {
+export function submitSolution({ problemId, language, code, participationId = null }) {
+  const body = { problem_id: problemId, language, code };
+  if (participationId !== null && participationId !== undefined) {
+    body.participation_id = participationId;
+  }
   return apiRequest('/submit', {
     method: 'POST',
-    body: { problem_id: problemId, language, code },
+    body,
   });
 }
 
@@ -197,4 +201,35 @@ export function runCustomCode({ language, code, stdin = '', problemId } = {}) {
 
 export function getCustomRun(runId) {
   return apiRequest(`/run/${encodeURIComponent(runId)}`);
+}
+
+export function getContests() {
+  return apiRequest('/contests');
+}
+
+export function startVirtualContest(division) {
+  return apiRequest('/contests/virtual', {
+    method: 'POST',
+    body: { division },
+  });
+}
+
+export function joinScheduledContest(contestId) {
+  return apiRequest(`/contests/${contestId}/join`, {
+    method: 'POST',
+  });
+}
+
+export function getContest(contestId) {
+  return apiRequest(`/contests/${contestId}`);
+}
+
+export function finishContest(contestId) {
+  return apiRequest(`/contests/${contestId}/finish`, {
+    method: 'POST',
+  });
+}
+
+export function getContestStandings(contestId) {
+  return apiRequest(`/contests/${contestId}/standings`);
 }

@@ -22,6 +22,7 @@ import {
   IconMentor,
   IconPlay,
   IconRefresh,
+  IconShieldCheck,
   IconTerminal,
   IconUpload,
 } from './Icons';
@@ -179,9 +180,15 @@ export function ProblemWorkspace({
   cfId,
   user,
   isSolved = false,
+  embedded = false,
+  problemLabel = '',
+  participationId = null,
+  aiLocked = false,
+  hideRatingAndTags = false,
   onBack,
   onRequireAuth,
   onSolved,
+  onSubmissionDone = null,
   onUnauthorized,
 }) {
   const [reloadNonce, setReloadNonce] = useState(0);
@@ -469,6 +476,8 @@ export function ProblemWorkspace({
           if (sub.verdict === 'OK' && solvedNotifiedRef.current !== submissionId) {
             solvedNotifiedRef.current = submissionId;
             onSolved();
+          } else if (onSubmissionDone) {
+            onSubmissionDone(sub);
           }
           return;
         }
@@ -531,6 +540,7 @@ export function ProblemWorkspace({
         problemId: cfId,
         language,
         code: currentCode,
+        participationId,
       });
 
       const submissionId = res.submission_id;
@@ -679,15 +689,19 @@ export function ProblemWorkspace({
   const verdictInfo = submission?.verdict ? VERDICT_META[submission.verdict] : null;
   const customVerdictInfo = customResult?.verdict ? VERDICT_META[customResult.verdict] : null;
   const canRequestHint =
-    submission && submission.status === 'done' && submission.verdict && submission.verdict !== 'OK';
+    !aiLocked &&
+    submission &&
+    submission.status === 'done' &&
+    submission.verdict &&
+    submission.verdict !== 'OK';
   const latestFailedHistory = useMemo(
     () => historyItems.find((item) => item.status === 'done' && item.verdict && item.verdict !== 'OK'),
     [historyItems],
   );
 
-  return (
-    <main className="workspace-page">
-      <div className="container workspace-container">
+  const workspaceContent = (
+    <>
+      {!embedded ? (
         <div className="workspace-topbar">
           <button type="button" className="btn btn-ghost btn-sm" onClick={onBack}>
             <IconChevronLeft size={16} />
@@ -710,6 +724,25 @@ export function ProblemWorkspace({
             </div>
           )}
         </div>
+      ) : (
+        problem && (
+          <div className="workspace-topbar workspace-topbar-embedded">
+            <div className="workspace-limits">
+              <span className="limit-chip">
+                <IconClock size={14} />
+                <span>{(problem.time_limit_ms / 1000).toFixed(1)} с</span>
+              </span>
+              <span className="limit-chip">
+                <IconMemory size={14} />
+                <span>{problem.memory_limit_mb} МБ</span>
+              </span>
+              <span className="limit-chip">
+                <span>Тестов: {problem.tests_count}</span>
+              </span>
+            </div>
+          </div>
+        )
+      )}
 
         {problemError ? (
           <div className="catalog-card">
@@ -749,8 +782,11 @@ export function ProblemWorkspace({
               <div className="statement-head">
                 <div>
                   <div className="statement-id-row">
+                    {problemLabel && (
+                      <span className="contest-slot-badge tabular">Задача {problemLabel}</span>
+                    )}
                     <span className="problem-cf-id">{problem.cf_id}</span>
-                    {problem.rating && (
+                    {!hideRatingAndTags && problem.rating && (
                       <span className="rating-badge rating-expert">{problem.rating}</span>
                     )}
                     {isSolved && (
@@ -787,7 +823,7 @@ export function ProblemWorkspace({
                 )}
               </div>
 
-              {problem.tags_ru?.length > 0 && (
+              {!hideRatingAndTags && problem.tags_ru?.length > 0 && (
                 <div className="statement-tags">
                   {problem.tags_ru.map((tag) => (
                     <span key={tag} className="tag-pill tag-pill-more">
@@ -1257,8 +1293,19 @@ export function ProblemWorkspace({
                 </div>
               )}
 
+              {/* ===== AI LOCKED NOTICE (CONTEST MODE) ===== */}
+              {aiLocked && (
+                <div className="workspace-panel contest-ai-locked-card">
+                  <IconShieldCheck size={16} />
+                  <span>
+                    ИИ-наставник отключён на время раунда. Разбор ошибок и теги задач откроются
+                    сразу после финиша.
+                  </span>
+                </div>
+              )}
+
               {/* ===== AI MENTOR RESPONSE CARD ===== */}
-              {hintData && (
+              {!aiLocked && hintData && (
                 <div className="workspace-panel mentor-card">
                   <div className="mentor-card-head">
                     <div className="mentor-header">
@@ -1286,7 +1333,7 @@ export function ProblemWorkspace({
               )}
 
               {/* ===== AI MENTOR READY TEASER ===== */}
-              {!submission && !hintData && (
+              {!aiLocked && !submission && !hintData && (
                 <div className="workspace-panel mentor-ready-card">
                   <div className="mentor-ready-left">
                     <span className="mentor-icon">
@@ -1354,7 +1401,16 @@ export function ProblemWorkspace({
             </section>
           </div>
         )}
-      </div>
+    </>
+  );
+
+  if (embedded) {
+    return workspaceContent;
+  }
+
+  return (
+    <main className="workspace-page">
+      <div className="container workspace-container">{workspaceContent}</div>
     </main>
   );
 }

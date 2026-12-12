@@ -24,7 +24,7 @@ const RANK_COLORS = {
   unrated: '#8d96a8',
   newbie: '#a1a1aa',
   pupil: '#4ade80',
-  specialist: '#4fd1c5',
+  specialist: '#8ed773',
   expert: '#60a5fa',
   cm: '#c084fc',
   master: '#fbbf24',
