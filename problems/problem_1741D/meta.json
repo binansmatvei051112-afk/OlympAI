@@ -23,5 +23,11 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/1741/D",
   "solved_count": 18941,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "tests_count": 4,
+  "has_special_judge": false,
+  "tests_source": "open-r1/codeforces",
+  "tests_license": "CC-BY-4.0",
+  "pool": "practice",
+  "is_public": true
 }

@@ -19,5 +19,9 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/1579/E1",
   "solved_count": 25977,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "has_special_judge": false,
+  "pool": "practice",
+  "is_public": true,
+  "tests_count": 1
 }

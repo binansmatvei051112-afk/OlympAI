@@ -15,5 +15,9 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/1315/A",
   "solved_count": 13054,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "has_special_judge": false,
+  "pool": "practice",
+  "is_public": true,
+  "tests_count": 1
 }

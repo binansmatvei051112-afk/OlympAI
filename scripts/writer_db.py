@@ -68,7 +68,8 @@ def upsert_problems(metas: list[dict], dry_run: bool = False) -> tuple[int, int]
             m["statement_en_path"],
             m["statement_ru_path"],
             m.get("tests_count", 0),
-            True,
+            bool(m.get("is_public", not bool(m.get("has_special_judge")))),
+            m.get("pool", "practice"),
         )
         for m in metas
     ]
@@ -78,7 +79,7 @@ def upsert_problems(metas: list[dict], dry_run: bool = False) -> tuple[int, int]
             cf_id, slug, name_en, name_ru, rating,
             tags_en, tags_ru, time_limit_ms, memory_limit_mb,
             source, statement_en_path, statement_ru_path,
-            tests_count, is_public
+            tests_count, is_public, pool
         ) VALUES %s
         ON CONFLICT (cf_id) DO UPDATE SET
             slug = EXCLUDED.slug,
@@ -92,6 +93,8 @@ def upsert_problems(metas: list[dict], dry_run: bool = False) -> tuple[int, int]
             statement_en_path = EXCLUDED.statement_en_path,
             statement_ru_path = EXCLUDED.statement_ru_path,
             tests_count = EXCLUDED.tests_count,
+            is_public = EXCLUDED.is_public,
+            pool = EXCLUDED.pool,
             updated_at = CURRENT_TIMESTAMP
         RETURNING (xmax = 0) AS inserted
     """

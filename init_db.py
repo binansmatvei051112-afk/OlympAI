@@ -63,14 +63,19 @@ CREATE TABLE IF NOT EXISTS problems (
     statement_ru_path TEXT,
     tests_count INT DEFAULT 0,
     is_public BOOLEAN DEFAULT TRUE,
+    pool VARCHAR(20) NOT NULL DEFAULT 'practice',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+ALTER TABLE problems ADD COLUMN IF NOT EXISTS pool VARCHAR(20) NOT NULL DEFAULT 'practice';
 
 CREATE INDEX IF NOT EXISTS idx_problems_rating
     ON problems(rating);
 CREATE INDEX IF NOT EXISTS idx_problems_source
     ON problems(source);
+CREATE INDEX IF NOT EXISTS idx_problems_pool
+    ON problems(pool);
 CREATE INDEX IF NOT EXISTS idx_problems_tags_en
     ON problems USING GIN(tags_en);
 CREATE INDEX IF NOT EXISTS idx_problems_tags_ru

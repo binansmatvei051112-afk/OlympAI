@@ -15,5 +15,11 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/808/A",
   "solved_count": 11321,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "tests_count": 25,
+  "has_special_judge": false,
+  "tests_source": "open-r1/codeforces",
+  "tests_license": "CC-BY-4.0",
+  "pool": "contest",
+  "is_public": true
 }

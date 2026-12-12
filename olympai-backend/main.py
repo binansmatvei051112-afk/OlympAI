@@ -95,7 +95,7 @@ HINT_SYSTEM_PROMPT = """
 
 СТРОГИЕ ПРАВИЛА:
 1. КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО писать готовый, исправленный или частичный рабочий код, псевдокод с реализацией и блоки кода (``` ) на ЛЮБОМ языке программирования — включая C++20 и Python 3.
-2. Можно упоминать только короткие имена переменных, типов или отдельных операций из кода ученика в обычном тексте (например, `long long`, `w % 2`, `int`, `range`). Не пиши целые строчки кода, циклы, функции, `#include`, `int main`, `def ...`, `print(...)`.
+2. Можно упоминать только короткие имена переменных, типов или отдельных операций из кода ученика в обычном тексте (например, `long long`, `w % 2`, `int`, `range`). Не пиши целые строчки кода, циклы, функции, `
 3. Задавай 1–2 наводящих вопроса, подталкивая ученика к верному направлению мысли.
 4. Отвечай строго на русском языке, лаконично (не более 3 абзацев).
 5. В зависимости от вердикта:
@@ -140,7 +140,6 @@ _CODE_STATEMENT_LINE_RE = re.compile(
     r")"
 )
 
-
 def _contains_code_leak(text: str) -> str | None:
     for pattern in _CODE_LEAK_PATTERNS:
         if pattern.search(text):
@@ -150,7 +149,6 @@ def _contains_code_leak(text: str) -> str | None:
     if code_lines >= 2:
         return "multiline_code"
     return None
-
 
 def _truncate_hint(text: str, max_chars: int = HINT_MAX_CHARS) -> str:
     if len(text) <= max_chars:
@@ -163,12 +161,7 @@ def _truncate_hint(text: str, max_chars: int = HINT_MAX_CHARS) -> str:
             return cut[:end].rstrip()
     return cut.rstrip() + "…"
 
-
 def _validate_ai_hint(raw_text: str | None) -> tuple[bool, str, str | None]:
-    """Validate LLM hint output against empty/spoiled responses.
-
-    Returns (is_valid, cleaned_text, rejection_reason).
-    """
     if not isinstance(raw_text, str):
         return False, "", "empty"
     cleaned = raw_text.strip()
@@ -181,7 +174,6 @@ def _validate_ai_hint(raw_text: str | None) -> tuple[bool, str, str | None]:
 
     return True, _truncate_hint(cleaned), None
 
-
 def _extract_completion_text(response) -> str | None:
     choices = getattr(response, "choices", None)
     if not choices:
@@ -190,9 +182,7 @@ def _extract_completion_text(response) -> str | None:
     content = getattr(message, "content", None)
     return content if isinstance(content, str) else None
 
-
 def _generate_validated_hint(system_prompt: str, user_content: str) -> tuple[str | None, str | None]:
-    """Call OpenRouter and validate the response with up to 1 anti-spoiler retry."""
     messages = [
         {"role": "system", "content": system_prompt},
         {"role": "user", "content": user_content},
@@ -222,7 +212,6 @@ app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     docs_url=None,
     redoc_url=None,
     openapi_url=None,)
-
 
 @app.exception_handler(RedisError)
 async def redis_error_handler(_request: Request, _exc: RedisError):
@@ -399,7 +388,7 @@ def _db_submit_solution(user_id: int, data: SubmitRequest):
         return cursor.fetchone()[0]
 
 def _db_get_random_problem(rating_min, rating_max, tag=None):
-    where = ["is_public = TRUE"]
+    where = ["is_public = TRUE", "pool = 'practice'"]
     params = []
 
     if rating_min is not None:
@@ -437,7 +426,7 @@ def _db_list_problems(
     solve_status=None,
     user_id=None,
 ):
-    where = ["is_public = TRUE"]
+    where = ["is_public = TRUE", "pool = 'practice'"]
     params = []
 
     if rating_min is not None:
@@ -499,18 +488,28 @@ def _db_list_problems(
         )
         return cursor.fetchall(), total
 
-def _db_get_problem(cf_id: str):
+def _db_get_problem(cf_id: str, include_contest: bool = False):
+    pool_filter = "" if include_contest else " AND pool = 'practice'"
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
-            """
+            f"""
             SELECT cf_id, slug, name_en, name_ru, rating, tags_ru, tests_count,
                    time_limit_ms, memory_limit_mb, source
             FROM problems
-            WHERE cf_id = %s AND is_public = TRUE
+            WHERE cf_id = %s AND is_public = TRUE{pool_filter}
             """,
             (cf_id,),
         )
         return cursor.fetchone()
+
+def _db_is_problem_accessible(cf_id: str, include_contest: bool = False) -> bool:
+    pool_filter = "" if include_contest else " AND pool = 'practice'"
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            f"SELECT 1 FROM problems WHERE cf_id = %s AND is_public = TRUE{pool_filter}",
+            (cf_id,),
+        )
+        return cursor.fetchone() is not None
 
 def _read_statements(cf_id: str) -> tuple[str | None, str | None]:
     problem_dir = os.path.join(PROBLEMS_DIR, f"problem_{cf_id}")
@@ -539,7 +538,6 @@ def _db_mark_submission_se(submission_id: int) -> None:
             (submission_id,),
         )
 
-
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(
     data: SubmitRequest,
@@ -555,6 +553,13 @@ async def submit_solution(
     limits_path = os.path.join(problem_path, "meta.json")
 
     if not os.path.exists(limits_path):
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Задача {data.problem_id} не найдена"
+        )
+
+    is_accessible = await run_in_threadpool(_db_is_problem_accessible, data.problem_id)
+    if not is_accessible:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=f"Задача {data.problem_id} не найдена"
@@ -592,7 +597,6 @@ async def submit_solution(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 @app.post("/run", status_code=status.HTTP_201_CREATED)
 async def create_custom_run(
@@ -645,7 +649,6 @@ async def create_custom_run(
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 @app.get("/run/{run_id}")
 async def get_custom_run(run_id: str, current_user_id: int = Depends(get_current_user_id)):
@@ -758,7 +761,7 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
                 _generate_validated_hint,
                 HINT_SYSTEM_PROMPT,
                 user_content,
-            )       
+            )
         except Exception:
             traceback.print_exc()
             raise HTTPException(
@@ -948,10 +951,8 @@ def _get_app_tz():
     except ZoneInfoNotFoundError:
         return timezone(timedelta(hours=8)) if tz_name == "Asia/Irkutsk" else UTC
 
-
 def _today_local():
     return datetime.now(tz=_get_app_tz()).date()
-
 
 def _effective_streak(streak: int | None, last_solved_date, today=None) -> int:
     if not streak or streak <= 0 or last_solved_date is None:
@@ -960,7 +961,6 @@ def _effective_streak(streak: int | None, last_solved_date, today=None) -> int:
     if last_solved_date >= ref_today - timedelta(days=1):
         return int(streak)
     return 0
-
 
 def _db_get_user_stats(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -1069,13 +1069,11 @@ async def get_users_to_remind():
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 def _get_client_ip(request: Request) -> str:
     forwarded = request.headers.get("x-forwarded-for")
     if forwarded:
         return forwarded.split(",")[0].strip()
     return request.client.host if request.client else "unknown"
-
 
 def _check_rate_limit(key: str, limit: int, detail: str) -> int:
     raw = redis_conn.get(key)
@@ -1084,13 +1082,11 @@ def _check_rate_limit(key: str, limit: int, detail: str) -> int:
         raise HTTPException(status_code=status.HTTP_429_TOO_MANY_REQUESTS, detail=detail)
     return current
 
-
 def _increment_rate_limit(key: str, ttl_sec: int) -> int:
     count = redis_conn.incr(key)
     if count == 1 or redis_conn.ttl(key) == -1:
         redis_conn.expire(key, ttl_sec)
     return int(count)
-
 
 def _enforce_rate_limit(key: str, limit: int, ttl_sec: int, detail: str) -> int:
     count = _increment_rate_limit(key, ttl_sec)
@@ -1098,14 +1094,12 @@ def _enforce_rate_limit(key: str, limit: int, ttl_sec: int, detail: str) -> int:
         raise HTTPException(status_code=status.HTTP_429_TOO_MANY_REQUESTS, detail=detail)
     return count
 
-
 def _store_unique_code(prefix: str, value: str, ttl_sec: int) -> str:
     for _ in range(5):
         code = generate_one_time_code()
         if redis_conn.set(f"{prefix}:{code}", value, ex=ttl_sec, nx=True):
             return code
     raise HTTPException(status_code=503, detail="Не удалось создать код. Попробуй еще раз.")
-
 
 def _check_auth_rate_limit(client_ip: str):
     key = f"auth_fail:{client_ip}"
@@ -1116,13 +1110,11 @@ def _check_auth_rate_limit(client_ip: str):
             detail="Слишком много неудачных попыток входа. Попробуй через 5 минут.",
         )
 
-
 def _record_auth_fail(client_ip: str):
     key = f"auth_fail:{client_ip}"
     count = redis_conn.incr(key)
     if count == 1 or redis_conn.ttl(key) == -1:
         redis_conn.expire(key, AUTH_FAIL_WINDOW_SEC)
-
 
 def _db_get_user_brief(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -1131,7 +1123,6 @@ def _db_get_user_brief(user_id: int):
             (user_id,),
         )
         return cursor.fetchone()
-
 
 def _db_register_web_user(username: str, password_hash: str):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -1144,7 +1135,6 @@ def _db_register_web_user(username: str, password_hash: str):
         )
         return cursor.fetchone()
 
-
 def _db_get_user_by_username(username: str):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
@@ -1152,7 +1142,6 @@ def _db_get_user_by_username(username: str):
             (username,),
         )
         return cursor.fetchone()
-
 
 def _db_link_telegram(user_id: int, telegram_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -1172,7 +1161,6 @@ def _db_link_telegram(user_id: int, telegram_id: int):
             return {"status": "error", "detail": "Аккаунт не найден."}
         return {"status": "success", "username": row[0]}
 
-
 @app.get("/users/me")
 async def get_me(current_user_id: int = Depends(get_current_user_id)):
     row = await run_in_threadpool(_db_get_user_brief, current_user_id)
@@ -1184,7 +1172,6 @@ async def get_me(current_user_id: int = Depends(get_current_user_id)):
         "has_telegram": row[2] is not None,
     }
 
-
 def _db_get_solved_ids(user_id: int) -> list[str]:
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
@@ -1192,7 +1179,6 @@ def _db_get_solved_ids(user_id: int) -> list[str]:
             (user_id,),
         )
         return [row[0] for row in cursor.fetchall()]
-
 
 def _db_get_user_submissions(user_id: int, problem_id: str | None, limit: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
@@ -1226,7 +1212,6 @@ def _db_get_user_submissions(user_id: int, problem_id: str | None, limit: int):
             )
         return cursor.fetchall()
 
-
 @app.get("/users/me/solved")
 async def get_my_solved(current_user_id: int = Depends(get_current_user_id)):
     try:
@@ -1235,7 +1220,6 @@ async def get_my_solved(current_user_id: int = Depends(get_current_user_id)):
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 def _db_get_user_analytics(user_id: int) -> dict:
     today = datetime.now(tz=UTC).date()
@@ -1393,7 +1377,6 @@ def _db_get_user_analytics(user_id: int) -> dict:
             "weak_topics": weak_topics,
         }
 
-
 @app.get("/users/me/analytics")
 async def get_my_analytics(current_user_id: int = Depends(get_current_user_id)):
     try:
@@ -1401,7 +1384,6 @@ async def get_my_analytics(current_user_id: int = Depends(get_current_user_id)):
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
-
 
 @app.get("/users/me/submissions")
 async def get_my_submissions(
@@ -1439,12 +1421,10 @@ async def get_my_submissions(
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
-
 @app.post("/auth/bot-code", dependencies=[Depends(verify_bot_secret)])
 async def create_bot_login_code(current_user_id: int = Depends(get_current_user_id)):
     code = _store_unique_code("auth_code", str(current_user_id), AUTH_CODE_TTL_SEC)
     return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
-
 
 @app.post("/auth/login-code")
 async def login_with_code(data: CodeLoginRequest, request: Request):
@@ -1476,7 +1456,6 @@ async def login_with_code(data: CodeLoginRequest, request: Request):
         "has_telegram": row[2] is not None,
     }
 
-
 @app.post("/auth/register", status_code=status.HTTP_201_CREATED)
 async def register_web_user(data: WebRegisterRequest, request: Request):
     client_ip = _get_client_ip(request)
@@ -1501,7 +1480,6 @@ async def register_web_user(data: WebRegisterRequest, request: Request):
         "has_telegram": False,
     }
 
-
 @app.post("/auth/login")
 async def login_web_user(data: WebLoginRequest, request: Request):
     client_ip = _get_client_ip(request)
@@ -1522,7 +1500,6 @@ async def login_web_user(data: WebLoginRequest, request: Request):
         "has_telegram": telegram_id is not None,
     }
 
-
 @app.post("/auth/logout")
 async def logout_web_user(
     creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
@@ -1532,12 +1509,10 @@ async def logout_web_user(
         revoke_access_token(creds.credentials)
     return {"status": "ok"}
 
-
 @app.post("/auth/link-telegram-code")
 async def create_link_telegram_code(current_user_id: int = Depends(get_current_user_id)):
     code = _store_unique_code("tg_link", str(current_user_id), AUTH_CODE_TTL_SEC)
     return {"code": code, "expires_in": AUTH_CODE_TTL_SEC}
-
 
 @app.post("/auth/link-telegram", dependencies=[Depends(verify_bot_secret)])
 async def link_telegram_account(
@@ -1557,13 +1532,11 @@ async def link_telegram_account(
         raise HTTPException(status_code=400, detail=res["detail"])
     return res
 
-
 FRONTEND_DIST_DIR = os.path.join(PROJECT_ROOT, "olympai-frontend", "dist")
 FRONTEND_ASSETS_DIR = os.path.join(FRONTEND_DIST_DIR, "assets")
 
 if os.path.isdir(FRONTEND_ASSETS_DIR):
     app.mount("/assets", StaticFiles(directory=FRONTEND_ASSETS_DIR), name="assets")
-
 
 @app.get("/favicon.svg", include_in_schema=False)
 async def serve_favicon():
@@ -1571,7 +1544,6 @@ async def serve_favicon():
     if os.path.isfile(favicon_path):
         return FileResponse(favicon_path, media_type="image/svg+xml")
     raise HTTPException(status_code=404, detail="Not found")
-
 
 @app.get("/", include_in_schema=False)
 async def serve_frontend():

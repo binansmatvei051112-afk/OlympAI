@@ -17,5 +17,9 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/2045/C",
   "solved_count": 7701,
-  "has_official_ru": false
+  "has_official_ru": false,
+  "has_special_judge": true,
+  "pool": "practice",
+  "is_public": false,
+  "tests_count": 4
 }

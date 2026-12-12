@@ -17,5 +17,9 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/2010/C1",
   "solved_count": 9557,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "has_special_judge": true,
+  "pool": "practice",
+  "is_public": false,
+  "tests_count": 5
 }

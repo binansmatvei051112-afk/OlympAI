@@ -21,5 +21,8 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/2232/C1",
   "solved_count": 12595,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "pool": "practice",
+  "is_public": true,
+  "tests_count": 1
 }

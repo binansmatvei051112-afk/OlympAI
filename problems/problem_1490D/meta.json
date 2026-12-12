@@ -19,5 +19,11 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/1490/D",
   "solved_count": 22218,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "has_special_judge": false,
+  "tests_count": 25,
+  "tests_source": "open-r1/codeforces",
+  "tests_license": "CC-BY-4.0",
+  "pool": "contest",
+  "is_public": true
 }

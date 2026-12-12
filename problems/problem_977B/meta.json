@@ -17,5 +17,9 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/977/B",
   "solved_count": 52049,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "has_special_judge": true,
+  "pool": "practice",
+  "is_public": false,
+  "tests_count": 2
 }

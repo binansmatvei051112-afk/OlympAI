@@ -21,5 +21,11 @@
   "source": "codeforces",
   "url": "https://codeforces.com/problemset/problem/574/B",
   "solved_count": 8466,
-  "has_official_ru": true
+  "has_official_ru": true,
+  "tests_count": 15,
+  "has_special_judge": false,
+  "tests_source": "open-r1/codeforces",
+  "tests_license": "CC-BY-4.0",
+  "pool": "practice",
+  "is_public": true
 }
