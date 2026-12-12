@@ -39,7 +39,7 @@ export function Landing({ user, onAuthClick, onStartClick, onProgressClick, onOp
               <span className="vbadge vbadge-wa">WA</span>{' '}
               <span className="vbadge vbadge-tle">TLE</span>{' '}
               <span className="vbadge vbadge-ce">CE</span> до вердикта{' '}
-              <span className="vbadge vbadge-ac">AC</span> вместе с ИИ-наставником.
+              <span className="vbadge vbadge-ac">OK</span> вместе с ИИ-наставником.
             </p>
 
             <div className="hero-actions">
@@ -183,7 +183,7 @@ export function Landing({ user, onAuthClick, onStartClick, onProgressClick, onOp
               <div className="preview-verdict">
                 <div className="verdict-tag verdict-tag-ok">
                   <IconCheckCircle size={14} />
-                  <span className="vbadge vbadge-ac">AC</span>
+                  <span className="vbadge vbadge-ac">OK</span>
                   <span>20 / 20 тестов</span>
                 </div>
                 <div className="verdict-meta tabular">
@@ -288,7 +288,7 @@ export function Landing({ user, onAuthClick, onStartClick, onProgressClick, onOp
               </p>
               <div className="arch-detail">
                 <div className="arch-detail-badges">
-                  <span className="vbadge vbadge-ac">AC</span>
+                  <span className="vbadge vbadge-ac">OK</span>
                   <span className="vbadge vbadge-wa">WA</span>
                   <span className="vbadge vbadge-tle">TLE</span>
                   <span className="vbadge vbadge-ce">CE</span>

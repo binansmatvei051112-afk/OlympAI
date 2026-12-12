@@ -276,7 +276,12 @@ export function ContestsList({ user, onRequireAuth, onOpenContest, onUnauthorize
                   </div>
                 </div>
 
-                <div className="contest-table-wrap" tabIndex={0} role="region" aria-label="Общие раунды">
+                <div
+                  className="contest-table-wrap contest-table-desktop"
+                  tabIndex={0}
+                  role="region"
+                  aria-label="Общие раунды"
+                >
                   <table className="contest-data-table">
                     <thead>
                       <tr>
@@ -346,6 +351,61 @@ export function ContestsList({ user, onRequireAuth, onOpenContest, onUnauthorize
                     </tbody>
                   </table>
                 </div>
+
+                <div className="contest-mobile-cards">
+                  {scheduled.map((c) => {
+                    const joining = busyJoinId === c.contest_id;
+                    const phaseLabel =
+                      c.phase === 'live'
+                        ? 'Идёт сейчас'
+                        : c.phase === 'upcoming'
+                          ? 'Скоро'
+                          : 'Завершён';
+                    return (
+                      <article key={c.contest_id} className="contest-mobile-card">
+                        <div className="contest-mobile-card-head">
+                          <div className="contest-mobile-card-title">{c.title}</div>
+                          <span className={`phase-pill phase-${c.phase}`}>{phaseLabel}</span>
+                        </div>
+                        <div className="contest-mobile-card-meta tabular">
+                          <span>{c.division}</span>
+                          <span>{formatDateTimeRu(c.starts_at)}</span>
+                          <span>Участники: {c.participants_count}</span>
+                        </div>
+                        <div className="contest-mobile-card-actions">
+                          {c.phase === 'upcoming' ? (
+                            <button
+                              type="button"
+                              className="btn btn-secondary btn-sm"
+                              onClick={() => onOpenContest(c.contest_id)}
+                            >
+                              Страница раунда
+                            </button>
+                          ) : (
+                            <button
+                              type="button"
+                              className={`btn btn-sm ${
+                                c.phase === 'live' && !c.joined ? 'btn-primary' : 'btn-secondary'
+                              }`}
+                              disabled={joining}
+                              onClick={() => handleJoinScheduled(c)}
+                            >
+                              {joining ? (
+                                <IconLoader size={13} />
+                              ) : c.joined ? (
+                                'Открыть'
+                              ) : c.phase === 'live' ? (
+                                'Участвовать'
+                              ) : (
+                                'Результаты'
+                              )}
+                            </button>
+                          )}
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
               </section>
             )}
 
@@ -368,13 +428,14 @@ export function ContestsList({ user, onRequireAuth, onOpenContest, onUnauthorize
                     <strong>Div. 4</strong> или <strong>Blitz</strong>), чтобы открыть рейтинг Elo.
                   </div>
                 ) : (
-                  <div
-                    className="contest-table-wrap"
-                    tabIndex={0}
-                    role="region"
-                    aria-label="История моих раундов"
-                  >
-                    <table className="contest-data-table">
+                  <>
+                    <div
+                      className="contest-table-wrap contest-table-desktop"
+                      tabIndex={0}
+                      role="region"
+                      aria-label="История моих раундов"
+                    >
+                      <table className="contest-data-table">
                       <thead>
                         <tr>
                           <th scope="col">Раунд</th>
@@ -446,7 +507,81 @@ export function ContestsList({ user, onRequireAuth, onOpenContest, onUnauthorize
                         })}
                       </tbody>
                     </table>
-                  </div>
+                    </div>
+
+                    <div className="contest-mobile-cards">
+                      {myParticipations.map((p) => {
+                        const deltaStr = formatDelta(p.rating_delta);
+                        return (
+                          <article key={p.participation_id} className="contest-mobile-card">
+                            <div className="contest-mobile-card-head">
+                              <div className="contest-mobile-card-title-wrap">
+                                <span className="contest-mobile-card-title">{p.title}</span>
+                                <span className="contest-row-sub tabular">#{p.contest_id}</span>
+                              </div>
+                              {p.status === 'active' ? (
+                                <span className="phase-pill phase-live">Идёт</span>
+                              ) : (
+                                <span className="phase-pill phase-finished">
+                                  <IconCheckCircle size={12} />
+                                  <span>Завершён</span>
+                                </span>
+                              )}
+                            </div>
+
+                            <div className="contest-mobile-card-stats tabular">
+                              <div className="contest-mobile-stat">
+                                <span className="contest-mobile-stat-label">Решено</span>
+                                <span className="contest-mobile-stat-val">
+                                  <strong>{p.solved_count}</strong> / {p.total_problems}
+                                </span>
+                              </div>
+                              <div className="contest-mobile-stat">
+                                <span className="contest-mobile-stat-label">Штраф</span>
+                                <span className="contest-mobile-stat-val">{p.penalty_min} мин</span>
+                              </div>
+                              <div className="contest-mobile-stat">
+                                <span className="contest-mobile-stat-label">Elo</span>
+                                <span className="contest-mobile-stat-val">
+                                  {p.rating_after !== null && p.rating_after !== undefined ? (
+                                    <span className="elo-change-inline">
+                                      <span>{p.rating_after}</span>
+                                      {deltaStr && (
+                                        <span
+                                          className={
+                                            p.rating_delta >= 0
+                                              ? 'rating-delta-pos'
+                                              : 'rating-delta-neg'
+                                          }
+                                        >
+                                          {deltaStr}
+                                        </span>
+                                      )}
+                                    </span>
+                                  ) : (
+                                    <span className="stmt-muted">—</span>
+                                  )}
+                                </span>
+                              </div>
+                            </div>
+
+                            <div className="contest-mobile-card-footer">
+                              <span className="contest-mobile-date tabular">
+                                {formatDateTimeRu(p.started_at)}
+                              </span>
+                              <button
+                                type="button"
+                                className="btn btn-secondary btn-sm"
+                                onClick={() => onOpenContest(p.contest_id)}
+                              >
+                                {p.status === 'active' ? 'Продолжить' : 'Открыть'}
+                              </button>
+                            </div>
+                          </article>
+                        );
+                      })}
+                    </div>
+                  </>
                 )}
               </section>
             )}

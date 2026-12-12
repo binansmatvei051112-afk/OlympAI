@@ -49,6 +49,15 @@ function formatShortDateRu(iso) {
   return `${dt.getUTCDate()} ${MONTHS_RU[dt.getUTCMonth()].toLowerCase()} ${dt.getUTCFullYear()}`;
 }
 
+function pluralRu(n, one, few, many) {
+  const abs = Math.abs(n) % 100;
+  const last = abs % 10;
+  if (abs > 10 && abs < 20) return many;
+  if (last > 1 && last < 5) return few;
+  if (last === 1) return one;
+  return many;
+}
+
 function getHeatmapLevel(submissions, solved) {
   if (!submissions) return 0;
   if (solved >= 4 || submissions >= 8) return 4;
@@ -406,7 +415,8 @@ export function ProgressDashboard({ user, onRequireAuth, onTrainTopic, onGoCatal
                     {hoveredDay ? (
                       <>
                         <strong>{formatShortDateRu(hoveredDay.iso)}</strong>:{' '}
-                        <span className="tabular">{hoveredDay.submissions}</span> посылок,{' '}
+                        <span className="tabular">{hoveredDay.submissions}</span>{' '}
+                        {pluralRu(hoveredDay.submissions, 'посылка', 'посылки', 'посылок')},{' '}
                         <span className="tabular">{hoveredDay.solved}</span> OK
                       </>
                     ) : (
@@ -464,8 +474,8 @@ export function ProgressDashboard({ user, onRequireAuth, onTrainTopic, onGoCatal
                                 key={day.iso}
                                 type="button"
                                 className={`hm-cell hm-l${day.level}`}
-                                aria-label={`${formatShortDateRu(day.iso)}: ${day.submissions} посылок, ${day.solved} OK`}
-                                title={`${formatShortDateRu(day.iso)}: ${day.submissions} посылок, ${day.solved} OK`}
+                                aria-label={`${formatShortDateRu(day.iso)}: ${day.submissions} ${pluralRu(day.submissions, 'посылка', 'посылки', 'посылок')}, ${day.solved} OK`}
+                                title={`${formatShortDateRu(day.iso)}: ${day.submissions} ${pluralRu(day.submissions, 'посылка', 'посылки', 'посылок')}, ${day.solved} OK`}
                                 onMouseEnter={() => setHoveredDay(day)}
                                 onFocus={() => setHoveredDay(day)}
                               />
@@ -654,7 +664,9 @@ export function ProgressDashboard({ user, onRequireAuth, onTrainTopic, onGoCatal
                     <div>
                       <div className="topics-subtitle">Уверенные темы</div>
                       {strongTopics.length === 0 ? (
-                        <p className="field-hint">Пока нет решённых тем.</p>
+                        <p className="field-hint">
+                          Реши задачи с точностью от 60%, чтобы тема стала уверенной.
+                        </p>
                       ) : (
                         <div className="topic-stat-list">
                           {strongTopics.map((t) => (

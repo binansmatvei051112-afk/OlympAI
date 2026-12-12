@@ -96,6 +96,7 @@ export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem 
   const [draftMax, setDraftMax] = useState('');
   const [draftTag, setDraftTag] = useState(initialTag);
   const [validationError, setValidationError] = useState('');
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(Boolean(initialTag));
 
   const [query, setQuery] = useState({
     page: 1,
@@ -160,9 +161,12 @@ export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem 
   }, [query.page, query.search, query.ratingMin, query.ratingMax, query.tag, query.solveStatus, user, requestKey]);
 
   const totalPages = Math.max(1, Math.ceil(fetchState.total / PER_PAGE));
-  const hasActiveFilters = Boolean(
-    query.search || query.ratingMin || query.ratingMax || query.tag || query.solveStatus !== 'all',
-  );
+  const activeFiltersCount =
+    (query.search ? 1 : 0) +
+    (query.ratingMin || query.ratingMax ? 1 : 0) +
+    (query.tag ? 1 : 0) +
+    (query.solveStatus !== 'all' ? 1 : 0);
+  const hasActiveFilters = activeFiltersCount > 0;
 
   const applyFilters = (
     nextMin,
@@ -292,7 +296,38 @@ export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem 
 
         {/* ===== FILTERS PANEL ===== */}
         <section className="filter-panel" aria-label="Фильтры каталога">
-          <form className="filter-row" onSubmit={handleFormSubmit}>
+          <div className="mobile-filter-toggle-row">
+            <button
+              type="button"
+              className="mobile-filter-toggle"
+              aria-expanded={mobileFiltersOpen}
+              aria-controls="catalog-filters-body"
+              onClick={() => setMobileFiltersOpen((prev) => !prev)}
+            >
+              <span className="mobile-filter-toggle-left">
+                <IconFilter size={15} />
+                <span>Фильтры</span>
+                {activeFiltersCount > 0 && (
+                  <span className="mobile-filter-badge tabular">{activeFiltersCount}</span>
+                )}
+              </span>
+              <span className="mobile-filter-state">
+                {mobileFiltersOpen ? 'Скрыть' : 'Показать'}
+              </span>
+            </button>
+            {hasActiveFilters && (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={handleReset}>
+                <IconClose size={14} />
+                <span>Сбросить</span>
+              </button>
+            )}
+          </div>
+
+          <div
+            id="catalog-filters-body"
+            className={`filter-panel-body ${mobileFiltersOpen ? 'filter-panel-body-open' : ''}`}
+          >
+            <form className="filter-row" onSubmit={handleFormSubmit}>
             <div className="filter-group filter-group-search">
               <label htmlFor="problem-search">Поиск по ID или названию</label>
               <div className="input-icon-wrap">
@@ -410,19 +445,20 @@ export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem 
             )}
           </div>
 
-          <div className="preset-bar">
-            <span className="preset-label">Популярные темы:</span>
-            <div className="chip-list">
-              {POPULAR_TAGS.map((tagName) => (
-                <button
-                  key={tagName}
-                  type="button"
-                  className={`filter-chip ${query.tag === tagName ? 'filter-chip-active' : ''}`}
-                  onClick={() => handleTagToggle(tagName)}
-                >
-                  {tagName}
-                </button>
-              ))}
+            <div className="preset-bar">
+              <span className="preset-label">Популярные темы:</span>
+              <div className="chip-list">
+                {POPULAR_TAGS.map((tagName) => (
+                  <button
+                    key={tagName}
+                    type="button"
+                    className={`filter-chip ${query.tag === tagName ? 'filter-chip-active' : ''}`}
+                    onClick={() => handleTagToggle(tagName)}
+                  >
+                    {tagName}
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -501,11 +537,13 @@ export function ProblemList({ user, initialTag = '', solvedSet, onSelectProblem 
                         className="problem-cf-id problem-link-btn"
                         onClick={() => onSelectProblem(problem)}
                       >
-                        {isSolved && (
-                          <span className="solved-dot" title="Задача решена">
-                            <IconCheckCircle size={14} />
-                          </span>
-                        )}
+                        <span
+                          className={`solved-slot ${isSolved ? 'solved-dot' : ''}`}
+                          title={isSolved ? 'Задача решена' : undefined}
+                          aria-hidden={isSolved ? undefined : 'true'}
+                        >
+                          {isSolved ? <IconCheckCircle size={14} /> : null}
+                        </span>
                         <span>{problem.cf_id}</span>
                       </button>
 

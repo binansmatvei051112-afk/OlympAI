@@ -27,6 +27,16 @@ import {
   IconUpload,
 } from './Icons';
 
+function getRatingTier(rating) {
+  if (!rating) return 'rating-none';
+  if (rating <= 1199) return 'rating-newbie';
+  if (rating <= 1399) return 'rating-pupil';
+  if (rating <= 1599) return 'rating-specialist';
+  if (rating <= 1899) return 'rating-expert';
+  if (rating <= 2099) return 'rating-cm';
+  return 'rating-master';
+}
+
 const STARTER_CODE = {
   cpp: `#include <iostream>
 using namespace std;
@@ -787,7 +797,9 @@ export function ProblemWorkspace({
                     )}
                     <span className="problem-cf-id">{problem.cf_id}</span>
                     {!hideRatingAndTags && problem.rating && (
-                      <span className="rating-badge rating-expert">{problem.rating}</span>
+                      <span className={`rating-badge ${getRatingTier(problem.rating)}`}>
+                        {problem.rating}
+                      </span>
                     )}
                     {isSolved && (
                       <span className="solved-pill">

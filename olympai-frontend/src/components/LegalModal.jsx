@@ -1,13 +1,23 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { IconClose } from './Icons';
 
 export function LegalModal({ doc, onClose }) {
+  const closeBtnRef = useRef(null);
+
   useEffect(() => {
+    const prevActive = document.activeElement;
+    closeBtnRef.current?.focus();
+
     const onKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      if (prevActive && typeof prevActive.focus === 'function') {
+        prevActive.focus();
+      }
+    };
   }, [onClose]);
 
   const isTerms = doc === 'terms';
@@ -27,7 +37,13 @@ export function LegalModal({ doc, onClose }) {
           <h2 id="legal-modal-title" className="legal-modal-title">
             {isTerms ? 'Пользовательское соглашение' : 'Политика обработки данных'}
           </h2>
-          <button type="button" className="icon-btn" onClick={onClose} aria-label="Закрыть окно">
+          <button
+            ref={closeBtnRef}
+            type="button"
+            className="icon-btn"
+            onClick={onClose}
+            aria-label="Закрыть окно"
+          >
             <IconClose size={18} />
           </button>
         </div>
