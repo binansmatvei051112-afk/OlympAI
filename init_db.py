@@ -16,10 +16,55 @@ CREATE TABLE IF NOT EXISTS users (
     current_streak INT NOT NULL DEFAULT 0,
     last_solved_date DATE,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    password_hash TEXT
+    password_hash TEXT,
+    rating INT DEFAULT NULL,
+    contests_played INT NOT NULL DEFAULT 0
 );
 
 ALTER TABLE users ADD COLUMN IF NOT EXISTS password_hash TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS rating INT DEFAULT NULL;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS contests_played INT NOT NULL DEFAULT 0;
+"""
+
+CREATE_CONTESTS_SQL = """
+CREATE TABLE IF NOT EXISTS contests (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(140) NOT NULL,
+    division VARCHAR(20) NOT NULL,
+    mode VARCHAR(20) NOT NULL,
+    duration_min INT NOT NULL,
+    starts_at TIMESTAMPTZ NOT NULL,
+    ends_at TIMESTAMPTZ NOT NULL,
+    problem_ids TEXT[] NOT NULL,
+    created_by INT NULL REFERENCES users(id) ON DELETE SET NULL,
+    created_at TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_contests_mode_starts
+    ON contests(mode, starts_at DESC);
+
+CREATE TABLE IF NOT EXISTS contest_participations (
+    id SERIAL PRIMARY KEY,
+    contest_id INT NOT NULL REFERENCES contests(id) ON DELETE CASCADE,
+    user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    started_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    ends_at TIMESTAMPTZ NOT NULL,
+    finished_at TIMESTAMPTZ NULL,
+    solved_count INT NOT NULL DEFAULT 0,
+    penalty_min INT NOT NULL DEFAULT 0,
+    rating_before INT NULL,
+    rating_after INT NULL,
+    rating_delta INT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'active',
+    UNIQUE (contest_id, user_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_contest_participations_user
+    ON contest_participations(user_id, started_at DESC);
+CREATE INDEX IF NOT EXISTS idx_contest_participations_contest
+    ON contest_participations(contest_id);
+CREATE INDEX IF NOT EXISTS idx_contest_participations_status
+    ON contest_participations(status);
 """
 
 CREATE_SUBMISSIONS_SQL = """
@@ -35,8 +80,13 @@ CREATE TABLE IF NOT EXISTS submissions (
     max_time FLOAT,
     max_memory_kb INT,
     compile_error TEXT,
+    participation_id INT NULL REFERENCES contest_participations(id) ON DELETE SET NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+ALTER TABLE submissions
+    ADD COLUMN IF NOT EXISTS participation_id INT NULL
+    REFERENCES contest_participations(id) ON DELETE SET NULL;
 
 CREATE INDEX IF NOT EXISTS idx_submissions_status
     ON submissions(status);
@@ -44,6 +94,8 @@ CREATE INDEX IF NOT EXISTS idx_submissions_user
     ON submissions(user_id);
 CREATE INDEX IF NOT EXISTS idx_submissions_problem
     ON submissions(problem_id);
+CREATE INDEX IF NOT EXISTS idx_submissions_participation
+    ON submissions(participation_id);
 """
 
 CREATE_PROBLEMS_SQL = """
@@ -92,11 +144,12 @@ def init_db():
         conn = psycopg2.connect(DB_CONFIG)
         with conn, conn.cursor() as cursor:
             cursor.execute(CREATE_USERS_SQL)
-            cursor.execute(CREATE_SUBMISSIONS_SQL)
             cursor.execute(CREATE_PROBLEMS_SQL)
+            cursor.execute(CREATE_CONTESTS_SQL)
+            cursor.execute(CREATE_SUBMISSIONS_SQL)
         conn.close()
         print("[INIT DB] Таблицы успешно созданы/проверены!")
-        print("[INIT DB] Создано: users, submissions, problems (+индексы)")
+        print("[INIT DB] Создано: users, problems, contests, contest_participations, submissions (+индексы)")
     except Exception as e:
         print(f"[INIT DB ERROR] Не удалось инициализировать БД: {e}")
 

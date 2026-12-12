@@ -35,6 +35,20 @@ from auth import (
     set_redis_client,
     verify_password,
 )
+from contests import (
+    create_scheduled_contest,
+    finish_contest_participation,
+    get_contest_detail,
+    get_contest_standings,
+    get_rating_info,
+    get_user_rating_history,
+    is_ai_locked_for_submission,
+    join_scheduled_contest,
+    list_contests,
+    resolve_submission_participation,
+    start_virtual_contest,
+    user_can_access_contest_problem,
+)
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
@@ -257,6 +271,7 @@ class SubmitRequest(BaseModel):
     problem_id: str
     language: str
     code: str
+    participation_id: int | None = None
 
     @field_validator("language")
     @classmethod
@@ -372,18 +387,38 @@ class WebLoginRequest(BaseModel):
 class LinkTelegramRequest(BaseModel):
     code: str
 
+class VirtualContestRequest(BaseModel):
+    division: str = "Div. 4"
+
+class ScheduledContestRequest(BaseModel):
+    title: str
+    division: str = "Div. 4"
+    starts_at: datetime
+    duration_min: int | None = None
+    problem_ids: list[str] | None = None
+
+    @field_validator("title")
+    @classmethod
+    def validate_title(cls, v: str) -> str:
+        clean = v.strip()
+        if len(clean) < 3 or len(clean) > 140:
+            raise ValueError("Название раунда должно быть от 3 до 140 символов.")
+        return clean
+
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
 
-def _db_submit_solution(user_id: int, data: SubmitRequest):
+def _db_submit_solution(user_id: int, data: SubmitRequest, participation_id: int | None = None):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
             """
-            INSERT INTO submissions (user_id, problem_id, language, source_code, status, verdict)
-            VALUES (%s, %s, %s, %s, 'queued', 'PD')
+            INSERT INTO submissions (
+                user_id, problem_id, language, source_code, status, verdict, participation_id
+            )
+            VALUES (%s, %s, %s, %s, 'queued', 'PD', %s)
             RETURNING id;
             """,
-            (user_id, data.problem_id, data.language, data.code)
+            (user_id, data.problem_id, data.language, data.code, participation_id)
         )
         return cursor.fetchone()[0]
 
@@ -560,6 +595,13 @@ async def submit_solution(
 
     is_accessible = await run_in_threadpool(_db_is_problem_accessible, data.problem_id)
     if not is_accessible:
+        is_accessible = await run_in_threadpool(
+            user_can_access_contest_problem,
+            get_db_connection,
+            current_user_id,
+            data.problem_id,
+        )
+    if not is_accessible:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=f"Задача {data.problem_id} не найдена"
@@ -567,7 +609,19 @@ async def submit_solution(
 
     submission_id = None
     try:
-        submission_id = await run_in_threadpool(_db_submit_solution, current_user_id, data)
+        effective_participation_id = await run_in_threadpool(
+            resolve_submission_participation,
+            get_db_connection,
+            current_user_id,
+            data.problem_id,
+            data.participation_id,
+        )
+        submission_id = await run_in_threadpool(
+            _db_submit_solution,
+            current_user_id,
+            data,
+            effective_participation_id,
+        )
 
         submissions_queue.enqueue(
             judge_task,
@@ -579,7 +633,7 @@ async def submit_solution(
             result_ttl=250
         )
 
-        return {"submission_id": submission_id}
+        return {"submission_id": submission_id, "participation_id": effective_participation_id}
 
     except HTTPException:
         raise
@@ -693,7 +747,8 @@ def _db_get_hint_data(submission_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
             """
-                SELECT source_code, verdict, compile_error, language, problem_id, user_id, failed_test
+                SELECT source_code, verdict, compile_error, language, problem_id,
+                       user_id, failed_test, participation_id
                 FROM submissions
                 WHERE id = %s;
                 """,
@@ -709,7 +764,29 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
         if not row or row[5] != current_user_id:
             raise HTTPException(status_code=404, detail="Посылка не найдена")
 
-        source_code, verdict, compile_error, language, problem_id, _owner_id, failed_test = row
+        (
+            source_code,
+            verdict,
+            compile_error,
+            language,
+            problem_id,
+            _owner_id,
+            failed_test,
+            participation_id,
+        ) = row
+
+        ai_locked = await run_in_threadpool(
+            is_ai_locked_for_submission,
+            get_db_connection,
+            current_user_id,
+            problem_id,
+            participation_id,
+        )
+        if ai_locked:
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="ИИ-наставник отключён во время активного раунда. Подсказки откроются сразу после завершения раунда в режиме дорешивания.",
+            )
 
         if verdict in ("PD", "queued", "running") or not verdict:
             return {"status": "waiting", "message": "Посылка еще тестируется. Пожалуйста, подождите."}
@@ -906,11 +983,23 @@ async def list_problems(
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 @app.get("/problems/{cf_id}", response_model=ProblemFull)
-async def get_problem(cf_id: str):
+async def get_problem(
+    cf_id: str,
+    current_user_id: Annotated[int | None, Depends(get_optional_user_id)] = None,
+):
     validate_cf_id(cf_id)
 
     try:
         row = await run_in_threadpool(_db_get_problem, cf_id)
+        if not row and current_user_id is not None:
+            allowed_contest = await run_in_threadpool(
+                user_can_access_contest_problem,
+                get_db_connection,
+                current_user_id,
+                cf_id,
+            )
+            if allowed_contest:
+                row = await run_in_threadpool(_db_get_problem, cf_id, True)
         if not row:
             raise HTTPException(status_code=404, detail=f"Задача {cf_id} не найдена")
 
@@ -965,16 +1054,25 @@ def _effective_streak(streak: int | None, last_solved_date, today=None) -> int:
 def _db_get_user_stats(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
-            "SELECT id, current_streak, last_solved_date FROM users WHERE id = %s",
+            "SELECT id, current_streak, last_solved_date, rating, contests_played FROM users WHERE id = %s",
             (user_id,),
         )
         user = cursor.fetchone()
 
         if not user:
-            return {"streak": 0, "solved": 0, "rank": "Новичок"}
+            return {
+                "streak": 0,
+                "solved": 0,
+                "rank": "Новичок",
+                "rating": None,
+                "rating_info": get_rating_info(None),
+                "contests_played": 0,
+            }
 
         internal_id = user[0]
         streak = _effective_streak(user[1], user[2])
+        user_rating = user[3]
+        contests_played = int(user[4] or 0)
 
         cursor.execute(
             "SELECT COUNT(DISTINCT problem_id) FROM submissions WHERE user_id = %s AND verdict = 'OK'",
@@ -985,7 +1083,10 @@ def _db_get_user_stats(user_id: int):
         return {
             "streak": streak,
             "solved": solved_count,
-            "rank": "Новичок" if solved_count < 10 else "Любитель" if solved_count < 50 else "Профи"
+            "rank": "Новичок" if solved_count < 10 else "Любитель" if solved_count < 50 else "Профи",
+            "rating": user_rating,
+            "rating_info": get_rating_info(user_rating),
+            "contests_played": contests_played,
         }
 
 @app.get("/users/me/stats")
@@ -1119,7 +1220,7 @@ def _record_auth_fail(client_ip: str):
 def _db_get_user_brief(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
-            "SELECT id, username, telegram_id FROM users WHERE id = %s",
+            "SELECT id, username, telegram_id, rating, contests_played FROM users WHERE id = %s",
             (user_id,),
         )
         return cursor.fetchone()
@@ -1170,6 +1271,9 @@ async def get_me(current_user_id: int = Depends(get_current_user_id)):
         "user_id": row[0],
         "username": row[1],
         "has_telegram": row[2] is not None,
+        "rating": row[3],
+        "rating_info": get_rating_info(row[3]),
+        "contests_played": int(row[4] or 0),
     }
 
 def _db_get_solved_ids(user_id: int) -> list[str]:
@@ -1222,16 +1326,19 @@ async def get_my_solved(current_user_id: int = Depends(get_current_user_id)):
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
 
 def _db_get_user_analytics(user_id: int) -> dict:
-    today = datetime.now(tz=UTC).date()
-    start_day = today - timedelta(days=13)
+    today = _today_local()
+    start_day_14 = today - timedelta(days=13)
+    start_day_365 = today - timedelta(days=364)
 
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute(
-            "SELECT current_streak, last_solved_date FROM users WHERE id = %s",
+            "SELECT current_streak, last_solved_date, rating, contests_played FROM users WHERE id = %s",
             (user_id,),
         )
         u_row = cursor.fetchone()
         streak = _effective_streak(u_row[0], u_row[1]) if u_row else 0
+        user_rating = u_row[2] if u_row else None
+        contests_played = int(u_row[3] or 0) if u_row else 0
 
         cursor.execute(
             """
@@ -1296,12 +1403,13 @@ def _db_get_user_analytics(user_id: int) -> dict:
             GROUP BY DATE(created_at)
             ORDER BY d ASC
             """,
-            (user_id, start_day),
+            (user_id, start_day_365),
         )
         day_map = {r[0]: (int(r[1]), int(r[2])) for r in cursor.fetchall()}
+
         activity_14d = []
         for offset in range(14):
-            day = start_day + timedelta(days=offset)
+            day = start_day_14 + timedelta(days=offset)
             sub_cnt, ok_cnt = day_map.get(day, (0, 0))
             activity_14d.append({
                 "date": day.isoformat(),
@@ -1309,6 +1417,26 @@ def _db_get_user_analytics(user_id: int) -> dict:
                 "submissions": sub_cnt,
                 "solved": ok_cnt,
             })
+
+        activity_365d = []
+        active_days_365d = 0
+        max_streak_365d = 0
+        cur_run = 0
+        for offset in range(365):
+            day = start_day_365 + timedelta(days=offset)
+            sub_cnt, ok_cnt = day_map.get(day, (0, 0))
+            if sub_cnt > 0:
+                active_days_365d += 1
+                activity_365d.append({
+                    "date": day.isoformat(),
+                    "submissions": sub_cnt,
+                    "solved": ok_cnt,
+                })
+            if ok_cnt > 0:
+                cur_run += 1
+                max_streak_365d = max(max_streak_365d, cur_run)
+            else:
+                cur_run = 0
 
         cursor.execute(
             """
@@ -1359,6 +1487,8 @@ def _db_get_user_analytics(user_id: int) -> dict:
             else "Профи"
         )
 
+        rating_history = get_user_rating_history(cursor, user_id)
+
         return {
             "summary": {
                 "streak": streak,
@@ -1369,12 +1499,20 @@ def _db_get_user_analytics(user_id: int) -> dict:
                 "avg_solved_rating": avg_rating,
                 "max_solved_rating": max_rating,
                 "rank": rank,
+                "rating": user_rating,
+                "rating_info": get_rating_info(user_rating),
+                "contests_played": contests_played,
+                "active_days_365d": active_days_365d,
+                "max_streak_365d": max_streak_365d,
+                "today": today.isoformat(),
             },
             "activity_14d": activity_14d,
+            "activity_365d": activity_365d,
             "verdicts": verdicts,
             "rating_buckets": [{"label": k, "count": v} for k, v in buckets.items()],
             "strong_topics": strong_topics,
             "weak_topics": weak_topics,
+            "rating_history": rating_history,
         }
 
 @app.get("/users/me/analytics")
@@ -1531,6 +1669,140 @@ async def link_telegram_account(
     if res["status"] == "error":
         raise HTTPException(status_code=400, detail=res["detail"])
     return res
+
+@app.get("/contests")
+async def api_list_contests(
+    current_user_id: Annotated[int | None, Depends(get_optional_user_id)] = None,
+):
+    try:
+        return await run_in_threadpool(list_contests, get_db_connection, current_user_id)
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.post("/contests/virtual", status_code=status.HTTP_201_CREATED)
+async def api_start_virtual_contest(
+    data: VirtualContestRequest,
+    current_user_id: Annotated[int, Depends(get_current_user_id)] = 0,
+):
+    try:
+        return await run_in_threadpool(
+            start_virtual_contest,
+            get_db_connection,
+            current_user_id,
+            data.division,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.post(
+    "/contests/scheduled",
+    status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(verify_bot_secret)],
+)
+async def api_create_scheduled_contest(data: ScheduledContestRequest):
+    if data.problem_ids:
+        for pid in data.problem_ids:
+            validate_cf_id(pid)
+    try:
+        return await run_in_threadpool(
+            create_scheduled_contest,
+            get_db_connection,
+            title=data.title,
+            division=data.division,
+            starts_at=data.starts_at,
+            duration_min=data.duration_min,
+            problem_ids=data.problem_ids,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.post("/contests/{contest_id}/join")
+async def api_join_scheduled_contest(
+    contest_id: int,
+    current_user_id: Annotated[int, Depends(get_current_user_id)] = 0,
+):
+    try:
+        return await run_in_threadpool(
+            join_scheduled_contest,
+            get_db_connection,
+            contest_id,
+            current_user_id,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.get("/contests/{contest_id}")
+async def api_get_contest(
+    contest_id: int,
+    current_user_id: Annotated[int | None, Depends(get_optional_user_id)] = None,
+):
+    try:
+        return await run_in_threadpool(
+            get_contest_detail,
+            get_db_connection,
+            contest_id,
+            current_user_id,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.post("/contests/{contest_id}/finish")
+async def api_finish_contest(
+    contest_id: int,
+    current_user_id: Annotated[int, Depends(get_current_user_id)] = 0,
+):
+    try:
+        return await run_in_threadpool(
+            finish_contest_participation,
+            get_db_connection,
+            contest_id,
+            current_user_id,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
+
+@app.get("/contests/{contest_id}/standings")
+async def api_get_contest_standings(
+    contest_id: int,
+    current_user_id: Annotated[int | None, Depends(get_optional_user_id)] = None,
+):
+    try:
+        return await run_in_threadpool(
+            get_contest_standings,
+            get_db_connection,
+            contest_id,
+            current_user_id,
+        )
+    except HTTPException:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
+
 
 FRONTEND_DIST_DIR = os.path.join(PROJECT_ROOT, "olympai-frontend", "dist")
 FRONTEND_ASSETS_DIR = os.path.join(FRONTEND_DIST_DIR, "assets")
