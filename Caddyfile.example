@@ -20,7 +20,6 @@ olympai-edu.duckdns.org {
 
 	encode zstd gzip
 
-	# Проксирование в локальный FastAPI через обратный SSH-туннель
 	reverse_proxy 127.0.0.1:8000 {
 		header_up X-Real-IP {remote_host}
 	}

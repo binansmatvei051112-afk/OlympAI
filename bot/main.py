@@ -7,7 +7,7 @@ from aiogram.enums import ParseMode
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from api_client import get_users_to_remind
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
-from config import BOT_TOKEN, SITE_URL
+from config import APP_TIMEZONE, BOT_TOKEN, SITE_URL
 from handlers import help, start, stats, tasks
 
 logging.basicConfig(level=logging.INFO)
@@ -56,7 +56,7 @@ async def main():
     dp.include_router(tasks.router)
     dp.include_router(help.router)
 
-    scheduler = AsyncIOScheduler(timezone="Asia/Irkutsk")
+    scheduler = AsyncIOScheduler(timezone=APP_TIMEZONE)
 
     scheduler.add_job(send_reminders, 'cron', hour=20, minute=0, args=(bot,))
 

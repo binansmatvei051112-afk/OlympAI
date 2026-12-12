@@ -6,7 +6,9 @@ import secrets
 import sys
 import traceback
 from contextlib import asynccontextmanager
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, timedelta, timezone
+from typing import Annotated
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from dotenv import load_dotenv
 
@@ -23,21 +25,26 @@ if JUDGE_DIR not in sys.path:
 import httpx
 import psycopg2
 from auth import (
+    bearer_scheme,
     create_access_token,
     generate_one_time_code,
     get_current_user_id,
     get_optional_user_id,
     hash_password,
+    revoke_access_token,
+    set_redis_client,
     verify_password,
 )
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.security import HTTPAuthorizationCredentials
 from fastapi.staticfiles import StaticFiles
 from openai import OpenAI
 from pydantic import BaseModel, field_validator
 from redis import Redis
+from redis.exceptions import RedisError
 from rq import Queue
 from rq.exceptions import NoSuchJobError
 from rq.job import Job
@@ -80,6 +87,7 @@ HINT_MAX_CHARS = 2000
 HINT_MAX_TOKENS = 420
 HINT_MIN_CHARS = 15
 INTERNAL_ERROR_DETAIL = "Внутренняя ошибка сервера"
+REDIS_UNAVAILABLE_DETAIL = "Сервис очередей временно недоступен. Попробуй через пару секунд."
 
 HINT_SYSTEM_PROMPT = """
 Ты — опытный, поддерживающий и дружелюбный ИИ-наставник по олимпиадному программированию в проекте OlympAI.
@@ -215,6 +223,15 @@ app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     redoc_url=None,
     openapi_url=None,)
 
+
+@app.exception_handler(RedisError)
+async def redis_error_handler(_request: Request, _exc: RedisError):
+    traceback.print_exc()
+    return JSONResponse(
+        status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+        content={"detail": REDIS_UNAVAILABLE_DETAIL},
+    )
+
 _cors_origins_raw = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
 _cors_origins = [origin.strip() for origin in _cors_origins_raw.split(",") if origin.strip()]
 app.add_middleware(
@@ -243,7 +260,9 @@ REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
 REDIS_PORT = int(os.getenv("REDIS_PORT", 6379))
 
 redis_conn = Redis(host=REDIS_HOST, port=REDIS_PORT, socket_timeout=1.0)
-queue = Queue("default", connection=redis_conn)
+set_redis_client(redis_conn)
+submissions_queue = Queue("submissions", connection=redis_conn)
+custom_run_queue = Queue("custom_run", connection=redis_conn)
 
 class SubmitRequest(BaseModel):
     problem_id: str
@@ -513,6 +532,14 @@ def validate_cf_id(cf_id: str) -> str:
         )
     return cf_id
 
+def _db_mark_submission_se(submission_id: int) -> None:
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            "UPDATE submissions SET status = 'done', verdict = 'SE' WHERE id = %s;",
+            (submission_id,),
+        )
+
+
 @app.post("/submit", status_code=status.HTTP_201_CREATED)
 async def submit_solution(
     data: SubmitRequest,
@@ -533,10 +560,11 @@ async def submit_solution(
             detail=f"Задача {data.problem_id} не найдена"
         )
 
+    submission_id = None
     try:
         submission_id = await run_in_threadpool(_db_submit_solution, current_user_id, data)
 
-        queue.enqueue(
+        submissions_queue.enqueue(
             judge_task,
             submission_id=submission_id,
             source_code=data.code,
@@ -550,6 +578,17 @@ async def submit_solution(
 
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        if submission_id is not None:
+            try:
+                await run_in_threadpool(_db_mark_submission_se, submission_id)
+            except Exception:
+                traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -583,7 +622,7 @@ async def create_custom_run(
 
     try:
         run_id = secrets.token_hex(8)
-        queue.enqueue(
+        custom_run_queue.enqueue(
             custom_run_task,
             source_code=data.code,
             language=data.language,
@@ -597,6 +636,12 @@ async def create_custom_run(
         return {"run_id": run_id}
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -611,6 +656,12 @@ async def get_custom_run(run_id: str, current_user_id: int = Depends(get_current
         job = Job.fetch(f"run_{run_id}", connection=redis_conn)
     except NoSuchJobError:
         raise HTTPException(status_code=404, detail="Запуск не найден")
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -737,6 +788,12 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
     except HTTPException:
         raise
+    except RedisError:
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=REDIS_UNAVAILABLE_DETAIL,
+        )
     except Exception:
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=INTERNAL_ERROR_DETAIL)
@@ -884,17 +941,40 @@ def _db_register_user(telegram_id: int, username: str | None):
         )
         return cursor.fetchone()[0]
 
+def _get_app_tz():
+    tz_name = os.getenv("APP_TIMEZONE", "Asia/Irkutsk")
+    try:
+        return ZoneInfo(tz_name)
+    except ZoneInfoNotFoundError:
+        return timezone(timedelta(hours=8)) if tz_name == "Asia/Irkutsk" else UTC
+
+
+def _today_local():
+    return datetime.now(tz=_get_app_tz()).date()
+
+
+def _effective_streak(streak: int | None, last_solved_date, today=None) -> int:
+    if not streak or streak <= 0 or last_solved_date is None:
+        return 0
+    ref_today = today or _today_local()
+    if last_solved_date >= ref_today - timedelta(days=1):
+        return int(streak)
+    return 0
+
+
 def _db_get_user_stats(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
-
-        cursor.execute("SELECT id, current_streak FROM users WHERE id = %s", (user_id,))
+        cursor.execute(
+            "SELECT id, current_streak, last_solved_date FROM users WHERE id = %s",
+            (user_id,),
+        )
         user = cursor.fetchone()
 
         if not user:
             return {"streak": 0, "solved": 0, "rank": "Новичок"}
 
         internal_id = user[0]
-        streak = user[1]
+        streak = _effective_streak(user[1], user[2])
 
         cursor.execute(
             "SELECT COUNT(DISTINCT problem_id) FROM submissions WHERE user_id = %s AND verdict = 'OK'",
@@ -955,17 +1035,29 @@ async def register_user(data: UserRegisterRequest):
     return res
 
 def _db_get_users_to_remind():
-
-    today = datetime.now(tz=UTC).date()
+    today = _today_local()
+    yesterday = today - timedelta(days=1)
 
     with get_db_connection() as conn, conn.cursor() as cursor:
-        cursor.execute("""
-                       SELECT telegram_id, username, current_streak
-                       FROM users
-                       WHERE telegram_id IS NOT NULL
-                       AND current_streak > 0
-                       AND (last_solved_date IS NULL OR last_solved_date < %s)
-                       """, (today,))
+        cursor.execute(
+            """
+            UPDATE users
+            SET current_streak = 0
+            WHERE current_streak > 0
+              AND (last_solved_date IS NULL OR last_solved_date < %s)
+            """,
+            (yesterday,),
+        )
+        cursor.execute(
+            """
+            SELECT telegram_id, username, current_streak
+            FROM users
+            WHERE telegram_id IS NOT NULL
+              AND current_streak > 0
+              AND last_solved_date = %s
+            """,
+            (yesterday,),
+        )
         return cursor.fetchall()
 
 @app.get('/users/remind', dependencies=[Depends(verify_bot_secret)])
@@ -1150,9 +1242,12 @@ def _db_get_user_analytics(user_id: int) -> dict:
     start_day = today - timedelta(days=13)
 
     with get_db_connection() as conn, conn.cursor() as cursor:
-        cursor.execute("SELECT current_streak FROM users WHERE id = %s", (user_id,))
+        cursor.execute(
+            "SELECT current_streak, last_solved_date FROM users WHERE id = %s",
+            (user_id,),
+        )
         u_row = cursor.fetchone()
-        streak = u_row[0] if u_row else 0
+        streak = _effective_streak(u_row[0], u_row[1]) if u_row else 0
 
         cursor.execute(
             """
@@ -1426,6 +1521,16 @@ async def login_web_user(data: WebLoginRequest, request: Request):
         "username": username,
         "has_telegram": telegram_id is not None,
     }
+
+
+@app.post("/auth/logout")
+async def logout_web_user(
+    creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
+    _current_user_id: Annotated[int, Depends(get_current_user_id)] = 0,
+):
+    if creds is not None:
+        revoke_access_token(creds.credentials)
+    return {"status": "ok"}
 
 
 @app.post("/auth/link-telegram-code")

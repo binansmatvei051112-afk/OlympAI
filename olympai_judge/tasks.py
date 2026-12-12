@@ -4,8 +4,9 @@ import re
 import shutil
 import sys
 import traceback
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if CURRENT_DIR not in sys.path:
@@ -37,6 +38,14 @@ def update_submission_status(submission_id: int, query: str, params: tuple):
         cursor.execute(query, params)
         conn.commit()
 
+def _get_app_tz():
+    tz_name = os.getenv("APP_TIMEZONE", "Asia/Irkutsk")
+    try:
+        return ZoneInfo(tz_name)
+    except ZoneInfoNotFoundError:
+        return timezone(timedelta(hours=8)) if tz_name == "Asia/Irkutsk" else UTC
+
+
 def update_user_streak(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute("SELECT current_streak, last_solved_date FROM users WHERE id = %s", (user_id,))
@@ -46,7 +55,7 @@ def update_user_streak(user_id: int):
             return
 
         streak, last_date = user
-        today = datetime.now(UTC).date()
+        today = datetime.now(tz=_get_app_tz()).date()
 
         if last_date is None:
             new_streak = 1
