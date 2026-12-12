@@ -1,0 +1,5 @@
+# Зависимости только для локального скрипта импорта тестов (scripts/import_openr1_tests.py).
+# Не включаются в корневой requirements.txt, чтобы не раздувать Docker-образы backend и bot.
+datasets==5.2.0
+pyarrow==26.0.1
+huggingface-hub==2.7.0
