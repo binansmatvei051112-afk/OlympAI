@@ -74,7 +74,6 @@ async function apiRequest(path, options = {}) {
   return data;
 }
 
-/* ===== AUTH ===== */
 export function loginWithCode(code) {
   return apiRequest('/auth/login-code', {
     method: 'POST',
@@ -111,7 +110,6 @@ export function requestLinkTelegramCode() {
   });
 }
 
-/* ===== USER ===== */
 export function getMe() {
   return apiRequest('/users/me');
 }
@@ -135,7 +133,6 @@ export function getMyAnalytics() {
   return apiRequest('/users/me/analytics');
 }
 
-/* ===== PROBLEMS ===== */
 export function getProblems({
   page = 1,
   perPage = 20,
@@ -169,7 +166,6 @@ export function getProblem(cfId) {
   return apiRequest(`/problems/${encodeURIComponent(cfId)}`, { auth: false });
 }
 
-/* ===== JUDGE & AI MENTOR ===== */
 export function submitSolution({ problemId, language, code }) {
   return apiRequest('/submit', {
     method: 'POST',

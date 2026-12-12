@@ -24,21 +24,17 @@ JWT_BLACKLIST_PREFIX = "jwt_blacklist:"
 
 _redis_client = None
 
-
 if not JWT_SECRET or not BOT_SECRET:
     raise RuntimeError("Не заданы JWT_SECRET_KEY или BOT_API_SECRET в .env")
 
 bearer_scheme = HTTPBearer(auto_error=False)
 
-
 def set_redis_client(client) -> None:
     global _redis_client
     _redis_client = client
 
-
 def get_db_connection():
     return psycopg2.connect(DB_CONFIG)
-
 
 def create_access_token(user_id: int) -> str:
     payload = {
@@ -47,7 +43,6 @@ def create_access_token(user_id: int) -> str:
         "exp": datetime.now(tz=UTC) + timedelta(days=JWT_TTL_DAYS),
     }
     return jwt.encode(payload, JWT_SECRET, algorithm=ALGORITHM)
-
 
 def is_token_revoked(jti: str | None) -> bool:
     if not jti or _redis_client is None:
@@ -59,7 +54,6 @@ def is_token_revoked(jti: str | None) -> bool:
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
             detail="Сервис авторизации временно недоступен. Попробуй через пару секунд.",
         )
-
 
 def revoke_access_token(token: str) -> bool:
     if _redis_client is None:
@@ -85,16 +79,13 @@ def revoke_access_token(token: str) -> bool:
         )
     return True
 
-
 def generate_one_time_code() -> str:
     return f"{secrets.randbelow(1_000_000):06d}"
-
 
 def hash_password(password: str) -> str:
     salt = secrets.token_bytes(16)
     dk = hashlib.scrypt(password.encode("utf-8"), salt=salt, n=16384, r=8, p=1)
     return f"scrypt${salt.hex()}${dk.hex()}"
-
 
 def verify_password(password: str, stored_hash: str | None) -> bool:
     if not stored_hash:
@@ -110,13 +101,11 @@ def verify_password(password: str, stored_hash: str | None) -> bool:
     dk = hashlib.scrypt(password.encode("utf-8"), salt=salt, n=16384, r=8, p=1)
     return hmac.compare_digest(dk, expected)
 
-
 def _get_user_id_by_tg(telegram_id: int, db_conn_factory) -> int | None:
     with db_conn_factory() as conn, conn.cursor() as cursor:
         cursor.execute("SELECT id FROM users WHERE telegram_id = %s", (telegram_id,))
         row = cursor.fetchone()
         return row[0] if row else None
-
 
 async def get_current_user_id(
     creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,
@@ -146,7 +135,6 @@ async def get_current_user_id(
         return user_id
 
     raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Требуется авторизация")
-
 
 async def get_optional_user_id(
     creds: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)] = None,

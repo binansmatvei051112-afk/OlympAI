@@ -15,11 +15,9 @@ COMPILE_WALL_LIMIT = 30
 MAX_JUDGE_OUTPUT_BYTES = 16 * 1024 * 1024
 MAX_COMPILE_ERROR_CHARS = 2000
 
-
 def make_tmp_dir(prefix="run_n_", dir="/tmp/Isolate_run/"):
     os.makedirs(dir, exist_ok=True)
     return tempfile.mkdtemp(prefix=prefix, dir=dir)
-
 
 def _cleanup_box(box_id: int) -> None:
     try:
@@ -31,9 +29,8 @@ def _cleanup_box(box_id: int) -> None:
     except OSError:
         pass
 
-
 def _open_box_regular_file(box_dir: str, filename: str) -> tuple[int | None, bool]:
-    
+
     path = os.path.join(box_dir, filename)
     if os.path.islink(path):
         return None, True
@@ -64,7 +61,6 @@ def _open_box_regular_file(box_dir: str, filename: str) -> tuple[int | None, boo
         return None, True
 
     return fd, False
-
 
 def _safe_copy_box_file(
     box_dir: str,
@@ -97,7 +93,6 @@ def _safe_copy_box_file(
         os.chmod(dst_path, 0o755)
     return True, truncated, False
 
-
 def _safe_read_box_text(
     box_dir: str,
     filename: str,
@@ -115,7 +110,6 @@ def _safe_read_box_text(
         text = raw[:max_bytes].decode("utf-8", errors="replace")
         return text + truncate_notice
     return raw.decode("utf-8", errors="replace")
-
 
 def run_single_test(
     box_id: int,
@@ -191,7 +185,6 @@ def run_single_test(
     finally:
         _cleanup_box(box_id)
 
-
 def run_custom_test(
     box_id: int,
     binary_path: str,
@@ -251,7 +244,6 @@ def run_custom_test(
     finally:
         _cleanup_box(box_id)
 
-
 def is_box_active(box_id: int, cgroup_base: str = "/sys/fs/cgroup/isolate") -> bool:
     cgroup_procs_path = os.path.join(cgroup_base, f"b{box_id}", "cgroup.procs")
 
@@ -264,7 +256,6 @@ def is_box_active(box_id: int, cgroup_base: str = "/sys/fs/cgroup/isolate") -> b
             pass
 
     return False
-
 
 def compile_source(
     box_id: int,
@@ -343,7 +334,6 @@ def compile_source(
 
     return False, f"Unsupported language: {language}"
 
-
 def compare_output(
     actual_path: str,
     expected_path: str,
@@ -372,7 +362,6 @@ def compare_output(
     f_exp_list = [line.strip() for line in expected_text.splitlines() if line.strip()]
     return f_act_list == f_exp_list
 
-
 def determine_verdict(meta: dict, output_matches: bool) -> str:
     if not meta:
         return "SE"
@@ -400,7 +389,6 @@ def determine_verdict(meta: dict, output_matches: bool) -> str:
 
     return "OK" if output_matches else "WA"
 
-
 def parse_meta_file(path: str) -> dict:
     if not os.path.exists(path):
         return {}
@@ -413,7 +401,6 @@ def parse_meta_file(path: str) -> dict:
                 meta_dict[key] = value
 
     return meta_dict
-
 
 def judge_submission(
     binary_path: str,

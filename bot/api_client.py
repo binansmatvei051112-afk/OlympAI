@@ -74,7 +74,6 @@ async def get_users_to_remind() -> list:
         print(f"Ошибка получения списка для напоминаний: {e}")
         return []
 
-
 async def request_login_code(telegram_id: int) -> dict:
     try:
         async with httpx.AsyncClient(timeout=5.0) as client:
@@ -89,7 +88,6 @@ async def request_login_code(telegram_id: int) -> dict:
     except Exception as e:
         print(f"Ошибка генерации кода входа: {e}")
         return {"status": "error", "detail": "Не удалось связаться с сервером"}
-
 
 async def link_telegram_by_code(telegram_id: int, code: str) -> dict:
     try:

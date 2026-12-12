@@ -49,10 +49,6 @@ function cleanLatexText(raw) {
   return text.replace(/\s+/g, ' ').trim();
 }
 
-/**
- * Parses a single LaTeX math string into lightweight tokens:
- * { type: 'text' | 'sub' | 'sup', value: string }
- */
 export function tokenizeMath(rawMath) {
   let prepared = rawMath.trim();
   for (const [pattern, replacement] of LATEX_SYMBOLS) {
@@ -86,9 +82,6 @@ export function tokenizeMath(rawMath) {
   return tokens;
 }
 
-/**
- * Splits plain text into text, bold (**...**), and italic/variable (*...*) segments.
- */
 function splitInlineMarkdown(text) {
   const parts = [];
   const regex = /\*\*([^*\n]+?)\*\*|\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*/g;
@@ -114,9 +107,6 @@ function splitInlineMarkdown(text) {
   return parts;
 }
 
-/**
- * Splits a paragraph string into plain text, markdown emphasis, and inline math ($$$...$$$).
- */
 export function splitMathParagraph(paragraph) {
   const parts = [];
   const regex = /\$\$\$([\s\S]+?)\$\$\$/g;
@@ -169,10 +159,6 @@ function parseSamplesBlock(rawSamples) {
   return samples;
 }
 
-/**
- * Parses a raw Codeforces markdown statement into structured sections:
- * { body, inputSpec, outputSpec, samples, note }
- */
 export function parseStatement(rawText) {
   if (!rawText || !rawText.trim()) {
     return { body: [], inputSpec: [], outputSpec: [], samples: [], note: [] };

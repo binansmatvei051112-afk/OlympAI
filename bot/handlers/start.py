@@ -13,7 +13,6 @@ router = Router()
 
 USERNAME_PATTERN = re.compile(r"^[A-Za-z0-9_]{3,20}$")
 
-
 @router.message(CommandStart())
 async def cmd_start(message: types.Message, state: FSMContext):
     await state.clear()
@@ -40,7 +39,6 @@ async def cmd_start(message: types.Message, state: FSMContext):
             reply_markup=get_cancel_kb()
         )
 
-
 @router.message(F.text == "❌ Отмена")
 async def cancel_registration(message: types.Message, state: FSMContext):
     await state.clear()
@@ -49,7 +47,6 @@ async def cancel_registration(message: types.Message, state: FSMContext):
         "Хорошо, отменили. Возвращайся, когда будешь готов придумать ник или привязать аккаунт через /link!",
         reply_markup=get_main_menu()
     )
-
 
 @router.message(Command("login"))
 async def cmd_login(message: types.Message, state: FSMContext):
@@ -65,7 +62,6 @@ async def cmd_login(message: types.Message, state: FSMContext):
     else:
         detail = res.get("detail", "Ошибка создания кода")
         await message.answer(f"❌ {detail}\nЕсли ты ещё не зарегистрирован, нажми /start.")
-
 
 @router.message(Command("link"))
 async def cmd_link(message: types.Message, command: CommandObject, state: FSMContext):
@@ -91,7 +87,6 @@ async def cmd_link(message: types.Message, command: CommandObject, state: FSMCon
     else:
         detail = res.get("detail", "Не удалось привязать аккаунт")
         await message.answer(f"❌ {detail}")
-
 
 @router.message(Registration.waiting_for_username)
 async def process_username(message: types.Message, state: FSMContext):
@@ -121,7 +116,6 @@ async def process_username(message: types.Message, state: FSMContext):
     else:
         error_msg = res.get("detail") or res.get("message") or "Ошибка регистрации."
         await message.answer(f"❌ {error_msg}\n\nПридумай другой никнейм:")
-
 
 @router.message(F.text == "🌐 Открыть сайт")
 @router.message(Command('site'))

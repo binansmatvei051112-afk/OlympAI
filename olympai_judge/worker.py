@@ -18,9 +18,7 @@ load_dotenv()
 REDIS_HOST = os.getenv("REDIS_HOST", "127.0.0.1")
 REDIS_PORT = int(os.getenv("REDIS_PORT", "6379"))
 
-
 WORKER_QUEUES = ["submissions", "custom_run", "default"]
-
 
 def run_worker():
     if "BOX_ID" not in os.environ:
@@ -56,7 +54,6 @@ def run_worker():
             time.sleep(1)
 
         time.sleep(2)
-
 
 if __name__ == "__main__":
     run_worker()

@@ -45,7 +45,6 @@ def _get_app_tz():
     except ZoneInfoNotFoundError:
         return timezone(timedelta(hours=8)) if tz_name == "Asia/Irkutsk" else UTC
 
-
 def update_user_streak(user_id: int):
     with get_db_connection() as conn, conn.cursor() as cursor:
         cursor.execute("SELECT current_streak, last_solved_date FROM users WHERE id = %s", (user_id,))
@@ -167,7 +166,7 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
             try:
                 update_user_streak(user_id)
             except Exception:
-                # Never overwrite an already-committed OK verdict with SE
+
                 traceback.print_exc()
 
         return {
@@ -192,7 +191,6 @@ def judge_task(submission_id: int, source_code: str, problem_id: str, language: 
         return {"status": "done", "verdict": "SE"}
     finally:
         shutil.rmtree(run_dir, ignore_errors=True)
-
 
 def custom_run_task(
     source_code: str,

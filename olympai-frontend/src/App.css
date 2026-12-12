@@ -1,4 +1,4 @@
-/* ===== NAVBAR ===== */
+
 .navbar {
   position: sticky;
   top: 0;
@@ -171,7 +171,6 @@
   background: var(--accent-red-soft);
 }
 
-/* ===== MODALS ===== */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -343,7 +342,6 @@
   color: var(--accent-red);
 }
 
-/* ===== PROFILE MODAL ===== */
 .profile-avatar {
   width: 38px;
   height: 38px;
@@ -491,7 +489,6 @@
   border-top: 1px solid var(--border);
 }
 
-/* ===== NOTICE TOAST ===== */
 .notice-banner {
   position: fixed;
   right: 24px;
@@ -524,7 +521,6 @@
   color: var(--text-primary);
 }
 
-/* ===== HERO ===== */
 .hero-section {
   padding: 76px 0 56px;
 }
@@ -600,7 +596,6 @@
   color: var(--text-muted);
 }
 
-/* ===== IDE PREVIEW CARD ===== */
 .preview-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border-strong);
@@ -762,7 +757,6 @@
   font-size: 0.86em;
 }
 
-/* ===== METRICS STRIP ===== */
 .metrics-section {
   padding: 16px 0 36px;
 }
@@ -806,7 +800,6 @@
   color: var(--text-secondary);
 }
 
-/* ===== SECTIONS ===== */
 .section {
   padding: 56px 0;
 }
@@ -832,7 +825,6 @@
   letter-spacing: -0.02em;
 }
 
-/* ===== FEATURES ===== */
 .features-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -884,7 +876,6 @@
   color: var(--text-secondary);
 }
 
-/* ===== STEPS ===== */
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -923,7 +914,6 @@
   color: var(--text-secondary);
 }
 
-/* ===== CTA ===== */
 .cta-section {
   padding-bottom: 64px;
 }
@@ -950,7 +940,6 @@
   max-width: 560px;
 }
 
-/* ===== FOOTER ===== */
 .footer {
   border-top: 1px solid var(--border);
   padding: 26px 0 36px;
@@ -988,7 +977,6 @@
   background: var(--text-muted);
 }
 
-/* ===== CATALOG PAGE ===== */
 .catalog-page {
   padding: 40px 0 72px;
 }
@@ -1243,7 +1231,6 @@ select.input option {
   color: #cfe1ff;
 }
 
-/* ===== SUBMISSION HISTORY ===== */
 .history-card {
   padding: 16px 18px;
 }
@@ -1494,7 +1481,6 @@ select.input option {
   transition: color 0.15s ease, transform 0.15s ease;
 }
 
-/* ===== SKELETON & EMPTY ===== */
 .skeleton-list {
   display: flex;
   flex-direction: column;
@@ -1579,7 +1565,6 @@ select.input option {
   font-size: 0.92rem;
 }
 
-/* ===== PAGINATION ===== */
 .pagination-bar {
   display: flex;
   align-items: center;
@@ -1597,7 +1582,6 @@ select.input option {
   color: var(--text-primary);
 }
 
-/* ===== WORKSPACE PAGE ===== */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -1676,7 +1660,6 @@ select.input option {
   padding: 24px;
 }
 
-/* ===== STATEMENT PANEL ===== */
 .statement-panel {
   padding: 24px 26px 28px;
 }
@@ -1856,7 +1839,6 @@ select.input option {
   color: var(--text-primary);
 }
 
-/* ===== EDITOR COLUMN ===== */
 .editor-column {
   display: flex;
   flex-direction: column;
@@ -2106,7 +2088,6 @@ select.input option {
   flex-wrap: wrap;
 }
 
-/* ===== MOBILE NAV ===== */
 .mobile-nav {
   display: none;
   border-top: 1px solid var(--border);
@@ -2133,7 +2114,6 @@ select.input option {
   border-color: var(--border);
 }
 
-/* ===== PROGRESS ANALYTICS DASHBOARD ===== */
 .progress-empty-icon {
   width: 48px;
   height: 48px;
@@ -2439,7 +2419,6 @@ select.input option {
   flex-wrap: wrap;
 }
 
-/* ===== CUSTOM RUN PANEL ===== */
 .custom-run-card {
   padding: 16px 18px;
   display: flex;
@@ -2552,7 +2531,6 @@ select.input option {
   word-break: break-word;
 }
 
-/* ===== VERDICT CARD ===== */
 .verdict-card {
   padding: 18px 20px;
   display: flex;
@@ -2668,7 +2646,6 @@ select.input option {
   padding-top: 4px;
 }
 
-/* ===== AI MENTOR CARD ===== */
 .mentor-card {
   padding: 18px 20px;
   border-color: rgba(79, 142, 247, 0.38);
@@ -2732,7 +2709,6 @@ select.input option {
   font-size: 0.88em;
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 960px) {
   .workspace-grid {
     grid-template-columns: 1fr;
