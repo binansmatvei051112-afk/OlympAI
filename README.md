@@ -51,7 +51,7 @@
 
 | Возможность | Описание |
 | :--- | :--- |
-| **База из 3 500 задач** | Задачи с Codeforces (рейтинг 800–2400) с условиями `RU + EN`, формулами, примерами, поиском по ID/названию, фильтрами по сложности, темам и статусу решения. |
+| **База из 3 500 задач (31 701 тест)** | 2 587 чистых задач в открытом каталоге (`pool='practice'`), 500 полных задач в скрытом пуле раундов (`pool='contest'`), 413 задач со Special Judge автоматически выявлены и скрыты до внедрения кастомных чекеров. Условия `RU + EN`, формулы, поиск, фильтры по сложности/темам/статусу. |
 | **Рабочее пространство IDE** | Подсветка синтаксиса `C++20` / `Python 3`, нумерация строк, загрузка файла drag-and-drop, автосохранение черновиков кода в `localStorage`, кликабельная история посылок. |
 | **Custom Run («Свой тест»)** | Быстрый запуск кода на произвольном `stdin` в песочнице `isolate` с выводом `stdout`, `stderr`, времени и памяти. |
 | **ИИ-наставник без спойлеров** | Разбор `WA / TLE / MLE / RE / CE` через OpenRouter (`deepseek/deepseek-chat`), входной фильтр `PromptInjectionGuard`, серверный валидатор ответа LLM и честная квота `20/сутки` (не списывается при сбоях API). |
@@ -103,7 +103,8 @@ graph TD
 ## Технологический стек
 
 - **Backend:** Python 3.13, FastAPI, `psycopg2-binary` (чистые параметризованные SQL-запросы без ORM), `PyJWT`, `hashlib.scrypt`, `httpx`, `openai` SDK.
-- **База данных:** PostgreSQL 15 (таблицы `users`, `problems` с GIN-индексами по тегам, `submissions`).
+- **База данных:** PostgreSQL 15 (таблицы `users`, `problems` с GIN-индексами по тегам и разделением пулов `pool = 'practice' | 'contest'`, `submissions`).
+- **Тестовая база:** 31 701 проверенный тест (1 207 задач с `>= 10` тестами, из них 864 с `>= 20`), потоково импортированных из открытого датасета [`open-r1/codeforces`](https://huggingface.co/datasets/open-r1/codeforces) (лицензия **CC-BY-4.0**) с автоматической фильтрацией задач со Special Judge.
 - **Очереди и кэш:** Valkey (порт `6379`) + RQ `2.12` с разделением приоритетных очередей `submissions` и `custom_run`.
 - **Судейское ядро:** `isolate` 2.7 (`cgroups v2`, `CLONE_NEWNET`, `CLONE_NEWPID`, `CLONE_NEWNS`, `pivot_root`), `g++ -std=c++20 -O2`, Python 3.
 - **Frontend:** React 19, Vite 8, чистый CSS, стандартный `fetch`, hash-роутинг (`#/`, `#/problems`, `#/problem/<cf_id>`, `#/progress`).
@@ -180,9 +181,12 @@ OlympAI/
 │   └── src/                     # React 19 + Vite 8 (Landing, ProblemList, ProblemWorkspace, ProgressDashboard)
 ├── scripts/
 │   ├── start_olympai.sh         # Единый лаунчер всего стека (start/build/dev/workers/status/stop)
+│   ├── import_openr1_tests.py   # Потоковый импорт тестов из open-r1/codeforces (CC-BY-4.0)
+│   ├── assign_pools.py          # Разметка пулов practice/contest и скрытие Special Judge
+│   ├── requirements-import.txt  # Отдельные зависимости импорта (не раздувают Docker)
 │   ├── run_parser.py            # Парсер задач Codeforces
-│   └── writer_db.py             # Импорт задач в PostgreSQL
-├── problems/                    # 3 500 задач (meta.json, statement_ru/en.md; тесты не публикуются)
+│   └── writer_db.py             # Импорт задач, тестов и пулов в PostgreSQL
+├── problems/                    # 3 500 задач (meta.json, statement_ru/en.md; 31 701 тест — не публикуются)
 ├── init_db.py                   # Инициализация схемы PostgreSQL
 ├── docker-compose.yml           # PostgreSQL, FastAPI backend, Telegram-бот
 ├── Caddyfile.example            # Пример конфига Caddy для VPS с security headers
@@ -252,17 +256,16 @@ alias -s olympai '/home/matvei051112/Project/OlympAI/scripts/start_olympai.sh'
   .venv/bin/ruff check .
   cd olympai-frontend && npm run lint && npm run build
   ```
-- **Приватность тестов:** тестовые данные задач (`problems/*/tests/`) не публикуются в открытом репозитории, чтобы исключить хардкод ответов.
+- **Приватность тестов и лицензия данных:** тестовые данные задач (`problems/*/tests/`) не публикуются в открытом репозитории, чтобы исключить хардкод ответов. Расширенные тесты импортированы из датасета [`open-r1/codeforces`](https://huggingface.co/datasets/open-r1/codeforces) под лицензией **CC-BY-4.0**.
 
 ---
 
 ## Планы развития
 
-- Потоковый импорт полных наборов скрытых тестов из открытого датасета `open-r1/codeforces` (CC-BY-4.0) с фильтрацией задач со Special Judge.
-- Режим тренировочных и общих раундов в формате ICPC (без ИИ во время раунда → дорешивание с ИИ после финиша, таблица Standings и Elo-рейтинг).
+- Режим виртуальных и общих раундов в формате ICPC на базе скрытого пула `pool = 'contest'` (500 полных задач без ИИ во время раунда → дорешивание с ИИ после финиша, таблица Standings и Elo-рейтинг).
 - Обновление интерфейса по строгому инженерному минимализму и 365-дневная сетка активности в профиле.
 - Пилотная апробация на школьниках с замером педагогических метрик и сравнительный бенчмарк качества подсказок.
-- **Backlog:** локальный инференс открытых моделей через Ollama на выделенном GPU-сервере.
+- **Backlog:** запуск изолированных кастомных чекеров (`checker.py`) в `isolate` для 413 задач со Special Judge и локальный инференс открытых моделей через Ollama.
 
 ---
 
