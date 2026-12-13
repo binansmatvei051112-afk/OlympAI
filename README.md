@@ -10,12 +10,11 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Linux](https://img.shields.io/badge/Linux-CachyOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://cachyos.org)
 [![GitLab](https://img.shields.io/badge/GitLab-olympai--group-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/olympai-group/olympai)
+[![GitHub](https://img.shields.io/badge/GitHub-OlympAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binansmatvei051112-afk/OlympAI)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Pipeline Status](https://gitlab.com/olympai-group/olympai/badges/main/pipeline.svg)](https://gitlab.com/olympai-group/olympai/-/pipelines)
 
-> **Живой сайт:** https://olympai-edu.duckdns.org/
->
-> **OlympAI** — веб-платформа и Telegram-бот с единым аккаунтом для школьников 12–17 лет, изучающих спортивное программирование. Пользователь решает задачи на **C++20** и **Python 3**, проверяет код в Linux-песочнице `isolate` и получает наводящие подсказки от ИИ-наставника, **который никогда не выдаёт готовое решение**.
+> **OlympAI** — российская открытая платформа и аналог Codeforces с веб-интерфейсом и Telegram-ботом (единый аккаунт) для школьников 12–17 лет, изучающих олимпиадное программирование. Пользователь решает задачи на **C++20** и **Python 3**, проверяет код в Linux-песочнице `isolate`, участвует в ICPC-раундах с Elo-рейтингом и получает наводящие подсказки от ИИ-наставника, **который никогда не выдаёт готовое решение**.
 
 ---
 
@@ -40,11 +39,12 @@
 
 Классические тестирующие системы (Codeforces, ACMP) ограничиваются сухим вердиктом вроде «WA на тесте 5» — начинающий школьник из региона без тренера застревает и бросает. Обычные чат-боты с LLM, наоборот, сразу выдают готовый код, убивая обучение.
 
-**OlympAI** соединяет реальную проверку кода и методического ИИ-наставника:
+**OlympAI** реализует полный учебный цикл **«тренировка с ИИ → боевой ICPC-раунд без ИИ → дорешивание ошибок с ИИ»**:
 
 - запускает решения в низкоуровневой песочнице `isolate` (`cgroups v2`, `namespaces`, `pivot_root`);
 - видит полный контекст: условие задачи, язык, вердикт, номер упавшего теста, лог компилятора и код ученика;
-- объясняет ошибку человеческим языком и задаёт наводящие вопросы **без готового кода** (запрет подкреплён серверным валидатором ответа LLM).
+- объясняет ошибку человеческим языком и задаёт наводящие вопросы **без готового кода** (запрет подкреплён серверным валидатором ответа LLM);
+- позволяет проверить знания в честных ICPC-раундах (виртуальных и общих) с серверной блокировкой ИИ, таблицей Standings и пересчётом Elo-рейтинга.
 
 ---
 
@@ -55,8 +55,9 @@
 | **База из 3 500 задач (31 701 тест)** | 2 587 чистых задач в открытом каталоге (`pool='practice'`), 500 полных задач в скрытом пуле раундов (`pool='contest'`), 413 задач со Special Judge автоматически выявлены и скрыты до внедрения кастомных чекеров. Условия `RU + EN`, формулы, поиск, фильтры по сложности/темам/статусу. |
 | **Рабочее пространство IDE**          | Подсветка синтаксиса `C++20` / `Python 3`, нумерация строк, загрузка файла drag-and-drop, автосохранение черновиков кода в `localStorage`, кликабельная история посылок.                                                                                                                  |
 | **Custom Run («Свой тест»)**          | Быстрый запуск кода на произвольном `stdin` в песочнице `isolate` с выводом `stdout`, `stderr`, времени и памяти.                                                                                                                                                                         |
-| **ИИ-наставник без спойлеров**        | Разбор `WA / TLE / MLE / RE / CE` через OpenRouter (`deepseek/deepseek-chat`), входной фильтр `PromptInjectionGuard`, серверный валидатор ответа LLM и честная квота `20/сутки` (не списывается при сбоях API).                                                                           |
-| **Аналитика и слабые темы**           | Вкладка «Прогресс»: серия дней (streak), точность, распределение вердиктов и сложности, список слабых тем с быстрым переходом к тренировке.                                                                                                                                               |
+| **ИИ-наставник без спойлеров**        | Разбор `WA / TLE / MLE / RE / CE` через OpenRouter (`deepseek/deepseek-chat`, `temperature = 0.2`), входной фильтр `PromptInjectionGuard`, серверный валидатор ответа LLM против утечек кода и честная квота `20/сутки` (не списывается при сбоях API).                                   |
+| **ICPC-раунды и Elo-рейтинг**         | Виртуальные (24/7) и общие раунды по расписанию в 4 дивизионах (`Div. 4`, `Div. 3`, `Div. 2`, `Blitz`) из скрытого пула `pool='contest'`. Живой таймер, ICPC-штраф (без штрафа за `CE`), Standings (`+`, `+2`, `-1`), жёсткая серверная блокировка ИИ (`403`) до финиша и дорешивание (Upsolving) с ИИ после завершения. |
+| **Профиль в стиле Codeforces**        | Вкладка «Прогресс»: **365-дневный Contribution Heatmap**, цветной ранг и кривая рейтинга Elo, серия дней (`streak`), распределение вердиктов и сложности, раздельные «Уверенные темы» (`>= 60%`) и «На тренировку» (`< 60%`) с быстрым переходом в каталог.                               |
 | **Единый аккаунт: Сайт + Telegram**   | 4 сценария авторизации: вход на сайт по 6-значному коду `/login` из бота, самостоятельная регистрация на сайте (`scrypt`), привязка Telegram по `/link <код>`, отзыв JWT при выходе.                                                                                                      |
 | **Telegram-бот (`aiogram 3`)**        | Команды `/start`, `/login`, `/link`, `/stats`, `/task` (Задача дня) и вечерние напоминания о серии в 20:00 (`Asia/Irkutsk`) через `APScheduler`.                                                                                                                                          |
 
@@ -104,11 +105,11 @@ graph TD
 ## Технологический стек
 
 - **Backend:** Python 3.13, FastAPI, `psycopg2-binary` (чистые параметризованные SQL-запросы без ORM), `PyJWT`, `hashlib.scrypt`, `httpx`, `openai` SDK.
-- **База данных:** PostgreSQL 15 (таблицы `users`, `problems` с GIN-индексами по тегам и разделением пулов `pool = 'practice' | 'contest'`, `submissions`).
+- **База данных:** PostgreSQL 15 (таблицы `users` с Elo-рейтингом, `problems` с GIN-индексами по тегам и разделением пулов `pool = 'practice' | 'contest'`, `submissions`, `contests`, `contest_participations`).
 - **Тестовая база:** 31 701 проверенный тест (1 207 задач с `>= 10` тестами, из них 864 с `>= 20`), потоково импортированных из открытого датасета [`open-r1/codeforces`](https://huggingface.co/datasets/open-r1/codeforces) (лицензия **CC-BY-4.0**) с автоматической фильтрацией задач со Special Judge.
 - **Очереди и кэш:** Valkey (порт `6379`) + RQ `2.12` с разделением приоритетных очередей `submissions` и `custom_run`.
 - **Судейское ядро:** `isolate` 2.7 (`cgroups v2`, `CLONE_NEWNET`, `CLONE_NEWPID`, `CLONE_NEWNS`, `pivot_root`), `g++ -std=c++20 -O2`, Python 3.
-- **Frontend:** React 19, Vite 8, чистый CSS, стандартный `fetch`, hash-роутинг (`#/`, `#/problems`, `#/problem/<cf_id>`, `#/progress`).
+- **Frontend:** React 19, Vite 8, Precision Carbon UI на чистом CSS (`Golos Text` + `JetBrains Mono tabular-nums`), стандартный `fetch`, hash-роутинг (`#/`, `#/problems`, `#/problem/<cf_id>`, `#/contests`, `#/contest/<id>`, `#/progress`).
 - **Telegram-бот:** `aiogram 3.30` + `APScheduler`.
 - **ИИ-наставник:** OpenRouter API (`deepseek/deepseek-chat` через `OPENROUTER_PROXY`).
 
@@ -158,6 +159,7 @@ graph TD
 | :--------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Задачи**                   | `GET /problems` (поиск, рейтинг, тег, статус, пагинация), `GET /problems/random`, `GET /problems/{cf_id}`                                                                   |
 | **Проверка и ИИ**            | `POST /submit`, `GET /submission/{id}`, `POST /submission/{id}/hint`, `POST /run`, `GET /run/{run_id}`                                                                      |
+| **ICPC-раунды и Elo**        | `GET /contests`, `POST /contests/virtual`, `POST /contests/scheduled`, `POST /contests/{id}/join`, `GET /contests/{id}`, `GET /contests/{id}/standings`, `POST /contests/{id}/finish` |
 | **Авторизация (4 сценария)** | `POST /auth/register`, `POST /auth/login`, `POST /auth/logout`, `POST /auth/bot-code`, `POST /auth/login-code`, `POST /auth/link-telegram-code`, `POST /auth/link-telegram` |
 | **Профиль и аналитика**      | `GET /users/me`, `GET /users/me/stats`, `GET /users/me/solved`, `GET /users/me/submissions`, `GET /users/me/analytics`                                                      |
 | **Сервисные (бот)**          | `GET /users/{telegram_id}/check`, `POST /users/register`, `GET /users/remind`                                                                                               |
@@ -170,6 +172,7 @@ graph TD
 OlympAI/
 ├── olympai-backend/
 │   ├── main.py                  # FastAPI API, валидатор ИИ, очереди RQ, раздача фронта
+│   ├── contests.py              # Движок ICPC-раундов, Standings, авто-финализация и Elo
 │   └── auth.py                  # JWT (с jti и blacklist), scrypt, гибридная авторизация
 ├── olympai_judge/
 │   ├── run_judge.py             # Компиляция C++ и запуск в isolate, защита от symlink/FIFO
@@ -182,7 +185,7 @@ OlympAI/
 │   ├── api_client.py            # HTTP-клиент к FastAPI
 │   └── handlers/                # /start, /login, /link, /stats, /task, /help
 ├── olympai-frontend/
-│   └── src/                     # React 19 + Vite 8 (Landing, ProblemList, ProblemWorkspace, ProgressDashboard)
+│   └── src/                     # React 19 + Vite 8 (Landing, ProblemList, ProblemWorkspace, ContestsList, ContestRoom, ProgressDashboard)
 ├── scripts/
 │   ├── start_olympai.sh         # Единый лаунчер всего стека (start/build/dev/workers/status/stop)
 │   ├── import_openr1_tests.py   # Потоковый импорт тестов из open-r1/codeforces (CC-BY-4.0)
@@ -268,16 +271,15 @@ alias -s olympai '/home/matvei051112/Project/OlympAI/scripts/start_olympai.sh'
 
 ## Планы развития
 
-- Режим виртуальных и общих раундов в формате ICPC на базе скрытого пула `pool = 'contest'` (500 полных задач без ИИ во время раунда → дорешивание с ИИ после финиша, таблица Standings и Elo-рейтинг).
-- Обновление интерфейса по строгому инженерному минимализму и 365-дневная сетка активности в профиле.
-- Пилотная апробация на школьниках с замером педагогических метрик и сравнительный бенчмарк качества подсказок.
-- **Backlog:** запуск изолированных кастомных чекеров (`checker.py`) в `isolate` для 413 задач со Special Judge и локальный инференс открытых моделей через Ollama.
+- Пилотная апробация на школьниках (15–20 учеников) с замером педагогических метрик (`WA/TLE → OK` после подсказки, время исправления, динамика по темам) и сравнительный бенчмарк качества подсказок.
+- Постоянный домен `.ru` с HTTPS (`Caddyfile.example`) и статической SEO/GEO-прегенерацией публичных страниц.
+- **Backlog:** запуск изолированных кастомных чекеров (`checker.py`) в `isolate` для 413 задач со Special Judge.
 
 ---
 
 ## Автор и лицензия
 
 **Куприянов Матвей (`@Ma01593`)** — ученик 8 класса Лицея №1 г. Усолье-Сибирское, олимпиадный программист.
-GitLab: [olympai-group/olympai](https://gitlab.com/olympai-group/olympai)
+GitLab: [olympai-group/olympai](https://gitlab.com/olympai-group/olympai) · GitHub: [binansmatvei051112-afk/OlympAI](https://github.com/binansmatvei051112-afk/OlympAI)
 
 Проект распространяется под лицензией **MIT** (см. [LICENSE](LICENSE)).
