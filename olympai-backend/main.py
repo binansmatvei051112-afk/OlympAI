@@ -79,7 +79,7 @@ async def lifespan(app: FastAPI):
     try:
         yield
     finally:
-        ai_client.http_client.close()
+        ai_client.close()
 
 ALLOWED_LANGUAGES = {"cpp", "c++", "python", "py"}
 MAX_CODE_SIZE_BYTES = 256 * 1024
@@ -198,7 +198,9 @@ def _extract_completion_text(response) -> str | None:
     content = getattr(message, "content", None)
     return content if isinstance(content, str) else None
 
-def _generate_validated_hint(system_prompt: str, user_content: str) -> tuple[str | None, str | None]:
+def _generate_validated_hint(
+    system_prompt: str, user_content: str
+) -> tuple[str | None, str | None, bool]:
     messages = [
         {"role": "system", "content": system_prompt},
         {"role": "user", "content": user_content},
@@ -215,7 +217,7 @@ def _generate_validated_hint(system_prompt: str, user_content: str) -> tuple[str
         raw_text = _extract_completion_text(response)
         is_valid, cleaned, reason = _validate_ai_hint(raw_text)
         if is_valid:
-            return cleaned, None
+            return cleaned, None, attempt > 0
 
         last_reason = reason
         if attempt == 0:
@@ -223,7 +225,7 @@ def _generate_validated_hint(system_prompt: str, user_content: str) -> tuple[str
                 messages.append({"role": "assistant", "content": cleaned})
             messages.append({"role": "user", "content": HINT_RETRY_INSTRUCTION})
 
-    return None, last_reason
+    return None, last_reason, True
 
 app = FastAPI(title="OlympAI Backend API", lifespan=lifespan,
     docs_url=None,
@@ -759,6 +761,40 @@ def _db_get_hint_data(submission_id: int):
         )
         return cursor.fetchone()
 
+def _db_log_hint(
+    user_id: int,
+    submission_id: int,
+    problem_id: str,
+    verdict: str,
+    hint_text: str,
+    *,
+    delivered: bool,
+    reject_reason: str | None = None,
+    prompt_injection_detected: bool = False,
+    retry_used: bool = False,
+) -> None:
+    with get_db_connection() as conn, conn.cursor() as cursor:
+        cursor.execute(
+            """
+            INSERT INTO hint_logs (
+                user_id, submission_id, problem_id, verdict, hint_text,
+                delivered, reject_reason, prompt_injection_detected, retry_used
+            )
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+            """,
+            (
+                user_id,
+                submission_id,
+                problem_id,
+                verdict,
+                hint_text,
+                delivered,
+                reject_reason[:64] if reject_reason else None,
+                prompt_injection_detected,
+                retry_used,
+            ),
+        )
+
 @app.post("/submission/{id}/hint")
 async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_id),):
     try:
@@ -837,13 +873,28 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
         user_content += f"\n--- ИСХОДНЫЙ КОД УЧЕНИКА ---\n{source_code}"
 
         try:
-            validated_hint, reject_reason = await run_in_threadpool(
+            validated_hint, reject_reason, retry_used = await run_in_threadpool(
                 _generate_validated_hint,
                 HINT_SYSTEM_PROMPT,
                 user_content,
             )
         except Exception:
             traceback.print_exc()
+            try:
+                await run_in_threadpool(
+                    _db_log_hint,
+                    current_user_id,
+                    id,
+                    problem_id,
+                    verdict,
+                    "",
+                    delivered=False,
+                    reject_reason="provider_error",
+                    prompt_injection_detected=not scan.is_safe,
+                    retry_used=False,
+                )
+            except Exception:
+                traceback.print_exc()
             raise HTTPException(
                 status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
                 detail="ИИ-наставник временно недоступен. Попробуй позже — попытка не списана.",
@@ -851,10 +902,41 @@ async def get_ai_hint(id: int, current_user_id: int = Depends(get_current_user_i
 
         if not validated_hint:
             print(f"[AI GUARD] Отклонён ответ ИИ для посылки #{id}: {reject_reason}", flush=True)
+            try:
+                await run_in_threadpool(
+                    _db_log_hint,
+                    current_user_id,
+                    id,
+                    problem_id,
+                    verdict,
+                    "",
+                    delivered=False,
+                    reject_reason=reject_reason or "rejected",
+                    prompt_injection_detected=not scan.is_safe,
+                    retry_used=retry_used,
+                )
+            except Exception:
+                traceback.print_exc()
             raise HTTPException(
                 status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
                 detail="ИИ-наставник не смог сформировать корректную подсказку без кода. Попробуй ещё раз — попытка не списана.",
             )
+
+        try:
+            await run_in_threadpool(
+                _db_log_hint,
+                current_user_id,
+                id,
+                problem_id,
+                verdict,
+                validated_hint,
+                delivered=True,
+                reject_reason=None,
+                prompt_injection_detected=not scan.is_safe,
+                retry_used=retry_used,
+            )
+        except Exception:
+            traceback.print_exc()
 
         hints_used = _increment_rate_limit(hint_quota_key, HINT_LIMIT_TTL_SEC)
 

@@ -134,6 +134,29 @@ CREATE INDEX IF NOT EXISTS idx_problems_tags_ru
     ON problems USING GIN(tags_ru);
 """
 
+CREATE_HINT_LOGS_SQL = """
+CREATE TABLE IF NOT EXISTS hint_logs (
+    id SERIAL PRIMARY KEY,
+    user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    submission_id INT NOT NULL REFERENCES submissions(id) ON DELETE CASCADE,
+    problem_id VARCHAR(20) NOT NULL,
+    verdict VARCHAR(10) NOT NULL,
+    hint_text TEXT NOT NULL DEFAULT '',
+    delivered BOOLEAN NOT NULL DEFAULT TRUE,
+    reject_reason VARCHAR(64) NULL,
+    prompt_injection_detected BOOLEAN NOT NULL DEFAULT FALSE,
+    retry_used BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_hint_logs_user_problem
+    ON hint_logs(user_id, problem_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_hint_logs_submission
+    ON hint_logs(submission_id);
+CREATE INDEX IF NOT EXISTS idx_hint_logs_created
+    ON hint_logs(created_at DESC);
+"""
+
 def init_db():
     if not DB_CONFIG:
         print("[INIT DB] Ошибка: DB_CONFIG не найден в .env")
@@ -147,9 +170,10 @@ def init_db():
             cursor.execute(CREATE_PROBLEMS_SQL)
             cursor.execute(CREATE_CONTESTS_SQL)
             cursor.execute(CREATE_SUBMISSIONS_SQL)
+            cursor.execute(CREATE_HINT_LOGS_SQL)
         conn.close()
         print("[INIT DB] Таблицы успешно созданы/проверены!")
-        print("[INIT DB] Создано: users, problems, contests, contest_participations, submissions (+индексы)")
+        print("[INIT DB] Создано: users, problems, contests, contest_participations, submissions, hint_logs (+индексы)")
     except Exception as e:
         print(f"[INIT DB ERROR] Не удалось инициализировать БД: {e}")
 

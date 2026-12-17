@@ -1,7 +1,7 @@
 # Пример защищённой конфигурации Caddy для VPS (скопировать в /etc/caddy/Caddyfile)
 # После правки на VPS выполнить: sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
 
-olympai-edu.duckdns.org {
+olympai.duckdns.org {
 	# Ограничение размера тела HTTP-запроса (код до 256 КБ + stdin до 64 КБ + метаданные)
 	request_body {
 		max_size 512KB
